@@ -3343,6 +3343,456 @@ The restoration of the wetland was meant to bring back native grasses and the bi
 
 **Why:** The ecologist praises some results but adds serious reservations (spreading reeds, more monitoring needed). An endorsement with limits is “qualified”. The other choices are synonyms for the other meaning of “qualified” (having the right credentials), which is the trap.
 
+### RW-CB-01 · Words in Context · difficulty 1
+
+Doctors had expected the new medication to work quickly, but its effects turned out to be ______ : most patients showed no improvement at all until the third week of treatment.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) gradual
+- B) immediate
+- C) permanent
+- D) harmful
+
+**Answer:** A
+
+**Why:** “gradual” fits the clue after the colon: no improvement until the third week means the effects came on slowly. “Immediate” is the opposite of what the text describes.
+
+### RW-CB-02 · Words in Context · difficulty 1
+
+The bakery's owner is known throughout the neighborhood as ______ : at the end of every day, she gives whatever bread is left to a shelter down the street.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) generous
+- B) cautious
+- C) punctual
+- D) secretive
+
+**Answer:** A
+
+**Why:** “generous” matches the example after the colon, giving away her leftover bread every day.
+
+### RW-CB-03 · Words in Context · difficulty 1
+
+The repairs were expected to take about three months. Because the island's only bridge was closed for repairs, residents had to rely on a ______ ferry service that the city set up for the summer months.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) temporary
+- B) historic
+- C) luxurious
+- D) private
+
+**Answer:** A
+
+**Why:** “temporary” fits because the ferry was set up only for the summer, while the bridge was being repaired.
+
+### RW-CB-04 · Words in Context · difficulty 1
+
+The vote on the downtown parking plan was closely watched. The mayor's plan received ______ support from the city council: all nine members voted for it, including several who usually oppose her proposals.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) unanimous
+- B) tentative
+- C) partisan
+- D) declining
+
+**Answer:** A
+
+**Why:** “unanimous” is right because all nine members voted yes. “Partisan” would mean support from one side only, but even her usual opponents voted for it.
+
+### RW-CB-05 · Words in Context · difficulty 2
+
+The historian's account of the battle is notably ______ : rather than praising either army, she presents the strengths and failures of both sides with equal care.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) evenhanded
+- B) sentimental
+- C) fragmentary
+- D) exaggerated
+
+**Answer:** A
+
+**Why:** “evenhanded” matches the explanation after the colon: she treats both sides with equal care rather than favoring one.
+
+### RW-CB-06 · Words in Context · difficulty 2
+
+Early reports predicted that the new bridge would cost about $40 million, but engineers later found these estimates to be far too ______ ; by the time the bridge opened, its cost had passed $90 million.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) optimistic
+- B) detailed
+- C) alarming
+- D) precise
+
+**Answer:** A
+
+**Why:** “optimistic” fits because the estimates were much lower than the real cost: they assumed things would go better than they did. “Alarming” would mean the estimates were too high.
+
+### RW-CB-07 · Words in Context · difficulty 2
+
+The scientist was careful not to ______ her results. In interviews, she described the drug's effect as “modest but real” and declined to call it a breakthrough.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) overstate
+- B) conceal
+- C) replicate
+- D) dismiss
+
+**Answer:** A
+
+**Why:** “overstate” fits: describing the effect as “modest” and refusing to call it a breakthrough shows she avoided exaggerating. She did discuss the results, so she didn't conceal or dismiss them.
+
+### RW-CB-08 · Words in Context · difficulty 2
+
+Unlike her earlier novels, which sprawl across hundreds of pages and dozens of characters, the author's latest book is strikingly ______ : it follows a single family over a single weekend in fewer than 200 pages.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) compact
+- B) ambitious
+- C) chaotic
+- D) conventional
+
+**Answer:** A
+
+**Why:** “compact” matches the contrast with the “sprawling” earlier novels and the details after the colon: one family, one weekend, under 200 pages.
+
+### RW-CB-09 · Words in Context · difficulty 2
+
+The researchers had proposed that the effect appeared in all mammals. The new data did not overturn the researchers' theory, but they did ______ it, showing that the effect held only for animals living in cold climates.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) qualify
+- B) confirm
+- C) abandon
+- D) popularize
+
+**Answer:** A
+
+**Why:** “qualify” means to limit a claim, which is what the data did: the theory still stands, but only for cold-climate animals. “Confirm” misses the limit, and “abandon” contradicts “did not overturn.”
+
+### RW-CB-10 · Words in Context · difficulty 2
+
+Some critics found the painter's use of color ______ , but others argued that the clashing oranges and purples were exactly what gave the work its energy.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) jarring
+- B) subtle
+- C) faded
+- D) traditional
+
+**Answer:** A
+
+**Why:** “jarring” fits: the other critics defend the “clashing” colors, so the first group must have found them harsh. “Subtle” and “faded” don't describe clashing oranges and purples.
+
+### RW-CB-11 · Words in Context · difficulty 3
+
+The report's authors acknowledge that their conclusions are ______ . Because data from several of the regions they studied were incomplete, they caution that later surveys may change the picture considerably.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) provisional
+- B) definitive
+- C) controversial
+- D) redundant
+
+**Answer:** A
+
+**Why:** “provisional” means accepted for now but open to change, which matches the authors' caution that later surveys may change the picture. “Definitive” is the opposite, and nothing suggests the conclusions are disputed.
+
+### RW-CB-12 · Words in Context · difficulty 3
+
+Many of the stone tools found at the site were made from obsidian, a volcanic glass that does not occur naturally within 300 kilometers of it. This finding suggests that the people who lived there were far from isolated; they were part of an ______ network of trade.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) extensive
+- B) exclusive
+- C) obsolete
+- D) unreliable
+
+**Answer:** A
+
+**Why:** “extensive” fits because obsidian came from at least 300 kilometers away, showing a far-reaching network that contradicts the idea of isolation.
+
+### RW-CB-13 · Words in Context · difficulty 3
+
+Economists had predicted that the city's new tax on sugary drinks would sharply reduce sales, but its effect proved more ______ : purchases fell by about 8 percent in the first year, less than half of what had been forecast.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) modest
+- B) immediate
+- C) widespread
+- D) permanent
+
+**Answer:** A
+
+**Why:** “modest” fits: an 8 percent drop, less than half the forecast, is a smaller effect than predicted. The text says nothing about how fast, how widely, or how long the effect lasted.
+
+### RW-CB-14 · Words in Context · difficulty 3
+
+In her memoir, the architect is unusually ______ about her failures, devoting an entire chapter to a library she designed whose roof leaked so badly that part of the building had to be rebuilt.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) candid
+- B) defensive
+- C) vague
+- D) boastful
+
+**Answer:** A
+
+**Why:** “candid” means open and honest. Devoting a whole chapter to a failure shows openness, not defensiveness or vagueness.
+
+### RW-CB-15 · Words in Context · difficulty 3
+
+When researchers first described a deep-sea snail with a shell reinforced by iron minerals, they regarded the trait as an ______ , a one-time oddity of a single population. Later surveys found the same iron-plated shells at several hydrothermal vents in the Indian Ocean.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) anomaly
+- B) adaptation
+- C) ornament
+- D) advantage
+
+**Answer:** A
+
+**Why:** “anomaly” is defined right in the sentence: “a one-time oddity.” “Adaptation” and “advantage” may describe the shell, but they don't mean a one-time oddity.
+
+### RW-CB-16 · Words in Context · difficulty 3
+
+Though the senator's speech was ______ in tone, avoiding any direct criticism of her opponents, its proposals marked a sharp break from her party's long-standing positions.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) conciliatory
+- B) combative
+- C) mournful
+- D) sarcastic
+
+**Answer:** A
+
+**Why:** “conciliatory” means aiming to calm or win over opponents, which fits a speech that avoided criticizing them. “Though” contrasts this gentle tone with the bold proposals.
+
+### RW-CB-17 · Words in Context · difficulty 3
+
+The fossil record of jellyfish is ______ . Because their bodies contain no bones or shells, jellyfish rarely leave traces in rock, and only a handful of fossil sites anywhere in the world preserve them.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) sparse
+- B) abundant
+- C) recent
+- D) misleading
+
+**Answer:** A
+
+**Why:** “sparse” (thin, scattered) matches the explanation: jellyfish rarely fossilize, and only a handful of sites preserve them.
+
+### RW-CB-18 · Words in Context · difficulty 2
+
+The composer's early works were largely ______ of the Romantic composers she admired, borrowing their harmonies and forms, but by her thirties she had developed a style unmistakably her own.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) derivative
+- B) critical
+- C) ignorant
+- D) independent
+
+**Answer:** A
+
+**Why:** “derivative” means imitating others' work, which matches “borrowing their harmonies and forms” and contrasts with her later original style.
+
+### RW-CB-19 · Words in Context · difficulty 2
+
+The film follows a mountain rescue team through a dangerous winter storm. The documentary's narrator speaks in a calm, ______ voice, describing even the most dramatic moments of the rescue without raising her tone.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) measured
+- B) frantic
+- C) shrill
+- D) hesitant
+
+**Answer:** A
+
+**Why:** “measured” means steady and controlled, matching “calm” and “without raising her tone.”
+
+### RW-CB-20 · Words in Context · difficulty 2
+
+Reef-building corals depend on a ______ relationship: tiny algae living inside the coral's tissue supply it with food made through photosynthesis, while the coral provides the algae with shelter and nutrients.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) mutually beneficial
+- B) competitive
+- C) temporary
+- D) one-sided
+
+**Answer:** A
+
+**Why:** “mutually beneficial” fits because each partner gives the other something, as the text after the colon explains.
+
+### RW-CB-21 · Words in Context · difficulty 2
+
+The town council meeting drew a large crowd, but the budget proposal itself attracted little debate. Most residents seemed to have come to hear the mayor address the rumors that the town's largest factory would soon close.
+
+*As used in the text, what does the word “address” most nearly mean?*
+
+- A) speak about
+- B) write to
+- C) label
+- D) aim at
+
+**Answer:** A
+
+**Why:** Residents came to hear the mayor talk about the rumors, so “address” means “speak about”. “Write to” and “label” are other meanings of “address” that don't fit rumors.
+
+### RW-CB-22 · Words in Context · difficulty 2
+
+After four years of drought and two failed harvests, the farmers' patience was finally exhausted, and they petitioned the state government for emergency aid.
+
+*As used in the text, what does the word “exhausted” most nearly mean?*
+
+- A) used up
+- B) tired out
+- C) examined thoroughly
+- D) emptied of air
+
+**Answer:** A
+
+**Why:** Patience can run out, so “exhausted” means “used up”. “Tired out” describes people, not patience.
+
+### RW-CB-23 · Words in Context · difficulty 3
+
+The critic praised the novel's inventive plot but found its characters flat: none of them, she wrote, seemed capable of changing or of surprising the reader at any point in the story.
+
+*As used in the text, what does the word “flat” most nearly mean?*
+
+- A) lacking depth
+- B) level
+- C) horizontal
+- D) dull in color
+
+**Answer:** A
+
+**Why:** The critic explains that the characters never change or surprise the reader, so “flat” means “lacking depth”. The other choices are physical meanings of the word.
+
+### RW-CB-24 · Words in Context · difficulty 2
+
+The new measurements do not settle the question of where Earth's water came from. They do, however, lend weight to the hypothesis that much of it was delivered by asteroids that formed in the outer solar system.
+
+*As used in the text, what does the phrase “lend weight to” most nearly mean?*
+
+- A) support
+- B) burden
+- C) borrow from
+- D) measure
+
+**Answer:** A
+
+**Why:** The measurements make the hypothesis more convincing without settling the question, so “lend weight to” means “support”.
+
+### RW-CB-25 · Words in Context · difficulty 3
+
+The following text is from Mary Shelley's 1818 novel Frankenstein . Victor Frankenstein, having brought his creature to life, has fled to his bedroom and fallen into a troubled sleep. He wakes to find the creature standing over his bed. I beheld the wretch—the miserable monster whom I had created.
+
+*As used in the text, what does the word “beheld” most nearly mean?*
+
+- A) saw
+- B) held
+- C) owned
+- D) grasped
+
+**Answer:** A
+
+**Why:** Victor wakes and finds the creature standing over him, so “beheld” means “saw”. Despite the spelling, it has nothing to do with holding or grasping.
+
+### RW-CB-26 · Words in Context · difficulty 3
+
+The following text is from Charles Dickens's 1861 novel Great Expectations . The narrator explains how he came by his name. My father's family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip. So, I called myself Pip, and came to be called Pip.
+
+*As used in the text, what does the word “explicit” most nearly mean?*
+
+- A) clear
+- B) rude
+- C) detailed
+- D) forbidden
+
+**Answer:** A
+
+**Why:** As a small child, the narrator could only manage the short sound “Pip” instead of saying his names fully and clearly, so “explicit” means “clear”. The modern sense of “rude” or “forbidden” doesn't fit.
+
+### RW-CB-27 · Words in Context · difficulty 2
+
+The following text is from Henry David Thoreau's 1854 book Walden . I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.
+
+*As used in the text, what does the word “deliberately” most nearly mean?*
+
+- A) with careful purpose
+- B) slowly
+- C) stubbornly
+- D) in order to cause harm
+
+**Answer:** A
+
+**Why:** Thoreau wanted to live thoughtfully, facing “only the essential facts of life,” so “deliberately” means “with careful purpose”. Nothing suggests he meant slowly or with intent to harm.
+
+### RW-CB-28 · Words in Context · difficulty 3
+
+The mayor's announcement of the new parking fees met with a reception that could only be described as cool: few people in the audience applauded, and several council members left the room before she had finished speaking.
+
+*As used in the text, what does the word “cool” most nearly mean?*
+
+- A) unenthusiastic
+- B) chilly
+- C) fashionable
+- D) calm
+
+**Answer:** A
+
+**Why:** Little applause and people walking out show a lack of enthusiasm, so “cool” means “unenthusiastic”. “Chilly” is the temperature sense, and “fashionable” is slang.
+
+### RW-CB-29 · Words in Context · difficulty 3
+
+The laboratory's new electron microscope can resolve structures only a few nanometers across, revealing details of the cell's machinery that earlier instruments blurred together.
+
+*As used in the text, what does the word “resolve” most nearly mean?*
+
+- A) distinguish
+- B) settle
+- C) decide
+- D) dissolve
+
+**Answer:** A
+
+**Why:** The microscope shows separate details that older instruments “blurred together,” so “resolve” means “distinguish.” “Settle” and “decide” are meanings used for problems or disputes.
+
+### RW-CB-30 · Words in Context · difficulty 1
+
+The museum's collection of ancient coins is modest in size, but it includes several pieces so rare that scholars travel from around the world to study them.
+
+*As used in the text, what does the word “modest” most nearly mean?*
+
+- A) small
+- B) humble
+- C) shy
+- D) decent
+
+**Answer:** A
+
+**Why:** “Modest in size” contrasts with the rare, important pieces, so “modest” means “small”. “Humble” and “shy” describe people.
+
 ## Purpose & structure: what does it DO?
 
 ### RW-CRF-05 · Text Structure and Purpose · difficulty 3
@@ -3480,6 +3930,276 @@ Mapmakers have long known that every flat map of Earth distorts something. The M
 
 **Why:** The second sentence praises the Mercator projection's preserved angles; the third (“That same property, however…”) shows the cost of that same feature, the stretching near the poles. The text's main claim comes first and last (every map distorts something; each reflects a choice), and it never says Mercator was abandoned.
 
+### RW-CB-31 · Text Structure and Purpose · difficulty 2
+
+A lichen looks like a single plant, a crusty patch of gray, green, or orange on a rock or tree trunk. In fact, every lichen is a partnership between two very different organisms: a fungus and an alga (or a photosynthetic bacterium). The fungus provides a sheltered home and absorbs water and minerals, while its partner makes food from sunlight. Together they can survive on bare rock, in deserts, and in the Arctic, places where neither could live alone.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To explain that a lichen is not a single organism but a partnership between two kinds of organisms
+- B) To argue that lichens should be classified as plants
+- C) To describe the different colors that lichens can have
+- D) To compare lichens that grow on rocks with lichens that grow on trees
+
+**Answer:** A
+
+**Why:** The text corrects the impression that a lichen is one plant (“In fact, every lichen is a partnership”) and explains how the partnership works. Colors and surfaces are mentioned only in passing, and the text never argues that lichens are plants.
+
+### RW-CB-32 · Text Structure and Purpose · difficulty 2
+
+How do young songbirds on their first migration know which direction to fly? One hypothesis is that they inherit a sense of direction rather than learning it from older birds. To test this idea, researchers raised garden warblers in a laboratory, where the birds never saw an adult migrate. When autumn came, the young birds became restless and repeatedly hopped toward the southwest, the direction their species normally migrates.
+
+*Which choice best describes the overall structure of the text?*
+
+- A) It poses a question, describes an experiment designed to test one answer to it, and reports the result.
+- B) It describes a common belief, explains why the belief is mistaken, and proposes an alternative.
+- C) It compares two species of songbirds and explains why their migrations differ.
+- D) It summarizes several studies and then explains why they reached different conclusions.
+
+**Answer:** A
+
+**Why:** The text opens with a question, offers a hypothesis, describes the lab experiment that tests it, and ends with what the birds did. Nothing is called mistaken, and only one species and one experiment appear.
+
+### RW-CB-33 · Text Structure and Purpose · difficulty 3
+
+A popular story holds that the great Library of Alexandria, the largest collection of books in the ancient world, was destroyed in a single catastrophic fire, often blamed on Julius Caesar's troops in 48 BCE. The story makes for dramatic history, and it has been retold for centuries. Most historians now think the library's decline was gradual: royal funding dwindled, scholars left for other cities, and the collection shrank over several centuries. If they are right, the loss of the library was less a single disaster than a long period of neglect.
+
+*Which choice best describes the function of the underlined sentence in the text as a whole?*
+
+- A) It presents an explanation that most historians now favor and that challenges the popular story described earlier.
+- B) It offers evidence that supports the popular story described in the first sentence.
+- C) It explains why the popular story has been retold for centuries.
+- D) It introduces a question that the final sentence leaves unanswered.
+
+**Answer:** A
+
+**Why:** The underlined sentence gives the account most historians now accept (a gradual decline), which challenges the single-fire story. The final sentence draws out what that alternative means.
+
+### RW-CB-34 · Text Structure and Purpose · difficulty 3
+
+In the 1960s, Margaret Hamilton led the team at the Massachusetts Institute of Technology that wrote the onboard flight software for NASA's Apollo missions. Her group designed the software to keep track of which tasks mattered most and to drop less important ones if the computer became overloaded. That design was tested in July 1969, minutes before Apollo 11 landed on the Moon, when a flood of unneeded data triggered a series of alarms. Instead of crashing, the computer set aside its lower-priority work and kept running the tasks needed to land.
+
+*Which choice best describes the function of the underlined sentence in the text as a whole?*
+
+- A) It shows that a feature described earlier in the text worked as intended in a critical moment.
+- B) It explains why the alarms described in the previous sentence were triggered.
+- C) It suggests that the software's design was more complicated than it needed to be.
+- D) It introduces a problem that Hamilton's team later solved.
+
+**Answer:** A
+
+**Why:** The second sentence describes the software's design (drop less important tasks when overloaded); the underlined sentence shows that design succeeding during the Apollo 11 landing. It doesn't explain the cause of the alarms or criticize the design.
+
+### RW-CB-35 · Text Structure and Purpose · difficulty 2
+
+If the universe were infinitely old and filled with stars in every direction, every line of sight would eventually end at the surface of a star, and the night sky would blaze as brightly as the Sun. Yet the night sky is dark. Astronomers resolved this puzzle by recognizing that the universe has a finite age: light from very distant stars has not had time to reach us, so most lines of sight end in darkness.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To present a puzzle about the night sky and explain how astronomers resolved it
+- B) To argue that the universe is infinitely old
+- C) To describe how astronomers measure the distances to stars
+- D) To explain why the Sun is brighter than other stars
+
+**Answer:** A
+
+**Why:** The text sets up a puzzle (why isn't the night sky bright?) and gives the solution (the universe's finite age). It argues against an infinitely old universe, not for one.
+
+### RW-CB-36 · Text Structure and Purpose · difficulty 3
+
+For 76 years after its discovery in 1930, Pluto was counted as the ninth planet. Then, in 2005, astronomers found Eris, an icy body in the outer solar system with nearly the same mass as Pluto and more massive than it. If Pluto was a planet, it seemed, Eris should be one too, and there were likely many more such bodies waiting to be found. In 2006 the International Astronomical Union responded by adopting a formal definition of “planet” that requires a body to have cleared the neighborhood around its orbit. Pluto, which shares its region with many other icy objects, did not qualify.
+
+*Which choice best describes the overall structure of the text?*
+
+- A) It describes a long-standing classification, explains a discovery that called it into question, and reports how a scientific body resolved the issue.
+- B) It argues that Pluto should be restored to the list of planets and explains why.
+- C) It compares Pluto and Eris in detail and concludes that Eris is the larger body.
+- D) It describes how Pluto was discovered and why astronomers were surprised by it.
+
+**Answer:** A
+
+**Why:** The text moves from Pluto's status as a planet, to the discovery of Eris that challenged it, to the 2006 definition that settled the question. It doesn't argue for restoring Pluto, and the comparison with Eris is only one step.
+
+### RW-CB-37 · Text Structure and Purpose · difficulty 2
+
+Visitors to most art museums are told not to touch anything. At the city's history museum, a new gallery takes the opposite approach. It holds detailed replicas of objects from the permanent collection, from carved masks to bronze tools, and visitors are encouraged to handle them. The gallery was designed with blind and low-vision visitors in mind, but museum staff report that children and adults of all abilities spend more time there than in almost any other room.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To describe an unusual museum gallery and the response it has received
+- B) To argue that all museums should allow visitors to touch original artworks
+- C) To explain how museums make replicas of objects in their collections
+- D) To compare the city's history museum with its art museums
+
+**Answer:** A
+
+**Why:** The text describes a gallery where touching is encouraged and reports how visitors have responded. It never argues that original works should be touched; the gallery uses replicas.
+
+### RW-CB-38 · Text Structure and Purpose · difficulty 3
+
+In 1964, a New York newspaper reported that 38 neighbors had watched or heard a young woman, Kitty Genovese, being attacked outside her apartment building and that none of them had called the police. The story became the standard illustration of the “bystander effect,” the idea that people are less likely to help in an emergency when many others are present. Later investigations found that the original account was badly exaggerated: few people actually saw the attack, and at least one person did call the police. Psychologists still study the bystander effect, but they no longer rely on this case to illustrate it.
+
+*Which choice best describes the function of the underlined sentence in the text as a whole?*
+
+- A) It reveals that a famous example used to illustrate an idea was inaccurate.
+- B) It provides new evidence that the bystander effect does not exist.
+- C) It explains why the newspaper's reporters exaggerated their story.
+- D) It describes how psychologists first discovered the bystander effect.
+
+**Answer:** A
+
+**Why:** The underlined sentence shows that the famous Genovese account was wrong in key details. The last sentence makes clear that psychologists still study the effect, so the sentence doesn't show that the effect isn't real.
+
+### RW-CB-39 · Text Structure and Purpose · difficulty 2
+
+Forest managers once tried to put out every wildfire as quickly as possible. In many dry forests, though, decades of fire suppression allowed dead wood and dense young trees to build up, so that when fires did break out, they burned far hotter and spread farther than before. Today many managers use prescribed burns, small fires set deliberately under controlled conditions, to clear away that fuel and make large, destructive fires less likely.
+
+*Which choice best describes the overall structure of the text?*
+
+- A) It describes an earlier practice, explains an unintended consequence of it, and presents a newer approach.
+- B) It compares two forests and explains why fires are more common in one of them.
+- C) It describes a problem and argues that it cannot be solved.
+- D) It presents a scientific debate and explains which side is supported by evidence.
+
+**Answer:** A
+
+**Why:** The text moves from fire suppression (the old practice), to the fuel buildup it caused (unintended consequence), to prescribed burns (the newer approach).
+
+### RW-CB-40 · Text Structure and Purpose · difficulty 3
+
+The earliest known writing, which appeared in Mesopotamia more than 5,000 years ago, recorded not poems or prayers but quantities of grain, livestock, and beer. Archaeologist Denise Schmandt-Besserat has proposed that writing grew out of an even older accounting system: small clay tokens, each shaped to stand for a particular good, that people used to keep track of trades and debts. Over time, she argues, people began pressing the tokens into clay envelopes to record what was inside, and eventually they drew the marks directly on clay tablets, doing away with the tokens altogether.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To describe a theory that writing developed from a practical system of record keeping
+- B) To argue that the earliest writing was mainly used for poetry and religion
+- C) To explain how archaeologists date ancient clay tablets
+- D) To compare writing in Mesopotamia with writing in other early civilizations
+
+**Answer:** A
+
+**Why:** The text presents Schmandt-Besserat's theory that writing grew out of clay accounting tokens. The first sentence explicitly says early writing recorded goods, not poems or prayers.
+
+### RW-CB-41 · Text Structure and Purpose · difficulty 1
+
+Last spring, the city painted protected bicycle lanes along four of its busiest streets. In the six months that followed, the number of people cycling on those streets nearly doubled, and the number of crashes involving cyclists fell by about a third. City officials now plan to add protected lanes to ten more streets next year.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To report the results of a city program and the city's plans to expand it
+- B) To argue that cycling is safer than driving
+- C) To explain why some residents opposed the new bicycle lanes
+- D) To describe the history of cycling in the city
+
+**Answer:** A
+
+**Why:** The text reports what happened after the lanes were added (more cyclists, fewer crashes) and the plan to add more. It doesn't compare cycling with driving or mention opposition.
+
+### RW-CB-42 · Text Structure and Purpose · difficulty 2
+
+Engineers often borrow ideas from nature, a practice known as biomimicry. In 1941, the Swiss engineer George de Mestral noticed how burrs from a burdock plant clung to his dog's fur with tiny hooks, and he went on to invent the hook-and-loop fastener now known as Velcro. More recently, designers of high-speed trains in Japan reshaped the trains' noses to resemble the long, narrow beak of the kingfisher, a bird that dives into water with barely a splash, which made the trains quieter when exiting tunnels.
+
+*Which choice best describes the function of the underlined sentence in the text as a whole?*
+
+- A) It provides an example of the practice described in the first sentence.
+- B) It presents an exception to the practice described in the first sentence.
+- C) It explains why the practice described in the first sentence is becoming more common.
+- D) It introduces a criticism of the practice described in the first sentence.
+
+**Answer:** A
+
+**Why:** The first sentence describes biomimicry; Velcro, inspired by burrs, is an example of it (as is the kingfisher-shaped train that follows).
+
+### RW-CB-43 · Text Structure and Purpose · difficulty 3
+
+Scientists long debated whether early modern humans and Neanderthals, who lived in Europe and western Asia until about 40,000 years ago, ever had children together. In 2010, researchers who had sequenced the Neanderthal genome found the answer: people of non-African ancestry today carry a small amount of Neanderthal DNA, roughly 1 to 2 percent of their genomes. The finding settled the question of whether the two groups interbred, but it raised new ones, such as which inherited Neanderthal genes affect people's health today.
+
+*Which choice best describes the overall structure of the text?*
+
+- A) It describes a long-standing question, presents evidence that answered it, and notes that the evidence raised further questions.
+- B) It describes a theory, presents evidence against it, and concludes that the theory should be abandoned.
+- C) It compares two human species and argues that they were more alike than scientists believed.
+- D) It describes how the Neanderthal genome was sequenced and why the process took so long.
+
+**Answer:** A
+
+**Why:** The text moves from the debate about interbreeding, to the 2010 genetic evidence that settled it, to the new questions that evidence raised.
+
+### RW-CB-44 · Text Structure and Purpose · difficulty 2
+
+The Leaning Tower of Pisa began to tilt in the 1170s, before its third floor was even finished, because the soft, sandy soil beneath one side could not support the tower's weight. Construction paused for decades, and the tilt slowly worsened over the following centuries. In the 1990s, engineers stabilized the tower by carefully removing soil from beneath its higher side, allowing it to settle back by about 40 centimeters. Today the tower still leans, but it is no longer in danger of falling.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To explain why a famous tower leans and how engineers kept it from falling
+- B) To argue that the Leaning Tower of Pisa should be straightened completely
+- C) To describe the architecture of the Leaning Tower of Pisa
+- D) To compare the Leaning Tower of Pisa with other leaning buildings
+
+**Answer:** A
+
+**Why:** The text explains the cause of the tilt (soft soil) and how engineers stabilized the tower. It says the tower still leans, so it doesn't argue for straightening it.
+
+### RW-CB-45 · Text Structure and Purpose · difficulty 3
+
+The placebo effect is usually explained by expectation: patients who believe they are receiving a real treatment feel better because they expect to. Yet in a 2010 study, patients with irritable bowel syndrome who were openly told that their pills were placebos, containing no medicine at all, still reported greater improvement than patients who received no pills. Researchers are now trying to understand how a treatment can help even when patients know it is inactive.
+
+*Which choice best describes the function of the underlined sentence in the text as a whole?*
+
+- A) It presents a finding that complicates the common explanation described in the previous sentence.
+- B) It provides evidence that confirms the common explanation described in the previous sentence.
+- C) It explains why placebos are no longer used in medical studies.
+- D) It describes a flaw in the design of the 2010 study.
+
+**Answer:** A
+
+**Why:** The common explanation is that placebos work because patients expect real medicine. The study found improvement even when patients knew the pills were placebos, which complicates that explanation; the last sentence says researchers are still trying to account for it.
+
+### RW-CB-46 · Text Structure and Purpose · difficulty 2
+
+Some species have an influence on their ecosystems far out of proportion to their numbers. Along the Pacific coast, sea otters eat sea urchins, which graze on kelp; where otters disappear, urchins multiply and can strip whole kelp forests bare. In Yellowstone National Park, the return of wolves changed where elk fed, which allowed streamside willows to recover in some areas. Ecologists call such animals keystone species: remove one, and the whole structure of the community can shift.
+
+*Which choice best describes the overall structure of the text?*
+
+- A) It makes a general claim, supports it with two examples, and then names the concept the examples illustrate.
+- B) It describes two ecosystems and explains why one is healthier than the other.
+- C) It presents a problem in one ecosystem and proposes a solution based on another.
+- D) It defines a term and then argues that the term is misleading.
+
+**Answer:** A
+
+**Why:** The first sentence makes the general claim, the sea otter and wolf cases are examples, and the last sentence names the idea (keystone species).
+
+### RW-CB-47 · Text Structure and Purpose · difficulty 3
+
+Translators of poetry face choices that translators of instruction manuals rarely do. A poem's meaning is bound up with its sound: its rhythm, its rhymes, the way certain words echo one another. A translation that keeps the literal meaning of every line may lose all of the music; one that recreates the rhyme and rhythm may have to change what the lines say. Many translators conclude that no single version can capture everything, which is why some famous poems have been translated into English dozens of times.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To explain why translating poetry involves difficult trade-offs
+- B) To argue that poetry should never be translated
+- C) To describe the history of translating poetry into English
+- D) To compare the rhythms of poems in different languages
+
+**Answer:** A
+
+**Why:** The text explains the tension between keeping a poem's meaning and keeping its sound, and how that leads to many different translations. It never says poems shouldn't be translated.
+
+### RW-CB-48 · Text Structure and Purpose · difficulty 1
+
+Three years ago, a neighborhood group turned an empty lot into a community garden with forty raised beds. Residents who rent the beds now grow vegetables, herbs, and flowers there, and the garden donates part of each harvest to a local food bank. The group plans to add a small greenhouse so that gardeners can start seedlings in early spring.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To describe a community garden and its plans for the future
+- B) To argue that every neighborhood should have a community garden
+- C) To explain how to grow vegetables in raised beds
+- D) To describe the history of the food bank
+
+**Answer:** A
+
+**Why:** “To describe a community garden and its plans for the future” fits: the text describes the garden (what it is, how it's used, its donations) and its plan for a greenhouse. It doesn't argue that every neighborhood should have one or give growing instructions.
+
 ## Two texts: how would author 2 respond?
 
 ### RW-CRF-07 · Cross-Text Connections · difficulty 1
@@ -3586,6 +4306,261 @@ Text 1 In the ninth century CE, many of the great Maya cities of the southern lo
 **Answer:** A
 
 **Why:** Text 2 doesn't reject the political causes; its last sentence says the drought “could have deepened the very conflicts that historians describe.” So it treats Text 1's account as incomplete rather than wrong. Saying warfare played no role overstates Text 2, and Text 2 never questions that the cities were abandoned.
+
+### RW-CB-49 · Cross-Text Connections · difficulty 2
+
+Text 1 Many parents and teachers believe that homework helps children of all ages do better in school. Practicing at home, they reason, reinforces what students learn in class. Text 2 In a review of dozens of studies, psychologist Harris Cooper and his colleagues found a clear link between homework and achievement for high school students. For elementary school students, however, the link was weak or absent.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the belief in Text 1?*
+
+- A) By noting that the evidence for a benefit is strong for older students but weak for younger ones
+- B) By agreeing that homework helps students of all ages equally
+- C) By arguing that homework harms high school students
+- D) By claiming that achievement cannot be measured reliably
+
+**Answer:** A
+
+**Why:** Text 1 claims homework helps at every age. Text 2's review supports that for high school students but not for elementary students, so its author would accept the belief only in part.
+
+### RW-CB-50 · Cross-Text Connections · difficulty 2
+
+Text 1 Some commentators argue that social media is the main cause of rising rates of anxiety and depression among teenagers. They point out that these rates began climbing at about the same time smartphones became widespread. Text 2 Analyzing data from hundreds of thousands of adolescents, psychologists Amy Orben and Andrew Przybylski found that the statistical link between screen time and teenagers' well-being was very small, explaining less than half of one percent of the differences in well-being between teens.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?*
+
+- A) By pointing out that the measured link between screen use and well-being is too small to support the claim that it is the main cause
+- B) By agreeing that social media is the main cause of teenagers' anxiety
+- C) By arguing that smartphones became widespread later than commentators believe
+- D) By claiming that teenagers' anxiety rates have not changed
+
+**Answer:** A
+
+**Why:** Text 1 says social media is the main cause. Text 2 found only a very small link, which undercuts “main cause” without denying any effect at all.
+
+### RW-CB-51 · Cross-Text Connections · difficulty 3
+
+Text 1 Some researchers have argued that the smaller “bluestones” at Stonehenge, which come from hills in western Wales about 225 kilometers away, were carried most of the distance by glaciers during an ice age, long before people arranged them in a circle. Text 2 Archaeologist Mike Parker Pearson and his team excavated two rocky outcrops in Wales that match the bluestones' geology. At both sites they found stone wedges, earth platforms, and other signs of quarrying, along with remains of campfires dated to about 3000 BCE, around the time the first stones were raised at Stonehenge.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?*
+
+- A) By pointing to evidence that people quarried the stones in Wales at about the time Stonehenge was begun
+- B) By agreeing that glaciers moved the stones from Wales to Stonehenge
+- C) By arguing that the bluestones did not come from Wales
+- D) By claiming that Stonehenge was built long before 3000 BCE
+
+**Answer:** A
+
+**Why:** Text 1 says glaciers moved the stones long before people used them. Text 2 found signs that people quarried them in Wales around 3000 BCE, which suggests people, not glaciers, moved them. Text 2 agrees the stones came from Wales.
+
+### RW-CB-52 · Cross-Text Connections · difficulty 2
+
+Text 1 For most of the twentieth century, artists and museums showed dinosaurs as scaly, lizard-like animals, and many people still picture them that way. Text 2 Since the 1990s, paleontologists working in northeastern China have uncovered dozens of dinosaur fossils with clear impressions of feathers or simple filaments. Many of these dinosaurs could not fly, which suggests that feathers first evolved for purposes such as warmth or display.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the picture of dinosaurs in Text 1?*
+
+- A) By noting that fossil evidence shows that many dinosaurs had feathers rather than only scales
+- B) By agreeing that dinosaurs were covered entirely in scales
+- C) By arguing that all dinosaurs could fly
+- D) By claiming that the fossils from China are not dinosaurs
+
+**Answer:** A
+
+**Why:** Text 2's fossils show feathers on many dinosaurs, which contradicts the scaly picture in Text 1. Text 2 says many of these dinosaurs could not fly.
+
+### RW-CB-53 · Cross-Text Connections · difficulty 3
+
+Text 1 In his book Outliers , journalist Malcolm Gladwell popularized the idea that roughly 10,000 hours of practice is the key to world-class performance in almost any field. Text 2 Psychologists Brooke Macnamara, David Hambrick, and Frederick Oswald analyzed 88 studies of practice and performance in areas such as music, games, and sports. They found that practice explained only about 12 percent of the differences in people's performance overall, suggesting that other factors, such as the age at which people start, also matter.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the idea in Text 1?*
+
+- A) By arguing that practice matters but accounts for only a modest share of differences in performance
+- B) By agreeing that practice alone determines how well people perform
+- C) By claiming that practice has no effect on performance
+- D) By arguing that 10,000 hours is too few hours of practice
+
+**Answer:** A
+
+**Why:** Text 2 found that practice explains about 12 percent of performance differences: real but modest. That challenges the idea that practice is the key without saying it doesn't matter.
+
+### RW-CB-54 · Cross-Text Connections · difficulty 2
+
+Text 1 Several cities have banned plastic straws, and supporters of the bans say they will greatly reduce the amount of plastic polluting the oceans. Text 2 A 2018 study of the Great Pacific Garbage Patch found that nearly half of the plastic by weight was discarded fishing nets. Straws, by contrast, make up a tiny share of the plastic entering the ocean.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the supporters' claim in Text 1?*
+
+- A) By pointing out that straws are a very small part of ocean plastic, so the bans are unlikely to reduce it greatly
+- B) By agreeing that straw bans will greatly reduce ocean plastic
+- C) By arguing that fishing nets are not made of plastic
+- D) By claiming that the Great Pacific Garbage Patch contains no straws
+
+**Answer:** A
+
+**Why:** Text 2 shows that straws are a tiny share of ocean plastic, which undercuts the claim that banning them will greatly reduce it.
+
+### RW-CB-55 · Cross-Text Connections · difficulty 3
+
+Text 1 Some skeptics doubt that William Shakespeare, a glove maker's son from a small market town, could have written the plays credited to him. They argue that the plays' detailed portrayals of royal courts could only have come from an aristocrat with firsthand experience of court life. Text 2 Shakespeare's acting company, known after 1603 as the King's Men, performed regularly at the royal court, and many of the plays' details about courts and foreign countries could be found in books and histories that were widely available in London at the time.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the skeptics' argument in Text 1?*
+
+- A) By pointing out that Shakespeare had access to court life and to written sources, so an aristocratic author isn't needed to explain the plays' details
+- B) By agreeing that only an aristocrat could have written the plays
+- C) By arguing that the plays contain few details about court life
+- D) By claiming that Shakespeare never performed at the royal court
+
+**Answer:** A
+
+**Why:** Text 1 says only an aristocrat could know court life. Text 2 offers other sources for that knowledge, his company's performances at court and widely available books, which weakens the skeptics' reasoning.
+
+### RW-CB-56 · Cross-Text Connections · difficulty 2
+
+Text 1 Some educators argue that because students now take notes on laptops, there is little reason to spend class time on handwriting. Text 2 In a 2014 study, psychologists Pam Mueller and Daniel Oppenheimer found that college students who took notes by hand answered conceptual questions about a lecture better than students who typed their notes. The typists tended to copy the lecture word for word, while the handwriters had to summarize in their own words.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the educators' argument in Text 1?*
+
+- A) By suggesting that writing by hand may have learning benefits that typing lacks
+- B) By agreeing that handwriting has no remaining purpose
+- C) By arguing that laptops should be banned from all schools
+- D) By claiming that typed notes are always more complete
+
+**Answer:** A
+
+**Why:** Text 2's study suggests handwriting helps students understand lectures, a reason to keep teaching it. It doesn't call for banning laptops, and it found typed notes were more word-for-word, not that they were always better.
+
+### RW-CB-57 · Cross-Text Connections · difficulty 3
+
+Text 1 For most of the twentieth century, doctors believed that stomach ulcers were caused mainly by stress and excess stomach acid, and patients were treated with bland diets and antacids. Text 2 In the early 1980s, Australian researchers Barry Marshall and Robin Warren reported that most ulcers were caused by a bacterium, Helicobacter pylori . To convince skeptical colleagues, Marshall drank a culture of the bacteria and developed stomach inflammation. Ulcers are now commonly cured with antibiotics, and the two researchers received the 2005 Nobel Prize in Physiology or Medicine.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the belief described in Text 1?*
+
+- A) By noting that most ulcers turned out to be caused by bacteria and can be cured with antibiotics
+- B) By agreeing that stress is the main cause of stomach ulcers
+- C) By arguing that bland diets are the most effective treatment for ulcers
+- D) By claiming that stomach acid has no connection to digestion
+
+**Answer:** A
+
+**Why:** Text 2 reports that most ulcers are caused by bacteria and are now cured with antibiotics, which overturns the belief in Text 1.
+
+### RW-CB-58 · Cross-Text Connections · difficulty 2
+
+Text 1 In 1887, a group of prominent Parisian artists and writers published a protest against the tower that Gustave Eiffel was building for the coming world's fair. They called it a monstrous iron structure that would disfigure the beauty of Paris. Text 2 Today the Eiffel Tower is the best-known symbol of Paris and draws millions of visitors every year, many of whom come to the city partly to see it.
+
+*Based on the texts, how would the author of Text 2 most likely regard the prediction made by the critics in Text 1?*
+
+- A) As not borne out, since the tower became a beloved symbol of the city
+- B) As accurate, since the tower has damaged the beauty of Paris
+- C) As irrelevant, since the critics were not from Paris
+- D) As exaggerated, since the tower was never completed
+
+**Answer:** A
+
+**Why:** The critics predicted the tower would disfigure Paris; Text 2 shows it became the city's beloved symbol, so the prediction didn't come true.
+
+### RW-CB-59 · Cross-Text Connections · difficulty 3
+
+Text 1 Some linguists have argued that the language a person speaks shapes how that person perceives the world, so that speakers of a language without separate words for two colors would struggle to tell those colors apart. Text 2 Russian has separate basic words for light blue and dark blue, while English uses one word, “blue.” In a 2007 experiment, Russian speakers were slightly faster than English speakers at telling light and dark blues apart. Both groups, however, could distinguish the shades accurately.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?*
+
+- A) By suggesting that language may influence perception somewhat but does not prevent people from perceiving differences
+- B) By agreeing that English speakers cannot tell light blue from dark blue
+- C) By arguing that language has no effect on perception at all
+- D) By claiming that Russian has fewer color words than English
+
+**Answer:** A
+
+**Why:** Text 2 found a small speed advantage for Russian speakers (some influence) while both groups distinguished the shades (no struggle). That supports only a weak version of Text 1's claim.
+
+### RW-CB-60 · Cross-Text Connections · difficulty 3
+
+Text 1 In 2022, more than 60 companies in the United Kingdom took part in a six-month trial of a four-day workweek with no cut in pay. Most companies reported that productivity held steady, and the large majority chose to keep the shorter week after the trial ended. Text 2 Economists who study workplace experiments caution that the companies in such trials volunteered to take part. Firms that expect a shorter week to suit their work are the most likely to sign up, so their results may not tell us how a typical company would fare.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the results described in Text 1?*
+
+- A) By cautioning that the results may not apply to companies that would not have volunteered for the trial
+- B) By agreeing that every company would benefit from a four-day week
+- C) By arguing that the trial lasted too long to be useful
+- D) By claiming that productivity fell at most of the companies
+
+**Answer:** A
+
+**Why:** Text 2 doesn't dispute the trial's results; it questions whether they generalize, because the companies chose to take part.
+
+### RW-CB-61 · Cross-Text Connections · difficulty 2
+
+Text 1 For centuries, many scientists assumed that the round craters on the Moon and the large crater in the Arizona desert had been formed by volcanoes. Text 2 In the 1960s, geologist Eugene Shoemaker found forms of quartz at the Arizona crater, now called Meteor Crater, that are created only under extreme pressure, the kind produced by a high-speed impact. His work helped convince scientists that such craters were formed by impacts from space, not by volcanoes.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the assumption in Text 1?*
+
+- A) By noting that evidence of extreme pressure showed the Arizona crater was formed by an impact rather than a volcano
+- B) By agreeing that volcanoes formed the craters on the Moon
+- C) By arguing that the Arizona crater is not round
+- D) By claiming that quartz forms only inside volcanoes
+
+**Answer:** A
+
+**Why:** Shoemaker's discovery of quartz formed only under impact-level pressure showed the crater came from an impact, which contradicts the volcanic assumption in Text 1.
+
+### RW-CB-62 · Cross-Text Connections · difficulty 3
+
+Text 1 Archaeologists long held that people began building large monuments only after they started farming, because farming produced the food surpluses and settled communities that big construction projects required. Text 2 Göbekli Tepe, in southeastern Turkey, features massive carved stone pillars arranged in circular enclosures. The oldest parts were built around 9500 BCE, before farming had taken hold in the region, by people who appear to have lived mainly by hunting and gathering.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the view in Text 1?*
+
+- A) By pointing to a site where monumental building began before farming had taken hold
+- B) By agreeing that monuments were built only after farming began
+- C) By arguing that the people who built Göbekli Tepe were farmers
+- D) By claiming that Göbekli Tepe was built after 5000 BCE
+
+**Answer:** A
+
+**Why:** Text 2's site was built by hunter-gatherers before farming took hold, a counterexample to Text 1's view that monuments required farming.
+
+### RW-CB-63 · Cross-Text Connections · difficulty 2
+
+Text 1 When e-readers became popular in the late 2000s, some commentators predicted that printed books would soon become a rarity. Text 2 More than a decade later, printed books still outsell e-books in the United States by a wide margin, and sales of e-books leveled off after their early surge.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the prediction in Text 1?*
+
+- A) By pointing out that printed books have remained far more popular than the prediction suggested
+- B) By agreeing that printed books have become a rarity
+- C) By arguing that e-readers were never popular
+- D) By claiming that e-book sales are still rising rapidly
+
+**Answer:** A
+
+**Why:** Text 2 shows printed books still outsell e-books by a wide margin, so the prediction didn't come true. Text 2 says e-book sales leveled off, not that they're rising rapidly.
+
+### RW-CB-64 · Cross-Text Connections · difficulty 3
+
+Text 1 Because larger brains contain more neurons, many researchers long assumed that animals with bigger brains are generally capable of more complex thinking. Text 2 Parrots and crows have brains the size of a walnut, yet they make tools, solve multistep puzzles, and plan for the future. A 2016 study found that their neurons are packed far more densely than those of mammals, so that some birds' small brains hold as many neurons as the much larger brains of some monkeys.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the assumption in Text 1?*
+
+- A) By noting that brain size alone is a poor guide, because small bird brains can contain very many densely packed neurons
+- B) By agreeing that bigger brains always produce more complex thinking
+- C) By arguing that birds cannot solve complex problems
+- D) By claiming that monkeys have fewer neurons than birds
+
+**Answer:** A
+
+**Why:** Text 2 shows that small bird brains can hold as many neurons as some larger monkey brains and support complex thinking, so size alone is a poor guide. It doesn't say monkeys in general have fewer neurons.
+
+### RW-CB-65 · Cross-Text Connections · difficulty 2
+
+Text 1 Birds that fly in V formations are often said to do so mainly for social reasons, such as keeping track of one another. Text 2 In a 2014 study, researchers fitted northern bald ibises with tiny data loggers. The birds positioned themselves to catch the rising air from the wingtips of the bird ahead and timed their wingbeats to match it, saving energy on long flights.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the explanation in Text 1?*
+
+- A) By noting that the formation also has an energy-saving benefit
+- B) By agreeing that the formation has no physical benefit
+- C) By arguing that ibises do not fly in V formations
+- D) By claiming that birds cannot keep track of one another in flight
+
+**Answer:** A
+
+**Why:** Text 2's data show the birds save energy by catching rising air from the bird ahead, an aerodynamic reason that Text 1's social explanation leaves out.
 
 ## Evidence must match the whole claim
 
