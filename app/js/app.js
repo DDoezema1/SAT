@@ -8,11 +8,22 @@
   const byId = Object.fromEntries(QUESTIONS.map((q) => [q.id, q]));
   const L = ["A", "B", "C", "D"];
   const RW = window.SAT_SUBJECT === "rw";       // Reading & Writing page (english.html)
-  const STORE = RW ? "satRWPractice.v1" : "satMathPractice.v1";
+  const SUBJ = RW ? "rw" : "math";
+  // Per-subject facts that the combined coaching summary needs for both subjects.
+  const SUBJECTS = {
+    math: { store: "satMathPractice.v1", name: "Math", pace: 95, target: { 1: 60, 2: 90, 3: 120 }, bank: "js/questions.js", placementLen: 12 },
+    rw: { store: "satRWPractice.v1", name: "Reading & Writing", pace: 71, target: { 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
+  };
+  // Students. Each has separate progress in each subject. The first student keeps the
+  // original storage keys, so progress saved before profiles existed carries over.
+  const PROFILES = "satProfiles.v1";
+  const storeKey = (pid, subj) => SUBJECTS[subj].store + (pid === "p1" ? "" : "." + pid);
+  let profiles = loadProfiles();
+  let STORE = storeKey(profiles.current, SUBJ);
   const RULES = Object.fromEntries((window.SAT_RULES || []).map((r) => [r.id, r]));
   if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 },
     blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, moduleLen: 27, moduleSec: 32 * 60, baseline: 700,
-    sprShare: null, order: "domain", ungrouped: ["SEC"],
+    sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17,
     skillOrder: ["Words in Context", "Text Structure and Purpose", "Cross-Text Connections", "Central Ideas and Details",
       "Command of Evidence", "Inferences", "Boundaries", "Form, Structure, and Sense", "Transitions", "Rhetorical Synthesis"] });
   // Desmos's public demo API key. To use your own, replace it here (see README).
@@ -26,20 +37,93 @@
   let desmosCalc = null, desmosLoading = null, calcOpen = false, calcWide = false;
 
   // ------------------------------------------------------------------ storage
+  function readJSON(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
+  function writeJSON(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) { /* storage full or unavailable */ } }
+  function loadProfiles() {
+    let p = readJSON(PROFILES);
+    if (!p || !Array.isArray(p.list) || !p.list.length) {
+      // First run with profiles: progress already in this browser becomes the first student.
+      const old = [readJSON(SUBJECTS.math.store), readJSON(SUBJECTS.rw.store)].find((st) => st && st.name);
+      p = { list: [{ id: "p1", name: (old && old.name) || "Student 1" }], current: "p1" };
+      writeJSON(PROFILES, p);
+    }
+    if (!p.list.some((x) => x.id === p.current)) p.current = p.list[0].id;
+    return p;
+  }
+  function profile() { return profiles.list.find((x) => x.id === profiles.current); }
+  /** One subject's saved state for a student, or null if that student hasn't started it. */
+  function readState(pid, subj) {
+    const raw = readJSON(storeKey(pid, subj));
+    if (!raw || raw.version !== 1) return null;
+    const st = Object.assign(Engine.defaultState(), raw);
+    st.settings = Object.assign(Engine.defaultState().settings, raw.settings || {});
+    return st;
+  }
   function load() {
-    try {
-      const raw = JSON.parse(localStorage.getItem(STORE));
-      if (raw && raw.version === 1) {
-        const st = Object.assign(Engine.defaultState(), raw);
-        st.settings = Object.assign(Engine.defaultState().settings, raw.settings || {});
-        return st;
-      }
-    } catch (e) { /* storage unavailable or corrupt: start fresh */ }
-    return Engine.defaultState();
+    const st = readState(profiles.current, SUBJ) || Engine.defaultState();
+    st.name = profile().name;
+    return st;
   }
   function save() {
     state.active = S;
-    try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { /* ignore */ }
+    writeJSON(STORE, state);
+  }
+  function switchStudent(id) {
+    if (S) save();
+    profiles.current = id;
+    writeJSON(PROFILES, profiles);
+    STORE = storeKey(id, SUBJ);
+    state = load();
+    S = state.active;
+    home();
+  }
+  /** Add a student. Scores are the latest official SAT scores, or null if not taken yet. */
+  function addStudent(name, scores) {
+    const id = "p" + Date.now().toString(36);
+    profiles.list.push({ id, name });
+    for (const subj of ["math", "rw"]) {
+      const st = Engine.defaultState();
+      st.name = name;
+      st.settings.pin = state.settings.pin;
+      Engine.setBaseline(st, scores[subj]);
+      writeJSON(storeKey(id, subj), st);
+    }
+    switchStudent(id);
+  }
+  function studentPicker() {
+    return `<label class="namefield">Student <select id="profSel">${profiles.list.map((x) => `<option value="${x.id}" ${x.id === profiles.current ? "selected" : ""}>${esc(x.name)}</option>`).join("")}
+      <option value="__new">+ Add a student&hellip;</option></select></label>`;
+  }
+  function bindStudentPicker() {
+    $("#profSel").onchange = (e) => {
+      const v = e.target.value;
+      if (v === "__new") { e.target.value = profiles.current; return showAddStudent(); }
+      if (v !== profiles.current) switchStudent(v);
+    };
+  }
+  function showAddStudent() {
+    const ov = overlay(`<div class="pop"><button class="close" aria-label="Close">&times;</button><h3>Add a student</h3>
+      <div class="modal-body">
+        <p>Each student gets separate progress in Math and in Reading &amp; Writing.</p>
+        <div class="form">
+          <label for="nsName">Name</label><input id="nsName" maxlength="30" placeholder="First name">
+          <label for="nsMath">Latest SAT Math</label><input id="nsMath" type="number" min="200" max="800" step="10" placeholder="not taken yet">
+          <label for="nsRW">Latest SAT R&amp;W</label><input id="nsRW" type="number" min="200" max="800" step="10" placeholder="not taken yet">
+        </div>
+        <p class="small muted">Leave the scores blank if she hasn't taken the SAT or an official practice test. The app will start with a short Placement Check in each subject to find her level.</p>
+        <p><button class="btn primary" id="nsAdd">Add student</button> <span class="small warnmsg" id="nsMsg"></span></p>
+      </div></div>`);
+    $("#nsName", ov).focus();
+    $("#nsAdd", ov).onclick = () => {
+      const name = $("#nsName", ov).value.trim();
+      const score = (el) => { const v = el.value.trim(); if (!v) return null; const n = Math.round(+v / 10) * 10; return n >= 200 && n <= 800 ? n : NaN; };
+      const m = score($("#nsMath", ov)), r = score($("#nsRW", ov));
+      if (!name) { $("#nsMsg", ov).textContent = "Enter a name."; return; }
+      if (profiles.list.some((x) => x.name.toLowerCase() === name.toLowerCase())) { $("#nsMsg", ov).textContent = "There's already a student with that name."; return; }
+      if (Number.isNaN(m) || Number.isNaN(r)) { $("#nsMsg", ov).textContent = "Scores must be between 200 and 800 (or blank)."; return; }
+      closeOverlay();
+      addStudent(name, { math: m, rw: r });
+    };
   }
 
   // ------------------------------------------------------------------ helpers
@@ -96,6 +180,43 @@
   };
 
   // ================================================================== HOME
+  const rangeText = (p) => (p.low === p.high ? `about ${p.low}` : `${p.low}–${p.high}`);
+  const needsPlacement = () => state.settings.baseline == null && !state.settings.placement;
+  function placementCard(dis) {
+    if (!needsPlacement()) return "";
+    const n = SUBJECTS[SUBJ].placementLen;
+    return `<div class="card feature placement">
+          <h2>Start here: Placement Check</h2>
+          <p class="grow">${n} questions across every ${RW ? "question type" : "topic"}, about ${Math.round((n * Engine.PACE_SEC) / 60)} minutes at SAT pace. The questions adjust to your answers as you go, so this finds your level and the rest of the app starts at the right difficulty. Answers and explanations come at the end.</p>
+          <div><button class="btn primary" id="placeBtn" ${dis}>Start placement check</button></div>
+        </div>`;
+  }
+  function fullCard(dis) {
+    return `<div class="card">
+          <h2>Full ${RW ? "Reading &amp; Writing" : "Math"} Section</h2>
+          <p class="grow">Both modules: 2 &times; ${Engine.MODULE_LEN} questions, ${Engine.MODULE_SEC / 60} minutes each, like test day. Module 2 is harder or standard depending on Module 1. You get an estimated score at the end. You can save and exit between modules.</p>
+          <div><button class="btn primary" id="fullBtn" ${dis}>Start full section</button></div>
+        </div>`;
+  }
+  function coachCard() {
+    const other = SUBJ === "math" ? "rw" : "math";
+    return `<div class="card">
+          <h2>Get pointers from Claude</h2>
+          <p>One summary of your practice, in both subjects, to paste into a chat with Claude for focused coaching. It lists every question with your answer, the correct answer, and your time.</p>
+          <div class="form grow coachopts">
+            <label for="cRange">Sessions</label><select id="cRange"><option value="new">New since the last summary</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="all">Everything</option></select>
+            <label for="cSubj">Subjects</label><select id="cSubj"><option value="both">Math and Reading &amp; Writing</option><option value="${SUBJ}">${esc(SUBJECTS[SUBJ].name)} only</option><option value="${other}">${esc(SUBJECTS[other].name)} only</option></select>
+          </div>
+          <div><button class="btn primary" id="coachAll">Build summary</button></div>
+        </div>`;
+  }
+  function bindCommonHome() {
+    bindStudentPicker();
+    if ($("#placeBtn")) $("#placeBtn").onclick = startPlacement;
+    $("#fullBtn").onclick = startFull;
+    $("#coachAll").onclick = () => buildCombined($("#cRange").value, $("#cSubj").value);
+  }
+
   function home() {
     S = state.active;
     if (RW) return rwHome();
@@ -114,11 +235,12 @@
       ${subjectTabs()}
       <div class="hero">
         <div><h1>SAT Math Practice</h1><p>Hard questions &middot; faster pacing &middot; Desmos first</p></div>
-        <label class="namefield">Student name <input id="nameIn" value="${esc(state.name)}" placeholder="Your name" maxlength="30"></label>
+        ${studentPicker()}
       </div>
       <div class="cards">
         ${resume}
-        <div class="card feature">
+        ${placementCard(dis)}
+        <div class="card ${needsPlacement() ? "" : "feature"}">
           <h2>Timed Set</h2>
           <p>A short, test-like block built from the questions you most need, at your level. You can move freely between questions, and results come at the end.</p>
           <div class="form grow">
@@ -151,16 +273,13 @@
           </div>
           <div><button class="btn primary" id="practiceBtn" ${dis}>Start practice</button></div>
         </div>
-        <div class="card">
-          <h2>Full Math Section</h2>
-          <p class="grow">Both modules: 2 &times; 22 questions, 35 minutes each, like test day. Module 2 is harder or standard depending on Module 1. You get an estimated score at the end. You can save and exit between modules.</p>
-          <div><button class="btn primary" id="fullBtn" ${dis}>Start full section</button></div>
-        </div>
+        ${fullCard(dis)}
         <div class="card">
           <h2>Desmos Playbook</h2>
           <p class="grow">The Desmos moves that matter most on the SAT: sliders, regressions, counting solutions, lists for statistics, and when <em>not</em> to use Desmos.</p>
           <div><button class="btn" id="playbookBtn">Open playbook</button></div>
         </div>
+        ${coachCard()}
       </div>
       ${S ? `<p class="small muted">Finish or discard the session in progress to start a new one.</p>` : ""}
       ${progressHTML(answered)}
@@ -169,7 +288,6 @@
         &middot; <button class="linkbtn" id="parentBtn">Parent area (answer key &amp; settings)</button></p>
     </div>`);
 
-    $("#nameIn").addEventListener("change", (e) => { state.name = e.target.value.trim(); save(); });
     const setTime = () => { const n = +$("#sLen").value, p = $("#sPace").value === "speed" ? Engine.SPEED_PACE_SEC : Engine.PACE_SEC; $("#setTime").textContent = `${fmtTime(n * p)} on the clock`; };
     $("#sLen").onchange = setTime; $("#sPace").onchange = setTime; setTime();
     if (S) {
@@ -178,7 +296,6 @@
     }
     $("#setBtn").onclick = () => startSet({ len: +$("#sLen").value, pace: $("#sPace").value, focus: $("#sDom").value, coach: $("#sCoach").checked });
     $("#drillBtn").onclick = startDrill;
-    $("#fullBtn").onclick = startFull;
     $("#practiceBtn").onclick = () => {
       const t = $("#pTime").value;
       startPractice({ len: +$("#pLen").value, domain: $("#pDom").value, calc: $("#pCalc").value,
@@ -187,7 +304,7 @@
     $("#retryBtn").onclick = startTrouble;
     $("#playbookBtn").onclick = playbook;
     $("#parentBtn").onclick = parentGate;
-    if ($("#coachAll")) $("#coachAll").onclick = () => showCoach(overallSummary(), "overall progress");
+    bindCommonHome();
     $$("[data-session]").forEach((b) => (b.onclick = () => results(state.sessions.find((s) => s.id === b.dataset.session))));
   }
 
@@ -205,7 +322,7 @@
     const resume = S ? `
       <div class="card resume">
         <h2>Resume: ${esc(S.title)}</h2>
-        <p class="grow">Question ${S.idx + 1}${S.timed ? `, ${fmtTime(S.timeLeft)} left` : ""}.</p>
+        <p class="grow">${S.kind === "full" ? `Module ${S.moduleNo}, q` : "Q"}uestion ${S.idx + 1}${S.timed ? `, ${fmtTime(S.timeLeft)} left` : ""}.</p>
         <div><button class="btn primary" id="resumeBtn">Resume</button> <button class="btn warn small" id="abandonBtn">Discard</button></div>
       </div>` : "";
     const domOpts = `<option value="ALL">All question types</option><option value="QUICK">Grammar, transitions &amp; notes (fast points)</option>${Object.entries(DOMAINS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("")}`;
@@ -214,11 +331,12 @@
       ${subjectTabs()}
       <div class="hero">
         <div><h1>SAT Reading &amp; Writing</h1><p>The must-know rules that win the most points</p></div>
-        <label class="namefield">Student name <input id="nameIn" value="${esc(state.name)}" placeholder="Your name" maxlength="30"></label>
+        ${studentPicker()}
       </div>
       <div class="cards">
         ${resume}
-        <div class="card feature">
+        ${placementCard(dis)}
+        <div class="card ${needsPlacement() ? "" : "feature"}">
           <h2>Must-Know Rules</h2>
           <p class="grow">The ~20 rules behind most Reading &amp; Writing points, each with an example and the trap the test sets. Start here: read the grammar rules once, then drill them.</p>
           <div><button class="btn primary" id="playbookBtn">Open the rules</button></div>
@@ -257,6 +375,8 @@
           </div>
           <div><button class="btn primary" id="practiceBtn" ${dis}>Start practice</button></div>
         </div>
+        ${fullCard(dis)}
+        ${coachCard()}
       </div>
       ${S ? `<p class="small muted">Finish or discard the session in progress to start a new one.</p>` : ""}
       ${progressHTML(answered)}
@@ -264,12 +384,11 @@
       <p class="small muted" style="margin-top:40px">${QUESTIONS.length} Reading &amp; Writing questions, each tied to one rule.
         &middot; <button class="linkbtn" id="parentBtn">Parent area (answer key &amp; settings)</button></p>
     </div>`);
-    $("#nameIn").addEventListener("change", (e) => { state.name = e.target.value.trim(); save(); });
     const setTime = () => { const n = +$("#sLen").value, p = $("#sPace").value === "speed" ? Engine.SPEED_PACE_SEC : Engine.PACE_SEC; $("#setTime").textContent = `${fmtTime(n * p)} on the clock`; };
     $("#sLen").onchange = setTime; $("#sPace").onchange = setTime; setTime();
     if (weakest) $("#ruleSel").value = weakest;
     if (S) {
-      $("#resumeBtn").onclick = () => renderTest();
+      $("#resumeBtn").onclick = () => S.phase === "between" ? betweenModules() : renderTest();
       $("#abandonBtn").onclick = () => { if (confirm("Discard the session in progress? Answers in it will not be saved.")) { S = null; save(); home(); } };
     }
     $("#playbookBtn").onclick = playbook;
@@ -282,7 +401,7 @@
     };
     $("#retryBtn").onclick = startTrouble;
     $("#parentBtn").onclick = parentGate;
-    if ($("#coachAll")) $("#coachAll").onclick = () => showCoach(overallSummary(), "overall progress");
+    bindCommonHome();
     $$("[data-session]").forEach((b) => (b.onclick = () => results(state.sessions.find((s) => s.id === b.dataset.session))));
   }
 
@@ -341,7 +460,6 @@
         ${RW ? `<div class="stat"><div class="v">${weakRules().length}</div><div class="l">Rules still costing<br>you points</div></div>`
           : `<div class="stat"><div class="v">${st.dN ? pct(st.dUsed, st.dN) + "%" : "&mdash;"}</div><div class="l">Desmos opened on<br>Desmos questions</div></div>`}
       </div>
-      <p><button class="btn small" id="coachAll">Get pointers from Claude on overall progress</button></p>
       <p class="small muted">Chance on a hard question counts slow answers as only partly mastered, because time is points on test day.</p>
       ${RW ? rwRuleTable() : ""}
       <div class="tablewrap"><table class="skills"><thead><tr><th>Skill</th><th>Chance on a hard question</th><th></th><th>History</th></tr></thead><tbody>${rows}</tbody></table></div>`;
@@ -379,7 +497,7 @@
   function startFull() {
     const used = new Set();
     const qs = Engine.buildModule(state, QUESTIONS, "m1", used);
-    S = newSession({ kind: "full", title: "Full Math Section", timed: true, timeLeft: Engine.MODULE_SEC, feedback: false, items: qs.map(makeItem), used: [...used] });
+    S = newSession({ kind: "full", title: RW ? "Full Reading & Writing Section" : "Full Math Section", timed: true, timeLeft: Engine.MODULE_SEC, feedback: false, items: qs.map(makeItem), used: [...used] });
     save();
     renderTest();
   }
@@ -411,6 +529,12 @@
     if (S.drill) toggleCalc(true);
   }
 
+  function startPlacement() {
+    const n = SUBJECTS[SUBJ].placementLen;
+    startPractice({ len: n, domain: "ALL", calc: "mix", feedback: false, timed: true, pace: Engine.PACE_SEC, coach: true,
+      placement: true, title: "Placement Check" });
+  }
+
   function startDrill() {
     startPractice({ len: DRILL_LEN, domain: "ALL", calc: "desmos", feedback: true, timed: false, coach: true, drill: true, title: "Desmos Speed Drill" });
   }
@@ -423,7 +547,7 @@
 
   // ================================================================== TEST SHELL
   function sectionTitle() {
-    if (S.kind === "full") return `Section 1, Module ${S.moduleNo}: Math`;
+    if (S.kind === "full") return `Section 1, Module ${S.moduleNo}: ${RW ? "Reading and Writing" : "Math"}`;
     return S.title;
   }
   const isModuleLike = () => S.kind === "full" || S.kind === "set";
@@ -885,7 +1009,7 @@
   function betweenModules() {
     view(`<div class="between">
       <h1>Module 1 complete</h1>
-      <p>Nice work. Module 2 has 22 questions and 35 minutes. On the real SAT, which version of Module 2 you get depends on how you did on Module 1. You'll find out which one you got on your score report.</p>
+      <p>Nice work. Module 2 has ${Engine.MODULE_LEN} questions and ${Engine.MODULE_SEC / 60} minutes. On the real SAT, which version of Module 2 you get depends on how you did on Module 1. You'll find out which one you got on your score report.</p>
       <p class="muted">Short on time? Save and exit now and start Module 2 later. The timer starts when you click Begin.</p>
       <p><button class="btn primary" id="beginM2">Begin Module 2</button> <button class="btn" id="reviewM1">Review Module 1 answers first</button> <button class="btn" id="laterM2">Save and exit</button></p>
       <p class="small muted">Reviewing Module 1 now doesn't use any Module 2 time. On the real SAT you can't see answers until your score report, so skip it for a test-day dress rehearsal.</p></div>`);
@@ -922,6 +1046,9 @@
       modules: S.done.map((m) => ({ label: m.label, route: m.route, allowed: m.allowed,
         items: m.items.map((i) => ({ id: i.id, resp: i.resp, correct: !!i.correct, secs: i.secs, order: i.order, calc: !!i.calc, hint: !!i.hint, slow: !!i.slow, marked: !!i.marked })) })),
     };
+    if (S.opts && S.opts.placement) {
+      rec.placement = Engine.applyPlacement(state, rec.modules.flatMap((m) => m.items.map((i) => ({ diff: byId[i.id].diff, correct: i.correct }))));
+    }
     if (S.kind === "full") {
       rec.score = Engine.estimateScore(rec.modules.flatMap((m) => m.items.map((i) => ({ diff: byId[i.id].diff, correct: i.correct }))));
     }
@@ -966,13 +1093,18 @@
       const m1 = rec.modules[0], m2 = rec.modules[1];
       const c1 = m1.items.filter((i) => i.correct).length, c2 = m2 ? m2.items.filter((i) => i.correct).length : 0;
       header = `<div class="scorecard">
-        <div><div class="muted small">Estimated math score</div><div class="bigscore">${rec.score.score}</div><div class="muted small">likely range ${rec.score.low}&ndash;${rec.score.high}</div></div>
+        <div><div class="muted small">Estimated ${RW ? "Reading &amp; Writing" : "math"} score</div><div class="bigscore">${rec.score.score}</div><div class="muted small">likely range ${rec.score.low}&ndash;${rec.score.high}</div></div>
         <div class="grow" style="flex:1;min-width:240px;line-height:1.7">
-          Module 1: <b>${c1}/22</b><br>
-          Module 2 (${rec.route === "m2hard" ? "<b>harder</b> version" : "standard version"}): <b>${c2}/${m2 ? m2.items.length : 22}</b><br>
+          Module 1: <b>${c1}/${m1.items.length}</b><br>
+          Module 2 (${rec.route === "m2hard" ? "<b>harder</b> version" : "standard version"}): <b>${c2}/${m2 ? m2.items.length : Engine.MODULE_LEN}</b><br>
           <span class="small muted">${rec.route === "m2hard" ? "You did well enough on Module 1 to get the harder Module 2, which you need for the top score range." : `You needed ${Engine.ROUTE_THRESHOLD} correct on Module 1 for the harder Module 2. The standard Module 2 caps the score range, so Module 1 accuracy matters a lot.`}</span>
         </div></div>
         <p class="small muted">The estimate uses a statistical model of question difficulty. It's a rough guide, not an official College Board conversion.</p>`;
+    } else if (rec.placement) {
+      header = `<div class="scorecard"><div><div class="muted small">Placement Check</div><div class="bigscore">${correct}/${all.length}</div></div>
+        <div style="flex:1;min-width:240px;line-height:1.7">Your starting level is set, so practice now starts at the right difficulty.<br>
+          Rough estimate: <b>${rangeText(rec.placement)}</b><br>
+          <span class="small muted">That's a wide range because it comes from only ${all.length} questions. It narrows as you practice, and a full section gives a better estimate.</span></div></div>`;
     } else {
       header = `<div class="scorecard"><div><div class="muted small">Correct</div><div class="bigscore">${correct}/${all.length}</div></div>
         <div style="line-height:1.7">Current level: <b>${level(state.theta)}</b> on the score scale</div></div>`;
@@ -1093,96 +1225,183 @@
   // question) plus enough text to make sense on their own in any Claude chat.
   function plain(h, max) {
     const d = document.createElement("textarea");
-    d.innerHTML = String(h || "").replace(/<(table|tr|p|li|br|div)[^>]*>/gi, " ").replace(/<[^>]+>/g, "");
+    d.innerHTML = String(h || "").replace(/<svg[\s\S]*?<\/svg>/gi, " [figure] ").replace(/<(table|tr|p|li|br|div)[^>]*>/gi, " ").replace(/<[^>]+>/g, "");
     let t = d.value.replace(/\\[()[\]]/g, "").replace(/\\lt\b/g, "<").replace(/\\gt\b/g, ">").replace(/\\le\b/g, "≤").replace(/\\ge\b/g, "≥")
       .replace(/\{,\}/g, ",").replace(/\\(?:tfrac|dfrac)/g, "\\frac").replace(/\s+/g, " ").trim();
     if (max && t.length > max) t = t.slice(0, max - 1) + "…";
     return t;
   }
-  const subjectName = () => (RW ? "Reading & Writing" : "Math");
-  const choiceOf = (q, letter) => (q.type === "mc" ? plain(q.choices[L.indexOf(letter)], 120) : letter);
 
-  function sessionSummary(rec) {
-    const all = rec.modules.flatMap((m) => m.items).filter((i) => byId[i.id]);
+  /**
+   * Everything a summary needs about one subject for the current student: the saved state,
+   * the question bank, and the subject's timing targets. The other subject's bank is loaded
+   * on demand (see loadBank), so both subjects can go into one summary from either page.
+   */
+  function subjectCtx(subj) {
+    if (subj === SUBJ) return { subj, rw: RW, cfg: SUBJECTS[subj], state, byId, domains: DOMAINS, rules: RULES, questions: QUESTIONS };
+    const bank = window.SAT_BANKS && window.SAT_BANKS[subj];
+    const st = readState(profiles.current, subj);
+    if (!bank || !st) return null;
+    return { subj, rw: subj === "rw", cfg: SUBJECTS[subj], state: st, byId: Object.fromEntries(bank.questions.map((q) => [q.id, q])),
+      domains: bank.domains, rules: Object.fromEntries((bank.rules || []).map((r) => [r.id, r])), questions: bank.questions };
+  }
+  function loadBank(subj) {
+    if (subj === SUBJ || (window.SAT_BANKS && window.SAT_BANKS[subj])) return Promise.resolve();
+    return new Promise((resolve) => {
+      window.SAT_BANK_LAZY = true;        // register the bank without replacing this page's globals
+      const el = document.createElement("script");
+      el.src = SUBJECTS[subj].bank;
+      el.onload = el.onerror = () => resolve();
+      document.head.appendChild(el);
+    });
+  }
+  const slowIn = (c, q, secs) => secs != null && secs > c.cfg.target[q.diff] * Engine.SLOW_FACTOR;
+  const choiceOf = (q, letter) => (q.type === "mc" ? plain(q.choices[L.indexOf(letter)], 120) : letter);
+  function levelLine(c) {
+    const st = c.state, b = st.settings.baseline, pl = st.settings.placement;
+    return `Latest official SAT ${c.cfg.name} score: ${b == null ? "none yet" : b}.` +
+      (pl ? ` Placement Check estimate: ${rangeText(pl)}.` : "") + ` App's current estimate: ${level(st.theta)}.`;
+  }
+
+  /** Lines for one session: a header and every question, with details for misses and slow answers. */
+  function sessionLines(c, rec, label) {
+    const all = rec.modules.flatMap((m) => m.items).filter((i) => c.byId[i.id]);
     const correct = all.filter((i) => i.correct).length;
     const time = all.reduce((a, i) => a + i.secs, 0);
     const allowed = rec.modules.reduce((a, m) => a + (m.allowed || 0), 0);
     const out = [];
-    out.push(`SAT ${subjectName()} practice results (from the SAT practice app)`);
-    out.push(`Latest official SAT ${subjectName()} score: ${state.settings.baseline}. App's current estimate: ${level(state.theta)}.`);
-    out.push(`Session: ${rec.title}, ${new Date(rec.date).toLocaleDateString()}. Correct: ${correct}/${all.length}.` +
-      (rec.score ? ` Estimated score ${rec.score.score} (range ${rec.score.low}-${rec.score.high}), Module 2 ${rec.route === "m2hard" ? "harder" : "standard"} version.` : ""));
-    out.push(`Time: ${fmtTime(time)} used${allowed ? ` of ${fmtTime(allowed)} allowed` : ""}; average ${fmtTime(all.length ? time / all.length : 0)} per question (SAT pace ${fmtTime(Engine.PACE_SEC)}).`);
+    out.push(`${label}: ${rec.title}, ${new Date(rec.date).toLocaleDateString()}. Correct: ${correct}/${all.length}.` +
+      (rec.score ? ` Estimated score ${rec.score.score} (range ${rec.score.low}-${rec.score.high}), Module 2 ${rec.route === "m2hard" ? "harder" : "standard"} version.` : "") +
+      (rec.placement ? ` Placement estimate ${rangeText(rec.placement)}.` : ""));
+    out.push(`Time: ${fmtTime(time)} used${allowed ? ` of ${fmtTime(allowed)} allowed` : ""}; average ${fmtTime(all.length ? time / all.length : 0)} per question (SAT pace ${fmtTime(c.cfg.pace)}).`);
     const byDom = {};
-    for (const i of all) { const d = (byDom[byId[i.id].domain] = byDom[byId[i.id].domain] || [0, 0]); d[1]++; if (i.correct) d[0]++; }
-    out.push("By domain: " + Object.entries(byDom).map(([d, [c, n]]) => `${DOMAINS[d]} ${c}/${n}`).join("; ") + ".");
-    if (!RW) {
-      const dq = all.filter((i) => byId[i.id].desmos);
-      out.push(`Desmos: opened on ${dq.filter((i) => i.calc).length} of ${dq.length} Desmos-route questions.`);
+    for (const i of all) { const d = (byDom[c.byId[i.id].domain] = byDom[c.byId[i.id].domain] || [0, 0]); d[1]++; if (i.correct) d[0]++; }
+    out.push("By domain: " + Object.entries(byDom).map(([d, [k, n]]) => `${c.domains[d]} ${k}/${n}`).join("; ") + ".");
+    if (!c.rw) {
+      const dq = all.filter((i) => c.byId[i.id].desmos);
+      if (dq.length) out.push(`Desmos: opened on ${dq.filter((i) => i.calc).length} of ${dq.length} Desmos-route questions.`);
     }
-    out.push("");
-    out.push("Question by question (number. result | ID | skill | difficulty | " + (RW ? "rule" : "route") + " | time vs target | notes):");
+    out.push("Question by question (number. result | ID | skill | difficulty | " + (c.rw ? "rule" : "route") + " | time vs target | notes):");
     all.forEach((i, n) => {
-      const q = byId[i.id];
-      const slow = i.correct && Engine.isSlow(q, i.secs);
+      const q = c.byId[i.id];
+      const slow = i.correct && slowIn(c, q, i.secs);
       const res = i.resp == null ? "SKIPPED" : i.correct ? (slow ? "correct but slow" : "correct") : "WRONG";
-      const notes = [i.marked ? "marked for review" : "", i.hint ? "used hint" : "", !RW && i.calc ? "used Desmos" : "", !RW && q.desmos && !i.calc ? "no Desmos" : ""].filter(Boolean).join(", ");
-      out.push(`${n + 1}. ${res} | ${q.id} | ${q.skill} | ${Engine.DIFF_NAME[q.diff]} | ${RW ? ruleTitle(q.rule) : q.desmos ? "Desmos" : "by hand"} | ${fmtTime(i.secs)} vs ${fmtTime(target(q))}${notes ? " | " + notes : ""}`);
+      const notes = [i.marked ? "marked for review" : "", i.hint ? "used hint" : "", !c.rw && i.calc ? "used Desmos" : "", !c.rw && q.desmos && !i.calc ? "no Desmos" : ""].filter(Boolean).join(", ");
+      const rule = c.rw ? ((c.rules[q.rule] || {}).title || q.rule) : q.desmos ? "Desmos" : "by hand";
+      out.push(`${n + 1}. ${res} | ${q.id} | ${q.skill} | ${Engine.DIFF_NAME[q.diff]} | ${rule} | ${fmtTime(i.secs)} vs ${fmtTime(c.cfg.target[q.diff])}${notes ? " | " + notes : ""}`);
       if (!i.correct || slow) {
-        if (RW) out.push(`   Passage: ${plain(q.passage, 320)}`);
-        out.push(`   Question: ${plain(q.stem, RW ? 160 : 300)}`);
+        if (c.rw) out.push(`   Passage: ${plain(q.passage, 320)}`);
+        out.push(`   Question: ${plain(q.stem, c.rw ? 160 : 300)}`);
         if (!i.correct) out.push(`   Answer given: ${i.resp == null ? "(blank)" : choiceOf(q, i.resp)} | Correct: ${choiceOf(q, q.answer)}`);
       }
     });
-    out.push("");
-    out.push(coachRequest());
-    return out.join("\n");
+    return out;
   }
 
-  function overallSummary() {
-    const out = [];
-    const answered = Object.values(state.items).reduce((a, it) => a + it.n, 0);
-    const st = habitStats();
-    out.push(`SAT ${subjectName()} overall progress (from the SAT practice app)`);
-    out.push(`Latest official SAT ${subjectName()} score: ${state.settings.baseline}. App's current estimate: ${level(state.theta)}. Questions answered: ${answered}.`);
-    out.push(`Average time on correct answers: ${st.correctN ? fmtTime(st.avgCorrect) : "n/a"} (SAT pace ${fmtTime(Engine.PACE_SEC)}). Correct-but-slow questions: ${st.slowN}.` +
-      (!RW && st.dN ? ` Desmos opened on ${pct(st.dUsed, st.dN)}% of Desmos-route questions.` : ""));
-    const skills = Object.entries(state.skills).filter(([, r]) => r.n).map(([sk, r]) => [sk, Engine.mastery(state, sk), r]).sort((a, b) => a[1] - b[1]);
-    out.push("");
-    out.push("Skills, weakest first (chance on a hard question | correct/attempted):");
-    for (const [sk, p, r] of skills) out.push(`- ${sk}: ${Math.round(p * 100)}% | ${r.correct}/${r.n}`);
-    if (RW) {
-      const rs = ruleStats();
-      const rows = window.SAT_RULES.filter((r) => rs[r.id]).map((r) => [r.title, rs[r.id].score / rs[r.id].n, rs[r.id]]).sort((a, b) => a[1] - b[1]);
-      out.push("");
-      out.push("Rules, weakest first (mastery | questions seen | slow):");
-      for (const [t, p, r] of rows) out.push(`- ${t}: ${Math.round(p * 100)}% | ${r.n} | ${r.slow}`);
+  /** Lines describing a subject's overall progress (skills, rules, trouble spots). */
+  function progressLines(c) {
+    const st = c.state;
+    const answered = Object.values(st.items).reduce((a, it) => a + it.n, 0);
+    let correctN = 0, correctSecs = 0, slowN = 0, dN = 0, dUsed = 0;
+    for (const [id, it] of Object.entries(st.items)) {
+      const q = c.byId[id]; if (!q) continue;
+      if (it.lastCorrect && it.lastSecs != null) { correctN++; correctSecs += it.lastSecs; }
+      if (it.lastSlow) slowN++;
+      if (q.desmos && it.lastSecs != null) { dN++; if (it.lastCalc) dUsed++; }
     }
-    const trouble = Engine.troubleIds(state, QUESTIONS);
-    out.push("");
-    out.push(`Trouble spots (missed, slow, or needed a hint), ${trouble.length}: ${trouble.slice(0, 40).join(", ")}${trouble.length > 40 ? ", …" : ""}`);
-    if (state.sessions.length) {
-      out.push("");
-      out.push("Recent sessions:");
-      for (const r of state.sessions.slice(-8)) {
-        const all = r.modules.flatMap((m) => m.items);
-        out.push(`- ${new Date(r.date).toLocaleDateString()} ${r.title}: ${all.filter((i) => i.correct).length}/${all.length}${r.score ? `, est. ${r.score.score}` : ""}`);
+    const out = [levelLine(c) + ` Questions answered: ${answered}.`];
+    out.push(`Average time on correct answers: ${correctN ? fmtTime(correctSecs / correctN) : "n/a"} (SAT pace ${fmtTime(c.cfg.pace)}). Correct-but-slow questions: ${slowN}.` +
+      (!c.rw && dN ? ` Desmos opened on ${pct(dUsed, dN)}% of Desmos-route questions.` : ""));
+    const skills = Object.entries(st.skills).filter(([, r]) => r.n).map(([sk, r]) => [sk, Engine.mastery(st, sk), r]).sort((a, b) => a[1] - b[1]);
+    if (skills.length) {
+      out.push("Skills, weakest first (chance on a hard question | correct/attempted):");
+      for (const [sk, p, r] of skills) out.push(`- ${sk}: ${Math.round(p * 100)}% | ${r.correct}/${r.n}`);
+    }
+    if (c.rw) {
+      const rs = {};
+      for (const [id, it] of Object.entries(st.items)) {
+        const q = c.byId[id]; if (!q || !q.rule) continue;
+        const t = (rs[q.rule] = rs[q.rule] || { n: 0, score: 0, slow: 0 });
+        t.n++; t.score += it.lastCorrect ? (it.lastSlow ? 0.5 : 1) : 0; if (it.lastSlow) t.slow++;
+      }
+      const rows = Object.entries(rs).map(([id, t]) => [(c.rules[id] || {}).title || id, t.score / t.n, t]).sort((a, b) => a[1] - b[1]);
+      if (rows.length) {
+        out.push("Rules, weakest first (mastery | questions seen | slow):");
+        for (const [t, p, r] of rows) out.push(`- ${t}: ${Math.round(p * 100)}% | ${r.n} | ${r.slow}`);
       }
     }
-    out.push("");
-    out.push(coachRequest());
+    const trouble = Engine.troubleIds(st, c.questions);
+    out.push(`Trouble spots (missed, slow, or needed a hint), ${trouble.length}: ${trouble.slice(0, 40).join(", ")}${trouble.length > 40 ? ", …" : ""}`);
+    return out;
+  }
+
+  function coachRequest(subjs, multi) {
+    const both = subjs.length > 1, m = subjs.includes("math"), r = subjs.includes("rw");
+    const asks = [
+      `${both ? "For each subject, the" : "The"} 2-3 patterns behind my mistakes and slow answers (concepts, traps, or habits), citing ${multi ? "the session and question number or the question ID" : "question numbers"}.`,
+      m ? "Math: where Desmos would have been faster, and one Desmos habit to build." : "",
+      r ? "Reading & Writing: which rules to drill next, and the one trap I keep falling for." : "",
+      "A pacing fix, if timing cost me points.",
+      both ? "A plan for my next few practice sessions in the app: which mode, length, and focus, and how to split time between Math and Reading & Writing."
+        : "Exactly what to practice next in the app (which mode, length, and focus).",
+    ].filter(Boolean);
+    return `Please act as my SAT ${both ? "Math and Reading & Writing" : SUBJECTS[subjs[0]].name} coach. Based on these results, give me focused pointers:\n` +
+      asks.map((a, k) => `${k + 1}. ${a}`).join("\n") + "\nKeep it short and specific.";
+  }
+
+  /** Summary of one session (the button on a results page). */
+  function sessionSummary(rec) {
+    const c = subjectCtx(SUBJ);
+    const out = [`SAT ${c.cfg.name} practice results for ${profile().name} (from the SAT practice app)`, levelLine(c), ""];
+    out.push(...sessionLines(c, rec, "Session"));
+    out.push("", coachRequest([SUBJ], false));
     return out.join("\n");
   }
 
-  function coachRequest() {
-    return `Please act as my SAT ${subjectName()} coach. Based on these results, give me focused pointers:\n` +
-      `1. The 2-3 patterns behind my mistakes and slow answers (concepts, traps, or habits), citing question numbers.\n` +
-      (RW ? `2. Which rules to drill next, and the one trap I keep falling for.\n` : `2. Where Desmos would have been faster, and one Desmos habit to build.\n`) +
-      `3. A pacing fix, if timing cost me points.\n4. Exactly what to practice next in the app (which mode, length, and focus).\nKeep it short and specific.`;
+  const RANGE_TEXT = { new: "sessions since the last summary", 7: "the last 7 days", 30: "the last 30 days", all: "all saved sessions" };
+  /**
+   * One summary of every session in the chosen period, for one or both subjects, so a
+   * week of short sets goes to Claude in a single paste.
+   */
+  async function buildCombined(range, which) {
+    const subjs = which === "both" ? ["math", "rw"] : [which];
+    await Promise.all(subjs.map(loadBank));
+    const now = Date.now();
+    const since = (c) => range === "new" ? (c.state.coachMark || 0) : range === "all" ? 0 : now - (+range) * 86400000;
+    const out = [`SAT practice summary for ${profile().name} (from the SAT practice app), made ${new Date(now).toLocaleDateString()}.`,
+      `Covers ${RANGE_TEXT[range]}, ${subjs.map((x) => SUBJECTS[x].name).join(" and ")}.`];
+    const used = [];
+    let nSessions = 0;
+    const MAX_DETAIL = 25;
+    for (const subj of subjs) {
+      const c = subjectCtx(subj);
+      out.push("", `==================== ${SUBJECTS[subj].name.toUpperCase()} ====================`);
+      if (!c) { out.push(`No ${SUBJECTS[subj].name} practice yet.`); continue; }
+      used.push(c);
+      out.push(...progressLines(c));
+      const recs = c.state.sessions.filter((r) => r.date > since(c));
+      nSessions += recs.length;
+      out.push("", `Sessions in this summary: ${recs.length}.`);
+      const older = recs.slice(0, Math.max(0, recs.length - MAX_DETAIL));
+      for (const r of older) {
+        const all = r.modules.flatMap((m) => m.items);
+        out.push(`- ${new Date(r.date).toLocaleDateString()} ${r.title}: ${all.filter((i) => i.correct).length}/${all.length} (details omitted; only the latest ${MAX_DETAIL} are listed in full)`);
+      }
+      recs.slice(older.length).forEach((r, k) => { out.push(""); out.push(...sessionLines(c, r, `${SUBJECTS[subj].name} session ${older.length + k + 1}`)); });
+    }
+    out.push("", coachRequest(subjs, true));
+    const mark = () => {
+      for (const c of used) {
+        if (c.subj === SUBJ) { state.coachMark = now; save(); }
+        else { c.state.coachMark = now; writeJSON(storeKey(profiles.current, c.subj), c.state); }
+      }
+    };
+    showCoach(out.join("\n"), `${nSessions} session${nSessions === 1 ? "" : "s"} (${RANGE_TEXT[range]})`, mark);
   }
 
-  function showCoach(text, what) {
+  function showCoach(text, what, onTaken) {
     const canShare = typeof navigator.share === "function";
+    const taken = () => { if (onTaken) onTaken(); };
     const ov = overlay(`<div class="pop wide"><button class="close" aria-label="Close">&times;</button><h3>Get pointers from Claude</h3>
       <div class="modal-body">
         <p>Copy this summary of ${esc(what)} and paste it into a chat with Claude (claude.ai or the Claude app). It lists every question with your answer, the correct answer, and your time, and asks for focused pointers.</p>
@@ -1190,6 +1409,7 @@
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
           <button class="btn primary" id="copyCoach">Copy summary</button>
           ${canShare ? `<button class="btn" id="shareCoach">Share…</button>` : ""}
+          <button class="btn" id="dlCoach">Download as a file</button>
           <span class="small muted" id="copyMsg"></span>
         </div>
         <p class="small muted">Tip: pasting it into the Claude Code session that built this app gives the most specific advice, because it can open each question by its ID. Nothing is sent anywhere until you paste it yourself.</p>
@@ -1198,9 +1418,19 @@
       const ta = $("#coachText", ov);
       try { await navigator.clipboard.writeText(text); $("#copyMsg", ov).textContent = "Copied. Now paste it into Claude."; }
       catch (e) { ta.focus(); ta.select(); $("#copyMsg", ov).textContent = "Selected. Press Ctrl/Cmd+C (or tap Copy) to copy."; }
+      taken();
     };
-    if (canShare) $("#shareCoach", ov).onclick = () => navigator.share({ title: "SAT practice results", text }).catch(() => {});
+    if (canShare) $("#shareCoach", ov).onclick = () => { navigator.share({ title: "SAT practice results", text }).catch(() => {}); taken(); };
+    $("#dlCoach", ov).onclick = () => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
+      a.download = `sat-pointers-${fileSlug(profile().name)}-${new Date().toISOString().slice(0, 10)}.txt`;
+      a.click();
+      $("#copyMsg", ov).textContent = "Downloaded. Attach or paste the file into a chat with Claude.";
+      taken();
+    };
   }
+  const fileSlug = (n) => String(n || "student").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "student";
 
   // ================================================================== DESMOS PLAYBOOK
   function rwPlaybookHTML() {
@@ -1288,21 +1518,28 @@
       <div class="cards">
         <div class="card"><h2>Settings</h2>
           <div class="form">
-            <label for="baseSet">${RW ? "Latest SAT R&amp;W" : "Latest SAT Math"}</label><input id="baseSet" type="number" min="200" max="800" step="10" value="${state.settings.baseline}">
+            <label for="baseSet">${RW ? "Latest SAT R&amp;W" : "Latest SAT Math"}</label><input id="baseSet" type="number" min="200" max="800" step="10" placeholder="not taken yet" value="${state.settings.baseline ?? ""}">
             <label for="calcSet" class="${RW ? "hidden" : ""}">Calculator</label><select id="calcSet" class="${RW ? "hidden" : ""}">
               <option value="always" ${state.settings.calc === "always" ? "selected" : ""}>Available on every question (like the real SAT)</option>
               <option value="desmos-only" ${state.settings.calc === "desmos-only" ? "selected" : ""}>Only on Desmos questions (builds by-hand skills)</option></select>
             <label for="pinSet">Parent PIN</label><input id="pinSet" placeholder="optional" value="${esc(state.settings.pin)}" maxlength="12">
           </div>
-          <p class="small">The latest official score sets the starting difficulty. After about 20 answers, the app's own estimate takes over. The PIN keeps the answer key one click away from casual browsing; it is not real security.</p>
+          <p class="small">The latest official score sets the starting difficulty; leave it blank if she hasn't taken the SAT yet, and the app offers a Placement Check instead. After about 20 answers, the app's own estimate takes over. The PIN keeps the answer key one click away from casual browsing; it is not real security.</p>
           <div><button class="btn small" id="saveSet">Save settings</button></div></div>
         <div class="card"><h2>Scores</h2>
-          <p>Latest official score: <b>${state.settings.baseline}</b><br>App's current estimate: <b>${level(state.theta)}</b></p>
+          <p>Latest official score: <b>${state.settings.baseline ?? "not taken yet"}</b><br>
+            ${state.settings.placement ? `Placement Check (${new Date(state.settings.placement.date).toLocaleDateString()}): <b>${rangeText(state.settings.placement)}</b><br>` : ""}
+            App's current estimate: <b>${level(state.theta)}</b></p>
           ${(() => { const full = state.sessions.filter((r) => r.score).slice(-5).reverse();
             return full.length ? `<p class="small"><b>Recent full-section estimates:</b><br>${full.map((r) => `${new Date(r.date).toLocaleDateString()}: ${r.score.score} (${r.score.low}&ndash;${r.score.high})`).join("<br>")}</p>` : `<p class="small muted">No full sections yet.</p>`; })()}
           <p class="small muted">Scores are kept here, off the student's home screen, so practice stays focused on skills rather than the number. A score still appears on the results page right after a full section.</p></div>
+        <div class="card"><h2>Students</h2>
+          <p>This is <b>${esc(profile().name)}</b>'s progress. Each student has separate progress in Math and in Reading &amp; Writing; switch with the Student menu at the top of the home page.</p>
+          <div class="form"><label for="renIn">Name</label><input id="renIn" value="${esc(profile().name)}" maxlength="30"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn small" id="renBtn">Rename</button> <button class="btn small" id="addStu">Add a student</button></div>
+          ${profiles.list.length > 1 ? `<p class="small" style="margin-top:10px">Remove a student and erase her progress in both subjects: ${profiles.list.filter((x) => x.id !== profiles.current).map((x) => `<button class="linkbtn" data-delstu="${x.id}">${esc(x.name)}</button>`).join(" &middot; ")}</p>` : ""}</div>
         <div class="card"><h2>Progress data</h2>
-          <p class="grow">Progress is saved in this browser only. Export it to back it up or move it to another computer.</p>
+          <p class="grow">${esc(profile().name)}'s ${RW ? "Reading &amp; Writing" : "Math"} progress is saved in this browser only. Export it to back it up or move it to another computer.</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn small" id="expBtn">Export</button>
             <label class="btn small">Import<input type="file" id="impIn" accept="application/json" class="hidden"></label>
             <button class="btn small warn" id="resetBtn">Reset all progress</button></div></div>
@@ -1316,19 +1553,33 @@
     $$("[data-f]").forEach((b) => (b.onclick = () => parent(b.dataset.f)));
     $$("[data-dis]").forEach((c) => (c.onchange = () => { state.disabled[c.dataset.dis] = c.checked; if (!c.checked) delete state.disabled[c.dataset.dis]; save(); c.closest(".bank-q").classList.toggle("off", c.checked); }));
     $("#saveSet").onclick = () => {
-      const b = Math.round(+$("#baseSet").value / 10) * 10;
-      if (!(b >= 200 && b <= 800)) { alert("Enter a score between 200 and 800."); return; }
+      const raw = $("#baseSet").value.trim();
+      const b = raw === "" ? null : Math.round(+raw / 10) * 10;
+      if (b != null && !(b >= 200 && b <= 800)) { alert("Enter a score between 200 and 800, or leave it blank."); return; }
       if (b !== state.settings.baseline) Engine.setBaseline(state, b);
       state.settings.calc = $("#calcSet").value; state.settings.pin = $("#pinSet").value.trim(); save(); alert("Settings saved.");
     };
     $("#expBtn").onclick = () => {
       const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
-      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `sat-math-progress-${new Date().toISOString().slice(0, 10)}.json`; a.click();
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `sat-${SUBJ}-progress-${fileSlug(profile().name)}-${new Date().toISOString().slice(0, 10)}.json`; a.click();
     };
+    $("#renBtn").onclick = () => {
+      const n = $("#renIn").value.trim();
+      if (!n) return;
+      if (profiles.list.some((x) => x.id !== profiles.current && x.name.toLowerCase() === n.toLowerCase())) { alert("There's already a student with that name."); return; }
+      profile().name = n; state.name = n; writeJSON(PROFILES, profiles); save(); parent(filter);
+    };
+    $("#addStu").onclick = showAddStudent;
+    $$("[data-delstu]").forEach((b) => (b.onclick = () => {
+      const x = profiles.list.find((p) => p.id === b.dataset.delstu);
+      if (!x || !confirm(`Remove ${x.name} and erase her progress in both subjects on this computer? This can't be undone.`)) return;
+      for (const subj of ["math", "rw"]) { try { localStorage.removeItem(storeKey(x.id, subj)); } catch (e) { /* ignore */ } }
+      profiles.list = profiles.list.filter((p) => p.id !== x.id); writeJSON(PROFILES, profiles); parent(filter);
+    }));
     $("#impIn").onchange = (e) => {
       const f = e.target.files[0]; if (!f) return;
       f.text().then((t) => {
-        try { const s = JSON.parse(t); if (s.version !== 1) throw new Error(); state = Object.assign(Engine.defaultState(), s); save(); alert("Progress imported."); home(); }
+        try { const s = JSON.parse(t); if (s.version !== 1) throw new Error(); state = Object.assign(Engine.defaultState(), s); state.name = profile().name; S = state.active; save(); alert(`Progress imported for ${profile().name}.`); home(); }
         catch (err) { alert("That file isn't a valid progress export."); }
       });
     };
@@ -1343,6 +1594,6 @@
   // ------------------------------------------------------------------ boot
   window.addEventListener("beforeunload", () => { if (S) save(); });
   window.addEventListener("resize", () => { if (desmosCalc) desmosCalc.resize(); });
-  window.SATApp = { home, state: () => state };
+  window.SATApp = { home, state: () => state, session: () => S };
   home();
 })();

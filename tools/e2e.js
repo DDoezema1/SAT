@@ -46,16 +46,12 @@ const server = http.createServer((req, res) => {
   const step = (s) => console.log("  - " + s);
 
   await page.goto(url);
-  await page.fill("#nameIn", "Test Student");
-  await page.press("#nameIn", "Tab");
+  assert.strictEqual(await page.locator("#profSel option").count(), 2, "one student plus 'Add a student'");
   await shot("01-home");
 
   // Answer the current question. correct=true picks the key; false picks a wrong answer.
   async function answer(correct) {
-    const id = await page.evaluate(() => {
-      const s = JSON.parse(localStorage.getItem("satMathPractice.v1")).active;
-      return s.items[s.idx].id;
-    });
+    const id = await page.evaluate(() => { const s = window.SATApp.session(); return s.items[s.idx].id; });
     const q = await page.evaluate((id) => window.SAT_QUESTIONS.find((q) => q.id === id), id);
     if (q.type === "mc") {
       const pick = correct ? q.answer : "ABCD".replace(q.answer, "")[0];
@@ -286,11 +282,26 @@ const server = http.createServer((req, res) => {
   step("parent area: render every question");
   await page.click("#homeBtn");
   await shot("10-home-progress");
-  await page.click("#coachAll");
+  step("one combined summary for Claude across sessions and subjects");
+  await page.click("#coachAll");             // default: sessions since the last summary, both subjects
+  await page.waitForSelector("#coachText");
   const overall = await page.inputValue("#coachText");
-  assert.match(overall, /overall progress/);
+  const nSess = await page.evaluate(() => window.SATApp.state().sessions.length);
+  assert.match(overall, /^SAT practice summary for /);
+  assert.match(overall, /=+ MATH =+/);
   assert.match(overall, /Skills, weakest first/);
   assert.match(overall, /Trouble spots/);
+  assert.match(overall, new RegExp(`Sessions in this summary: ${nSess}\\.`));
+  for (let k = 1; k <= nSess; k++) assert.match(overall, new RegExp(`Math session ${k}: `));
+  assert.match(overall, /=+ READING & WRITING =+\nNo Reading & Writing practice yet\./);
+  assert.match(overall, /Math and Reading & Writing coach/);
+  assert(await page.evaluate(() => !window.SAT_QUESTIONS[0].id.startsWith("RW") && !!window.SAT_BANKS.rw), "R&W bank loaded without replacing the math bank");
+  if (process.env.COACH_OUT_ALL) require("fs").writeFileSync(process.env.COACH_OUT_ALL, overall);
+  await page.click("#copyCoach");
+  await page.click("#overlay .close");
+  await page.click("#coachAll");
+  await page.waitForSelector("#coachText");
+  assert.match(await page.inputValue("#coachText"), /Sessions in this summary: 0\./, "copying marks those sessions as sent");
   await page.click("#overlay .close");
   assert(!/Est\. score|Current level/.test(await page.textContent(".page")), "no scores on the home page");
   await page.click("#parentBtn");
@@ -311,6 +322,39 @@ const server = http.createServer((req, res) => {
   await page.fill("#baseSet", "700");
   await page.click("#saveSet");
   assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem("satMathPractice.v1")).settings.baseline), 700);
+
+  // ---------------------------------------------------------------- a second student with no score yet
+  step("second student: no score yet, placement check, separate progress");
+  await page.click("#homeBtn");
+  const firstSessions = await page.evaluate(() => JSON.parse(localStorage.getItem("satMathPractice.v1")).sessions.length);
+  await page.selectOption("#profSel", "__new");
+  await page.fill("#nsName", "Second Student");
+  await page.click("#nsAdd");
+  await page.waitForSelector("#placeBtn");
+  assert.match(await page.textContent("#profSel option:checked"), /Second Student/);
+  assert.match(await page.textContent(".placement"), /12 questions/);
+  assert(!(await page.locator("#historyTable, [data-session]").count()), "new student starts with no history");
+  await shot("13-placement-card");
+  await page.click("#placeBtn");
+  const pdiffs = [], pdoms = [];
+  for (let i = 0; i < 12; i++) { const q = await answer(true); pdiffs.push(q.diff); pdoms.push(q.domain); await page.click("#nextBtn"); }
+  await page.waitForSelector(".bigscore");
+  assert.match(await page.textContent(".scorecard"), /Placement Check[\s\S]*Rough estimate: (about \d{3}|\d{3}–\d{3})/);
+  const st2 = await page.evaluate(() => window.SATApp.state());
+  assert.strictEqual(st2.settings.baseline, null);
+  assert(st2.settings.placement && st2.settings.placement.high >= 700, JSON.stringify(st2.settings.placement));
+  assert(pdiffs.slice(-4).every((d) => d === 3), "all-correct placement climbs to the hardest questions: " + pdiffs);
+  assert(["ALG", "ADV", "PSD", "GEO"].every((d) => pdoms.includes(d)), "placement covers every domain: " + pdoms);
+  await shot("14-placement-results");
+  await page.click("#homeBtn");
+  assert.strictEqual(await page.locator("#placeBtn").count(), 0, "placement card goes away once done");
+  assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem("satMathPractice.v1")).sessions.length), firstSessions, "first student's progress untouched");
+  await page.selectOption("#profSel", "p1");
+  await page.waitForSelector("#setBtn");
+  assert.strictEqual(await page.evaluate(() => window.SATApp.state().sessions.length), firstSessions);
+  assert.strictEqual(await page.evaluate(() => window.SATApp.state().settings.baseline), 700);
+  await page.click("#parentBtn");
+  assert.match(await page.textContent(".cards"), /Students[\s\S]*Remove a student[\s\S]*Second Student/);
 
   // mobile layout sanity
   await page.setViewportSize({ width: 390, height: 844 });

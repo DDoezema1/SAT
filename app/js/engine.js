@@ -32,7 +32,10 @@
     m2std: { 1: 9, 2: 10, 3: 3 },
     top: { 1: 0, 2: 8, 3: 14 },   // for students already scoring 700+: hard and very hard only
   };
-  const ROUTE_THRESHOLD = 14;     // correct answers in module 1 (of 22) to reach the harder module 2
+  let ROUTE_THRESHOLD = 14;       // correct answers in module 1 (of 22) to reach the harder module 2
+  // Starting level for a student with no official score yet. The model learns quickly over
+  // the first answers (and a Placement Check sets it directly), so this is only a first guess.
+  const UNKNOWN_START = 600;
   const DAY = 86400000;
 
   const sigmoid = (z) => 1 / (1 + Math.exp(-z));
@@ -119,11 +122,14 @@
     return state.skills[skill] || (state.skills[skill] = { theta: state.theta, n: 0, correct: 0 });
   }
 
-  /** Set the starting level from an official score. Only moves the estimate while there is little data. */
+  /**
+   * Set the starting level from an official score (null = no official score yet).
+   * Only moves the estimate while there is little data.
+   */
   function setBaseline(state, score) {
-    state.settings.baseline = score;
+    state.settings.baseline = score == null ? null : score;
     if ((state.n || 0) < 20) {
-      state.theta = scoreToTheta(score);
+      state.theta = scoreToTheta(score == null ? UNKNOWN_START : score);
       for (const sk of Object.values(state.skills)) if (sk.n < 3) sk.theta = state.theta;
     }
   }
@@ -308,6 +314,7 @@
     if (opts.calc === "hand") pool = pool.filter((q) => !q.desmos);
     if (opts.onlyIds) pool = pool.filter((q) => opts.onlyIds.includes(q.id));
     if (!pool.length) return null;
+    if (opts.placement) return nextPlacement(state, questions, pool, used, rng);
 
     // Score every candidate: weak skills first (inside priority), difficulty close to
     // slightly above the student's level in that skill, and avoid repeating the skill
@@ -323,6 +330,46 @@
       if (p > bestP) { bestP = p; best = q; }
     }
     return best;
+  }
+
+  /**
+   * Placement Check: a short adaptive test for a student with no score yet. Domains are
+   * covered in blueprint proportion, and each question's difficulty is the one closest to
+   * the current ability estimate (the most informative item), so the estimate converges fast.
+   */
+  function nextPlacement(state, questions, pool, used, rng) {
+    const byIdMap = Object.fromEntries(questions.map((q) => [q.id, q]));
+    const seen = [...used].map((id) => byIdMap[id]).filter(Boolean);
+    const doms = Object.keys(BLUEPRINT).filter((d) => pool.some((q) => q.domain === d));
+    const tot = doms.reduce((a, d) => a + BLUEPRINT[d], 0);
+    const k = seen.length + 1;
+    let dom = doms[0], need = -Infinity;
+    for (const d of doms) {
+      const n = (k * BLUEPRINT[d]) / tot - seen.filter((q) => q.domain === d).length;
+      if (n > need + 1e-9) { need = n; dom = d; }
+    }
+    const last = seen[seen.length - 1];
+    let best = null, bestP = -Infinity;
+    for (const q of pool.filter((x) => x.domain === dom)) {
+      let p = -2 * Math.abs(B[q.diff] - state.theta) + (state.items[q.id] ? -2 : 0) + 0.5 * rand(rng);
+      if (last && last.skill === q.skill) p -= 0.7;
+      if (seen.some((s) => s.skill === q.skill)) p -= 0.4;
+      if (p > bestP) { bestP = p; best = q; }
+    }
+    return best;
+  }
+
+  /**
+   * Apply a finished Placement Check: the ability estimate from its answers becomes the
+   * starting level, and skills with almost no data start from it too.
+   */
+  function applyPlacement(state, responses) {
+    const est = estimateScore(responses);
+    if (!est) return null;
+    state.theta = est.theta;
+    for (const sk of Object.values(state.skills)) if (sk.n < 3) sk.theta = est.theta;
+    state.settings.placement = { score: est.score, low: est.low, high: est.high, date: Date.now() };
+    return est;
   }
 
   // ---------------------------------------------------------------- scoring
@@ -370,7 +417,8 @@
     if (cfg.order) ORDER = cfg.order;
     if (cfg.skillOrder) SKILL_ORDER = cfg.skillOrder;
     if (cfg.ungrouped) UNGROUPED_DOMAINS = cfg.ungrouped;
-    Object.assign(api, { PACE_SEC, SPEED_PACE_SEC, MODULE_LEN, MODULE_SEC, DEFAULT_BASELINE });
+    if (cfg.routeThreshold) ROUTE_THRESHOLD = cfg.routeThreshold;
+    Object.assign(api, { PACE_SEC, SPEED_PACE_SEC, MODULE_LEN, MODULE_SEC, DEFAULT_BASELINE, ROUTE_THRESHOLD });
   }
 
   const api = {
@@ -378,7 +426,7 @@
     B, DIFF_NAME, PACE_SEC, SPEED_PACE_SEC, TARGET_SEC, SLOW_FACTOR, MODULE_SEC, MODULE_LEN, BLUEPRINT, ROUTE_THRESHOLD, DEFAULT_BASELINE,
     parseRational, sprInputAllowed, gradeSPR, isCorrect, isSlow, isTrouble, troubleIds,
     defaultState, setBaseline, scoreToTheta, thetaToScore, recordAnswer, mastery, levelMix, scaleBlueprint,
-    buildModule, orderModule, route, nextPractice, estimateScore,
+    buildModule, orderModule, route, nextPractice, estimateScore, applyPlacement, UNKNOWN_START,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Engine = api;

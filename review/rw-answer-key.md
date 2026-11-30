@@ -77,6 +77,36 @@ In 2011, researchers analyzing DNA preserved in 30,000-year-old permafrost from 
 
 **Why:** Both parts are complete sentences: “researchers … reported finding genes …” and “the discovery showed …”. They need a semicolon: “antibiotics;”. A comma alone is a comma splice, no punctuation is a run-on, and “which the discovery showed” is ungrammatical. The length of the first clause is the distraction.
 
+### RW-M-17 · Boundaries · difficulty 1
+
+The Atacama Desert in northern Chile is one of the driest places on ______ some of its weather stations have never recorded a single drop of rain since record keeping began.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Earth;
+- B) Earth,
+- C) Earth
+- D) Earth, which
+
+**Answer:** A
+
+**Why:** Both sides are complete sentences (“The Atacama Desert … is one of the driest places on Earth” and “some of its weather stations have never recorded … rain”), so a semicolon joins them: “Earth;”. A comma alone is a comma splice, no punctuation is a run-on, and “which” makes the second part ungrammatical.
+
+### RW-M-20 · Boundaries · difficulty 2
+
+Biologist Kenneth Lohmann wanted to know how newly hatched loggerhead sea turtles find their way across the open ______ experiments showed that the hatchlings can detect both the angle and the strength of Earth's magnetic field.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) ocean. His
+- B) ocean? His
+- C) ocean, his
+- D) ocean his
+
+**Answer:** A
+
+**Why:** “Lohmann wanted to know how … turtles find their way” reports a question, but the sentence itself is a statement, so it ends with a period: “ocean. His”. A question mark is only for a direct question (“How do turtles find their way?”). The comma version is a splice, and no punctuation is a run-on.
+
 ## Colons
 
 ### RW-SEC-06 · Boundaries · difficulty 2
@@ -123,6 +153,21 @@ Ornithologists who tracked Arctic terns with tiny geolocators were surprised by 
 **Answer:** A
 
 **Why:** The first clause is complete and promises “one feature”; the second clause names it. That's exactly what a colon does: “migration:”. A comma would be a splice, and no punctuation is a run-on.
+
+### RW-M-18 · Boundaries · difficulty 1
+
+Traditional Neapolitan pizza dough is famously simple. According to the association that certifies Naples-style pizzerias, it contains only four ______ flour, water, salt, and yeast.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) ingredients:
+- B) ingredients;
+- C) ingredients, such as:
+- D) ingredients that are:
+
+**Answer:** A
+
+**Why:** “It contains only four ingredients” is a complete sentence, and a list follows, so use a colon: “ingredients:”. A semicolon must be followed by a complete sentence. A colon can't come after “such as” or after a verb like “are.”
 
 ## Extra information: match the pair
 
@@ -200,6 +245,36 @@ Italian-born Brazilian architect Lina Bo Bardi's ______ admired in Brazil during
 **Answer:** A
 
 **Why:** “Admired in Brazil … but little known abroad” is extra information about the buildings, and it closes with the comma before “have attracted.” So it must open with a comma: “buildings,”. The plural verb “have” confirms the plural, non-possessive “buildings.”
+
+### RW-M-19 · Boundaries · difficulty 2
+
+Bacteria can share genes with one another, not just with their offspring. As a result, bacteria ______ resistance to an antibiotic can pass the genes for that resistance to neighboring cells, even to cells of other species.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) that have developed
+- B) , that have developed
+- C) that have developed,
+- D) , which have developed
+
+**Answer:** A
+
+**Why:** The clause tells us which bacteria can pass on resistance: only those that have developed it. Essential information takes no commas: “that have developed”. A comma before the clause would need a matching comma after “antibiotic,” and a comma after “developed” splits the verb from its object.
+
+### RW-M-23 · Boundaries · difficulty 3
+
+Ada Lovelace's notes on Charles Babbage's proposed Analytical ______ which she published in 1843 as an appendix to her translation of an Italian engineer's article about the machine, include what is often described as the first published computer program.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Engine,
+- B) Engine
+- C) Engine—
+- D) Engine;
+
+**Answer:** A
+
+**Why:** “which she published in 1843 … about the machine” is extra information, and it closes with the comma before “include.” So it must open with a comma: “Engine,”. A dash would mismatch the closing comma, and a semicolon would cut the subject (“notes”) off from its verb (“include”).
 
 ## Don't punctuate the core
 
@@ -295,6 +370,21 @@ The bridge's original wooden supports had rotted after decades of exposure to sa
 
 **Why:** “Therefore” can't join two complete sentences with commas alone; a semicolon must come before it: “water; therefore,”.
 
+### RW-M-21 · Boundaries · difficulty 2
+
+Hummingbirds have one of the highest metabolic rates of any animal relative to their body ______ to survive cold nights without food, many species enter torpor, a deep, sleep-like state in which body temperature and heart rate drop sharply.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) size; consequently,
+- B) size, consequently,
+- C) size consequently,
+- D) size, consequently
+
+**Answer:** A
+
+**Why:** “Consequently” can't join two complete sentences with commas alone. Put a semicolon before it and a comma after: “size; consequently,”. The comma versions are comma splices.
+
 ## Possessives & its/it's
 
 ### RW-SEC-18 · Boundaries · difficulty 2
@@ -341,6 +431,21 @@ Andean condors are among the largest flying birds in the world. The Andean _____
 **Answer:** C
 
 **Why:** “Allow it” tells you there is one condor, and the wings belong to it: singular possessive “condor's”.
+
+### RW-M-22 · Boundaries · difficulty 2
+
+Two research teams, one in Brazil and one in Kenya, independently tested the same drought-resistant variety of beans. Both ______ findings were published in the same issue of the journal, and the results were strikingly similar.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) teams'
+- B) team's
+- C) teams
+- D) teams's
+
+**Answer:** A
+
+**Why:** The findings belong to the teams (more than one, as “Both” shows), so use the plural possessive: “teams'”. “team's” is singular, and “teams” with no apostrophe isn't possessive.
 
 ## Subject–verb agreement
 
@@ -434,6 +539,36 @@ The collection of essays that the poet published late in her career, together wi
 
 **Why:** The subject is “The collection,” which is singular. “Of essays” is a prepositional phrase, and “together with several letters” adds extra information without creating a plural subject (only “and” does that). So the verb is “gives”.
 
+### RW-M-25 · Form, Structure, and Sense · difficulty 1
+
+Food labels are easy to read once you know how they are organized. On most packaged foods, the list of ingredients ______ ordered by weight, with the heaviest ingredient first.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) is
+- B) are
+- C) were
+- D) have been
+
+**Answer:** A
+
+**Why:** The subject is “the list,” which is singular. “Of ingredients” is a prepositional phrase and doesn't change the subject. So the verb is “is”.
+
+### RW-M-28 · Form, Structure, and Sense · difficulty 2
+
+Antarctica's ice sheet hides a surprising amount of liquid water. Beneath the ice ______ hundreds of lakes, the largest of which, Lake Vostok, is roughly the size of Lake Ontario.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) lie
+- B) lies
+- C) has lain
+- D) is lying
+
+**Answer:** A
+
+**Why:** The sentence is inverted: the subject comes after the verb. What lies beneath the ice? “Hundreds of lakes,” which is plural, so the verb is “lie”. “The ice” is in a prepositional phrase and can't be the subject.
+
 ## Pronoun agreement & clarity
 
 ### RW-SEC-25 · Form, Structure, and Sense · difficulty 2
@@ -479,7 +614,22 @@ Researchers compared the nests of house sparrows living in cities with the nests
 
 **Answer:** C
 
-**Why:** “They” could mean the city nests, the farm nests, or even the researchers, so the pronoun is unclear. “It” and “this” don't match a plural noun. Only “the city nests” is clear.
+**Why:** Only “the city nests” is clear. “They” could mean the city nests, the farm nests, or even the researchers, and “It” and “this” don't match a plural noun.
+
+### RW-M-24 · Form, Structure, and Sense · difficulty 1
+
+The city's symphony orchestra announced on Monday that ______ next season will include three new works by living composers, along with free concerts in neighborhood parks.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) its
+- B) their
+- C) it's
+- D) they're
+
+**Answer:** A
+
+**Why:** “Orchestra” is a single group, so the possessive pronoun is “its”. “It's” means “it is,” and “their” is plural.
 
 ## Verb tense: follow the timeline
 
@@ -558,6 +708,36 @@ The Cassini spacecraft orbited Saturn for thirteen years. During that time, it _
 
 **Why:** The passage describes a mission that is over (“orbited,” “ended … in 2017”), so the simple past matches: “captured”. The present, present perfect, and future forms don't fit a finished past mission.
 
+### RW-M-26 · Form, Structure, and Sense · difficulty 1
+
+The Apollo 11 mission launched from Florida on July 16, 1969. Four days later, astronauts Neil Armstrong and Buzz Aldrin ______ the first people to walk on the surface of the Moon.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) became
+- B) become
+- C) have become
+- D) will become
+
+**Answer:** A
+
+**Why:** The event happened at a specific time in the past (July 1969), so use the simple past: “became”. “Have become” is for something that continues into the present.
+
+### RW-M-29 · Form, Structure, and Sense · difficulty 3
+
+By the time she died in 1934, Marie Curie, who shared the 1903 Nobel Prize in Physics and then won the 1911 Nobel Prize in Chemistry on her own, ______ the first person to win Nobel Prizes in two different sciences, a distinction that no one else has matched.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) had become
+- B) has become
+- C) becomes
+- D) is becoming
+
+**Answer:** A
+
+**Why:** “By the time she died in 1934” sets a point in the past, and becoming a two-time winner happened before it. An action completed before another past event takes the past perfect: “had become”. “Has become” connects to the present, which doesn't fit an event that ended in 1934.
+
 ## Dangling modifiers
 
 ### RW-SEC-31 · Form, Structure, and Sense · difficulty 3
@@ -604,6 +784,21 @@ The Great Wall is not a single continuous structure but a network of walls and f
 **Answer:** B
 
 **Why:** What stretches across northern China? The Great Wall itself, as in “the Great Wall was built and rebuilt over many centuries.” Its construction, the centuries, and the builders don't stretch across China.
+
+### RW-M-27 · Form, Structure, and Sense · difficulty 1
+
+The beach was nearly empty at sunrise except for a few gulls hunting in the shallows. Walking along the waterline with her camera, ______ just beyond the breaking waves.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Ana spotted a pod of dolphins
+- B) a pod of dolphins was spotted by Ana
+- C) the dolphins were spotted by Ana
+- D) there was a pod of dolphins that Ana spotted
+
+**Answer:** A
+
+**Why:** Who was walking along the waterline with a camera? Ana, so her name must come right after the comma: “Ana spotted a pod of dolphins”. The other choices make it sound as if the dolphins were walking with a camera.
 
 ## Complete sentences & parallel forms
 
@@ -789,6 +984,141 @@ The theory of plate tectonics holds that Earth's outer shell is divided into lar
 
 **Why:** The second sentence restates the theory's meaning in plainer terms, so “In other words,”.
 
+### RW-M-01 · Transitions · difficulty 1
+
+Many plants defend themselves against hungry insects with chemicals rather than with thorns or tough leaves. ______ the leaves of the tobacco plant contain nicotine, a compound that is toxic to many of the insects that try to eat them.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) For example,
+- B) However,
+- C) Instead,
+- D) Therefore,
+
+**Answer:** A
+
+**Why:** The tobacco plant is a specific case of the general claim that plants defend themselves with chemicals, so the relationship is example: “For example,”.
+
+### RW-M-02 · Transitions · difficulty 1
+
+An inspection found that the steel cables supporting the old river bridge had corroded far more quickly than engineers had predicted. ______ the city closed the bridge to heavy trucks until the cables could be replaced.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) As a result,
+- B) For instance,
+- C) Nevertheless,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** The corroded cables are the reason the bridge was closed to trucks. Cause, then effect: “As a result,”. “Nevertheless” would mean the city closed the bridge in spite of the corrosion.
+
+### RW-M-03 · Transitions · difficulty 1
+
+Most bats find insects in the dark by echolocation: they emit high-pitched calls and listen for the echoes. Flying foxes, the large fruit bats of the genus Pteropus , ______ rely mainly on their big eyes and keen sense of smell to find the fruit and flowers they eat.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) however,
+- B) for example,
+- C) therefore,
+- D) moreover,
+
+**Answer:** A
+
+**Why:** Flying foxes find food differently from most bats, so the relationship is contrast: “however,”. They aren't an example of echolocating bats; they're the exception.
+
+### RW-M-04 · Transitions · difficulty 2
+
+Linguists classify Basque, which is spoken by several hundred thousand people in northern Spain and southwestern France, as a language isolate. ______ Basque has no demonstrated relationship to any other living language, including the Spanish and French spoken all around it.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) In other words,
+- B) In contrast,
+- C) Meanwhile,
+- D) Regardless,
+
+**Answer:** A
+
+**Why:** The second sentence explains what “language isolate” means; it says the same thing in plainer terms. That's restatement: “In other words,”.
+
+### RW-M-05 · Transitions · difficulty 2
+
+The first transatlantic telegraph cable, completed in 1858, carried messages painfully slowly, and it failed completely after about three weeks. ______ its brief success convinced investors that a lasting connection between Europe and North America was possible, and a durable cable was laid in 1866.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Even so,
+- B) As a result,
+- C) For example,
+- D) Likewise,
+
+**Answer:** A
+
+**Why:** The first sentence gives the cable's failures; the second gives a positive outcome despite them. That's concession: “Even so,”. The failures didn't cause investors' confidence, so “As a result” is wrong.
+
+### RW-M-06 · Transitions · difficulty 2
+
+Planting trees along city streets lowers summer air temperatures, because the trees shade pavement that would otherwise absorb and radiate heat. ______ the trees' roots and leaves soak up rainwater that would otherwise rush into storm drains, which reduces flooding during heavy storms.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Moreover,
+- B) Similarly,
+- C) Thus,
+- D) Instead,
+
+**Answer:** A
+
+**Why:** The second sentence adds a second, different benefit of street trees. That's addition: “Moreover,”. “Similarly” would need a parallel situation, not just another benefit, and nothing in the first benefit causes the second, so “Thus” is wrong.
+
+### RW-M-07 · Transitions · difficulty 2
+
+In a Shakespearean sonnet, the final two lines often deliver a twist that makes readers rethink the twelve lines before them. ______ many of O. Henry's short stories end with a surprise that changes the meaning of everything that came before it.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Similarly,
+- B) Consequently,
+- C) In contrast,
+- D) For instance,
+
+**Answer:** A
+
+**Why:** Both sentences describe a work that ends with a twist that reframes what came before: a true parallel, so “Similarly,”. O. Henry's stories aren't an example of sonnets, so “For instance” doesn't fit.
+
+### RW-M-08 · Transitions · difficulty 3
+
+One early theory held that the Moon formed elsewhere in the solar system and was later captured by Earth's gravity. Analyses of rocks returned by the Apollo missions did not support this view: the oxygen isotopes in lunar rocks closely match those in Earth's mantle, a match that would be unlikely for a body that formed far away. ______ most planetary scientists now favor the giant-impact hypothesis, in which the Moon formed from debris thrown off when a Mars-sized body collided with the young Earth.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Instead,
+- B) Specifically,
+- C) For example,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** The capture theory was rejected, and the last sentence gives the theory that replaced it. A replacement for something rejected calls for “Instead,”. The giant-impact hypothesis is not a detail of the capture theory (“Specifically”), an example of it, or a parallel to it.
+
+### RW-M-09 · Transitions · difficulty 2
+
+In 1956, physicists Tsung-Dao Lee and Chen-Ning Yang proposed that the weak nuclear force might not treat left and right identically. Within months, physicist Chien-Shiung Wu designed and carried out the experiment that confirmed their idea, and Lee and Yang received the 1957 Nobel Prize in Physics. ______ Wu herself was not included in the award, an omission that many physicists have since criticized.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) However,
+- B) Therefore,
+- C) Likewise,
+- D) In addition,
+
+**Answer:** A
+
+**Why:** Wu's exclusion contrasts with the recognition her colleagues received for the idea her experiment confirmed: “However,”. “In addition” treats the omission as one more piece of the same good news.
+
 ## Notes questions: the goal is everything
 
 ### RW-EXP-08 · Rhetorical Synthesis · difficulty 2
@@ -880,6 +1210,111 @@ While researching a topic, a student has taken the following notes: A pangram is
 **Answer:** C
 
 **Why:** The goal has two parts, a definition and an example. Only the third choice does both. The others give an example or a use without defining the term.
+
+### RW-M-10 · Rhetorical Synthesis · difficulty 1
+
+While researching a topic, a student has taken the following notes: Bessie Coleman (1892–1926) was the first African American woman and the first Native American woman to earn a pilot's license. Flight schools in the United States would not admit her. She learned to fly in France and earned her license there in 1921. She performed in air shows across the United States.
+
+*The student wants to explain where Coleman earned her pilot's license and why. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Because flight schools in the United States would not admit her, Bessie Coleman earned her pilot's license in France in 1921.
+- B) Bessie Coleman, who lived from 1892 to 1926, performed in air shows across the United States.
+- C) Bessie Coleman was the first African American woman and the first Native American woman to earn a pilot's license.
+- D) In 1921, Bessie Coleman became a licensed pilot who later performed in air shows.
+
+**Answer:** A
+
+**Why:** The goal has two parts: where (France) and why (U.S. flight schools wouldn't admit her). Only the first choice gives both. The others are accurate, but none explains why she went abroad.
+
+### RW-M-11 · Rhetorical Synthesis · difficulty 1
+
+While researching a topic, a student has taken the following notes: The Great Barrier Reef is the world's largest coral reef system. It lies off the coast of Queensland, Australia. It is made up of more than 2,900 individual reefs. It stretches for about 2,300 kilometers.
+
+*The student wants to indicate the size of the Great Barrier Reef. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The Great Barrier Reef, made up of more than 2,900 individual reefs, stretches for about 2,300 kilometers.
+- B) The Great Barrier Reef lies off the coast of Queensland, Australia.
+- C) Queensland, Australia, is home to the Great Barrier Reef.
+- D) The Great Barrier Reef is a coral reef system off the coast of Australia.
+
+**Answer:** A
+
+**Why:** The goal is size . Only the first choice gives size information: more than 2,900 reefs stretching about 2,300 kilometers. The others give only its location.
+
+### RW-M-12 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Sahara is a desert in northern Africa. It covers about 9.2 million square kilometers. The Gobi is a desert in China and Mongolia. It covers about 1.3 million square kilometers. Winter temperatures in the Gobi can fall below −40°C.
+
+*The student wants to emphasize a difference in size between the two deserts. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) At about 9.2 million square kilometers, the Sahara is roughly seven times as large as the Gobi, which covers about 1.3 million square kilometers.
+- B) The Sahara is in northern Africa, while the Gobi is in China and Mongolia.
+- C) Winter temperatures in the Gobi, a desert in China and Mongolia, can fall below −40°C.
+- D) Both the Sahara and the Gobi are deserts, and each covers more than a million square kilometers.
+
+**Answer:** A
+
+**Why:** The goal is a difference in size . Only the first choice compares the two areas (about seven times as large). The second choice states a difference in location, and the last choice states a similarity.
+
+### RW-M-13 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: From 1856 to 1863, Gregor Mendel bred thousands of pea plants. He tracked traits such as flower color and seed shape across generations. Traits appeared in predictable ratios, such as 3 to 1. Mendel concluded that traits are passed on as separate units, now called genes. His work was largely ignored until 1900.
+
+*The student wants to present Mendel's conclusion. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Mendel concluded that traits are passed from parents to offspring as separate units, which are now called genes.
+- B) From 1856 to 1863, Mendel bred thousands of pea plants and tracked traits such as flower color and seed shape.
+- C) In Mendel's experiments, traits appeared in predictable ratios, such as 3 to 1.
+- D) Mendel's work on pea plants was largely ignored until 1900.
+
+**Answer:** A
+
+**Why:** The goal is Mendel's conclusion , not his method, his data, or what happened to his work. Only the first choice states what he concluded. The 3-to-1 ratio is the evidence that led to it.
+
+### RW-M-14 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: Louis Braille (1809–1852) lost his sight in a childhood accident. At age 15, he developed a system of raised dots. Each character is a cell of up to six dots. The system allows people who are blind to read and write by touch.
+
+*The student wants to explain the purpose of Braille's system. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Louis Braille developed his system of raised dots so that people who are blind could read and write by touch.
+- B) Louis Braille, who lost his sight in a childhood accident, lived from 1809 to 1852.
+- C) In the Braille system, each character is a cell of up to six raised dots.
+- D) Louis Braille was only 15 years old when he developed his system.
+
+**Answer:** A
+
+**Why:** A purpose answers “what is it for?” Only the first choice says what the system does: it lets people who are blind read and write by touch. Describing how the cells work is not the same as explaining the purpose.
+
+### RW-M-15 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: Octavia E. Butler (1947–2006) wrote the novel Kindred (1979). Ursula K. Le Guin (1929–2018) wrote the novel The Left Hand of Darkness (1969). Both writers won the Hugo and Nebula awards for science fiction. Butler's fiction often explores race and power. Le Guin's fiction often explores gender and society. Both used imagined worlds or situations to examine real social issues.
+
+*The student wants to emphasize a similarity in the themes of the two writers' work. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Both Octavia E. Butler and Ursula K. Le Guin used imagined worlds or situations to examine real social issues, such as race and gender.
+- B) Both Octavia E. Butler and Ursula K. Le Guin won the Hugo and Nebula awards for science fiction.
+- C) Butler's fiction often explores race and power, whereas Le Guin's often explores gender and society.
+- D) Le Guin's The Left Hand of Darkness was published ten years before Butler's Kindred .
+
+**Answer:** A
+
+**Why:** The goal is a similarity in themes . Only the first choice names a shared theme: using imagined settings to examine real social issues. The awards are a similarity between the writers, but not between the themes of their work, and the third choice emphasizes a difference.
+
+### RW-M-16 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: Tu Youyou is a Chinese pharmaceutical chemist. In the 1970s, she searched ancient Chinese medical texts for possible malaria treatments. She identified artemisinin, a compound from the sweet wormwood plant. Artemisinin-based drugs have saved millions of lives. She shared the 2015 Nobel Prize in Physiology or Medicine.
+
+*The student wants to introduce Tu Youyou's discovery to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Chinese chemist Tu Youyou discovered artemisinin, a compound from the sweet wormwood plant that is used to treat malaria.
+- B) In 2015, Tu Youyou shared the Nobel Prize in Physiology or Medicine.
+- C) Artemisinin-based drugs have saved millions of lives.
+- D) In the 1970s, Tu Youyou searched ancient Chinese medical texts.
+
+**Answer:** A
+
+**Why:** An unfamiliar audience needs to know who made the discovery, what it is, and what it's for . Only the first choice gives all three. The others mention the prize, the drugs, or the search without saying what was discovered.
 
 ## Words in context: predict, then match
 
@@ -1108,6 +1543,66 @@ The expedition crossed thousands of miles of territory that Indigenous peoples h
 
 **Why:** The new account weighs achievements against costs instead of simply celebrating, which is a balanced approach: “even-handed;”. “Hagiographic” (treating a subject as a saint) describes the earlier histories, which is the trap. “Cursory” (hasty) and “sensational” don't fit careful weighing.
 
+### RW-M-30 · Words in Context · difficulty 1
+
+Although the bridge's unusual design was ______ when it was first proposed, critics who had called it impractical were won over once engineers demonstrated that a scale model could support many times its expected load.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) controversial
+- B) admired
+- C) ignored
+- D) inexpensive
+
+**Answer:** A
+
+**Why:** “Although” sets up a contrast with critics later being won over, so at first the design must have been criticized and debated: “controversial”. If it had been admired, no one would have needed winning over.
+
+### RW-M-31 · Words in Context · difficulty 2
+
+The archivist's catalog of the collection was so ______ that researchers could locate a single letter among thousands of boxes in minutes: every item was numbered, dated, and cross-referenced by sender and recipient.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) meticulous
+- B) ambiguous
+- C) provisional
+- D) extravagant
+
+**Answer:** A
+
+**Why:** After the colon, the text explains that every item was numbered, dated, and cross-referenced. That describes extreme care and precision: “meticulous”.
+
+### RW-M-32 · Words in Context · difficulty 2
+
+The following text is from Jane Austen's 1815 novel Emma . Emma Woodhouse, handsome, clever, and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence; and had lived nearly twenty-one years in the world with very little to distress or vex her.
+
+*As used in the text, what does the word “unite” most nearly mean?*
+
+- A) combine
+- B) marry
+- C) reconcile
+- D) organize
+
+**Answer:** A
+
+**Why:** Emma has many advantages at once (looks, intelligence, wealth, a good home, a happy nature), so she seems to bring together, or “combine,” many of life's blessings in one person. “Marry” is a common meaning of “unite” that doesn't fit blessings, and nothing needed reconciling.
+
+### RW-M-33 · Words in Context · difficulty 3
+
+The restoration of the wetland was meant to bring back native grasses and the birds that depend on them. In her report on the project's first three years, the ecologist hired to evaluate it offered only a ______ endorsement. She praised the return of several native grasses and noted that two bird species had begun nesting on the site again, but she cautioned that invasive reeds were spreading along the northern edge and that at least two more years of monitoring would be needed before the project could be called a success.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) qualified
+- B) certified
+- C) competent
+- D) eligible
+
+**Answer:** A
+
+**Why:** The ecologist praises some results but adds serious reservations (spreading reeds, more monitoring needed). An endorsement with limits is “qualified”. The other choices are synonyms for the other meaning of “qualified” (having the right credentials), which is the trap.
+
 ## Purpose & structure: what does it DO?
 
 ### RW-CRF-05 · Text Structure and Purpose · difficulty 3
@@ -1200,6 +1695,51 @@ In 1901, sponge divers recovered corroded lumps of bronze from a shipwreck off t
 
 **Why:** The text moves from a puzzling discovery to what X-ray imaging revealed and the reconstruction it made possible, so its purpose is to describe how modern imaging has revealed the sophistication of an ancient device. It makes no comparison with modern astronomy or other calendars, and the divers are only part of the background.
 
+### RW-M-34 · Text Structure and Purpose · difficulty 2
+
+For decades, loggers cleared the Pacific yew from forests in the northwestern United States as a worthless “trash tree.” In the 1960s, however, a government program that screened plant extracts for anticancer activity found that the yew's bark contained a compound, later named paclitaxel, that stops cancer cells from dividing. The once-ignored tree became so valuable that conservationists worried it would be stripped from the forests, a concern that faded only after chemists found ways to make the drug from more plentiful sources.
+
+*Which choice best describes the overall structure of the text?*
+
+- A) It describes how a plant came to be valued very differently, then presents a problem that this change created and how the problem was eased.
+- B) It explains how a cancer drug works, then compares it with other cancer drugs made from plants.
+- C) It presents a debate between loggers and conservationists, then explains which side scientists supported.
+- D) It describes a scientific discovery, then argues that the discovery was less important than it first seemed.
+
+**Answer:** A
+
+**Why:** The text moves from “trash tree” to valuable source of a cancer drug (a change in how the plant was valued), then to the overharvesting worry that change caused, and finally to how that worry faded. The text never compares drugs, presents a debate, or downplays the discovery.
+
+### RW-M-35 · Text Structure and Purpose · difficulty 1
+
+Many people picture a glacier as a frozen, motionless mass of ice. In fact, glaciers flow. Under the pressure of its own enormous weight, the ice deep inside a glacier slowly deforms, like extremely thick putty, and the whole glacier may also slide over a thin layer of meltwater at its base. Some of the fastest glaciers in Greenland have moved as much as 40 meters in a single day.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To correct a common misconception about glaciers by explaining how they move
+- B) To argue that glaciers in Greenland are melting faster than glaciers elsewhere
+- C) To compare the movement of glacier ice with the movement of other solids
+- D) To describe the conditions under which glaciers first form
+
+**Answer:** A
+
+**Why:** The text opens with a common belief (glaciers are motionless), says it's wrong (“In fact, glaciers flow”), and explains the two ways glaciers move. The Greenland figure illustrates speed; it isn't about melting, and the text never explains how glaciers form.
+
+### RW-M-36 · Text Structure and Purpose · difficulty 3
+
+Mapmakers have long known that every flat map of Earth distorts something. The Mercator projection, published in 1569, preserves the angles between directions, which made it invaluable to sailors steering a constant compass course. That same property, however, forces the map to stretch regions more and more as they approach the poles, so that Greenland appears about as large as Africa, even though Africa is roughly fourteen times larger. Later projections, such as the Gall-Peters projection, preserve the relative sizes of regions instead, but only by distorting their shapes. Each projection, in other words, reflects a choice about which kind of accuracy matters most.
+
+*Which choice best describes the function of the third sentence in the overall structure of the text?*
+
+- A) It identifies a drawback of the feature that the previous sentence presents as an advantage.
+- B) It offers evidence that the Mercator projection was more accurate than sailors realized.
+- C) It explains why later mapmakers abandoned the Mercator projection entirely.
+- D) It introduces the main claim of the text, which the rest of the text supports with examples.
+
+**Answer:** A
+
+**Why:** The second sentence praises the Mercator projection's preserved angles; the third (“That same property, however…”) shows the cost of that same feature, the stretching near the poles. The text's main claim comes first and last (every map distorts something; each reflects a choice), and it never says Mercator was abandoned.
+
 ## Two texts: how would author 2 respond?
 
 ### RW-CRF-07 · Cross-Text Connections · difficulty 1
@@ -1261,6 +1801,51 @@ Text 1 In a widely publicized 1993 study, college students who listened to ten m
 **Answer:** A
 
 **Why:** Text 2 accepts that there was an improvement but says it was small, brief, and produced by any upbeat music through mood and arousal. So they'd call it a real but short-lived improvement better explained by mood and arousal. They reject a permanent effect, never claim a measurement error, and specifically say sad music did not produce gains.
+
+### RW-M-37 · Cross-Text Connections · difficulty 2
+
+Text 1 Some managers argue that working from home lowers employees' productivity. Without a supervisor nearby and without the structure of an office, they reason, workers are easily distracted and get less done. Text 2 In a 2015 study, economists randomly assigned some call-center employees at a large Chinese travel company to work from home for nine months while others stayed in the office. The employees who worked from home completed about 13 percent more work, partly because they took fewer breaks and sick days.
+
+*Based on the texts, how would the economists in Text 2 most likely respond to the reasoning in Text 1?*
+
+- A) By pointing out that, at least for some kinds of work, working from home has been found to increase productivity
+- B) By agreeing that employees who work from home are more easily distracted than office workers
+- C) By arguing that every company should require its employees to work from home
+- D) By suggesting that productivity is impossible to measure reliably
+
+**Answer:** A
+
+**Why:** Text 1 predicts that working from home lowers productivity. The Text 2 study found the opposite for call-center workers, so the economists would offer it as a counterexample, with the modest scope (“at least for some kinds of work”) that one study supports. Requiring every company to switch overstates what one study shows, and the study did measure productivity.
+
+### RW-M-38 · Cross-Text Connections · difficulty 3
+
+Text 1 In 2018, a team of researchers dated thin mineral crusts that had formed on top of red cave paintings in three Spanish caves. The crusts were at least 64,000 years old, so the paintings beneath them must be older still. Because modern humans are not known to have reached Europe until tens of thousands of years later, the researchers concluded that Neanderthals made the paintings. Text 2 Other scientists have questioned the dates. The method the team used measures the decay of uranium in the crusts, and if water later washed some of the uranium out, the crusts would appear older than they really are.
+
+*Based on the texts, how would the scientists in Text 2 most likely respond to the conclusion in Text 1?*
+
+- A) They would argue that the conclusion rests on age estimates that may be too old.
+- B) They would argue that the paintings were made by modern humans who reached Europe earlier than previously thought.
+- C) They would agree with the conclusion but question whether the markings should be considered paintings.
+- D) They would argue that mineral crusts cannot form on top of cave paintings.
+
+**Answer:** A
+
+**Why:** Text 1's conclusion depends on the crusts being at least 64,000 years old. Text 2 says the dating method can make crusts look older than they are, so its scientists would say the conclusion may rest on dates that are too old. Text 2 doesn't say who made the paintings or deny that crusts formed; it questions only the dates.
+
+### RW-M-39 · Cross-Text Connections · difficulty 3
+
+Text 1 In the ninth century CE, many of the great Maya cities of the southern lowlands were abandoned. Historians have traditionally explained this collapse as the result of political causes: rivalries between dynasties, constant warfare, and rulers who lost the confidence of their people. Text 2 Layers of sediment from Lake Chichancanab, in Mexico's Yucatán Peninsula, record the region's past climate. Analyses of these layers indicate that rainfall dropped by roughly 40 to 50 percent during the period of the collapse. A drought that severe would have caused repeated crop failures, which could have deepened the very conflicts that historians describe.
+
+*Based on the texts, how would the author of Text 2 most likely characterize the explanation in Text 1?*
+
+- A) As incomplete, because it overlooks an environmental factor that may have contributed to the political problems it describes
+- B) As mistaken, because the evidence shows that warfare played no role in the collapse
+- C) As fully adequate, because environmental evidence cannot explain historical events
+- D) As exaggerated, because the Maya cities were not actually abandoned
+
+**Answer:** A
+
+**Why:** Text 2 doesn't reject the political causes; its last sentence says the drought “could have deepened the very conflicts that historians describe.” So it treats Text 1's account as incomplete rather than wrong. Saying warfare played no role overstates Text 2, and Text 2 never questions that the cities were abandoned.
 
 ## Evidence must match the whole claim
 
@@ -1339,6 +1924,51 @@ Low-frequency noise from traffic dominates the soundscape of most cities. Many s
 
 **Why:** The claim has two parts: Death is courteous, and Death is in no hurry. The quotation with “He knew no haste” and “His Civility” shows both. The school and the house describe scenes along the way, and the last quotation is about time passing since the ride, not about Death's character.
 
+### RW-M-40 · Command of Evidence · difficulty 2
+
+Narrative of the Life of Frederick Douglass, an American Slave is an 1845 autobiography by Frederick Douglass. In the book, Douglass presents learning to read as the turning point at which he first understood how he might one day become free.
+
+*Which quotation from the Narrative most effectively illustrates the claim?*
+
+- A) “From that moment, I understood the pathway from slavery to freedom.”
+- B) “I have no accurate knowledge of my age, never having seen any authentic record containing it.”
+- C) “I was born in Tuckahoe, near Hillsborough, and about twelve miles from Easton, in Talbot county, Maryland.”
+- D) “My mother and I were separated when I was but an infant—before I knew her as my mother.”
+
+**Answer:** A
+
+**Why:** The claim is about a turning point when Douglass understood how he might become free. The quotation about a “moment” when he understood “the pathway from slavery to freedom” shows exactly that (it comes right after he realizes why reading was kept from him). The other quotations describe his birth, his age, and his separation from his mother, not freedom.
+
+### RW-M-41 · Command of Evidence · difficulty 3
+
+After wolves were reintroduced to Yellowstone National Park in 1995, willow shrubs along some of the park's streams began to grow taller for the first time in decades. Some ecologists attribute the recovery to a “landscape of fear.” In their view, wolves did more than reduce the number of elk, which eat young willows: they also changed elk behavior. Elk, the ecologists propose, began avoiding places where approaching wolves would be hard to see or escape, such as narrow stream banks hemmed in by steep slopes, and those are the places where willows recovered.
+
+*Which finding, if true, would most directly support the ecologists' proposal?*
+
+- A) Among streamside sites with similar numbers of elk, willows grew taller at sites with limited views and escape routes than at sites with open views.
+- B) The number of elk in the park declined steadily in the years after wolves were reintroduced.
+- C) Willows grew taller at streamside sites in years with above-average rainfall than in dry years.
+- D) Elk in the park eat a wide variety of plants besides willows, including grasses and aspen.
+
+**Answer:** A
+
+**Why:** The proposal is about elk behavior : elk avoid risky places, so willows recover there even if elk numbers don't change. Holding elk numbers constant and finding taller willows only at risky sites isolates that behavioral effect. A drop in elk numbers could explain the recovery without any change in behavior, so it doesn't specifically support the proposal. Rainfall and elk diet don't address it.
+
+### RW-M-42 · Command of Evidence · difficulty 2
+
+Poison dart frogs, which live in the rainforests of Central and South America, are toxic, and many species are brightly colored in shades of blue, yellow, or red. Biologists have long hypothesized that the bright colors serve as a warning: predators that become sick after eating one brightly colored frog learn to avoid similar-looking frogs in the future.
+
+*Which finding, if true, would most directly weaken the biologists' hypothesis?*
+
+- A) Birds that had become sick after eating a toxic, brightly colored frog later attacked brightly colored frog models just as often as dull-colored ones.
+- B) Some species of poison dart frogs are more toxic than others.
+- C) Brightly colored frogs are easier for human researchers to find in the forest than dull-colored frogs are.
+- D) Predators that had never encountered poison dart frogs attacked brightly colored and dull-colored frog models at similar rates.
+
+**Answer:** A
+
+**Why:** The hypothesis says predators learn to avoid bright colors after a bad experience. If birds that had been sickened kept attacking bright models as often as dull ones, they didn't learn that avoidance, which weakens the hypothesis. Inexperienced predators attacking both equally is what the hypothesis predicts, since they haven't learned yet. Differences in toxicity or how easily people spot the frogs are irrelevant.
+
 ## Tables & graphs: read the claim first
 
 ### RW-INF-03 · Command of Evidence · difficulty 2
@@ -1400,6 +2030,51 @@ Many students prepare for exams by rereading or highlighting their notes, but co
 **Answer:** A
 
 **Why:** The claim has two parts: little difference at first, then a clear benefit later. Only the first choice shows both: after one day the methods were within 4 points of each other, and after one week self-testing (56%) far outpaced rereading (34%) and highlighting (31%). The 64% figure alone suggests an early advantage, the opposite of “not apparent at first.” The other two choices are true but don't address the claim.
+
+### RW-M-43 · Command of Evidence · difficulty 1
+
+A librarian at a branch library tracked how many print books and e-books were borrowed each year. She claims that the number of e-books borrowed increased every year from 2019 to 2022. Year Print books borrowed E-books borrowed 2019 4,200 1,100 2020 3,900 2,300 2021 3,700 2,900 2022 3,650 3,400
+
+*Which choice most effectively uses data from the table to support the librarian's claim?*
+
+- A) E-book loans rose from 1,100 in 2019 to 2,300 in 2020, 2,900 in 2021, and 3,400 in 2022.
+- B) Print book loans fell from 4,200 in 2019 to 3,650 in 2022.
+- C) In 2022, the library lent 3,650 print books and 3,400 e-books.
+- D) In every year from 2019 to 2022, more print books than e-books were borrowed.
+
+**Answer:** A
+
+**Why:** The claim is that e-book loans increased every year , so the support must show each year's e-book number going up. Only the first choice does: 1,100, then 2,300, 2,900, and 3,400. The other choices are accurate but describe print books or a single year.
+
+### RW-M-44 · Command of Evidence · difficulty 2
+
+A city's environmental office reported how much of each material collected from households was recycled in 2015 and 2023. A council member claims that the recycling rate for plastic more than doubled over that period, yet plastic was still recycled at a lower rate than any other material in the report. Material 2015 (% recycled) 2023 (% recycled) Paper 52 61 Plastic 9 21 Glass 33 30 Metal 40 48
+
+*Which choice most effectively uses data from the table to support the council member's claim?*
+
+- A) The plastic recycling rate rose from 9% in 2015 to 21% in 2023, but in 2023 it was still below the rates for paper (61%), glass (30%), and metal (48%).
+- B) The plastic recycling rate rose from 9% in 2015 to 21% in 2023, the largest increase of any material.
+- C) In 2023, paper had the highest recycling rate of any material, at 61%.
+- D) The glass recycling rate fell from 33% in 2015 to 30% in 2023.
+
+**Answer:** A
+
+**Why:** The claim has two parts: plastic's rate more than doubled, and it stayed the lowest. Only the first choice supports both (9% to 21%, and 21% is below every other 2023 rate). The second choice shows the increase but not that plastic stayed lowest.
+
+### RW-M-45 · Command of Evidence · difficulty 3
+
+A student grew bean plants in three types of soil, giving half the plants in each soil type a fertilizer and the other half none, and measured their growth after six weeks. The student concludes that the fertilizer's effect on growth depended strongly on the type of soil. Soil type Without fertilizer (cm) With fertilizer (cm) Sandy 12 21 Loam 18 24 Clay 15 16
+
+*Which choice most effectively uses data from the table to support the student's conclusion?*
+
+- A) In sandy soil, fertilized plants grew 9 centimeters more than unfertilized plants, whereas in clay soil they grew only 1 centimeter more.
+- B) Fertilized plants grew more than unfertilized plants in all three types of soil.
+- C) Unfertilized plants grew the most in loam, reaching 18 centimeters.
+- D) Fertilized plants in loam grew 24 centimeters, more than any other group of plants.
+
+**Answer:** A
+
+**Why:** “Depended on the type of soil” means the fertilizer's effect (the difference it made) varied from soil to soil. Only the first choice compares those effects: 9 centimeters in sandy soil but just 1 in clay. Fertilized plants growing more in every soil shows the fertilizer helped, not that its effect varied, and the last two choices describe single groups.
 
 ## Inferences: the most modest conclusion
 
@@ -1523,6 +2198,51 @@ Many retailers sell furniture that customers must put together themselves, a cho
 
 **Why:** Effort alone wasn't enough: people who built and then dismantled their boxes, or didn't finish, showed no boost. So the effect depends on successfully completing the task. The second choice contradicts the follow-up, the quality of furniture is never discussed, and taking a box apart removed the effect rather than increasing value.
 
+### RW-M-46 · Inferences · difficulty 1
+
+Sloths move so slowly that algae grow in their fur, giving them a greenish tint. In the forest canopy where sloths live, this greenish coloring makes them harder to pick out among the leaves. Since harpy eagles, one of the sloth's main predators, hunt largely by sight, the algae in a sloth's fur ______
+
+*Which choice most logically completes the text?*
+
+- A) may help protect the sloth from predators.
+- B) provide the sloth with most of its food.
+- C) make the sloth move even more slowly.
+- D) attract harpy eagles to the forest canopy.
+
+**Answer:** A
+
+**Why:** The text links the algae to camouflage, and camouflage to a predator that hunts by sight. The modest conclusion is that the algae “may help protect the sloth from predators.” Nothing in the text is about food or movement.
+
+### RW-M-47 · Inferences · difficulty 2
+
+When snow falls on Antarctica and is slowly compressed into ice, tiny bubbles of air become trapped inside, preserving samples of the atmosphere from the time the snow fell. Because each year's snow is buried under later snowfall, deeper ice is older ice, and the deepest ice cores drilled in Antarctica contain ice about 800,000 years old. Measurements of the carbon dioxide in these bubbles therefore ______
+
+*Which choice most logically completes the text?*
+
+- A) allow scientists to reconstruct how carbon dioxide levels in the atmosphere changed over the past 800,000 years.
+- B) prove that carbon dioxide levels have never been higher than they are today.
+- C) show that more snow fell on Antarctica in the past than falls today.
+- D) indicate that the oldest ice in Antarctica is younger than 800,000 years.
+
+**Answer:** A
+
+**Why:** Bubbles preserve old air, and deeper ice is older, back to about 800,000 years. So measuring the carbon dioxide in the bubbles lets scientists track how its level changed over that span. “Prove” about today's levels goes beyond the text, which says nothing about today, and nothing is said about how much snow fell.
+
+### RW-M-48 · Inferences · difficulty 3
+
+Biologists studying medium ground finches on Daphne Major, a small island in the Galápagos, measured the birds' beaks before and after a severe drought in 1977. During the drought, small, soft seeds became scarce, and the remaining food consisted mostly of large, hard seeds that only birds with deep beaks could crack open. Many finches died. The survivors had beaks about 4 percent deeper, on average, than the population had before the drought, and the offspring of those survivors also had deeper beaks than birds hatched before the drought. Taken together, these findings suggest that ______
+
+*Which choice most logically completes the text?*
+
+- A) the drought produced an inherited shift in the population's average beak depth.
+- B) individual finches grew deeper beaks during the drought in order to crack hard seeds.
+- C) finches with deep beaks are better suited than other finches to every environment.
+- D) large, hard seeds became more abundant on the island during the drought.
+
+**Answer:** A
+
+**Why:** Birds with deep beaks were more likely to survive, and their offspring inherited deep beaks, so the population's average changed and the change was passed on: an inherited shift. Nothing suggests that individual birds' beaks grew during the drought; the change came from which birds survived. “Every environment” is too broad, and large seeds were what remained, not more abundant.
+
 ## Main idea: the whole text, not one detail
 
 ### RW-INF-08 · Central Ideas and Details · difficulty 1
@@ -1599,4 +2319,49 @@ The following text is from Charles Dickens's 1859 novel A Tale of Two Cities . T
 **Answer:** A
 
 **Why:** Every phrase pairs opposites: best and worst, wisdom and foolishness, belief and incredulity, Light and Darkness. The main idea is that the narrator characterizes the period as one of sharp contradictions. Choosing “mostly a time of hope” ignores half of each pair. Nothing is said about awareness of events or about causes.
+
+### RW-M-49 · Central Ideas and Details · difficulty 1
+
+The Komodo dragon, found on a few islands in Indonesia, is the largest living lizard, growing up to 3 meters long. Despite its size, it rarely chases its prey. Instead, it waits beside a trail until a deer or pig passes, then lunges. Its bite delivers venom that keeps blood from clotting, so even an animal that escapes may soon weaken and be tracked down.
+
+*Which choice best states the main idea of the text?*
+
+- A) The Komodo dragon is a large lizard that hunts effectively by ambushing prey and relying on its venom.
+- B) The Komodo dragon is found only on a few islands in Indonesia.
+- C) Komodo dragons are the largest lizards in the world, growing up to 3 meters long.
+- D) Deer and pigs often escape from Komodo dragons.
+
+**Answer:** A
+
+**Why:** Most of the text describes how the Komodo dragon hunts: ambush, then venom that weakens prey. The first choice covers the whole text. Its location and its size are single details, and the text says escaped prey may still be tracked down.
+
+### RW-M-50 · Central Ideas and Details · difficulty 2
+
+The following text is from Louisa May Alcott's 1868 novel Little Women . “Christmas won't be Christmas without any presents,” grumbled Jo, lying on the rug. “It's so dreadful to be poor!” sighed Meg, looking down at her old dress. “I don't think it's fair for some girls to have plenty of pretty things, and other girls nothing at all,” added little Amy, with an injured sniff. “We've got Father and Mother, and each other,” said Beth contentedly from her corner.
+
+*Which choice best states the main idea of the text?*
+
+- A) While three of the sisters complain about being poor, the fourth points out what they still have.
+- B) The sisters are excited about the presents they expect to receive for Christmas.
+- C) Amy is the only sister who feels that the family's situation is unfair.
+- D) The sisters argue about how to spend the little money the family has.
+
+**Answer:** A
+
+**Why:** Jo, Meg, and Amy each complain about having no money or pretty things, and Beth answers that they have their parents and one another. The first choice captures that contrast. There are no presents to expect, Jo and Meg complain too, and no one discusses how to spend money.
+
+### RW-M-51 · Central Ideas and Details · difficulty 3
+
+In the late 1940s, geochemist Clair Patterson set out to determine the age of Earth by measuring lead in meteorites. His early measurements made no sense: his samples kept showing far more lead than they should have. Patterson traced the problem to contamination. Lead was everywhere, in the air, the water, and the dust of his laboratory, so he built one of the first ultraclean laboratories to keep it out. In 1956 he published an age for Earth of about 4.55 billion years, a figure still accepted today. The contamination puzzle stayed with him, though. He went on to show that most of the lead in the environment came from leaded gasoline, and his decades of campaigning helped lead to the fuel's eventual ban.
+
+*Which choice best states the main idea of the text?*
+
+- A) A problem that Patterson encountered while measuring Earth's age led him both to solve that problem and to expose a widespread environmental hazard.
+- B) Patterson's estimate of Earth's age is still accepted today.
+- C) Lead contamination made it impossible for scientists in the 1940s to measure the age of Earth.
+- D) Leaded gasoline was banned because it interfered with scientific measurements.
+
+**Answer:** A
+
+**Why:** The text follows one thread: contamination first blocked Patterson's measurement, he solved it to date Earth, and the same puzzle led him to expose lead pollution from gasoline. The first choice covers all of that. The accepted age is one detail; contamination didn't make the measurement impossible (he succeeded), and the gasoline ban was about pollution, not lab measurements.
 

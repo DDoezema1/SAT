@@ -9,7 +9,7 @@ reading strategies.
 RULES = [
     # ------------------------------------------------------------------ Boundaries
     dict(id="clauses", group="Punctuation (Boundaries)", title="Joining two complete sentences",
-         rule="Two independent clauses (each could stand alone as a sentence) can be joined only by a <b>period</b>, a <b>semicolon</b>, a <b>comma + FANBOYS</b> (for, and, nor, but, or, yet, so), or a <b>colon</b> when the second explains the first. A comma alone is a <b>comma splice</b>, and that choice is always wrong.",
+         rule="Two independent clauses (each could stand alone as a sentence) can be joined only by a <b>period</b>, a <b>semicolon</b>, a <b>comma + FANBOYS</b> (for, and, nor, but, or, yet, so), or a <b>colon</b> when the second explains the first. A comma alone is a <b>comma splice</b>, and that choice is always wrong. Also, a statement that only <i>reports</i> a question (&ldquo;She wanted to know how turtles navigate&rdquo;) ends with a <b>period</b>, not a question mark.",
          example="Monarchs migrate south each fall<b>;</b> no single butterfly makes the round trip.",
          trap="Choices that look &ldquo;lighter&rdquo; (just a comma, or nothing) are tempting. <b>Test:</b> cover the punctuation. If both sides are full sentences, only . ; : or , + FANBOYS works.",
          freq="Very common"),

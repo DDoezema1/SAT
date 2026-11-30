@@ -401,6 +401,98 @@ A print shop charges a \(\$35\) setup fee plus \(\$0.18\) per page for the first
 
 **Explanation:** The second equation is 3 times the first, so both describe the same line, and every point on \(3x-4y=10\) works. Let \(x=r\): \(3r-4y=10\), so \(y=\frac{3r-10}{4}\). Check the others: \(\left(\frac{4r-10}{3},r\right)\) gives \(3x-4y=4r-10-4r=-10\), not 10, and the remaining two don't satisfy the equation for every \(r\).
 
+### MM-01 · Linear equations in one variable · Medium · By hand · computed
+
+If \(3(x-4)+2x=23\), what is the value of \(x\)?
+
+- A) \(\dfrac{27}{5}\)
+- B) \(5\)
+- C) \(7\)
+- D) \(35\)
+
+**Answer:** C
+
+**Explanation:** Distribute: \(3x-12+2x=23\), so \(5x-12=23\), \(5x=35\), and \(x=7\). Forgetting to distribute the 3 to the \(-4\) gives \(3x-4+2x=23\) and \(x=\frac{27}{5}\).
+
+### MM-02 · Linear functions · Medium · By hand · computed
+
+For the linear function \(f\), \(f(2)=11\) and \(f(6)=31\). What is the value of \(f(0)\)?
+
+- A) \(-9\)
+- B) \(1\)
+- C) \(5\)
+- D) \(11\)
+
+**Answer:** B
+
+**Explanation:** The slope is \(\frac{31-11}{6-2}=5\). Going from \(x=2\) back to \(x=0\) lowers \(f\) by \(2\times5=10\), so \(f(0)=11-10=1\). Choice 5 is the slope, not \(f(0)\).
+
+### MM-03 · Linear equations in two variables · Medium · By hand · computed
+
+The graph of \(2x-5y=20\) in the \(xy\)-plane crosses the \(y\)-axis at the point \((0,b)\). What is the value of \(b\)?
+
+- A) \(-10\)
+- B) \(-4\)
+- C) \(4\)
+- D) \(10\)
+
+**Answer:** B
+
+**Explanation:** On the \(y\)-axis, \(x=0\): \(-5y=20\), so \(y=-4\). The value 10 is the \(x\)-intercept (set \(y=0\)), a common mix-up.
+
+### MM-04 · Systems of two linear equations in two variables · Medium · Desmos · computed
+
+\[x+y=17\]\[3x-y=11\]What is the value of \(x\) in the solution \((x,y)\) to the system of equations above?
+
+**Answer:** 7
+
+**Explanation:** Add the equations to eliminate \(y\): \(4x=28\), so \(x=7\) (and \(y=10\)).
+
+### MM-05 · Linear inequalities in one or two variables · Hard · By hand · computed
+
+A delivery van can carry at most \(1{,}500\) pounds, including the driver. The driver weighs \(180\) pounds, and each package weighs \(42\) pounds. What is the greatest number of packages the van can carry on one trip?
+
+**Answer:** 31
+
+**Explanation:** \(180+42p\le1{,}500\) gives \(42p\le1{,}320\), so \(p\le31.43\). The number of packages must be a whole number that satisfies the inequality, so the greatest is 31. Check: 31 packages bring the total to \(1{,}482\) pounds, but 32 would make it \(1{,}524\), over the limit.
+
+### MM-06 · Linear functions · Hard · Desmos · computed
+
+   \(x\)  \(-1\)  \(2\)  \(5\)    \(g(x)\)  \(7\)  \(-2\)  \(-11\)   The table shows three values of \(x\) and their corresponding values of \(g(x)\) for the linear function \(g\). Which equation defines \(g\)?
+
+- A) \(g(x)=-3x+4\)
+- B) \(g(x)=-3x+7\)
+- C) \(g(x)=3x+4\)
+- D) \(g(x)=-\frac{1}{3}x+4\)
+
+**Answer:** A
+
+**Explanation:** The slope is \(\frac{-2-7}{2-(-1)}=\frac{-9}{3}=-3\). Using \((2,-2)\): \(-2=-3(2)+b\), so \(b=4\). Check \((5,-11)\): \(-15+4=-11\) ✓. \(-3x+7\) uses the first \(g\)-value as the intercept, but that value is at \(x=-1\), not \(x=0\).
+
+### MM-07 · Systems of two linear equations in two variables · Hard · Desmos · computed
+
+A school sold \(410\) tickets to its spring play. Student tickets cost \(\$6\) each, adult tickets cost \(\$11\) each, and ticket sales totaled \(\$3{,}135\). How many adult tickets were sold?
+
+**Answer:** 135
+
+**Explanation:** Let \(s\) and \(a\) be the numbers of student and adult tickets: \(s+a=410\) and \(6s+11a=3{,}135\). Multiply the first equation by 6: \(6s+6a=2{,}460\). Subtract: \(5a=675\), so \(a=135\) (and \(s=275\)).
+
+### MM-08 · Systems of two linear equations in two variables · Very hard · By hand · computed
+
+\[3x+ky=7\]\[12x-8y=5\]In the system of equations above, \(k\) is a constant. For what value of \(k\) does the system have no solution?
+
+**Answer:** -2
+
+**Explanation:** No solution means parallel lines: the \(x\)- and \(y\)-coefficients are proportional, but the constants are not. The first equation's \(x\)-coefficient is \(\frac{3}{12}=\frac14\) of the second's, so \(k\) must be \(\frac14(-8)=-2\). Then the left side of the first equation is \(\frac14\) of the second's, but \(7\ne\frac14(5)\), so the lines are parallel and distinct. ✓
+
+### MM-09 · Linear inequalities in one or two variables · Very hard · Desmos · computed
+
+Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy at least \(20\) items in total and spend no more than \(\$40.00\). What is the greatest number of notebooks she can buy?
+
+**Answer:** 8
+
+**Explanation:** With \(n\) notebooks and \(p\) pens: \(n+p\ge20\) and \(3n+1.25p\le40\). To fit as many notebooks as possible, buy only as many pens as needed to reach 20 items: \(p=20-n\). Then \(3n+1.25(20-n)\le40\), so \(1.75n\le15\) and \(n\le8.57\). The greatest whole number is 8 (8 notebooks and 12 pens cost \(\$39\)). Nine notebooks and 11 pens would cost \(\$40.75\).
+
 ## Advanced Math
 
 ### ADV-01 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
@@ -991,6 +1083,119 @@ The expression \(\dfrac{11x-40}{(x-5)(x+3)}\) is equivalent to \(\dfrac{p}{x-5}+
 
 **Explanation:** Combine the right side: \(\frac{p(x+3)+w(x-5)}{(x-5)(x+3)}\). The numerators must match: \(p(x+3)+w(x-5)=11x-40\). Comparing the \(x\)-coefficients gives \(p+w=11\) immediately, with no need to find \(p\) and \(w\) separately. (They are \(\frac{15}{8}\) and \(\frac{73}{8}\).)
 
+### MM-10 · Equivalent expressions · Medium · By hand · computed
+
+Which expression is equivalent to \((2x+3)(x-4)\)?
+
+- A) \(2x^2-5x-12\)
+- B) \(2x^2-11x-12\)
+- C) \(2x^2+5x-12\)
+- D) \(2x^2-8x-12\)
+
+**Answer:** A
+
+**Explanation:** \((2x+3)(x-4)=2x^2-8x+3x-12=2x^2-5x-12\). \(2x^2-8x-12\) forgets the \(3\cdot x\) term.
+
+### MM-11 · Nonlinear functions · Medium · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=x^2-6x+11\). What is the minimum value of \(f(x)\)?
+
+**Answer:** 2
+
+**Explanation:** Complete the square: \(f(x)=(x-3)^2+2\). The square is never negative, so the minimum is 2, at \(x=3\). (Or: the vertex is at \(x=-\frac{b}{2a}=3\), and \(f(3)=9-18+11=2\).) The answer is the \(y\)-value of the vertex, not the \(x\)-value.
+
+### MM-12 · Nonlinear equations in one variable and systems of equations in two variables · Medium · By hand · computed
+
+What are the solutions to \(x^2-2x-24=0\)?
+
+- A) \(-6\) and \(4\)
+- B) \(-4\) and \(6\)
+- C) \(-3\) and \(8\)
+- D) \(-8\) and \(3\)
+
+**Answer:** B
+
+**Explanation:** Factor: \(x^2-2x-24=(x-6)(x+4)\), which is zero when \(x=6\) or \(x=-4\). The signs flip from the factors: \((x-6)\) gives \(+6\). \(-6\) and \(4\) is the sign mistake.
+
+### MM-13 · Nonlinear functions · Medium · By hand · computed
+
+A colony of \(2{,}400\) bacteria doubles in size every \(3\) hours. Which function \(P\) models the number of bacteria \(t\) hours from now?
+
+- A) \(P(t)=2{,}400(2)^{t/3}\)
+- B) \(P(t)=2{,}400(2)^{3t}\)
+- C) \(P(t)=2{,}400(3)^{t/2}\)
+- D) \(P(t)=2{,}400+2^{t/3}\)
+
+**Answer:** A
+
+**Explanation:** The colony doubles once every 3 hours, so after \(t\) hours it has doubled \(\frac{t}{3}\) times: \(P(t)=2{,}400(2)^{t/3}\). Check: \(P(3)=4{,}800\) ✓. \(2^{3t}\) would double three times every hour.
+
+### MM-14 · Equivalent expressions · Medium · By hand · computed
+
+If \(\dfrac{x^5\cdot x^a}{x^2}=x^9\) for all positive values of \(x\), what is the value of \(a\)?
+
+- A) \(2\)
+- B) \(6\)
+- C) \(12\)
+- D) \(16\)
+
+**Answer:** B
+
+**Explanation:** Multiplying adds exponents and dividing subtracts them: \(5+a-2=9\), so \(a=6\). Adding the 2 instead of subtracting it (\(5+a+2=9\)) gives 2, the most common mistake.
+
+### MM-15 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
+
+\[y=x^2-4x+1\]\[y=2x-7\]The graphs of the equations above intersect at two points. What is the sum of the \(x\)-coordinates of the two points?
+
+**Answer:** 6
+
+**Explanation:** Set the expressions equal: \(x^2-4x+1=2x-7\), so \(x^2-6x+8=0\), which factors as \((x-2)(x-4)=0\). The \(x\)-coordinates are 2 and 4, and their sum is 6. (Shortcut: for \(x^2+bx+c=0\), the solutions add up to \(-b\).)
+
+### MM-16 · Nonlinear functions · Hard · Desmos · computed
+
+The function \(h\) is defined by \(h(x)=-2(x-3)(x+7)\). What is the maximum value of \(h(x)\)?
+
+**Answer:** 50
+
+**Explanation:** The zeros are \(3\) and \(-7\), and the vertex of a parabola is halfway between its zeros: \(x=\frac{3+(-7)}{2}=-2\). Then \(h(-2)=-2(-5)(5)=50\). The leading coefficient is negative, so the parabola opens down and 50 is the maximum.
+
+### MM-17 · Equivalent expressions · Hard · By hand · computed
+
+Which expression is equivalent to \(\dfrac{x^2-9}{x^2+x-6}\) for \(x\ne-3\) and \(x\ne2\)?
+
+- A) \(\dfrac{x-3}{x-2}\)
+- B) \(\dfrac{x+3}{x-2}\)
+- C) \(\dfrac{x-3}{x+2}\)
+- D) \(\dfrac{3}{2}\)
+
+**Answer:** A
+
+**Explanation:** Factor both: \(\frac{(x-3)(x+3)}{(x+3)(x-2)}\). Cancel \((x+3)\) to get \(\frac{x-3}{x-2}\). &ldquo;Canceling&rdquo; the \(x^2\) terms to get \(\frac{-9}{x-6}\) or \(\frac32\) is never allowed: only common  factors  cancel.
+
+### MM-18 · Nonlinear functions · Hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=ab^x\), where \(a\) and \(b\) are positive constants. If \(f(1)=12\) and \(f(3)=108\), what is the value of \(f(4)\)?
+
+**Answer:** 324
+
+**Explanation:** Divide: \(\frac{f(3)}{f(1)}=\frac{ab^3}{ab}=b^2=9\), so \(b=3\). Then \(a\cdot3=12\) gives \(a=4\), and \(f(4)=4(3)^4=324\). Each step of 1 in \(x\) multiplies \(f\) by 3, so you can also go \(108\times3=324\).
+
+### MM-19 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · Desmos · computed
+
+In the \(xy\)-plane, the graph of \(y=x^2+bx+4\), where \(b\) is a positive constant, intersects the graph of \(y=2x\) at exactly one point. What is the value of \(b\)?
+
+**Answer:** 6
+
+**Explanation:** Setting \(x^2+bx+4=2x\) gives \(x^2+(b-2)x+4=0\). Exactly one intersection means exactly one solution, so the discriminant is 0: \((b-2)^2-4(1)(4)=0\). Then \(b-2=\pm4\), so \(b=6\) or \(b=-2\). Since \(b\) is positive, \(b=6\). (The parabola touches the line at \((-2,-4)\).)
+
+### MM-20 · Nonlinear functions · Very hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=x^3-6x^2+9x+c\), where \(c\) is a negative constant. The graph of \(y=f(x)\) in the \(xy\)-plane has exactly two \(x\)-intercepts. What is the value of \(c\)?
+
+**Answer:** -4
+
+**Explanation:** A cubic has exactly two \(x\)-intercepts only when one of its turning points sits on the \(x\)-axis. Here \(x^3-6x^2+9x=x(x-3)^2\), whose turning points are at \(x=1\) (value 4) and \(x=3\) (value 0). Adding \(c\) shifts the graph up or down. To put a turning point on the axis, either \(4+c=0\) or \(0+c=0\). Since \(c\) is negative, \(c=-4\). Then \(f(x)=(x-1)^2(x-4)\), with intercepts at 1 and 4. ✓
+
 ## Problem-Solving and Data Analysis
 
 ### PSD-01 · Percentages · Medium · By hand · computed
@@ -1534,6 +1739,90 @@ Copper has a density of \(8{,}960\) kilograms per cubic meter. A solid copper cu
 
 **Explanation:** Volume \(=\frac{\text{mass}}{\text{density}}=\frac{3.5}{8960}\approx0.000390625\) cubic meters. One cubic meter is \(100^3=1{,}000{,}000\) cubic centimeters, so the volume is about \(390.625\) cm³. Edge \(=\sqrt[3]{390.625}\approx7.31\) cm. The square root (19.76) and the edge in meters (0.07) are the traps.
 
+### MM-21 · Ratios, rates, proportional relationships, and units · Medium · By hand · computed
+
+A recipe uses \(3\) cups of flour for every \(2\) cups of sugar. How many cups of flour are needed for \(7\) cups of sugar?
+
+**Answer:** 21/2
+
+**Explanation:** Flour is \(\frac32\) times sugar: \(\frac32\times7=\frac{21}{2}=10.5\) cups. Enter 21/2 or 10.5. Using the ratio upside down gives \(\frac23\times7\approx4.67\), less flour than sugar, which contradicts the recipe.
+
+### MM-22 · Percentages · Medium · By hand · computed
+
+After a \(15\%\) discount, a jacket costs \(\$68\). What was the price of the jacket, in dollars, before the discount?
+
+- A) \(76.00\)
+- B) \(78.20\)
+- C) \(80.00\)
+- D) \(83.00\)
+
+**Answer:** C
+
+**Explanation:** After a 15% discount, 85% of the price remains: \(0.85p=68\), so \(p=80\). Adding 15% of 68 (to get 78.20) is the trap: the discount was 15% of the  original  price, not of 68.
+
+### MM-23 · One-variable data: distributions and measures of center and spread · Medium · By hand · computed
+
+The mean of five numbers is \(18\). When a sixth number is added, the mean of the six numbers is \(20\). What is the sixth number?
+
+- A) \(20\)
+- B) \(22\)
+- C) \(30\)
+- D) \(38\)
+
+**Answer:** C
+
+**Explanation:** Work with totals. Five numbers with mean 18 add up to 90. Six numbers with mean 20 add up to 120. The sixth number is \(120-90=30\).
+
+### MM-24 · Probability and conditional probability · Hard · By hand · computed
+
+     Online  In person  Total    10th grade  36  64  100    11th grade  54  46  100    Total  90  110  200   The table shows how 200 students answered a survey about whether they prefer online or in-person tutoring. If one of the students who prefer online tutoring is chosen at random, what is the probability that the student is in 11th grade?
+
+- A) \(\dfrac{27}{100}\)
+- B) \(\dfrac{9}{20}\)
+- C) \(\dfrac{27}{50}\)
+- D) \(\dfrac{3}{5}\)
+
+**Answer:** D
+
+**Explanation:** &ldquo;One of the students who prefer online&rdquo; means the group is the 90 online students. Of those, 54 are in 11th grade: \(\frac{54}{90}=\frac35\). \(\frac{54}{200}=\frac{27}{100}\) uses all 200 students, and \(\frac{54}{100}\) uses all 11th graders: both use the wrong group.
+
+### MM-25 · Inference from sample statistics and margin of error · Hard · By hand · computed
+
+In a random sample of \(400\) registered voters in a city, \(56\%\) said they support a proposed park. The margin of error for this estimate is \(4.9\) percentage points. Which of the following is the most plausible range for the percent of all registered voters in the city who support the park?
+
+- A) \(53.55\%\) to \(58.45\%\)
+- B) \(51.1\%\) to \(60.9\%\)
+- C) \(56\%\) to \(60.9\%\)
+- D) \(46.2\%\) to \(65.8\%\)
+
+**Answer:** B
+
+**Explanation:** A margin of error extends the same distance on both sides of the sample result: \(56\pm4.9\), from 51.1% to 60.9%. Splitting the margin in half (53.55 to 58.45) or adding it on only one side are the common mistakes.
+
+### MM-26 · Percentages · Hard · By hand · computed
+
+The price of a share of stock increased by \(20\%\) on Monday and then decreased by \(20\%\) on Tuesday. The price at the end of Tuesday was \(p\%\) less than the price at the start of Monday. What is the value of \(p\)?
+
+**Answer:** 4
+
+**Explanation:** Start with 100. After a 20% increase: 120. A 20% decrease takes away 20% of 120, which is 24, leaving 96. That's 4% less than 100, so \(p=4\). The two changes don't cancel because the second 20% is taken of a bigger number.
+
+### MM-27 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+
+A tank holds \(420\) cubic feet of water. A pump fills the empty tank at a constant rate of \(4.5\) gallons per minute. If \(1\) cubic foot is \(7.5\) gallons, how many hours does it take the pump to fill the tank?
+
+**Answer:** 35/3
+
+**Explanation:** Volume in gallons: \(420\times7.5=3{,}150\). Time in minutes: \(\frac{3{,}150}{4.5}=700\). In hours: \(\frac{700}{60}=\frac{35}{3}\approx11.67\). Enter 35/3, 11.66, or 11.67. Stopping at 700 (minutes) is the trap: the question asks for hours.
+
+### MM-28 · One-variable data: distributions and measures of center and spread · Very hard · By hand · computed
+
+The mean of a list of \(10\) numbers is \(24\). When the largest number is removed, the mean of the remaining numbers is \(21\). When the smallest number is then also removed, the mean of the remaining \(8\) numbers is \(22.5\). What is the range of the original list of \(10\) numbers?
+
+**Answer:** 42
+
+**Explanation:** Use totals. The 10 numbers add up to 240 and the 9 without the largest add up to 189, so the largest is \(240-189=51\). The 8 that remain add up to \(8\times22.5=180\), so the smallest is \(189-180=9\). The range is \(51-9=42\).
+
 ## Geometry and Trigonometry
 
 ### GEO-01 · Circles · Hard · By hand · computed
@@ -1950,4 +2239,119 @@ An equilateral triangle is inscribed in a circle, so all three of its vertices l
 **Answer:** 126
 
 **Explanation:** The center of the circle is also the triangle's center, and the segments from the center to two vertices form a 30-30-120 triangle. Splitting it in half gives a 30-60-90 triangle with hypotenuse \(r\) and long leg \(\frac{s}{2}\), so \(\frac s2=\frac{\sqrt3}{2}r\) and \(s=r\sqrt3\). Then \(s=14\sqrt3\cdot\sqrt3=42\), and the perimeter is \(3(42)=126\).
+
+### MM-29 · Lines, angles, and triangles · Medium · By hand · computed
+
+The measures of the angles of a triangle are \((3x)^\circ\), \((4x+5)^\circ\), and \((2x+13)^\circ\). What is the value of \(x\)?
+
+- A) \(16\)
+- B) \(18\)
+- C) \(20\)
+- D) \(23\)
+
+**Answer:** B
+
+**Explanation:** The angles add up to \(180^\circ\): \(9x+18=180\), so \(9x=162\) and \(x=18\). (The angles are \(54^\circ\), \(77^\circ\), and \(49^\circ\).)
+
+### MM-30 · Right triangles and trigonometry · Medium · By hand · computed
+
+A right triangle has legs of length \(9\) and \(12\). What is the length of its hypotenuse?
+
+- A) \(3\sqrt{7}\)
+- B) \(15\)
+- C) \(21\)
+- D) \(108\)
+
+**Answer:** B
+
+**Explanation:** \(c=\sqrt{9^2+12^2}=\sqrt{81+144}=\sqrt{225}=15\). (It's the 3-4-5 triangle scaled by 3.) \(3\sqrt7\) comes from subtracting the squares instead of adding them.
+
+### MM-31 · Circles · Medium · By hand · computed
+
+A circle has a circumference of \(18\pi\) centimeters. The area of the circle is \(k\pi\) square centimeters. What is the value of \(k\)?
+
+- A) \(9\)
+- B) \(18\)
+- C) \(81\)
+- D) \(324\)
+
+**Answer:** C
+
+**Explanation:** Circumference \(2\pi r=18\pi\), so \(r=9\). Area \(\pi r^2=81\pi\), so \(k=81\). Using the diameter (18) in the area formula gives 324.
+
+### MM-32 · Area and volume · Medium · By hand · computed
+
+A cube has a total surface area of \(150\) square centimeters. What is the volume of the cube, in cubic centimeters?
+
+- A) \(25\)
+- B) \(125\)
+- C) \(150\)
+- D) \(625\)
+
+**Answer:** B
+
+**Explanation:** A cube has 6 square faces, so each face has area \(\frac{150}{6}=25\), and each edge is 5. The volume is \(5^3=125\). 25 is the area of one face, not the volume.
+
+### MM-33 · Right triangles and trigonometry · Hard · By hand · computed
+
+In right triangle \(ABC\), angle \(C\) is a right angle and \(\sin A=\dfrac{8}{17}\). What is the value of \(\cos B\)?
+
+- A) \(\dfrac{8}{17}\)
+- B) \(\dfrac{15}{17}\)
+- C) \(\dfrac{8}{15}\)
+- D) \(\dfrac{17}{8}\)
+
+**Answer:** A
+
+**Explanation:** Angles \(A\) and \(B\) add up to \(90^\circ\). The side opposite \(A\) is the side adjacent to \(B\), so \(\cos B=\sin A=\frac{8}{17}\). \(\frac{15}{17}\) is \(\cos A\), what you get if you find the third side and then use the wrong angle.
+
+### MM-34 · Circles · Hard · Desmos · computed
+
+The equation of a circle in the \(xy\)-plane is \(x^2+y^2-10x+4y=7\). What is the radius of the circle?
+
+**Answer:** 6
+
+**Explanation:** Complete the square for each variable: \((x^2-10x+25)+(y^2+4y+4)=7+25+4\), so \((x-5)^2+(y+2)^2=36\). The radius is \(\sqrt{36}=6\). Answering 36 (\(r^2\)) or forgetting to add 25 and 4 to the right side are the common mistakes.
+
+### MM-35 · Lines, angles, and triangles · Hard · By hand · computed
+
+In triangle \(ABC\), point \(D\) is on side \(\overline{AB}\) and point \(E\) is on side \(\overline{AC}\), so that \(\overline{DE}\) is parallel to \(\overline{BC}\). If \(AD=6\), \(DB=9\), and \(DE=8\), what is the length of \(\overline{BC}\)?
+
+- A) \(12\)
+- B) \(16\)
+- C) \(20\)
+- D) \(24\)
+
+**Answer:** C
+
+**Explanation:** Because \(\overline{DE}\parallel\overline{BC}\), triangle \(ADE\) is similar to triangle \(ABC\). Compare  whole  sides: \(AB=6+9=15\), so the scale factor is \(\frac{15}{6}=2.5\), and \(BC=2.5\times8=20\). Using \(DB\) instead of \(AB\) (\(\frac96\times8=12\)) is the trap.
+
+### MM-36 · Circles · Very hard · By hand · computed
+
+A sector of a circle has an area of \(24\pi\) square inches and an arc length of \(4\pi\) inches. What is the radius of the circle, in inches?
+
+**Answer:** 12
+
+**Explanation:** A sector is the same fraction of the circle for both its area and its arc: \(\frac{24\pi}{\pi r^2}=\frac{4\pi}{2\pi r}\). Simplify: \(\frac{24}{r^2}=\frac{2}{r}\), so \(24=2r\) and \(r=12\). (Equivalently, sector area \(=\frac12\times r\times\text{arc length}\).) Check: the full circle has area \(144\pi\) and circumference \(24\pi\), and \(\frac{24\pi}{144\pi}=\frac{4\pi}{24\pi}=\frac16\). ✓
+
+### MM-37 · Area and volume · Very hard · By hand · computed
+
+A right circular cylinder has a volume of \(600\pi\) cubic centimeters. If the cylinder's radius is increased by \(50\%\) and its height is decreased by \(20\%\), the volume of the new cylinder is \(k\pi\) cubic centimeters. What is the value of \(k\)?
+
+**Answer:** 1080
+
+**Explanation:** Volume is \(\pi r^2h\). The radius is multiplied by 1.5, which multiplies \(r^2\) by \(1.5^2=2.25\); the height is multiplied by 0.8. So the volume is multiplied by \(2.25\times0.8=1.8\): \(600\pi\times1.8=1{,}080\pi\), and \(k=1{,}080\). Forgetting to square the 1.5 gives \(600\times1.5\times0.8=720\).
+
+### MM-38 · Right triangles and trigonometry · Very hard · By hand · computed
+
+In the equation \(\sin(x^\circ)=\cos\big((2x-30)^\circ\big)\), \(x\) is a constant and \(0\lt x\lt90\). What is the value of \(x\)?
+
+- A) \(20\)
+- B) \(30\)
+- C) \(40\)
+- D) \(60\)
+
+**Answer:** C
+
+**Explanation:** \(\sin a=\cos b\) for acute angles exactly when \(a+b=90\) (complementary angles). So \(x+(2x-30)=90\), \(3x=120\), and \(x=40\). Check: \(\sin40^\circ=\cos50^\circ\) ✓. Setting the angles equal (\(x=2x-30\), so \(x=30\)) is the trap.
 

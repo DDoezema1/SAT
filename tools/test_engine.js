@@ -271,4 +271,83 @@ test("modules are about 25% student-produced response, like the real test", () =
   }
 });
 
+// Simulate a student whose true ability is `theta` answering placement questions (Rasch model).
+function runPlacement(theta, seed, n, questions, Eng) {
+  const r = rng(seed);
+  const st = Eng.defaultState();
+  Eng.setBaseline(st, null);
+  const used = new Set(), resp = [], doms = [];
+  for (let i = 0; i < n; i++) {
+    const q = Eng.nextPractice(st, questions, { placement: true, domain: "ALL", calc: "mix" }, used, r, Date.now());
+    used.add(q.id);
+    const correct = r() < 1 / (1 + Math.exp(-(theta - Eng.B[q.diff])));
+    Eng.recordAnswer(st, q, correct, Date.now(), { secs: 60 });
+    resp.push({ diff: q.diff, correct }); doms.push(q.domain);
+  }
+  const est = Eng.applyPlacement(st, resp);
+  return { st, est, doms, diffs: resp.map((x) => x.diff) };
+}
+
+test("no official score yet: starts at 600 and keeps the baseline empty", () => {
+  const st = E.defaultState();
+  E.setBaseline(st, null);
+  assert.strictEqual(st.settings.baseline, null);
+  assert.strictEqual(E.thetaToScore(st.theta), E.UNKNOWN_START);
+  assert.strictEqual(E.levelMix(st), "m1", "a new student gets the mixed-difficulty set, not the top band");
+});
+
+test("placement check: covers every domain, adapts difficulty, and separates strong from average students", () => {
+  const strong = [], average = [];
+  for (let seed = 1; seed <= 30; seed++) {
+    const s = runPlacement(2.4, seed, 12, Q, E), a = runPlacement(0.9, seed, 12, Q, E);
+    for (const d of ["ALG", "ADV", "PSD", "GEO"]) assert(s.doms.includes(d) && a.doms.includes(d), `seed ${seed}: every domain`);
+    assert.strictEqual(new Set(s.doms).size, 4);
+    assert(s.st.settings.placement && s.st.settings.placement.low <= s.est.score && s.est.score <= s.st.settings.placement.high);
+    assert.strictEqual(s.st.theta, s.est.theta, "the placement estimate becomes the starting level");
+    strong.push(s.est.score); average.push(a.est.score);
+    const hardShare = (r) => r.diffs.filter((d) => d === 3).length;
+    assert(hardShare(s) >= hardShare(a), `seed ${seed}: the stronger student sees at least as many very hard questions`);
+  }
+  const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
+  assert(mean(strong) >= 690 && mean(strong) <= 800, "strong student (~740) averages " + mean(strong));
+  assert(mean(average) >= 520 && mean(average) <= 660, "average student (~590) averages " + mean(average));
+  assert(mean(strong) - mean(average) >= 80);
+});
+
+test("the Medium tier can carry a new student's first timed sets", () => {
+  const st = E.defaultState();
+  E.setBaseline(st, null);
+  const m = E.buildModule(st, Q, E.levelMix(st), new Set(), rng(9), null, 22);
+  assert.strictEqual(m.length, 22);
+  assert(m.filter((q) => q.diff === 1).length >= 5, "a 600-level set includes Medium questions");
+});
+
+test("Reading & Writing bank supports a full two-module section without repeats", () => {
+  delete require.cache[require.resolve("../app/js/engine.js")];
+  const R = require("../app/js/engine.js");
+  window.SAT_BANK_LAZY = true;
+  require("../app/js/rw_questions.js");
+  const RQ = window.SAT_BANKS.rw.questions;
+  assert.strictEqual(window.SAT_QUESTIONS, Q, "loading the R&W bank lazily leaves the math globals alone");
+  R.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 }, blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 },
+    moduleLen: 27, moduleSec: 1920, baseline: 700, sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17 });
+  for (let seed = 1; seed <= 10; seed++) {
+    for (const second of ["m2hard", "m2std"]) {
+      const st = R.defaultState(), used = new Set();
+      const m1 = R.buildModule(st, RQ, "m1", used, rng(seed)), m2 = R.buildModule(st, RQ, second, used, rng(seed + 100));
+      assert.strictEqual(m1.length + m2.length, 54);
+      assert.strictEqual(used.size, 54);
+      for (const m of [m1, m2]) {
+        const c = {};
+        for (const q of m) c[q.domain] = (c[q.domain] || 0) + 1;
+        assert.deepStrictEqual(c, { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, `seed ${seed} ${second}: ${JSON.stringify(c)}`);
+      }
+    }
+  }
+  assert.strictEqual(R.route(Array.from({ length: 27 }, (_, i) => ({ correct: i < 17 }))), "m2hard");
+  assert.strictEqual(R.route(Array.from({ length: 27 }, (_, i) => ({ correct: i < 16 }))), "m2std");
+  const r = runPlacement(1.5, 3, 14, RQ, R);
+  assert.deepStrictEqual(new Set(r.doms), new Set(["CRAFT", "INFO", "SEC", "EXPR"]));
+});
+
 console.log(`\n${passed} tests passed`);

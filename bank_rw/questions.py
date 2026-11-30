@@ -156,7 +156,7 @@ Q(id="RW-SEC-26", domain="SEC", skill="Form, Structure, and Sense", diff=3, rule
 Q(id="RW-SEC-27", domain="SEC", skill="Form, Structure, and Sense", diff=3, rule="pronoun",
   passage=f"<p>Researchers compared the nests of house sparrows living in cities with the nests of house sparrows living on farms. They found that {B} contained far more synthetic materials, such as plastic and string.</p>",
   stem=CONV, choices=["they", "it", "the city nests", "this"], answer="C",
-  explain="&ldquo;They&rdquo; could mean the city nests, the farm nests, or even the researchers, so the pronoun is unclear. &ldquo;It&rdquo; and &ldquo;this&rdquo; don't match a plural noun. Only &ldquo;the city nests&rdquo; is clear.")
+  explain="Only &ldquo;the city nests&rdquo; is clear. &ldquo;They&rdquo; could mean the city nests, the farm nests, or even the researchers, and &ldquo;It&rdquo; and &ldquo;this&rdquo; don't match a plural noun.")
 
 Q(id="RW-SEC-28", domain="SEC", skill="Form, Structure, and Sense", diff=2, rule="tense",
   passage=f"<p>Returning to his laboratory in September 1928 after a vacation, Alexander Fleming noticed that a mold growing on one of his culture plates {B} the bacteria around it, an observation that led to the discovery of penicillin.</p>",
