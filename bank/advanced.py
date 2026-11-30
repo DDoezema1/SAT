@@ -196,7 +196,7 @@ def _adv17():
     # f is strictly increasing for x>0, so this is the only positive solution
     return sols[0]
 
-Q(id="ADV-17", domain="ADV", skill=NE, diff=2, desmos=True,
+Q(id="ADV-17", domain="ADV", skill=NE, diff=1, desmos=True,
   stem=r"The function \(f\) is defined by \(f(x)=3^{x}+2^{x}\). What is the positive value of \(x\) for which \(f(x)=97\)?",
   answer="4", verify=_adv17,
   explain=r"Try small integers: \(3^4+2^4=81+16=97\). Since \(f\) is always increasing, \(x=4\) is the only solution.",

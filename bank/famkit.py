@@ -26,6 +26,12 @@ def T(v):
     return sp.latex(v)
 
 
+def N(v, fmt=None):
+    """A number to write after a minus sign or times sign: parenthesized only if negative."""
+    t = (fmt or T)(v)
+    return f"({t})" if sp.nsimplify(v) < 0 else t
+
+
 def D(v, places=None):
     """A terminating decimal in TeX (2.5, 0.75, 1{,}234.5)."""
     v = sp.nsimplify(v)
@@ -103,6 +109,7 @@ def F(prefix, fam, **kw):
     equals the independently computed answer.
     """
     mc = kw.pop("mc", None)
+    decimals = kw.pop("decimals", False)   # a context given in decimals gets decimal choices
     if mc is not None:
         key = sp.nsimplify(sp.Rational(kw["answer"]))
         vals = [key] + [sp.nsimplify(v) for v in mc]
@@ -112,7 +119,7 @@ def F(prefix, fam, **kw):
         vals = [vals[i] for i in order]
         def fmt(v):
             # Data questions show terminating values as decimals (78.5, not 157/2), as the SAT does.
-            if kw.get("domain") == "PSD" and not v.is_Integer and 10**4 % v.q == 0:
+            if (decimals or kw.get("domain") == "PSD") and not v.is_Integer and 10**4 % v.q == 0:
                 return D(v)
             return T(v)
         kw["choices"] = [rf"\({fmt(v)}\)" for v in vals]

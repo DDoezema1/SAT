@@ -22,7 +22,7 @@
   let STORE = profiles.current ? storeKey(profiles.current, SUBJ) : null;
   const RULES = Object.fromEntries((window.SAT_RULES || []).map((r) => [r.id, r]));
   if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 },
-    blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, moduleLen: 27, moduleSec: 32 * 60, baseline: 700,
+    blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, moduleLen: 27, moduleSec: 32 * 60,
     sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17,
     // share of each skill within its domain in College Board's Question Bank (2,030 questions)
     skillShare: { "Words in Context": 0.56, "Text Structure and Purpose": 0.315, "Cross-Text Connections": 0.125, "Central Ideas and Details": 0.25,
@@ -42,7 +42,15 @@
 
   // ------------------------------------------------------------------ storage
   function readJSON(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
-  function writeJSON(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) { /* storage full or unavailable */ } }
+  /** Save; returns false if the browser refused (storage full or blocked). */
+  function writeJSON(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  /** A finished question as stored in history: only what reviews and summaries need, false flags omitted. */
+  function slimItem(i) {
+    const o = { id: i.id, resp: i.resp, correct: !!i.correct, secs: Math.round(i.secs || 0) };
+    if (i.order && i.order.join("") !== "0123") o.order = i.order;
+    for (const f of ["calc", "hint", "slow", "marked"]) if (i[f]) o[f] = true;
+    return o;
+  }
   function loadProfiles() {
     let p = readJSON(PROFILES);
     if (!p || !Array.isArray(p.list) || !p.list.length) {
@@ -73,10 +81,21 @@
     st.name = profile().name;
     return st;
   }
+  let saveWarned = false;
   function save() {
     if (!STORE) return;
     state.active = S;
-    writeJSON(STORE, state);
+    if (writeJSON(STORE, state)) return;
+    // Storage is full: keep the latest 40 sessions question by question and the rest as stats only, then retry.
+    if (state.sessions.length > 40) {
+      const old = state.sessions.splice(0, state.sessions.length - 40);
+      for (const r of old) (state.history = state.history || []).push({ date: r.date, title: r.title, kind: r.kind, score: r.score, harder: r.harder, stats: r.stats || statsOf(subjectCtx(SUBJ), r) });
+      if (writeJSON(STORE, state)) return;
+    }
+    if (!saveWarned) {
+      saveWarned = true;
+      alert("This browser refused to save your progress (its storage is full or blocked, for example in a private window). Open the Parent area and use Export to save a backup file now.");
+    }
   }
   /** Re-read the students record (the other subject's page may have changed it), apply fn, save. */
   function updateProfiles(fn) {
@@ -218,7 +237,8 @@
 
   // ================================================================== HOME
   const rangeText = (p) => (p.low === p.high ? `about ${p.low}` : `${p.low}–${p.high}`);
-  const needsPlacement = () => state.settings.baseline == null && !state.settings.placement;
+  // Only for a student with no official score and little practice yet (older saved progress may lack a score).
+  const needsPlacement = () => state.settings.baseline == null && !state.settings.placement && (state.n || 0) < 20;
   function placementCard(dis) {
     if (!needsPlacement()) return "";
     const n = SUBJECTS[SUBJ].placementLen;
@@ -883,6 +903,7 @@
     item.correct = Engine.isCorrect(q, item.resp);
     const r = Engine.recordAnswer(state, q, item.correct, Date.now(), { secs: item.secs, calc: item.calc, hint: item.hint });
     item.slow = r.slow;
+    save();   // right away, so another open tab picks up this answer instead of overwriting it
   }
 
   function practiceAdvance() {
@@ -1150,7 +1171,7 @@
 
   function reviewModule1() {
     const m1 = S.done[0];
-    const items = m1.items.map((i) => ({ id: i.id, resp: i.resp, correct: !!i.correct, secs: i.secs, order: i.order, calc: !!i.calc, hint: !!i.hint, slow: !!i.slow, marked: !!i.marked }));
+    const items = m1.items.map(slimItem);
     const c = items.filter((i) => i.correct).length;
     view(`<div class="page">
       <div class="hero"><div><h1>Module 1 review</h1><p><b>${c} of ${items.length}</b> correct &middot; ${c >= Engine.ROUTE_THRESHOLD ? "enough for the harder Module 2" : `${Engine.ROUTE_THRESHOLD} needed for the harder Module 2`}</p></div>
@@ -1174,7 +1195,7 @@
     const rec = {
       id: S.id, kind: S.kind, title: S.title, date: Date.now(), route: S.route, pace: S.pace,
       modules: S.done.map((m) => ({ label: m.label, route: m.route, allowed: m.allowed,
-        items: m.items.map((i) => ({ id: i.id, resp: i.resp, correct: !!i.correct, secs: i.secs, order: i.order, calc: !!i.calc, hint: !!i.hint, slow: !!i.slow, marked: !!i.marked })) })),
+        items: m.items.map(slimItem) })),
     };
     if (S.opts && S.opts.placement) {
       rec.placement = Engine.applyPlacement(state, rec.modules.flatMap((m) => m.items.map((i) => ({ diff: byId[i.id].diff, correct: i.correct }))));
@@ -1674,7 +1695,7 @@
     const counts = {};
     for (const q of QUESTIONS) counts[q.rule] = (counts[q.rule] || 0) + 1;
     return `<div class="playbook">
-      <p class="note"><b>Where the points are at 700+:</b> about half of each module is grammar, transitions, and notes questions. Those are pure rules, and you can get every one of them right in under 40 seconds. Learn the first 13 rules cold, then use the time you save on the reading questions.</p>
+      <p class="note"><b>Where the points are near the top of the scale:</b> about half of each module is grammar, transitions, and notes questions. Those are pure rules, and you can get every one of them right in under 40 seconds. Learn the first 13 rules cold, then use the time you save on the reading questions.</p>
       ${Object.entries(groups).map(([g, rs]) => `<h3 class="pbgroup">${esc(g)}</h3>${rs.map((r) => `<div class="pb"><h4>${r.title} <span class="tag">${r.freq}</span></h4>
         <p>${r.rule}</p><p class="ex"><b>Example:</b> ${r.example}</p><p class="trap"><b>Trap:</b> ${r.trap}</p>
         ${counts[r.id] ? `<button class="btn small drillrule" data-rule="${r.id}">Drill this rule (${counts[r.id]})</button>` : ""}</div>`).join("")}`).join("")}
@@ -1685,7 +1706,7 @@
     if (RW) return rwPlaybookHTML();
     const card = (t, body) => `<div class="pb"><h4>${t}</h4>${body}</div>`;
     return `<div class="playbook">
-      <p class="note"><b>The rule at 740+:</b> on every question, ask in the first 10 seconds, &ldquo;Can I graph this?&rdquo; If the question says <em>how many solutions</em>, <em>for what value of k</em>, <em>maximum/minimum</em>, <em>intersect</em>, <em>best fit</em>, or has messy decimals, the answer is almost always yes.</p>
+      <p class="note"><b>The rule for the top score band:</b> on every question, ask in the first 10 seconds, &ldquo;Can I graph this?&rdquo; If the question says <em>how many solutions</em>, <em>for what value of k</em>, <em>maximum/minimum</em>, <em>intersect</em>, <em>best fit</em>, or has messy decimals, the answer is almost always yes.</p>
       ${card("1. Solve any equation in one variable", `<p>Type the whole equation, like <code>(3x-5)/4-(x+1)/6=x/3+2</code>. Desmos draws a vertical line at each solution; click it. Or graph each side as <code>y=</code> and click the intersections. Extraneous solutions (from square roots or fractions) simply don't appear.</p>`)}
       ${card("2. Systems of equations", `<p>Type both equations and click the gray intersection point. This works for messy decimals, fractions, circles, and parabolas. When a question asks for <code>x+y</code> or <code>xy</code>, read the point and combine.</p>`)}
       ${card("3. Sliders for unknown constants", `<p>When a constant like \\(k\\) or \\(c\\) is unknown, type it as a letter and click <b>add slider</b>. Then drag to make the condition happen: the line <em>just touches</em> the parabola (tangent, one solution), the lines become <em>parallel</em> (no solution), or the curve passes through a given point. Set the slider's range and step by clicking its endpoints.</p>`)}
@@ -1846,6 +1867,33 @@
 
   // ------------------------------------------------------------------ boot
   window.addEventListener("beforeunload", () => { if (S) save(); });
+  // Another tab saved this student's progress: adopt it, so this tab's next save can't erase it.
+  let otherTabWarned = false;
+  window.addEventListener("storage", (e) => {
+    if (e.key === PROFILES && e.newValue) {
+      const cur = profiles.current;
+      profiles = loadProfiles();
+      if (profiles.list.some((x) => x.id === cur)) profiles.current = cur;
+      else if (cur) return switchStudent(profiles.current);   // this tab's student was removed elsewhere
+      if (!S && $("#profSel")) home();
+      return;
+    }
+    if (!STORE || e.key !== STORE || !e.newValue) return;
+    const mine = S;
+    state = load();
+    if (!mine) { S = state.active; if ($("#profSel")) home(); return; }
+    if (state.sessions.some((r) => r.id === mine.id)) {
+      // the same session was finished in the other tab
+      S = null; stopTick();
+      alert("This session was finished in another tab, so it's closed here.");
+      return home();
+    }
+    S = mine;
+    if (state.active && state.active.id !== mine.id && !otherTabWarned) {
+      otherTabWarned = true;
+      alert(`${profile().name} is also practicing in another tab. Use one tab at a time; if both have a session in progress, only one can be resumed later.`);
+    }
+  });
   window.addEventListener("resize", () => { if (desmosCalc) desmosCalc.resize(); });
   window.SATApp = { home, state: () => state, session: () => S, plain };
   const testHash = /^#test=(\w+)$/.exec(location.hash);

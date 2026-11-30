@@ -50,12 +50,12 @@ const server = http.createServer((req, res) => {
   await page.waitForSelector(".welcome");
   assert.strictEqual(await page.locator("#profSel").count(), 0);
   await page.fill("#nsName", "Test Student");
-  await page.fill("#nsMath", "740");
-  await page.fill("#nsRW", "700");
+  await page.fill("#nsMath", "750");
+  await page.fill("#nsRW", "690");
   await page.click("#nsAdd");
   await page.waitForSelector("#profSel");
   assert.strictEqual(await page.locator("#profSel option").count(), 2, "one student plus 'Add a student'");
-  assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem("satMathPractice.v1")).settings.baseline), 740);
+  assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem("satMathPractice.v1")).settings.baseline), 750);
   await shot("01-home");
 
   // Answer the current question. correct=true picks the key; false picks a wrong answer.
@@ -226,7 +226,7 @@ const server = http.createServer((req, res) => {
   assert.match(await page.textContent("#pace"), /on pace/);
   assert.match(await page.textContent("#watch"), /⏱ 0:0\d \/ 1:20/);
   const setDiffs = await page.evaluate(() => JSON.parse(localStorage.getItem("satMathPractice.v1")).active.items.map((i) => window.SAT_QUESTIONS.find((q) => q.id === i.id).diff));
-  assert(setDiffs.filter((d) => d === 1).length <= 1, "a 740 student gets almost no medium questions in a timed set: " + setDiffs);
+  assert(setDiffs.filter((d) => d === 1).length <= 1, "a top-band student gets almost no medium questions in a timed set: " + setDiffs);
   await shot("13-timed-set-coach");
   for (let i = 0; i < 11; i++) {
     await answer(i !== 4);
@@ -338,7 +338,7 @@ const server = http.createServer((req, res) => {
   await page.click("#overlay .close");
   assert(!/Est\. score|Current level/.test(await page.textContent(".page")), "no scores on the home page");
   await page.click("#parentBtn");
-  assert.match(await page.textContent(".cards"), /Latest official score: 740[\s\S]*Recent full-section estimates:/);
+  assert.match(await page.textContent(".cards"), /Latest official score: 750[\s\S]*Recent full-section estimates:/);
   const n = await page.locator(".bank-q").count();
   const katexErrors = await page.locator(".katex-error").count();
   const rawDelims = await page.evaluate(() => [...document.querySelectorAll(".bank-q")].filter((el) => /\\\(|\\\[/.test(el.innerText)).map((el) => el.querySelector("b").textContent));

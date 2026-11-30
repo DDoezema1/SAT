@@ -9,7 +9,7 @@ catch the mistakes that slip into hand-written items:
   * passages are 25-150 words by College Board's definition (1 word = 6 characters)
   * the explanation quotes the keyed choice (short choices), before quoting any wrong
     choice, so a key typed with the wrong letter is caught; for long choices it must not quote a wrong choice instead
-  * no explanation calls a choice by its letter (choices are shuffled in the app)
+  * no explanation calls a choice by its letter or position (choices are shuffled in the app)
 Any failure aborts the build.
 
 Usage:  python3 tools/build_rw.py
@@ -72,6 +72,10 @@ for q in QUESTIONS:
     fill = any(s in q["stem"] for s in FILL_STEMS)
     nblank = q["passage"].count(BLANK)
     if fill and nblank != 1: e(f"fill-in question must have exactly one blank (has {nblank})")
+    if fill and nblank == 1:
+        # a choice that carries its own punctuation must not meet punctuation already in the passage
+        after = text(q["passage"].split(BLANK, 1)[1])[:1]
+        if after and after in ",;:." and any(text(c)[-1:] in ",;:." for c in ch): e("doubled punctuation at the blank")
     if not fill and nblank: e("blank in a non-fill question")
     # College Board: each passage (or pair) is 25-150 words, where a "word" is 6 characters
     # including spaces and punctuation. Tables are counted separately, so they're excluded.
@@ -103,13 +107,27 @@ for q in QUESTIONS:
                     if mw and mw.start() < m.start():
                         e(f"explanation quotes wrong choice “{w}” before the keyed choice")
     else:
-        if key[:40] in ex:
-            pass
+        # Long choices are quoted by their opening words. If the explanation quotes any wrong
+        # choice, it must quote the keyed one first.
+        def at(c):
+            w = " ".join(norm(c).strip("“”").replace("“", "‘").replace("”", "’").split()[:5])
+            i = ex.find("“" + w)
+            return i if i >= 0 else ex.find(w)
+        k = at(ch[LETTERS.index(q["answer"])])
         for i, c in enumerate(ch):
-            if LETTERS[i] != q["answer"] and len(norm(c)) > 60 and norm(c)[:40] in ex:
-                e(f"explanation quotes wrong choice {LETTERS[i]}")
+            if LETTERS[i] != q["answer"]:
+                w = at(c)
+                if w >= 0 and (k < 0 or w < k):
+                    e(f"explanation quotes wrong choice {LETTERS[i]} before the keyed choice")
     if re.search(r"\b(choice|option)s? [A-D]\b|\(([A-D])\)", q["explain"]):
         e("explanation refers to a choice by letter")
+    # Choices are shuffled in the app and passages may open with a context sentence, so an
+    # explanation must name a choice by quoting it and must not count sentences.
+    outside = re.sub(r"“[^”]*”", " ", text(q["explain"]))
+    if re.search(r"\b(first|second|third|fourth|last)\b( (and|or) \w+)?( two)? (choice|option|quotation|answer)s?\b", outside, re.I):
+        e("explanation refers to a choice by position")
+    if re.search(r"\b(first|second|third|fourth|fifth) sentence\b", outside, re.I) and q["skill"] == "Transitions":
+        e("transition explanation counts sentences")
 
 counts = {}
 for q in QUESTIONS:

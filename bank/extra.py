@@ -228,7 +228,7 @@ Q(id="ADV-36", domain="ADV", skill=NF, diff=2, desmos=False,
   stem=r"The exponential function \(f\) is defined by \(f(x)=ab^{x}\), where \(a\) and \(b\) are positive constants. The graph of \(y=f(x)\) passes through the points \((1,6)\) and \((3,54)\). What is the value of \(f(4)\)?",
   choices=[r"\(108\)", r"\(162\)", r"\(216\)", r"\(486\)"], vals=[108, 162, 216, 486], answer="B", verify=_x14,
   explain=r"Divide: \(\frac{ab^3}{ab}=b^2=\frac{54}{6}=9\), so \(b=3\) and \(a=2\). Then \(f(4)=2\cdot3^4=162\). "
-          r"(108 is the trap from treating the function as linear: \(54+54\).)")
+          r"(108 is the trap from multiplying 54 by \(a=2\) instead of by the growth factor \(b=3\).)")
 
 def _x15():
     rr = [r for r in real_roots(Poly(x**3 - 2*x - 21, x))]
@@ -309,8 +309,8 @@ def _x22():
 Q(id="ADV-39", domain="ADV", skill=NF, diff=3, desmos=True,
   stem=r"The function \(p(t)=1{,}500(1.04)^{t}\) gives the value, in dollars, of an investment \(t\) years after it was made. What is the least whole number of years after which the value of the investment is greater than $2,500?",
   answer="14", verify=_x22,
-  explain=r"Solve \(1500(1.04)^t>2500\), which is \((1.04)^t>\frac53\). Test values: \(1.04^{13}\approx1.665\), and \(1500(1.665)\approx2{,}497.60\), which is just <em>below</em> 2,500. "
-          r"\(1.04^{14}\approx1.732\), and \(1500(1.732)\approx2{,}597.70\). So the answer is 14. (13 is the trap.)",
+  explain=r"Solve \(1500(1.04)^t>2500\), which is \((1.04)^t>\frac53\). Test values: \(1.04^{13}\approx1.665\), and \(1500(1.04)^{13}\approx2{,}497.61\), which is just <em>below</em> 2,500. "
+          r"\(1.04^{14}\approx1.732\), and \(1500(1.04)^{14}\approx2{,}597.51\). So the answer is 14. (13 is the trap.)",
   tip=r"Graph \(y=1500(1.04)^x\) and \(y=2500\). The intersection is at \(x\approx13.02\), so the first <em>whole</em> year above 2,500 is 14.")
 
 def _x23():
@@ -338,7 +338,7 @@ Q(id="GEO-29", domain="GEO", skill="Area and volume", diff=3, desmos=False,
   explain=r"The cone's radius is \(\sqrt{13^2-12^2}=5\), but you don't actually need it: equal volumes with equal radii give \(\pi r^2h=\frac13\pi r^2(12)\), so \(h=4\). "
           r"(The slant height is extra information. 5 is the trap: that's the radius.)")
 
-Q(id="ALG-28", domain="ALG", skill=ALG["IN"], diff=3, desmos=True,
+Q(id="ALG-28", domain="ALG", skill=ALG["IN"], diff=1, desmos=True,
   stem=r"\[y\le -2x+10\]\[y\ge \tfrac12x\]\[x\ge0\]In the \(xy\)-plane, the solution region of the given system of inequalities is a triangle. What is the greatest possible \(y\)-coordinate of any point in the solution region?",
   answer="10",
   verify=lambda: max(vy for (vx, vy) in [(0, 0), (0, 10), tuple(solve([Eq(y, -2*x + 10), Eq(y, x/2)], [x, y]).values())]),

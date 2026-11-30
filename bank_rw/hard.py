@@ -46,7 +46,7 @@ Q(id="RW-HARD-03", domain="INFO", skill="Command of Evidence", diff=3, rule="qua
            "Recall declined from one day to one week for all three study methods.",
            "Students who highlighted their notes recalled the least after both one day and one week."],
   answer="A",
-  explain="The claim has two parts: little difference at first, then a clear benefit later. Only the first choice shows both: after one day the methods were within 4 points of each other, and after one week self-testing (56%) far outpaced rereading (34%) and highlighting (31%). "
+  explain="The claim has two parts: little difference at first, then a clear benefit later. Only the choice “After one day, recall differed by only…” shows both: after one day the methods were within 4 points of each other, and after one week self-testing (56%) far outpaced rereading (34%) and highlighting (31%). "
           "The 64% figure alone suggests an early advantage, the opposite of &ldquo;not apparent at first.&rdquo; The other two choices are true but don't address the claim.")
 
 Q(id="RW-HARD-04", domain="INFO", skill="Command of Evidence", diff=2, rule="evidence",
@@ -57,12 +57,12 @@ Q(id="RW-HARD-04", domain="INFO", skill="Command of Evidence", diff=2, rule="evi
            "&ldquo;We paused before a House that seemed / A Swelling of the Ground &ndash;&rdquo;",
            "&ldquo;Since then &ndash; &rsquo;tis Centuries &ndash; and yet / Feels shorter than the Day&rdquo;"],
   answer="A",
-  explain="The claim has two parts: Death is courteous, and Death is in no hurry. The quotation with &ldquo;He knew no haste&rdquo; and &ldquo;His Civility&rdquo; shows both. "
-          "The school and the house describe scenes along the way, and the last quotation is about time passing since the ride, not about Death's character.")
+  explain="The claim has two parts: Death is courteous, and Death is in no hurry. The quotation “We slowly drove – He knew no haste…” shows both: &ldquo;He knew no haste&rdquo; and &ldquo;His Civility.&rdquo; "
+          "The school and the house describe scenes along the way, and the quotation “Since then – ’tis Centuries – and…” is about time passing since the ride, not about Death's character.")
 
 # ------------------------------------------------------------------ Inferences
 Q(id="RW-HARD-05", domain="INFO", skill="Inferences", diff=3, rule="inference",
-  passage=f"<p>Young sunflower plants track the sun across the sky during the day and reorient toward the east overnight, but once the plants mature, their flower heads stop moving and face east permanently. Both behaviors are governed by the plants' internal circadian clock. To learn why, plant biologists compared mature sunflowers whose heads had been turned to face west with plants left facing east. The east-facing flower heads warmed up more quickly in the morning, and they received roughly five times as many visits from pollinating insects as the west-facing heads did. Because many pollinators prefer warmer flowers, these results suggest that {B}</p>",
+  passage=f"<p>Guided by an internal circadian clock, young sunflower plants track the sun across the sky during the day and reorient toward the east overnight, but once the plants mature, their flower heads stop moving and face east permanently. To learn why mature heads face east, plant biologists compared mature sunflowers whose heads had been turned to face west with plants left facing east. The east-facing flower heads warmed up more quickly in the morning, and they received roughly five times as many visits from pollinating insects as the west-facing heads did. Because many pollinators prefer warmer flowers, these results suggest that {B}</p>",
   stem=INFER,
   choices=["the eastward orientation of mature sunflowers increases pollinator visits by helping the flowers warm up early in the day.",
            "young sunflowers track the sun mainly in order to attract more pollinators.",
@@ -91,8 +91,8 @@ Q(id="RW-HARD-07", domain="INFO", skill="Inferences", diff=3, rule="inference",
            "pre-assembled furniture is generally of higher quality than furniture that buyers assemble themselves.",
            "taking a product apart increases how much people are willing to pay for it."],
   answer="A",
-  explain="Effort alone wasn't enough: people who built and then dismantled their boxes, or didn't finish, showed no boost. So the effect depends on successfully completing the task. "
-          "The second choice contradicts the follow-up, the quality of furniture is never discussed, and taking a box apart removed the effect rather than increasing value.")
+  explain="Effort alone wasn't enough: people who built and then dismantled their boxes, or didn't finish, showed no boost. So the effect depends on successfully completing the task, as the choice “the extra value people place on things…” says. "
+          "The choice “people value all products more highly after…” contradicts the follow-up, the quality of furniture is never discussed, and taking a box apart removed the effect rather than increasing value.")
 
 # ------------------------------------------------------------------ Central ideas
 Q(id="RW-HARD-08", domain="INFO", skill="Central Ideas and Details", diff=3, rule="mainidea",
@@ -103,7 +103,7 @@ Q(id="RW-HARD-08", domain="INFO", skill="Central Ideas and Details", diff=3, rul
            "Delayed gratification has been studied more often in apes than in any other animal.",
            "Cuttlefish learn new tasks more quickly than humans and birds do."],
   answer="A",
-  explain="The text describes the cuttlefish experiment and ends with its significance: self-control and learning may be linked even in solitary, short-lived animals. The first choice captures both the result and why it matters. "
+  explain="The text describes the cuttlefish experiment and ends with its significance: self-control and learning may be linked even in solitary, short-lived animals. The choice “Cuttlefish can delay gratification, and their self-control…” captures both the result and why it matters. "
           "The shrimp preference is a detail, the apes claim isn't stated, and no comparison of learning speed with humans or birds is made.")
 
 Q(id="RW-HARD-09", domain="INFO", skill="Central Ideas and Details", diff=2, rule="mainidea",

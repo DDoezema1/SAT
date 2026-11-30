@@ -198,11 +198,11 @@ In the \(xy\)-plane, a line has an \(x\)-intercept at \((4,0)\) and passes throu
 
 ### ALG-20 · Linear equations in two variables · Hard · Desmos · computed
 
-In the \(xy\)-plane, the graph of \(y=kx+4\), where \(k\) is a constant, intersects the graph of \(2x+5y=20\) at a point on the \(x\)-axis. What is the value of \(k\)?
+In the \(xy\)-plane, the graph of \(y=kx+6\), where \(k\) is a constant, intersects the graph of \(2x+5y=20\) at a point on the \(x\)-axis. What is the value of \(k\)?
 
-**Answer:** -2/5
+**Answer:** -3/5
 
-**Explanation:** The graph of \(2x+5y=20\) meets the \(x\)-axis where \(y=0\): \(x=10\). So \((10,0)\) is on \(y=kx+4\): \(0=10k+4\), and \(k=-\frac25=-0.4\).
+**Explanation:** The graph of \(2x+5y=20\) meets the \(x\)-axis where \(y=0\): \(x=10\). So \((10,0)\) is on \(y=kx+6\): \(0=10k+6\), and \(k=-\frac35=-0.6\).
 
 ### ALG-21 · Linear functions · Hard · By hand · computed
 
@@ -285,7 +285,7 @@ In the \(xy\)-plane, the graph of the linear function \(f\) passes through the p
 
 **Explanation:** Slope: \(m=\frac{-7-5}{4-(-2)}=-2\). Using \((-2,5)\): \(5=-2(-2)+b\), so \(b=1\). Then \(m-b=-2-1=-3\).
 
-### ALG-28 · Linear inequalities in one or two variables · Very hard · Desmos · computed
+### ALG-28 · Linear inequalities in one or two variables · Medium · Desmos · computed
 
 \[y\le -2x+10\]\[y\ge \tfrac12x\]\[x\ge0\]In the \(xy\)-plane, the solution region of the given system of inequalities is a triangle. What is the greatest possible \(y\)-coordinate of any point in the solution region?
 
@@ -519,7 +519,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 **Explanation:** Multiply both sides by \(15\), the least common multiple of \(5\) and \(3\), to clear the fractions: \(3(2x-3)-5(x+4)=-15\). Distribute carefully, including the minus sign in front of the second group: \(x - 29=-15\), so \(x=14\). Forgetting to distribute the minus sign to the \(4\) is the most common error.
 
-### FA-013 · Linear equations in one variable · Very hard · Desmos · computed
+### FA-013 · Linear equations in one variable · Hard · Desmos · computed
 
 \[\dfrac{5x+1}{6}-\dfrac{2x-3}{4}=3\]What value of \(x\) is the solution to the given equation?
 
@@ -532,7 +532,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 **Explanation:** Multiply both sides by \(12\), the least common multiple of \(6\) and \(4\), to clear the fractions: \(2(5x+1)-3(2x-3)=36\). Distribute carefully, including the minus sign in front of the second group: \(4 x + 11=36\), so \(x=\frac{25}{4}\). Forgetting to distribute the minus sign to the \(3\) is the most common error.
 
-### FA-014 · Linear equations in one variable · Very hard · Desmos · computed
+### FA-014 · Linear equations in one variable · Hard · Desmos · computed
 
 \[\dfrac{4x-7}{3}-\dfrac{3x+1}{5}=1\]What value of \(x\) is the solution to the given equation?
 
@@ -581,14 +581,14 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 A candle burns at a constant rate. Its height is 22 centimeters 2 hours after it is lit and 14.5 centimeters 7 hours after it is lit. What is the height of the candle, in centimeters, 9 hours after it is lit?
 
-- A) \(\frac{17}{2}\)
-- B) \(\frac{23}{2}\)
-- C) \(\frac{29}{2}\)
-- D) \(\frac{65}{2}\)
+- A) \(8.5\)
+- B) \(11.5\)
+- C) \(14.5\)
+- D) \(32.5\)
 
 **Answer:** B
 
-**Explanation:** The rate of change is \(\frac{14.5-22}{7-2}=-1.5\) per unit of time. From \(2\) to \(9\) is \(7\) units, so the value changes by \(7\times(-1.5)=-10.5\): \(22+(-10.5)=11.5\).
+**Explanation:** The rate of change is \(\frac{14.5-22}{7-2}=-1.5\) per hour. From \(2\) to \(9\) is \(7\) hours, so the value changes by \(7\times(-1.5)=-10.5\): \(22+(-10.5)=11.5\).
 
 ### FA-032 · Linear functions · Hard · Desmos · computed
 
@@ -601,7 +601,7 @@ The temperature in a laboratory freezer decreased at a constant rate after it wa
 
 **Answer:** B
 
-**Explanation:** The rate of change is \(\frac{8-38}{25-10}=-2\) per unit of time. From \(10\) to \(40\) is \(30\) units, so the value changes by \(30\times(-2)=-60\): \(38+(-60)=-22\).
+**Explanation:** The rate of change is \(\frac{8-38}{25-10}=-2\) per minute. From \(10\) to \(40\) is \(30\) minutes, so the value changes by \(30\times(-2)=-60\): \(38+(-60)=-22\).
 
 ### FA-033 · Linear functions · Hard · Desmos · computed
 
@@ -614,7 +614,7 @@ A hiker descends a mountain trail at a constant rate. She is at an elevation of 
 
 **Answer:** D
 
-**Explanation:** The rate of change is \(\frac{1{,}900-2{,}250}{40-15}=-14\) per unit of time. From \(15\) to \(0\) is \(-15\) units, so the value changes by \(-15\times(-14)=210\): \(2{,}250+(210)=2{,}460\).
+**Explanation:** The rate of change is \(\frac{1{,}900-2{,}250}{40-15}=-14\) per minute. From \(15\) to \(0\) is \(-15\) minutes, so the value changes by \(-15\times(-14)=210\): \(2{,}250+210=2{,}460\).
 
 ### FA-034 · Linear functions · Hard · Desmos · computed
 
@@ -627,9 +627,9 @@ The balance in a savings account increases by the same amount each month. The ba
 
 **Answer:** C
 
-**Explanation:** The rate of change is \(\frac{1{,}640-1{,}310}{10-4}=55\) per unit of time. From \(4\) to \(18\) is \(14\) units, so the value changes by \(14\times(55)=770\): \(1{,}310+(770)=2{,}080\).
+**Explanation:** The rate of change is \(\frac{1{,}640-1{,}310}{10-4}=55\) per month. From \(4\) to \(18\) is \(14\) months, so the value changes by \(14\times55=770\): \(1{,}310+770=2{,}080\).
 
-### FA-041 · Linear functions · Very hard · Desmos · computed
+### FA-041 · Linear functions · Hard · Desmos · computed
 
 The function \(f\) is defined by \(f(x)=2x-5\). The function \(g\) is defined by \(g(x)=f(x-3)+4\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
 
@@ -642,7 +642,7 @@ The function \(f\) is defined by \(f(x)=2x-5\). The function \(g\) is defined by
 
 **Explanation:** Substitute \(x-3\) for \(x\) in \(f\), then add \(4\): \(g(x)=2(x-3)-5+4=2x-7\). Set \(g(x)=0\): \(x=\frac{7}{2}\). A common slip is shifting the graph the wrong way: \(f(x-3)\) moves the graph right by \(3\).
 
-### FA-042 · Linear functions · Very hard · Desmos · computed
+### FA-042 · Linear functions · Hard · Desmos · computed
 
 The function \(f\) is defined by \(f(x)=-3x+7\). The function \(g\) is defined by \(g(x)=f(x+2)-1\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
 
@@ -655,7 +655,7 @@ The function \(f\) is defined by \(f(x)=-3x+7\). The function \(g\) is defined b
 
 **Explanation:** Substitute \(x+2\) for \(x\) in \(f\), then add \(-1\): \(g(x)=-3(x+2)+7-1=-3x\). Set \(g(x)=0\): \(x=0\). A common slip is shifting the graph the wrong way: \(f(x+2)\) moves the graph left by \(2\).
 
-### FA-043 · Linear functions · Very hard · Desmos · computed
+### FA-043 · Linear functions · Hard · Desmos · computed
 
 The function \(f\) is defined by \(f(x)=\frac{1}{2}x+4\). The function \(g\) is defined by \(g(x)=f(x-6)-3\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
 
@@ -679,7 +679,7 @@ In the \(xy\)-plane, a line passes through the points \((-2,7)\) and \((4,-2)\).
 
 **Answer:** C
 
-**Explanation:** The slope is \(\frac{-2-(7)}{4-(-2)}=-\frac{3}{2}\), so the line is \(y-(7)=-\frac{3}{2}(x-(-2))\). Set \(y=0\) and solve: \(x=\frac{8}{3}\).
+**Explanation:** The slope is \(\frac{-2-7}{4-(-2)}=-\frac{3}{2}\), so the line is \(y-7=-\frac{3}{2}(x+2)\). Set \(y=0\): \(-7=-\frac{3}{2}(x+2)\), so \(x+2=\frac{14}{3}\) and \(x=\frac{8}{3}\).
 
 ### FA-052 · Linear equations in two variables · Hard · Desmos · computed
 
@@ -692,7 +692,7 @@ In the \(xy\)-plane, a line passes through the points \((1,-3)\) and \((6,7)\). 
 
 **Answer:** D
 
-**Explanation:** The slope is \(\frac{7-(-3)}{6-(1)}=2\), so the line is \(y-(-3)=2(x-(1))\). Set \(y=0\) and solve: \(x=\frac{5}{2}\).
+**Explanation:** The slope is \(\frac{7-(-3)}{6-1}=2\), so the line is \(y+3=2(x-1)\). Set \(y=0\): \(3=2(x-1)\), so \(x-1=\frac{3}{2}\) and \(x=\frac{5}{2}\).
 
 ### FA-053 · Linear equations in two variables · Hard · Desmos · computed
 
@@ -705,9 +705,9 @@ In the \(xy\)-plane, a line passes through the points \((-5,-4)\) and \((3,2)\).
 
 **Answer:** C
 
-**Explanation:** The slope is \(\frac{2-(-4)}{3-(-5)}=\frac{3}{4}\), so the line is \(y-(-4)=\frac{3}{4}(x-(-5))\). Set \(y=0\) and solve: \(x=\frac{1}{3}\).
+**Explanation:** The slope is \(\frac{2-(-4)}{3-(-5)}=\frac{3}{4}\), so the line is \(y+4=\frac{3}{4}(x+5)\). Set \(y=0\): \(4=\frac{3}{4}(x+5)\), so \(x+5=\frac{16}{3}\) and \(x=\frac{1}{3}\).
 
-### FA-054 · Linear equations in two variables · Very hard · Desmos · computed
+### FA-054 · Linear equations in two variables · Hard · Desmos · computed
 
 In the \(xy\)-plane, a line passes through the points \((2,9)\) and \((8,5)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
 
@@ -718,7 +718,7 @@ In the \(xy\)-plane, a line passes through the points \((2,9)\) and \((8,5)\). W
 
 **Answer:** D
 
-**Explanation:** The slope is \(\frac{5-(9)}{8-(2)}=-\frac{2}{3}\), so the line is \(y-(9)=-\frac{2}{3}(x-(2))\). Set \(y=0\) and solve: \(x=\frac{31}{2}\).
+**Explanation:** The slope is \(\frac{5-9}{8-2}=-\frac{2}{3}\), so the line is \(y-9=-\frac{2}{3}(x-2)\). Set \(y=0\): \(-9=-\frac{2}{3}(x-2)\), so \(x-2=\frac{27}{2}\) and \(x=\frac{31}{2}\).
 
 ### FA-061 · Linear equations in two variables · Very hard · By hand · computed
 
@@ -731,7 +731,7 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(3x-4y=7\) a
 
 **Answer:** D
 
-**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{3}{4}x-\frac{7}{4}\), so its slope is \(\frac{3}{4}\). A perpendicular line has the negative reciprocal slope, \(-\frac{4}{3}\). Through \((6,-1)\): \(y-(-1)=-\frac{4}{3}(x-(6))\), and at \(x=0\), \(y=-1-(-\frac{4}{3})(6)=7\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{3}{4}x-\frac{7}{4}\), so its slope is \(\frac{3}{4}\). A perpendicular line has the negative reciprocal slope, \(-\frac{4}{3}\). Through \((6,-1)\): \(y+1=-\frac{4}{3}(x-6)\), and at \(x=0\), \(y=-1-(-\frac{4}{3})\cdot6=7\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
 ### FA-062 · Linear equations in two variables · Very hard · By hand · computed
 
@@ -744,7 +744,7 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(2x+5y=10\) 
 
 **Answer:** D
 
-**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{2}{5}x+2\), so its slope is \(-\frac{2}{5}\). A perpendicular line has the negative reciprocal slope, \(\frac{5}{2}\). Through \((-4,3)\): \(y-(3)=\frac{5}{2}(x-(-4))\), and at \(x=0\), \(y=3-(\frac{5}{2})(-4)=13\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{2}{5}x+2\), so its slope is \(-\frac{2}{5}\). A perpendicular line has the negative reciprocal slope, \(\frac{5}{2}\). Through \((-4,3)\): \(y-3=\frac{5}{2}(x+4)\), and at \(x=0\), \(y=3-\frac{5}{2}\cdot(-4)=13\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
 ### FA-063 · Linear equations in two variables · Very hard · By hand · computed
 
@@ -757,7 +757,7 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(5x+2y=-8\) 
 
 **Answer:** B
 
-**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{5}{2}x-4\), so its slope is \(-\frac{5}{2}\). A perpendicular line has the negative reciprocal slope, \(\frac{2}{5}\). Through \((10,1)\): \(y-(1)=\frac{2}{5}(x-(10))\), and at \(x=0\), \(y=1-(\frac{2}{5})(10)=-3\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{5}{2}x-4\), so its slope is \(-\frac{5}{2}\). A perpendicular line has the negative reciprocal slope, \(\frac{2}{5}\). Through \((10,1)\): \(y-1=\frac{2}{5}(x-10)\), and at \(x=0\), \(y=1-\frac{2}{5}\cdot10=-3\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
 ### FA-064 · Linear equations in two variables · Very hard · By hand · computed
 
@@ -770,7 +770,7 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(x-3y=6\) an
 
 **Answer:** D
 
-**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{1}{3}x-2\), so its slope is \(\frac{1}{3}\). A perpendicular line has the negative reciprocal slope, \(-3\). Through \((2,-5)\): \(y-(-5)=-3(x-(2))\), and at \(x=0\), \(y=-5-(-3)(2)=1\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{1}{3}x-2\), so its slope is \(\frac{1}{3}\). A perpendicular line has the negative reciprocal slope, \(-3\). Through \((2,-5)\): \(y+5=-3(x-2)\), and at \(x=0\), \(y=-5-(-3)\cdot2=1\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
 ### FA-071 · Systems of two linear equations in two variables · Hard · Desmos · computed
 
@@ -907,7 +907,7 @@ An elevator can safely carry at most 2,000 pounds. A worker who weighs 205 pound
 
 **Explanation:** \(205+65b\le2{,}000\), so \(65b\le1{,}795\) and \(b\le27.62\ldots\) Round down to a whole number of boxes: \(27\). Check: \(27\) boxes bring the total to \(1{,}960\) pounds; one more would make \(2{,}025\).
 
-### FA-104 · Linear inequalities in one or two variables · Very hard · By hand · computed
+### FA-104 · Linear inequalities in one or two variables · Hard · By hand · computed
 
 A gym charges a \(\$120\) sign-up fee plus \(\$29\) per month. A second gym charges no sign-up fee and \(\$45\) per month. After how many months will the total cost at the second gym first be greater than at the first gym?
 
@@ -998,7 +998,7 @@ The equation \(5x+2y=40\) relates two quantities \(x\) and \(y\). If \(x\) incre
 
 **Explanation:** Solve for \(y\): \(y=-\frac{5}{2}x+20\). The slope is \(-\frac{5}{2}\), so each 1-unit increase in \(x\) lowers \(y\) by \(\frac{5}{2}\). An increase of \(8\) lowers \(y\) by \(8\times\frac{5}{2}=20\). The constant \(40\) doesn't matter.
 
-### FA-123 · Linear equations in two variables · Very hard · By hand · computed
+### FA-123 · Linear equations in two variables · Hard · By hand · computed
 
 The equation \(3x+7y=84\) relates two quantities \(x\) and \(y\). If \(x\) increases by \(14\), by how much does \(y\) decrease?
 
@@ -1022,7 +1022,7 @@ How many integers \(x\) satisfy \(-7\lt 3x-4\le 14\)?
 
 **Answer:** B
 
-**Explanation:** Add \(4\) to all three parts and divide by \(3\): \(x\) lies between \(-1\) and \(6\), with the endpoints included or not as the original signs say. The integers that work are \(0\) through \(6\): \(7\) integers. Check each endpoint against the original inequality before counting it.
+**Explanation:** Add \(4\) to all three parts and divide by \(3\): \(-1\lt x\le 6\). The integers that work are \(0\) through \(6\): \(7\) integers. Check each endpoint against the original inequality before counting it.
 
 ### FA-132 · Linear inequalities in one or two variables · Hard · By hand · computed
 
@@ -1035,7 +1035,7 @@ How many integers \(x\) satisfy \(-9\le 2x+5\lt 17\)?
 
 **Answer:** B
 
-**Explanation:** Subtract \(5\) from all three parts and divide by \(2\): \(x\) lies between \(-7\) and \(6\), with the endpoints included or not as the original signs say. The integers that work are \(-7\) through \(5\): \(13\) integers. Check each endpoint against the original inequality before counting it.
+**Explanation:** Subtract \(5\) from all three parts and divide by \(2\): \(-7\le x\lt 6\). The integers that work are \(-7\) through \(5\): \(13\) integers. Check each endpoint against the original inequality before counting it.
 
 ### FA-133 · Linear inequalities in one or two variables · Very hard · By hand · computed
 
@@ -1048,7 +1048,7 @@ How many integers \(x\) satisfy \(1\lt -4x+9\lt 25\)?
 
 **Answer:** B
 
-**Explanation:** Subtract \(9\) from all three parts and divide by \(-4\) (dividing by a negative number reverses both inequality signs): \(x\) lies between \(-4\) and \(2\), with the endpoints included or not as the original signs say. The integers that work are \(-3\) through \(1\): \(5\) integers. Check each endpoint against the original inequality before counting it.
+**Explanation:** Subtract \(9\) from all three parts and divide by \(-4\) (dividing by a negative number reverses both inequality signs): \(-4\lt x\lt 2\). The integers that work are \(-3\) through \(1\): \(5\) integers. Check each endpoint against the original inequality before counting it.
 
 ### FA-141 · Linear equations in one variable · Medium · By hand · computed
 
@@ -1068,8 +1068,8 @@ A phone plan charges \(\$35\) per month plus \(\$0.10\) for each text message. O
 A plumber charges a \(\$75\) visit fee plus \(\$60\) per hour. A repair cost \(\$255\) in all. How many hours did the repair take?
 
 - A) \(3\)
-- B) \(\frac{17}{4}\)
-- C) \(\frac{11}{2}\)
+- B) \(4.25\)
+- C) \(5.5\)
 - D) \(13\)
 
 **Answer:** A
@@ -1078,16 +1078,16 @@ A plumber charges a \(\$75\) visit fee plus \(\$60\) per hour. A repair cost \(\
 
 ### FA-143 · Linear equations in one variable · Medium · By hand · computed
 
-A taxi ride costs \(\$3.50\) plus \(\$2.25\) per mile. A ride cost \(\$24.20\). How many miles long was the ride?
+A taxi ride costs \(\$3.50\) plus \(\$2.50\) per mile. A ride cost \(\$26.50\). How many miles long was the ride?
 
-- A) \(\frac{46}{5}\)
-- B) \(\frac{484}{45}\)
-- C) \(\frac{554}{45}\)
-- D) \(\frac{96}{5}\)
+- A) \(9.2\)
+- B) \(10.6\)
+- C) \(12\)
+- D) \(19.2\)
 
 **Answer:** A
 
-**Explanation:** Write the equation \(3.5+2.25x=24.2\). Subtract \(3.5\): \(2.25x=20.7\). Divide: \(x=9.2\).
+**Explanation:** Write the equation \(3.5+2.5x=26.5\). Subtract \(3.5\): \(2.5x=23\). Divide: \(x=9.2\).
 
 ### FA-144 · Linear equations in one variable · Medium · By hand · computed
 
@@ -1102,13 +1102,13 @@ A pool holds \(1{,}200\) gallons of water when a hose begins filling it at a rat
 
 **Explanation:** Write the equation \(1{,}200+15x=3{,}000\). Subtract \(1{,}200\): \(15x=1{,}800\). Divide: \(x=120\).
 
-### FA-151 · Linear functions · Very hard · Desmos · computed
+### FA-151 · Linear functions · Hard · Desmos · computed
 
 For the linear function \(f\), the table shows three values of \(x\) and their corresponding values of \(f(x)\).   \(x\)  \(f(x)\)    \(-2\)  \(-12\)    \(4\)  \(3\)    \(10\)  \(18\)   Function \(f\) is defined by \(f(x)=ax+b\), where \(a\) and \(b\) are constants. What is the value of \(a+b\)?
 
 **Answer:** -9/2
 
-**Explanation:** The slope is \(a=\frac{3-(-12)}{4-(-2)}=\frac{5}{2}\). Substitute a point: \(-12=\frac{5}{2}(-2)+b\), so \(b=-7\). Then \(a+b=\frac{5}{2}+(-7)=-\frac{9}{2}\). Check the third row to make sure the equation fits every point.
+**Explanation:** Write \(f(x)=ax+b\). The slope is \(a=\frac{3-(-12)}{4-(-2)}=\frac{5}{2}\). Substitute a point: \(-12=\frac{5}{2}(-2)+b\), so \(b=-7\). Then \(a+b=\frac{5}{2}+(-7)=-\frac{9}{2}\). Check the third row to make sure the equation fits every point.
 
 ### FA-152 · Linear functions · Hard · Desmos · computed
 
@@ -1116,15 +1116,15 @@ For the linear function \(f\), the table shows three values of \(x\) and their c
 
 **Answer:** -38
 
-**Explanation:** The slope is \(a=\frac{7-(19)}{5-(1)}=-3\). Substitute a point: \(19=-3(1)+b\), so \(b=22\). Then \(f(20)=-3(20)+(22)=-38\). Check the third row to make sure the equation fits every point.
+**Explanation:** Write \(f(x)=ax+b\). The slope is \(a=\frac{7-19}{5-1}=-3\). Substitute a point: \(19=-3(1)+b\), so \(b=22\). Then \(f(20)=-3(20)+22=-38\). Check the third row to make sure the equation fits every point.
 
-### FA-153 · Linear functions · Very hard · Desmos · computed
+### FA-153 · Linear functions · Hard · Desmos · computed
 
 For the linear function \(f\), the table shows three values of \(x\) and their corresponding values of \(f(x)\).   \(x\)  \(f(x)\)    \(-6\)  \(17\)    \(3\)  \(5\)    \(12\)  \(-7\)   Function \(f\) is defined by \(f(x)=ax+b\), where \(a\) and \(b\) are constants. What is the value of \(a+b\)?
 
 **Answer:** 23/3
 
-**Explanation:** The slope is \(a=\frac{5-(17)}{3-(-6)}=-\frac{4}{3}\). Substitute a point: \(17=-\frac{4}{3}(-6)+b\), so \(b=9\). Then \(a+b=-\frac{4}{3}+(9)=\frac{23}{3}\). Check the third row to make sure the equation fits every point.
+**Explanation:** Write \(f(x)=ax+b\). The slope is \(a=\frac{5-17}{3-(-6)}=-\frac{4}{3}\). Substitute a point: \(17=-\frac{4}{3}(-6)+b\), so \(b=9\). Then \(a+b=-\frac{4}{3}+9=\frac{23}{3}\). Check the third row to make sure the equation fits every point.
 
 ### FA-154 · Linear functions · Hard · Desmos · computed
 
@@ -1132,9 +1132,9 @@ For the linear function \(f\), the table shows three values of \(x\) and their c
 
 **Answer:** 109
 
-**Explanation:** The slope is \(a=\frac{11-(-10)}{6-(3)}=7\). Substitute a point: \(-10=7(3)+b\), so \(b=-31\). Then \(f(20)=7(20)+(-31)=109\). Check the third row to make sure the equation fits every point.
+**Explanation:** Write \(f(x)=ax+b\). The slope is \(a=\frac{11-(-10)}{6-3}=7\). Substitute a point: \(-10=7(3)+b\), so \(b=-31\). Then \(f(20)=7(20)+(-31)=109\). Check the third row to make sure the equation fits every point.
 
-### FA-161 · Linear functions · Very hard · Desmos · computed
+### FA-161 · Linear functions · Hard · Desmos · computed
 
 A linear model estimates the population of a city from \(1995\) to \(2020\). The model estimates the value was \(64\) thousand in \(1995\), \(231\) thousand in \(2015\), and \(x\) thousand in \(2020\). To the nearest whole number, what is the value of \(x\)?
 
@@ -1142,7 +1142,7 @@ A linear model estimates the population of a city from \(1995\) to \(2020\). The
 
 **Explanation:** The model changes by \(\frac{231-64}{2015-1995}=8.35\) per year. From \(1995\) to \(2020\) is \(25\) years, so \(x=64+25\times8.35\approx272.75\), which rounds to \(273\). Using the change from \(2015\) instead of \(1995\) works too: \(231+5\times8.35\).
 
-### FA-162 · Linear functions · Very hard · Desmos · computed
+### FA-162 · Linear functions · Hard · Desmos · computed
 
 A linear model estimates the number of members of a hiking club from \(2004\) to \(2021\). The model estimates the value was \(312\) in \(2004\), \(579\) in \(2016\), and \(x\) in \(2021\). To the nearest whole number, what is the value of \(x\)?
 
@@ -1150,7 +1150,7 @@ A linear model estimates the number of members of a hiking club from \(2004\) to
 
 **Explanation:** The model changes by \(\frac{579-312}{2016-2004}=22.25\) per year. From \(2004\) to \(2021\) is \(17\) years, so \(x=312+17\times22.25\approx690.25\), which rounds to \(690\). Using the change from \(2016\) instead of \(2004\) works too: \(579+5\times22.25\).
 
-### FA-163 · Linear functions · Very hard · Desmos · computed
+### FA-163 · Linear functions · Hard · Desmos · computed
 
 A linear model estimates the average price of a used car in a certain region from \(2010\) to \(2023\). The model estimates the value was \(118\) hundred dollars in \(2010\), \(163\) hundred dollars in \(2018\), and \(x\) hundred dollars in \(2023\). To the nearest whole number, what is the value of \(x\)?
 
@@ -1208,7 +1208,7 @@ In the \(xy\)-plane, the graph of the linear function \(f\) contains the points 
 
 **Answer:** A
 
-**Explanation:** The slope is \(\frac{21-(-3)}{6-(0)}=4\), and substituting \((0,-3)\) gives \(b=-3\): \(f(x)=4x-3\). Check: \(f(6)=21\) ✓.
+**Explanation:** The slope is \(\frac{21-(-3)}{6-0}=4\), and substituting \((0,-3)\) gives \(b=-3\): \(f(x)=4x-3\). Check: \(f(6)=21\) ✓.
 
 ### FA-182 · Linear functions · Medium · Desmos · computed
 
@@ -1221,7 +1221,7 @@ In the \(xy\)-plane, the graph of the linear function \(f\) contains the points 
 
 **Answer:** A
 
-**Explanation:** The slope is \(\frac{26-(17)}{8-(5)}=3\), and substituting \((5,17)\) gives \(b=2\): \(f(x)=3x+2\). Check: \(f(8)=26\) ✓.
+**Explanation:** The slope is \(\frac{26-17}{8-5}=3\), and substituting \((5,17)\) gives \(b=2\): \(f(x)=3x+2\). Check: \(f(8)=26\) ✓.
 
 ### FA-183 · Linear functions · Medium · Desmos · computed
 
@@ -1234,7 +1234,7 @@ In the \(xy\)-plane, the graph of the linear function \(f\) contains the points 
 
 **Answer:** A
 
-**Explanation:** The slope is \(\frac{-5-(11)}{5-(-3)}=-2\), and substituting \((-3,11)\) gives \(b=5\): \(f(x)=-2x+5\). Check: \(f(5)=-5\) ✓.
+**Explanation:** The slope is \(\frac{-5-11}{5-(-3)}=-2\), and substituting \((-3,11)\) gives \(b=5\): \(f(x)=-2x+5\). Check: \(f(5)=-5\) ✓.
 
 ### FA-191 · Linear functions · Very hard · Desmos · computed
 
@@ -1268,13 +1268,13 @@ In the \(xy\)-plane, line \(p\) has a slope of \(-\dfrac{4}{3}\) and an \(x\)-in
 
 **Explanation:** From \((-9,0)\) to \(x=0\) is 9 units to the right, and the slope says \(y\) falls \(\frac43\) for each unit: \(0-\frac43(9)=-12\).
 
-### FA-203 · Linear equations in two variables · Very hard · By hand · computed
+### FA-203 · Linear equations in two variables · Medium · By hand · computed
 
-A volunteer signed up for \(96\) hours of service at a food bank. The equation \(12x+18y=96\) represents this situation, where \(x\) is the number of weekday shifts and \(y\) is the number of weekend shifts the volunteer signed up for. How many more hours long is each weekend shift than each weekday shift?
+A volunteer signed up for \(34\) hours of service at a food bank. The equation \(3x+5y=34\) represents this situation, where \(x\) is the number of weekday shifts and \(y\) is the number of weekend shifts the volunteer signed up for. How many more hours long is each weekend shift than each weekday shift?
 
-**Answer:** 6
+**Answer:** 2
 
-**Explanation:** In \(12x+18y=96\), each weekday shift contributes 12 hours and each weekend shift 18 hours (the coefficients). So each weekend shift is \(18-12=6\) hours longer. Solving for \(x\) or \(y\) isn't needed.
+**Explanation:** In \(3x+5y=34\), each weekday shift contributes 3 hours and each weekend shift 5 hours (the coefficients). So each weekend shift is \(5-3=2\) hours longer. Solving for \(x\) or \(y\) isn't needed.
 
 ### FA-204 · Linear equations in two variables · Hard · By hand · computed
 
@@ -1475,7 +1475,7 @@ If \(4x-6y=10\), what is the value of \(\dfrac{9^{x}}{27^{y}}\)?
 
 **Explanation:** Rewrite with base 3: \(\frac{9^x}{27^y}=\frac{3^{2x}}{3^{3y}}=3^{2x-3y}\). Dividing \(4x-6y=10\) by 2 gives \(2x-3y=5\). So the value is \(3^5=243\).
 
-### ADV-17 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
+### ADV-17 · Nonlinear equations in one variable and systems of equations in two variables · Medium · Desmos · computed
 
 The function \(f\) is defined by \(f(x)=3^{x}+2^{x}\). What is the positive value of \(x\) for which \(f(x)=97\)?
 
@@ -1698,7 +1698,7 @@ The exponential function \(f\) is defined by \(f(x)=ab^{x}\), where \(a\) and \(
 
 **Answer:** B
 
-**Explanation:** Divide: \(\frac{ab^3}{ab}=b^2=\frac{54}{6}=9\), so \(b=3\) and \(a=2\). Then \(f(4)=2\cdot3^4=162\). (108 is the trap from treating the function as linear: \(54+54\).)
+**Explanation:** Divide: \(\frac{ab^3}{ab}=b^2=\frac{54}{6}=9\), so \(b=3\) and \(a=2\). Then \(f(4)=2\cdot3^4=162\). (108 is the trap from multiplying 54 by \(a=2\) instead of by the growth factor \(b=3\).)
 
 ### ADV-37 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
 
@@ -1732,7 +1732,7 @@ The function \(p(t)=1{,}500(1.04)^{t}\) gives the value, in dollars, of an inves
 
 **Answer:** 14
 
-**Explanation:** Solve \(1500(1.04)^t \gt 2500\), which is \((1.04)^t \gt \frac53\). Test values: \(1.04^{13}\approx1.665\), and \(1500(1.665)\approx2{,}497.60\), which is just  below  2,500. \(1.04^{14}\approx1.732\), and \(1500(1.732)\approx2{,}597.70\). So the answer is 14. (13 is the trap.)
+**Explanation:** Solve \(1500(1.04)^t \gt 2500\), which is \((1.04)^t \gt \frac53\). Test values: \(1.04^{13}\approx1.665\), and \(1500(1.04)^{13}\approx2{,}497.61\), which is just  below  2,500. \(1.04^{14}\approx1.732\), and \(1500(1.04)^{14}\approx2{,}597.51\). So the answer is 14. (13 is the trap.)
 
 ### ADV-40 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · Desmos · computed
 
@@ -1844,11 +1844,11 @@ An investment earns 4.5% interest, compounded annually. What is the least whole 
 - A) \(14\)
 - B) \(15\)
 - C) \(16\)
-- D) \(22\)
+- D) \(23\)
 
 **Answer:** C
 
-**Explanation:** Solve \(1.045^n\ge2\). \(1.045^{15}\approx1.935\), which is not yet double, and \(1.045^{16}\approx2.022\). So 16 years. (22 is the trap from \(100\div4.5\), which ignores compounding.)
+**Explanation:** Solve \(1.045^n\ge2\). \(1.045^{15}\approx1.935\), which is not yet double, and \(1.045^{16}\approx2.022\). So 16 years. (23 is the simple-interest answer: \(4.5\%\times23=103.5\%\). It ignores compounding.)
 
 ### TOP-21 · Nonlinear functions · Hard · By hand · computed
 
@@ -1876,7 +1876,7 @@ The function \(f\) is defined by \(f(x)=x^2-6x+5\). The function \(g\) is define
 
 **Explanation:** The graph crosses the \(x\)-axis at 0 and 4, so \(f(x)=a\,x(x-4)\). At the vertex, \(f(2)=a(2)(-2)=-4a=-4\), so \(a=1\). Vertex form gives the same function: \((x-2)^2-4=x^2-4x\). The traps \((x+2)^2-4\) and \((x-2)^2+4\) flip a sign, and \(-x(x-4)\) has the right zeros but opens downward.
 
-### FIG-03 · Nonlinear functions · Very hard · Desmos · computed
+### FIG-03 · Nonlinear functions · Medium · Desmos · computed
 
                           x  y  -2  -1  1  2  3  4  8  16  24  O     (0, 3)   (2, 12)    The graph of the exponential function \(f\), where \(f(x)=ab^{x}\) and \(a\) and \(b\) are positive constants, passes through the points \((0,3)\) and \((2,12)\), as shown. What is the value of \(f(3)\)?
 
@@ -2210,7 +2210,7 @@ The function \(f\) is defined by \(f(x)=(x-3)^2+1\). The function \(g\) is defin
 
 **Explanation:** The minimum of \(f\) is 1. Replacing \(x\) with \(x+4\) only slides the graph left, which doesn't change the minimum; subtracting 6 lowers it by 6. So the minimum of \(g\) is \(1-6=-5\).
 
-### FD-062 · Nonlinear functions · Very hard · Desmos · computed
+### FD-062 · Nonlinear functions · Medium · Desmos · computed
 
 The function \(f\) is defined by \(f(x)=x^2-8x+10\). The graph of \(y=g(x)\) is the graph of \(y=f(x)\) shifted 5 units to the right and 2 units up. What is the \(x\)-coordinate of the vertex of the graph of \(y=g(x)\)?
 
@@ -2378,7 +2378,7 @@ What value of \(x\) satisfies \(25^{x}\cdot5^{x+1}=125^{4}\)?
 
 **Answer:** 12
 
-**Explanation:** Distribute the minus sign to both terms in the second group: \(7x^3-2+5x^3-9=12x^3-11\). So \(b=12\). Subtracting only the first term of the second group is the trap.
+**Explanation:** Distribute the minus sign to both terms in the second group: \(7x^3-2+5x^3-9=12x^3-11\). So \(b=12\). Forgetting to distribute the minus sign to \(-5x^3\) gives \(2\), the trap.
 
 ### FD-102 · Equivalent expressions · Hard · By hand · computed
 
@@ -2386,7 +2386,7 @@ What value of \(x\) satisfies \(25^{x}\cdot5^{x+1}=125^{4}\)?
 
 **Answer:** -9
 
-**Explanation:** Distribute the minus sign to both terms in the second group: \(-2x^3+9-7x^3+14=-9x^3+23\). So \(b=-9\). Subtracting only the first term of the second group is the trap.
+**Explanation:** Distribute the minus sign to both terms in the second group: \(-2x^3+9-7x^3+14=-9x^3+23\). So \(b=-9\). Forgetting to distribute the minus sign to \(7x^3\) gives \(5\), the trap.
 
 ### FD-103 · Equivalent expressions · Very hard · Desmos · computed
 
@@ -2588,7 +2588,7 @@ A polling company selected 400 registered voters in a city at random and found t
 
 ### PSD-14 · Inference from sample statistics and margin of error · Hard · By hand · reasoning
 
-A researcher wanted to estimate the average number of hours of sleep per night of high school students in a state. The researcher surveyed 250 randomly selected students from the members of one high school's varsity sports teams. The mean was 7.1 hours. Which of the following is the most appropriate conclusion?
+A researcher wanted to estimate the average number of hours of sleep per night of high school students in a state. The researcher surveyed 250 randomly selected members of varsity sports teams at high schools in one county. The mean was 7.1 hours. Which of the following is the most appropriate conclusion?
 
 - A) The mean sleep of all high school students in the state is about 7.1 hours.
 - B) The mean sleep of all high school students in the state is less than 7.1 hours.
@@ -2597,7 +2597,7 @@ A researcher wanted to estimate the average number of hours of sleep per night o
 
 **Answer:** C
 
-**Explanation:** A sample supports conclusions only about the population it was randomly selected from: here, varsity athletes at one school. That group is not representative of all high school students in the state. 250 is a reasonable sample size for the population that was actually sampled, so the claim that the sample is too small is wrong.
+**Explanation:** A sample supports conclusions only about the population it was randomly selected from: here, varsity athletes in one county. That group is not representative of all high school students in the state. 250 is a reasonable sample size for the population that was actually sampled, so the claim that the sample is too small is wrong.
 
 ### PSD-15 · Evaluating statistical claims: observational studies and experiments · Hard · By hand · reasoning
 
@@ -3111,7 +3111,7 @@ The positive number \(m\) is \(10\%\) greater than the positive number \(n\), an
 
 **Explanation:** Write each relationship as a multiplier: \(n=0.9q\) and \(m=1.1n\). So \(m=1.1(0.9q)=0.99q\), which is \(99\%\) of \(q\). Enter 99.
 
-### FP-031 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+### FP-031 · Ratios, rates, proportional relationships, and units · Medium · By hand · computed
 
 A rectangular room measures \(15\) feet by \(12\) feet. Carpet costs \(\$27\) per square yard. What is the cost, in dollars, of carpet to cover the entire floor of the room? \((1\text{ yard}=3\text{ feet})\)
 
@@ -3137,7 +3137,7 @@ A train travels at a constant speed of \(90\) kilometers per hour. What is this 
 
 **Explanation:** \(90\) kilometers is \(90{,}000\) meters, and 1 hour is \(3{,}600\) seconds: \(\frac{90{,}000}{3{,}600}=25\) meters per second.
 
-### FP-033 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+### FP-033 · Ratios, rates, proportional relationships, and units · Medium · By hand · computed
 
 A leaky faucet drips at a constant rate of \(15\) milliliters per minute. How many liters of water drip from the faucet in one week? \((1\text{ liter}=1{,}000\text{ milliliters})\)
 
@@ -3150,7 +3150,7 @@ A leaky faucet drips at a constant rate of \(15\) milliliters per minute. How ma
 
 **Explanation:** One week is \(7\times24\times60=10{,}080\) minutes. \(15\times10{,}080=151{,}200\) milliliters, which is \(151.2\) liters.
 
-### FP-034 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+### FP-034 · Ratios, rates, proportional relationships, and units · Hard · By hand · computed
 
 A storage box is \(2\) feet long, \(3\) feet wide, and \(4\) feet high. What is the volume of the box in cubic inches? \((1\text{ foot}=12\text{ inches})\)
 
@@ -3267,7 +3267,7 @@ On the same test, the \(15\) players on the varsity team had a mean score of \(9
 
 **Explanation:** Total points: \(15\times92+25\times80=1{,}380+2{,}000=3{,}380\). Divide by \(40\): \(84.5\). The simple average of the two means, \(86\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
 
-### FP-061 · Probability and conditional probability · Very hard · By hand · computed
+### FP-061 · Probability and conditional probability · Medium · By hand · computed
 
 A survey asked 160 juniors and seniors which sport they prefer to watch.     Basketball  Soccer  Neither  Total    Juniors  28  22  30  80    Seniors  36  14  30  80    Total  64  36  60  160   If a student who prefers basketball is chosen at random, what is the probability that the student is a senior?
 
@@ -3280,7 +3280,7 @@ A survey asked 160 juniors and seniors which sport they prefer to watch.     Bas
 
 **Explanation:** &ldquo;Is chosen at random&rdquo; from a  specific group  means that group is the whole sample space. There are \(64\) students in that group, and \(36\) of them fit the question, so the probability is \(\frac{36}{64}=\frac{9}{16}\). Dividing by the grand total (\(160\)) or by the wrong row or column total are the two traps.
 
-### FP-062 · Probability and conditional probability · Hard · By hand · computed
+### FP-062 · Probability and conditional probability · Medium · By hand · computed
 
 A clinic recorded whether 250 patients received a new treatment and whether their symptoms improved.     Improved  Did not improve  Total    Treatment  96  54  150    No treatment  52  48  100    Total  148  102  250   If one of the patients who received the treatment is chosen at random, what is the probability that the patient's symptoms improved?
 
@@ -3293,7 +3293,7 @@ A clinic recorded whether 250 patients received a new treatment and whether thei
 
 **Explanation:** &ldquo;Is chosen at random&rdquo; from a  specific group  means that group is the whole sample space. There are \(150\) patients in that group, and \(96\) of them fit the question, so the probability is \(\frac{96}{150}=\frac{16}{25}\). Dividing by the grand total (\(250\)) or by the wrong row or column total are the two traps.
 
-### FP-063 · Probability and conditional probability · Very hard · By hand · computed
+### FP-063 · Probability and conditional probability · Medium · By hand · computed
 
 A bakery tracked 300 orders by size and by whether they were picked up or delivered.     Pickup  Delivery  Total    Small  84  36  120    Medium  60  45  105    Large  21  54  75    Total  165  135  300   If one of the delivered orders is chosen at random, what is the probability that it is a large order?
 
@@ -3306,7 +3306,7 @@ A bakery tracked 300 orders by size and by whether they were picked up or delive
 
 **Explanation:** &ldquo;Is chosen at random&rdquo; from a  specific group  means that group is the whole sample space. There are \(135\) orders in that group, and \(54\) of them fit the question, so the probability is \(\frac{54}{135}=\frac{2}{5}\). Dividing by the grand total (\(300\)) or by the wrong row or column total are the two traps.
 
-### FP-064 · Probability and conditional probability · Very hard · By hand · computed
+### FP-064 · Probability and conditional probability · Medium · By hand · computed
 
 A city surveyed 400 residents about whether they own a car and whether they use public transit at least once a week.     Uses transit weekly  Does not  Total    Owns a car  72  188  260    Does not own a car  98  42  140    Total  170  230  400   If a resident who uses transit weekly is chosen at random, what is the probability that the resident does not own a car?
 
@@ -3462,46 +3462,46 @@ Based on a random sample of students at a high school, the mean time spent on ho
 
 **Explanation:** The plausible values run from \(2.4-0.3=2.1\) to \(2.4+0.3=2.7\). Only \(2.2\) falls in that interval. Values outside it aren't impossible, but they aren't supported by this sample.
 
-### FP-101 · One-variable data: distributions and measures of center and spread · Very hard · Desmos · computed
+### FP-101 · One-variable data: distributions and measures of center and spread · Medium · Desmos · computed
 
 List A: \(10, 20, 30, 40, 50\) List B: \(28, 29, 30, 31, 32\) Which statement correctly compares the standard deviations of the two lists?
 
 - A) The standard deviation of List A is greater.
 - B) The standard deviation of List B is greater.
 - C) The two lists have the same standard deviation.
-- D) The standard deviations can't be compared because the lists have different means.
+- D) The standard deviations can't be compared without more information.
 
 **Answer:** A
 
-**Explanation:** Standard deviation measures how far values typically are from the mean. List A's values are spread far from their mean, while List B's are bunched close to theirs. (The standard deviations are about \(14.14\) for List A and \(1.41\) for List B.) No calculation is needed on the test, just a look at the spread.
+**Explanation:** Standard deviation measures how far values typically are from the mean. List A's values are spread far from their mean, while List B's are bunched close to theirs. (The population standard deviations are about \(14.14\) for List A and \(1.41\) for List B.) No calculation is needed on the test, just a look at the spread.
 
-### FP-102 · One-variable data: distributions and measures of center and spread · Very hard · Desmos · computed
+### FP-102 · One-variable data: distributions and measures of center and spread · Hard · Desmos · computed
 
 List A: \(5, 5, 5, 5, 9\) List B: \(1, 3, 5, 7, 9\) Which statement correctly compares the standard deviations of the two lists?
 
 - A) The standard deviation of List A is greater.
 - B) The standard deviation of List B is greater.
 - C) The two lists have the same standard deviation.
-- D) The standard deviations can't be compared because the lists have different means.
+- D) The standard deviations can't be compared without more information.
 
 **Answer:** B
 
-**Explanation:** Standard deviation measures how far values typically are from the mean. List B's values are spread out across its whole range, while most of List A's values are identical. (The standard deviations are about \(1.60\) for List A and \(2.83\) for List B.) No calculation is needed on the test, just a look at the spread.
+**Explanation:** Standard deviation measures how far values typically are from the mean. List B's values are spread out across its whole range, while most of List A's values are identical. (The population standard deviations are about \(1.60\) for List A and \(2.83\) for List B.) No calculation is needed on the test, just a look at the spread.
 
-### FP-103 · One-variable data: distributions and measures of center and spread · Very hard · Desmos · computed
+### FP-103 · One-variable data: distributions and measures of center and spread · Hard · Desmos · computed
 
 List A: \(3, 7, 11, 15\) List B: \(103, 107, 111, 115\) Which statement correctly compares the standard deviations of the two lists?
 
 - A) The standard deviation of List A is greater.
 - B) The standard deviation of List B is greater.
 - C) The two lists have the same standard deviation.
-- D) The standard deviations can't be compared because the lists have different means.
+- D) The standard deviations can't be compared without more information.
 
 **Answer:** C
 
-**Explanation:** Standard deviation measures how far values typically are from the mean. List B is List A with 100 added to every value. Adding a constant shifts the data but doesn't change how spread out it is. (The standard deviations are about \(4.47\) for List A and \(4.47\) for List B.) No calculation is needed on the test, just a look at the spread.
+**Explanation:** Standard deviation measures how far values typically are from the mean. List B is List A with 100 added to every value. Adding a constant shifts the data but doesn't change how spread out it is. (The population standard deviations are about \(4.47\) for List A and \(4.47\) for List B.) No calculation is needed on the test, just a look at the spread.
 
-### FP-111 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+### FP-111 · Ratios, rates, proportional relationships, and units · Medium · By hand · computed
 
 A solid metal cube has edges of length \(4\) centimeters and a mass of \(691.2\) grams. What is the density of the metal, in grams per cubic centimeter?
 
@@ -3598,7 +3598,7 @@ The table shows four data points that lie on the graph of a function in the \(xy
 
 **Answer:** 31/9
 
-**Explanation:** Average rate of change is the change in \(y\) divided by the change in \(x\): \(\frac{71-40}{14-5}=3.444\). Only the two endpoints matter.
+**Explanation:** Average rate of change is the change in \(y\) divided by the change in \(x\): \(\frac{71-40}{14-5}=\frac{31}{9}\), about \(3.444\). Only the two endpoints matter.
 
 ### FP-132 · Two-variable data: models and scatterplots · Hard · By hand · computed
 
@@ -3606,7 +3606,7 @@ The table shows four data points that lie on the graph of a function in the \(xy
 
 **Answer:** -23/3
 
-**Explanation:** Average rate of change is the change in \(y\) divided by the change in \(x\): \(\frac{30-99}{13-4}=-7.667\). Only the two endpoints matter.
+**Explanation:** Average rate of change is the change in \(y\) divided by the change in \(x\): \(\frac{30-99}{13-4}=-\frac{23}{3}\), about \(-7.667\). Only the two endpoints matter.
 
 ### FP-133 · Two-variable data: models and scatterplots · Very hard · By hand · computed
 
@@ -3990,13 +3990,18 @@ In the \(xy\)-plane, the circles \(x^2+y^2=25\) and \((x-6)^2+y^2=13\) intersect
 
 **Explanation:** Subtract the equations: \(x^2-(x-6)^2=12\), so \(12x-36=12\) and \(x=4\). Then \(y^2=25-16=9\), so the points are \((4,3)\) and \((4,-3)\), which are 6 apart.
 
-### TOP-22 · Lines, angles, and triangles · Very hard · By hand · computed
+### TOP-22 · Lines, angles, and triangles · Hard · By hand · computed
 
-In the \(xy\)-plane, a triangle has vertices at \((0,0)\), \((10,0)\), and \((4,8)\). What is the length of the altitude from \((0,0)\) to the opposite side?
+In the \(xy\)-plane, a triangle has vertices at \((0,0)\), \((10,0)\), and \((6,8)\). What is the length of the altitude from \((0,0)\) to the opposite side?
 
-**Answer:** 8
+- A) \(2\sqrt5\)
+- B) \(8\)
+- C) \(4\sqrt5\)
+- D) \(10\)
 
-**Explanation:** Area using the base on the \(x\)-axis: \(\frac12(10)(8)=40\). The side opposite \((0,0)\) runs from \((10,0)\) to \((4,8)\) and has length \(\sqrt{36+64}=10\). The same area with that side as the base: \(\frac12(10)h=40\), so \(h=8\).
+**Answer:** C
+
+**Explanation:** Area using the base on the \(x\)-axis: \(\frac12(10)(8)=40\). The side opposite \((0,0)\) runs from \((10,0)\) to \((6,8)\) and has length \(\sqrt{16+64}=\sqrt{80}=4\sqrt5\). The same area with that side as the base: \(\frac12(4\sqrt5)h=40\), so \(h=\frac{80}{4\sqrt5}=\frac{20}{\sqrt5}=4\sqrt5\approx8.94\). \(8\) is the trap: it's the altitude from \((6,8)\) down to the \(x\)-axis, not the one the question asks for.
 
 ### FIG-04 · Circles · Hard · Desmos · computed
 
@@ -4190,7 +4195,7 @@ A circle in the \(xy\)-plane has the equation \(x^2+y^2+6x-8y=11\). What is the 
 
 **Answer:** B
 
-**Explanation:** Complete the square in \(x\) and in \(y\): \((x+3)^2+(y-4)^2=36\). So the center is \((-3,4)\) and the radius is \(\sqrt{36}=6\). Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.
+**Explanation:** Complete the square in \(x\) and in \(y\): \((x+3)^2+(y-4)^2=36\). So the center is \((-3,4)\) and the radius is \(\sqrt{36}=6\). Answering \(36\), the value of \(r^2\), instead of its square root is the trap. Remember to add the completed-square constants to both sides.
 
 ### FG-012 · Circles · Hard · Desmos · computed
 
@@ -4203,7 +4208,7 @@ A circle in the \(xy\)-plane has the equation \(x^2+y^2-14x+2y+34=0\). What is t
 
 **Answer:** B
 
-**Explanation:** Complete the square in \(x\) and in \(y\): \((x-7)^2+(y+1)^2=16\). So the center is \((7,-1)\) and the radius is \(\sqrt{16}=4\). Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.
+**Explanation:** Complete the square in \(x\) and in \(y\): \((x-7)^2+(y+1)^2=16\). So the center is \((7,-1)\) and the radius is \(\sqrt{16}=4\). Answering \(16\), the value of \(r^2\), instead of its square root is the trap. Remember to add the completed-square constants to both sides after moving the constant term to the right.
 
 ### FG-013 · Circles · Very hard · Desmos · computed
 
@@ -4439,7 +4444,7 @@ In a right triangle with a hypotenuse of length \(25\), the sine of acute angle 
 
 **Explanation:** \(\sin x=\frac{7}{25}\) with hypotenuse 25 means the opposite leg is 7. The adjacent leg is \(\sqrt{25^2-7^2}=\sqrt{576}=24\).
 
-### FG-061 · Area and volume · Very hard · By hand · computed
+### FG-061 · Area and volume · Medium · By hand · computed
 
 A solid is made of a right circular cylinder with a right circular cone on top. The cylinder and the cone each have radius \(3\). The cylinder's height is \(10\) and the cone's height is \(4\). The volume of the solid is \(k\pi\). What is the value of \(k\)?
 
@@ -4452,7 +4457,7 @@ A solid is made of a right circular cylinder with a right circular cone on top. 
 
 **Explanation:** Cylinder: \(\pi(3^2)(10)=90\pi\). Cone: \(\frac13\pi(3^2)(4)=12\pi\). Total: \(102\pi\). Forgetting the \(\frac13\) for the cone gives \(126\pi\).
 
-### FG-062 · Area and volume · Very hard · By hand · computed
+### FG-062 · Area and volume · Medium · By hand · computed
 
 A sphere has a diameter of \(12\) centimeters. Its volume is \(k\pi\) cubic centimeters. What is the value of \(k\)?
 
@@ -4478,7 +4483,7 @@ A right circular cylinder has a volume of \(72\pi\) cubic inches and a radius of
 
 **Explanation:** \(V=\pi r^2h\): \(72\pi=\pi(9)h\), so \(h=8\).
 
-### FG-064 · Area and volume · Very hard · By hand · computed
+### FG-064 · Area and volume · Medium · By hand · computed
 
 A right circular cone has a volume of \(96\pi\) cubic centimeters and a height of \(8\) centimeters. What is the radius of the base of the cone, in centimeters?
 
@@ -4489,7 +4494,7 @@ A right circular cone has a volume of \(96\pi\) cubic centimeters and a height o
 
 **Answer:** B
 
-**Explanation:** \(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). Leaving out the \(\frac13\) gives \(r=\sqrt{12}\).
+**Explanation:** \(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). \(36\) is \(r^2\) (forgetting the square root), and \(12\) comes from leaving out the \(\frac13\) and also forgetting the square root.
 
 ### FG-071 · Lines, angles, and triangles · Medium · By hand · computed
 
@@ -4673,7 +4678,7 @@ In a circle with radius \(9\), an arc has a measure of \(100^\circ\). The length
 
 **Explanation:** The arc is \(\frac{100}{360}=\frac{5}{18}\) of the circumference \(18\pi\): \(\frac{5}{18}(18\pi)=5\pi\), so \(k=5\).
 
-### FG-111 · Right triangles and trigonometry · Very hard · By hand · computed
+### FG-111 · Right triangles and trigonometry · Medium · By hand · computed
 
 An angle measures \(\dfrac{5\pi}{6}\) radians. What is the measure of the angle in degrees?
 
@@ -4681,7 +4686,7 @@ An angle measures \(\dfrac{5\pi}{6}\) radians. What is the measure of the angle 
 
 **Explanation:** \(\pi\) radians is \(180^\circ\), so multiply by \(\frac{180}{\pi}\): \(\frac{5\pi}{6}\times\frac{180}{\pi}=150^\circ\).
 
-### FG-112 · Right triangles and trigonometry · Very hard · By hand · computed
+### FG-112 · Right triangles and trigonometry · Medium · By hand · computed
 
 An angle measures \(135^\circ\). Its measure in radians is \(k\pi\). What is the value of \(k\)?
 

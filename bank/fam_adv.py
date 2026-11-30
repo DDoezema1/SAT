@@ -111,7 +111,7 @@ F(P, 6, domain="ADV", skill=SKF, diff=2, desmos=True,
   mc=[1, -6, -9], answer="-5", verify=lambda: (lambda g: g.subs(x, solve(sp.diff(g, x), x)[0]))(((x - 3)**2 + 1).subs(x, x + 4) - 6),
   explain=r"The minimum of \(f\) is 1. Replacing \(x\) with \(x+4\) only slides the graph left, which doesn't change the minimum; subtracting 6 lowers it by 6. So the minimum of \(g\) is \(1-6=-5\).",
   tip=r"Define <code>f(x)=(x-3)^2+1</code>, graph <code>g(x)=f(x+4)-6</code>, and click its vertex: \((-1,-5)\).")
-F(P, 6, domain="ADV", skill=SKF, diff=3, desmos=True,
+F(P, 6, domain="ADV", skill=SKF, diff=1, desmos=True,
   stem=r"The function \(f\) is defined by \(f(x)=x^2-8x+10\). The graph of \(y=g(x)\) is the graph of \(y=f(x)\) shifted 5 units to the right and 2 units up. What is the \(x\)-coordinate of the vertex of the graph of \(y=g(x)\)?",
   mc=[-1, 4, 5], answer="9", verify=lambda: solve(sp.diff((x**2 - 8 * x + 10).subs(x, x - 5) + 2, x), x)[0],
   explain=r"The vertex of \(f\) is at \(x=-\frac{-8}{2}=4\). Shifting right 5 moves it to \(x=9\); shifting up doesn't change the \(x\)-coordinate. "

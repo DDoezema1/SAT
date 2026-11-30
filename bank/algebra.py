@@ -142,7 +142,7 @@ Q(id="ALG-14", domain="ALG", skill=LF, diff=1, desmos=True,
   answer="20",
   verify=lambda: (lambda sl: solve(Eq(195 + sl*(t - 5), 0), t)[0])(R(39 - 195, 17 - 5)),
   explain=r"Slope: \(\frac{39-195}{17-5}=-13\) meters per second. Height: \(h(t)=195-13(t-5)=260-13t\). Setting \(h(t)=0\): \(t=20\).",
-  tip=r"Plot the points \((5,195)\) and \((17,39)\), or type the line through them, and click the \(x\)-intercept: \((20,0)\).")
+  tip=r"Type the line through the two points, <code>y=195-13(x-5)</code> (or put the points in a table and type <code>y_1 ~ m x_1 + b</code>, then graph <code>y=mx+b</code>), and click the \(x\)-intercept: \((20,0)\).")
 
 def _alg15():
     # sample line p: y = 2x - 3 ; reflection over y-axis: y = p(-x)
@@ -172,7 +172,7 @@ Q(id="ALG-17", domain="ALG", skill=SY, diff=3, desmos=True,
   verify=lambda: (lambda d: d[x] + d[y])(solve([Eq(x/3 + y/4, 2), Eq(x/4 + y/3, R(5, 2))], [x, y])),
   explain=r"You never need \(x\) and \(y\) separately. Add the two equations: \(x\left(\frac13+\frac14\right)+y\left(\frac14+\frac13\right)=2+\frac52\), "
           r"so \(\frac{7}{12}(x+y)=\frac92\). Multiply by \(\frac{12}{7}\): \(x+y=\frac{54}{7}\). Acceptable entries include 54/7 and 7.714.",
-  tip=r"Graph both equations and click the intersection: about \((2.571, 5.143)\). Their sum is about 7.714. For an exact answer, add the equations by hand (see explanation) and enter 54/7.")
+  tip=r"Graph both equations and click the intersection: about \((0.857, 6.857)\). Their sum is about 7.714. For an exact answer, add the equations by hand (see explanation) and enter 54/7.")
 
 def _alg18():
     best = None
@@ -205,11 +205,11 @@ Q(id="ALG-19", domain="ALG", skill=L2, diff=1, desmos=True,
   tip=r"Plot the two points and type each answer choice. Only \(3x+2y=12\) passes through both points.")
 
 Q(id="ALG-20", domain="ALG", skill=L2, diff=2, desmos=True,
-  stem=r"In the \(xy\)-plane, the graph of \(y=kx+4\), where \(k\) is a constant, intersects the graph of \(2x+5y=20\) at a point on the \(x\)-axis. What is the value of \(k\)?",
-  answer="-2/5",
-  verify=lambda: solve(Eq(k*solve(Eq(2*x, 20), x)[0] + 4, 0), k)[0],
-  explain=r"The graph of \(2x+5y=20\) meets the \(x\)-axis where \(y=0\): \(x=10\). So \((10,0)\) is on \(y=kx+4\): \(0=10k+4\), and \(k=-\frac25=-0.4\).",
-  tip=r"Graph \(2x+5y=20\) to find the \(x\)-intercept \((10,0)\). Then add \(y=kx+4\) with a slider and adjust \(k\) until the line passes through \((10,0)\).")
+  stem=r"In the \(xy\)-plane, the graph of \(y=kx+6\), where \(k\) is a constant, intersects the graph of \(2x+5y=20\) at a point on the \(x\)-axis. What is the value of \(k\)?",
+  answer="-3/5",
+  verify=lambda: solve(Eq(k*solve(Eq(2*x, 20), x)[0] + 6, 0), k)[0],
+  explain=r"The graph of \(2x+5y=20\) meets the \(x\)-axis where \(y=0\): \(x=10\). So \((10,0)\) is on \(y=kx+6\): \(0=10k+6\), and \(k=-\frac35=-0.6\).",
+  tip=r"Graph \(2x+5y=20\) to find the \(x\)-intercept \((10,0)\). Then add \(y=kx+6\) with a slider and adjust \(k\) until the line passes through \((10,0)\).")
 
 Q(id="ALG-21", domain="ALG", skill=LF, diff=2, desmos=False,
   stem=r"The graph of the linear function \(f\) passes through the point \((2,-5)\) in the \(xy\)-plane. Through which of the following points must the graph of \(y=f(x-4)+3\) pass?",

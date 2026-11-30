@@ -167,7 +167,7 @@ def _f08():
     b = sqrt(R(12, 3))
     return 3 * b ** 3
 
-Q(id="FIG-03", domain="ADV", skill="Nonlinear functions", diff=3, desmos=True,
+Q(id="FIG-03", domain="ADV", skill="Nonlinear functions", diff=1, desmos=True,
   stem=_fig(plane((-2, 4), (-4, 28), [("curve", lambda t: 3 * 2 ** t), ("dot", 0, 3, "(0, 3)"), ("dot", 2, 12, "(2, 12)")],
                   step=1, label_every=1, ystep=4, ylabel_every=8, label="exponential curve")) +
        r"The graph of the exponential function \(f\), where \(f(x)=ab^{x}\) and \(a\) and \(b\) are positive constants, passes through the points \((0,3)\) and \((2,12)\), as shown. What is the value of \(f(3)\)?",
