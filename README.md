@@ -4,9 +4,30 @@ A practice app for the digital SAT. The **Math** page (`app/index.html`) and the
 
 The math section is tuned for a student who already scores in the 700s, so the goal is the last 50–60 points. In practice that means three things: more accuracy on the hardest questions, faster pacing, and reaching for Desmos whenever it's the fastest route.
 
+## Students and sharing
+
+The first time anyone opens the site on a device, it asks **who's practicing**: a name and their latest official SAT scores (or blank). Progress is saved only in that browser and is never uploaded. If you share the link, everyone who opens it starts fresh with their own progress, and no one sees anyone else's results.
+
+The app keeps **separate progress for each student**, in each subject. Pick the student from the **Student** menu at the top of either home page, or choose **+ Add a student…** to add one. Enter her latest official SAT scores, or leave them blank if she hasn't taken the SAT yet.
+
+**No score yet? Placement Check.** A student without a score starts with a **Placement Check** in each subject. Math has 12 questions (about 19 minutes) and Reading & Writing has 14 (about 17 minutes). The questions adjust as she answers: each one is the difficulty that tells the most about her level, and they cover every domain. Afterward:
+
+- every mode starts at her level
+- the results page shows a rough estimate range
+- explanations for every question are on the results page
+
+In simulation, the estimate usually lands within 70–90 points of a student's true level, and the app keeps refining it as she practices. For a real baseline, an official full-length practice test in College Board's Bluebook app is still the best measure.
+
+Rename or remove students in the Parent area. Progress that was in the browser before students were added belongs to the first student.
+
 ## Math: what's in it
 
-**Timed Set (the everyday mode).** A short, test-like block: 11 questions (half a module, 17:25) or 22 (one module, 35:00). It's built at her level, so a 740 student gets only Hard and Very hard questions. The questions are drawn from her trouble spots and weak skills. Pace is either SAT pace (1:35 per question) or **speed training** (1:20 per question, which builds a time buffer for test day). It can focus on one domain or on Desmos questions only.
+**Timed Set (the everyday mode).** A short, test-like block: 11 questions (half a module, 17:25) or 22 (one module, 35:00). The questions are drawn from her trouble spots, weak skills, and questions she hasn't seen.
+
+**How difficulty adapts to each student.** The app keeps a running estimate of each student's level in every skill, updated after every answer, with recent answers counting most.
+- **Timed sets:** each domain's difficulty follows her level in that domain. A strong Algebra student gets harder Algebra questions even while her Geometry questions stay a step easier, and a 740 student gets almost only Hard and Very hard questions.
+- **Adaptive Practice:** picks one question at a time from her weakest skills, at a difficulty just above her level in that skill.
+- **The Challenge setting** in the Parent area sets how far above her level both aim: at her level, a little above (the default), or well above. Pace is either SAT pace (1:35 per question) or **speed training** (1:20 per question, which builds a time buffer for test day). It can focus on one domain or on Desmos questions only.
 
 **Pacing coach** (optional, in any timed mode):
 
@@ -19,9 +40,16 @@ The math section is tuned for a student who already scores in the 700s, so the g
 
 **Adaptive Practice.** Questions are chosen one at a time based on accuracy *and speed*, with feedback after each question or only at the end.
 
-**Full Math Section.** Both modules, 2 × 22 questions at 35 minutes each. A student who gets 14 or more right on Module 1 is routed to the harder Module 2. You can save and exit between modules. At the end you get an estimated score.
+**Full Math Section.** Both modules, 2 × 22 questions at 35 minutes each. Choose **Like the real test** or **Harder than the real test**. The harder version puts more Hard and Very hard questions in Module 1 and routes Module 2 one level up. A student who gets 14 or more right on Module 1 is routed to the harder Module 2. You can save and exit between modules. At the end you get an estimated score.
 
 **Desmos Playbook.** One page of the Desmos techniques that matter on the SAT: sliders for unknown constants, counting solutions, max/min, regression from a table, lists for statistics, equivalent expressions, degree mode, and when *not* to use Desmos. It's also reachable from inside the calculator panel.
+
+**Full-Length Practice Test.** The whole SAT in one sitting, like test day:
+- Reading & Writing (2 modules, 64 minutes)
+- a 10-minute break, with a clock
+- Math (2 modules, 70 minutes)
+
+The test moves between the two pages on its own. It ends with a total score, the Reading & Writing and Math scores, and every question for review. Each test draws questions the student hasn't seen yet, in the real-test or harder version. A test in progress can be continued later from either home page.
 
 **Scores stay in the background.** The home screens don't show the student's official score or the app's estimate. An estimated score appears on the results page right after a full section. The Parent area has a **Scores** card with the latest official score, the current estimate, and recent full-section estimates.
 
@@ -33,10 +61,22 @@ The math section is tuned for a student who already scores in the 700s, so the g
 - Filters show Missed & skipped / Correct but slow / Marked for review / All.
 
 **Getting pointers from Claude.**
-- Every results page has a **Get pointers from Claude** button.
-- The home page has one for overall progress.
-- Each produces a plain-text summary: every question with its ID, result, time against target, and Desmos use; for misses, the question, the answer given, and the correct answer.
-- The summary ends with a request for focused coaching. Copy it (or Share it on a phone) and paste it into a chat with Claude.
+- The **Get pointers from Claude** card on either home page builds **one summary of many sessions in both subjects**. Choose the sessions (new since the last summary, the last 7 or 30 days, or everything) and the subjects (both, or one).
+- "New since the last summary" picks up where the last copied, shared, or downloaded summary left off, so a week of short sets goes to Claude in one paste.
+- **Every summary carries the whole history**, whatever period you pick:
+  - a dated **week-by-week progress log** (questions, accuracy, accuracy on Hard and Very hard questions, time against target, and her level at the end of each week)
+  - every full section and full-length test
+  - overall skill levels
+
+  Sessions in the chosen period come first, newest first, so Claude focuses on recent work but can see what has improved and what keeps coming back.
+- Every results page also has a button for that one session, with the same history attached.
+- Downloaded files are named with the date and time, for example `sat-pointers-ava-2026-12-01-1635.txt`. The **Progress log** table in the Parent area shows the same week-by-week numbers.
+- The summary is plain text:
+  - each subject's skills (weakest first), rules for Reading & Writing, and trouble spots
+  - every question in every session, with its ID, result, time against target, and Desmos use
+  - for misses: the question, the answer given, and the correct answer
+  - a request for focused coaching, including a plan that splits time between the subjects
+- **Copy** it, **Share** it from a phone, or **Download** it as a text file, then paste or attach it in a chat with Claude.
 - Nothing is sent anywhere automatically.
 
 **Results after every session** cover:
@@ -45,7 +85,7 @@ The math section is tuned for a student who already scores in the 700s, so the g
 - **Desmos use:** how often she opened Desmos on Desmos questions; accuracy and time with vs. without it; "missed Desmos opportunities"
 - a worked solution and Desmos strategy for every question
 
-**Starting level.** The app starts at **740** (the latest official SAT Math score). It changes in the Parent area. After about 20 answers, the app's own estimate takes over.
+**Starting level.** The first student starts at **740** (her latest official SAT Math score). A new student starts at her official score, or with a Placement Check if she doesn't have one. The score can be changed in the Parent area. After about 20 answers, the app's own estimate takes over.
 
 **Test-like interface.** Timer with Hide, Calculator (Desmos) panel, Reference sheet, Directions, Mark for Review, answer cross-out, grid-in answer preview, question navigator, and a Check Your Work page.
 
@@ -53,22 +93,30 @@ The math section is tuned for a student who already scores in the 700s, so the g
 
 - answer key with explanations
 - "Remove from practice" switch for each question
-- baseline score and calculator setting
-- export, import, and reset of progress
+- baseline score (blank if she hasn't taken the SAT), Challenge level, and calculator setting
+- the week-by-week progress log
+- add, rename, or remove students
+- export, import, and reset of progress (per student and subject)
 
 ## Math question bank
 
-There are 182 original questions, 15 of them with a figure, graph, or table:
+There are 401 original questions, at least 100 in every domain, weighted toward Hard and Very hard. 21 of them have a figure, graph, or table:
 
 | Domain | Count | Medium / Hard / Very hard |
 |---|---|---|
-| Algebra | 36 | 8 / 19 / 9 |
-| Advanced Math | 54 | 4 / 21 / 29 |
-| Problem-Solving & Data Analysis | 43 | 10 / 23 / 10 |
-| Geometry & Trigonometry | 36 | 4 / 18 / 14 |
+| Algebra | 101 | 16 / 51 / 34 |
+| Advanced Math | 100 | 9 / 44 / 47 |
+| Problem-Solving & Data Analysis | 100 | 13 / 54 / 33 |
+| Geometry & Trigonometry | 100 | 11 / 49 / 40 |
 
-- **65 are Desmos-route questions** (graphing is the intended fast route).
-- **23 by-hand questions also show a "Desmos alternative"**, so 88 questions teach a Desmos method.
+- **136 are Desmos-route questions** (graphing is the intended fast route).
+- **23 by-hand questions also show a "Desmos alternative"**, so 159 questions teach a Desmos method.
+- **181 are question families** (`FA`, `FD`, `FP`, `FG` ids): 49 common SAT patterns, each with several sets of numbers.
+  - Each family's code writes the question and explanation.
+  - A separate computer check re-solves every version from its raw numbers.
+  - Multiple-choice distractors come from specific mistakes, such as a dropped minus sign, a unit converted with the wrong factor, or the extraneous root.
+- **About 64% are multiple choice**, so full sections can keep the real test's mix of about 75% multiple choice and 25% grid-in across several tests.
+- **38 were added for a newer student** (`MM-xx`): 16 Medium questions, which the bank had few of, plus Hard and Very hard ones in every domain.
 - A top-band set of 26 questions targets what separates 740 from 790: tangency and number-of-solutions conditions with parameters, regressions, cubic behavior, messy systems, and statistics from lists.
 - All 19 official SAT math skills are covered.
 
@@ -76,7 +124,18 @@ Every answer key went through several review rounds before it could reach the ap
 
 ## Reading & Writing
 
-This page is built around **must-know rules** rather than a big question bank. Each of its 104 questions is tied to one of 21 high-impact rules. They include 18 dense, official-style hard questions (100–150-word research passages and long-sentence grammar), calibrated against College Board's Question Bank. They are weighted toward the question types that are pure rules: grammar/punctuation, transitions, and student-notes questions. Those make up about half of each module and can be answered in 20–40 seconds once the rules are automatic.
+This page is built around **must-know rules**. Each of its 402 questions is tied to one of 21 high-impact rules, with at least 100 in each domain: Standard English Conventions 102, Expression of Ideas 100, Craft and Structure 100, and Information and Ideas 100. They include:
+
+- 18 dense, official-style hard questions (100–150-word research passages and long-sentence grammar), calibrated against College Board's Question Bank
+- 51 added for a newer student and for full sections (`RW-M-xx`): Medium grammar and transitions, notes questions, two-text and literary questions, and the two grammar topics that were missing (a statement that reports a question, and an essential clause that takes no commas)
+- 248 more (`RW-SB`, `RW-EB`, `RW-CB`, `RW-IB`), mostly Hard and Very hard:
+  - about four more per grammar rule, with the blank buried in long sentences
+  - 40 transitions and 31 notes questions
+  - 30 words-in-context questions, some from public-domain literature (Shelley, Dickens, Thoreau, Austen)
+  - purpose, structure, and two-text questions on real research
+  - evidence, data-table, inference, and central-idea questions
+
+Its questions are weighted toward the question types that are pure rules: grammar/punctuation, transitions, and student-notes questions. Those make up about half of each module and can be answered in 20–40 seconds once the rules are automatic.
 
 - **Must-Know Rules:** every rule on one page, ordered by points, each with an example, the trap the test sets, and a "Drill this rule" button. Covers:
   - punctuation: joining sentences, colons, nonessential elements, no punctuation in the core, *however*, possessives
@@ -86,10 +145,11 @@ This page is built around **must-know rules** rather than a big question bank. E
   - pacing
 - **Rule Drill:** shows the rule, then questions that test only that rule, with the rule and its trap repeated after every answer. The home page preselects her weakest rule.
 - **Timed Set:** 9, 13, or 27 questions at SAT pace (1:11 per question) or speed training (1:00 per question). One focus option is "Grammar, transitions & notes", the fast-points block. Results show **which rules cost points** and recommend what to drill next.
-- **Trouble Spots**, **Adaptive Practice**, and the pacing coach work as they do in Math, with **700** as the starting level.
+- **Full Reading & Writing Section:** both modules, 2 × 27 questions at 32 minutes each, in the official domain order. Seventeen or more right on Module 1 leads to the harder Module 2. You get an estimated score at the end.
+- **Trouble Spots**, **Adaptive Practice**, and the pacing coach work as they do in Math, with **700** as the first student's starting level.
 - Math and Reading & Writing keep **separate progress**.
 
-The Reading & Writing bank is intentionally small and focused. It covers each rule several times, but it doesn't have enough reading questions for full-length R&W modules, so there is no full R&W section yet.
+The bank has enough questions for about seven full Reading & Writing sections before any question repeats. After that, repeats favor the ones she missed.
 
 ## Running it
 
@@ -125,6 +185,6 @@ Math goes inside `\( ... \)` or `\[ ... \]`. A plain `$` is just a dollar sign.
 
 - The score estimate comes from a statistical model of question difficulty (a Rasch model). It's a useful guide, not an official College Board conversion.
 - Target times per question: 1:00 for Medium, 1:30 for Hard, 2:00 for Very hard. A correct answer more than 30% over its target is counted as "slow".
-- Questions are text-only (tables, but no drawn figures), so geometry questions describe their figures in words.
-- At the top difficulty mix, there are enough unseen Hard and Very hard questions for roughly 3–4 one-module sets per domain mix. After that, the app re-serves trouble spots first.
+- Most geometry questions describe their figures in words; 13 math questions (FIG-01 to FIG-13) include a drawn graph, chart, or diagram.
+- The bank has enough questions for about seven or eight full-length tests (both sections) without repeating a question, plus many short timed sets. Once a student has seen everything at her level, the app re-serves trouble spots first.
 - This is an independent practice tool and isn't affiliated with or endorsed by College Board. SAT is a trademark of College Board.

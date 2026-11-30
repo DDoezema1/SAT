@@ -44,7 +44,7 @@ Once satsuite.collegeboard.org was allowed, the PDF editions of official practic
 | Literary passages | 16 of 198 (8%) | 2 of 67 (3%) | Added 2 (Jack London, Herman Melville) |
 | Purpose, inference, data questions | 10%, 7%, 6% | 3%, 4%, 3% | Added 2 purpose, 2 inference, 1 data-table item |
 
-Grammar topics that appear in the official tests but are still not covered (each appeared once in 198 questions): end-of-sentence punctuation for statements that contain questions, and punctuation of integrated relative clauses.
+Two grammar topics appeared once each in the 198 questions and weren't covered at first: end-of-sentence punctuation for a statement that reports a question, and punctuation of integrated (essential) relative clauses. Both are now covered (RW-M-20 and RW-M-19).
 
 All new items went through the same checks as the rest of the bank:
 - Math is re-derived by computer. This caught two errors before they shipped: two answer choices that were the same function in different forms, and a key/verifier mismatch.
@@ -65,6 +65,28 @@ The official Question Bank lists 1,925 math and 1,845 Reading & Writing question
 | R&W difficulty labels | Hard means dense passages | Short passages labeled Hard / Very hard | Original reading items under 90 words **lowered one level**, so the hardest slots in timed sets go to the dense passages |
 
 Every new math question passes the computer check (a planted wrong key was caught). Every new Reading & Writing question passes the consistency checks (a planted wrong key was caught) and a separate re-solve, with the facts in each passage checked.
+
+## A second student and full Reading & Writing sections
+
+The original bank was tuned for a 740 math / 700 Reading & Writing student. Two gaps showed up for a student who is just starting:
+
+| Gap | Before | Now |
+|---|---|---|
+| Math Medium tier (official Medium ≈ the app's Medium) | 26 questions; only 4 each in Advanced Math and Geometry | 42, at least 8 in every domain |
+| R&W Expression of Ideas (transitions and notes, 20% of the test) | 13 questions, too few for two 27-question modules (12 needed) | 29 |
+| R&W Medium grammar | 1 question | 7 |
+| Full R&W section | Not offered | Two 27-question modules with the official 7 / 7 / 7 / 6 domain blueprint, tested across 20 builds without repeats |
+
+The Placement Check uses the same question difficulty scale as everything else. In simulation (200 students at each of five levels from 550 to 740), 80% of estimates land within 90 points of the true level. The average is on target up to 650 and runs 15–20 points low at 700–740, where a 12-question check runs out of harder questions to tell students apart.
+
+## Several full-length tests
+
+| What was measured | Target | Now |
+|---|---|---|
+| Questions per domain | 100+ in each of the 8 domains | Math 101 / 100 / 100 / 100; R&W 102 / 100 / 100 / 100 |
+| Difficulty | Emphasis on Hard and Very hard | Math: 88% Hard or Very hard. R&W: 85% |
+| Math answer format across repeated full sections | About 25% grid-in, like the real test | About 27% in each of the first four simulated full sections without repeats; tests 5&ndash;8 vary (30&ndash;70%) as the hardest multiple-choice questions run low |
+| Full sections without a repeated question | Several | About 8 math and 7 Reading & Writing |
 
 ## Still not verified
 

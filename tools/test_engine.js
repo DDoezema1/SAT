@@ -271,4 +271,168 @@ test("modules are about 25% student-produced response, like the real test", () =
   }
 });
 
+test("adaptive timed sets: difficulty follows the student's level in each domain", () => {
+  const avg = (qs) => qs.reduce((a, q) => a + q.diff, 0) / qs.length;
+  // A 740 student: no Medium questions, mostly Very hard.
+  const top = E.defaultState();
+  for (const n of [11, 22]) {
+    const set = E.buildModule(top, Q, "adaptive", new Set(), rng(n), null, n, { adaptive: true });
+    assert.strictEqual(set.length, n);
+    assert(!set.some((q) => q.diff === 1), "no Medium for a 740 student");
+    assert(set.filter((q) => q.diff === 3).length >= n / 2, "mostly Very hard");
+  }
+  // Strong in Algebra, weak in Geometry: Algebra questions come out harder than Geometry ones.
+  const st = E.defaultState();
+  E.setBaseline(st, 650);
+  for (const sk of window.SAT_SKILLS.ALG) st.skills[sk] = { theta: 2.8, n: 10, correct: 9 };
+  for (const sk of window.SAT_SKILLS.GEO) st.skills[sk] = { theta: 0.8, n: 10, correct: 4 };
+  assert(E.domainTheta(st, Q, "ALG") > E.domainTheta(st, Q, "GEO") + 1.2);
+  let algD = 0, geoD = 0;
+  for (let seed = 1; seed <= 10; seed++) {
+    algD += avg(E.buildModule(st, Q, "adaptive", new Set(), rng(seed), null, 11, { adaptive: true, domain: "ALG" }));
+    geoD += avg(E.buildModule(st, Q, "adaptive", new Set(), rng(seed), null, 11, { adaptive: true, domain: "GEO" }));
+  }
+  assert(algD / 10 > geoD / 10 + 0.5, `Algebra ${algD / 10} vs Geometry ${geoD / 10}`);
+  // The challenge setting raises difficulty.
+  const lvl = E.defaultState(); E.setBaseline(lvl, 620); lvl.settings.challenge = "level";
+  const max = E.defaultState(); E.setBaseline(max, 620); max.settings.challenge = "max";
+  let a = 0, b = 0;
+  for (let seed = 1; seed <= 10; seed++) {
+    a += avg(E.buildModule(lvl, Q, "adaptive", new Set(), rng(seed), null, 22, { adaptive: true }));
+    b += avg(E.buildModule(max, Q, "adaptive", new Set(), rng(seed), null, 22, { adaptive: true }));
+  }
+  assert(b > a + 0.2, `maximum challenge ${b / 10} vs at-level ${a / 10}`);
+});
+
+test("harder full sections: harder Module 1, and Module 2 routes one level up", () => {
+  const st = E.defaultState();
+  const avg = (qs) => qs.reduce((x, q) => x + q.diff, 0) / qs.length;
+  let std = 0, hard = 0;
+  for (let seed = 1; seed <= 10; seed++) {
+    std += avg(E.buildModule(st, Q, "m1", new Set(), rng(seed)));
+    hard += avg(E.buildModule(st, Q, "m1hard", new Set(), rng(seed)));
+  }
+  assert(hard > std + 0.25, `harder Module 1 ${hard / 10} vs ${std / 10}`);
+  const mk = (n) => Array.from({ length: 22 }, (_, i) => ({ correct: i < n }));
+  assert.strictEqual(E.route(mk(14), true), "top");
+  assert.strictEqual(E.route(mk(13), true), "m2hard");
+  assert.strictEqual(E.route(mk(14)), "m2hard");
+});
+
+test("modules follow the official Question Bank's mix of skills within each domain", () => {
+  const st = E.defaultState();
+  const c = {}, d = {};
+  for (let seed = 1; seed <= 150; seed++) for (const q of E.buildModule(st, Q, "m1", new Set(), rng(seed))) { c[q.skill] = (c[q.skill] || 0) + 1; d[q.domain] = (d[q.domain] || 0) + 1; }
+  const dom = Object.fromEntries(Q.map((q) => [q.skill, q.domain]));
+  // Linear functions is the most common Algebra skill officially (28%); every skill shows up.
+  for (const sk of Object.keys(dom)) assert(c[sk] > 0, "skill never served: " + sk);
+  assert(c["Linear functions"] / d.ALG > 0.2, "Linear functions share " + c["Linear functions"] / d.ALG);
+  assert(c["Nonlinear functions"] / d.ADV > 0.35, "Nonlinear functions share " + c["Nonlinear functions"] / d.ADV);
+  assert(c["Circles"] / d.GEO < 0.3, "Circles no longer over-represented: " + c["Circles"] / d.GEO);
+});
+
+test("focus sets: need a track record, then target the weakest skills, trouble spots first", () => {
+  const st = E.defaultState();
+  assert.strictEqual(E.focusSkills(st, Q), null, "no focus before any answers");
+  const now = Date.now() - 5 * 86400000;
+  // 30 answers, 6 in each of 5 skills: Circles and Percentages mostly wrong, the rest right.
+  const weak = new Set(["Circles", "Percentages"]);
+  const missed = [];
+  for (const sk of ["Circles", "Percentages", "Linear functions", "Area and volume", "Equivalent expressions"]) {
+    Q.filter((q) => q.skill === sk).slice(0, 6).forEach((q, j) => {
+      const ok = !weak.has(sk) || j === 0;
+      E.recordAnswer(st, q, ok, now, { secs: 60 });
+      if (!ok) missed.push(q.id);
+    });
+  }
+  const f = E.focusSkills(st, Q, 3);
+  assert(f && f.length >= 2, "focus available after 30 answers");
+  assert(weak.has(f[0].skill) && weak.has(f[1].skill), "weakest skills first: " + f.map((x) => x.skill));
+  const set = E.buildFocus(st, Q, f.map((x) => x.skill), 11, new Set(), rng(3));
+  assert.strictEqual(set.length, 11);
+  assert(set.every((q) => f.some((x) => x.skill === q.skill)), "only focus skills");
+  assert(set.filter((q) => missed.includes(q.id)).length >= 3, "missed questions come back in the focus set");
+  const des = E.buildFocus(st, Q, f.map((x) => x.skill), 11, new Set(), rng(3), null, { filter: (q) => q.desmos });
+  assert(des.length > 0 && des.every((q) => q.desmos), "Desmos-only focus set");
+});
+
+// Simulate a student whose true ability is `theta` answering placement questions (Rasch model).
+function runPlacement(theta, seed, n, questions, Eng) {
+  const r = rng(seed);
+  const st = Eng.defaultState();
+  Eng.setBaseline(st, null);
+  const used = new Set(), resp = [], doms = [];
+  for (let i = 0; i < n; i++) {
+    const q = Eng.nextPractice(st, questions, { placement: true, domain: "ALL", calc: "mix" }, used, r, Date.now());
+    used.add(q.id);
+    const correct = r() < 1 / (1 + Math.exp(-(theta - Eng.B[q.diff])));
+    Eng.recordAnswer(st, q, correct, Date.now(), { secs: 60 });
+    resp.push({ diff: q.diff, correct }); doms.push(q.domain);
+  }
+  const est = Eng.applyPlacement(st, resp);
+  return { st, est, doms, diffs: resp.map((x) => x.diff) };
+}
+
+test("no official score yet: starts at 600 and keeps the baseline empty", () => {
+  const st = E.defaultState();
+  E.setBaseline(st, null);
+  assert.strictEqual(st.settings.baseline, null);
+  assert.strictEqual(E.thetaToScore(st.theta), E.UNKNOWN_START);
+  assert.strictEqual(E.levelMix(st), "m1", "a new student gets the mixed-difficulty set, not the top band");
+});
+
+test("placement check: covers every domain, adapts difficulty, and separates strong from average students", () => {
+  const strong = [], average = [];
+  for (let seed = 1; seed <= 30; seed++) {
+    const s = runPlacement(2.4, seed, 12, Q, E), a = runPlacement(0.9, seed, 12, Q, E);
+    for (const d of ["ALG", "ADV", "PSD", "GEO"]) assert(s.doms.includes(d) && a.doms.includes(d), `seed ${seed}: every domain`);
+    assert.strictEqual(new Set(s.doms).size, 4);
+    assert(s.st.settings.placement && s.st.settings.placement.low <= s.est.score && s.est.score <= s.st.settings.placement.high);
+    assert.strictEqual(s.st.theta, s.est.theta, "the placement estimate becomes the starting level");
+    strong.push(s.est.score); average.push(a.est.score);
+    const hardShare = (r) => r.diffs.filter((d) => d === 3).length;
+    assert(hardShare(s) >= hardShare(a), `seed ${seed}: the stronger student sees at least as many very hard questions`);
+  }
+  const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
+  assert(mean(strong) >= 690 && mean(strong) <= 800, "strong student (~740) averages " + mean(strong));
+  assert(mean(average) >= 520 && mean(average) <= 660, "average student (~590) averages " + mean(average));
+  assert(mean(strong) - mean(average) >= 80);
+});
+
+test("the Medium tier can carry a new student's first timed sets", () => {
+  const st = E.defaultState();
+  E.setBaseline(st, null);
+  const m = E.buildModule(st, Q, E.levelMix(st), new Set(), rng(9), null, 22);
+  assert.strictEqual(m.length, 22);
+  assert(m.filter((q) => q.diff === 1).length >= 5, "a 600-level set includes Medium questions");
+});
+
+test("Reading & Writing bank supports a full two-module section without repeats", () => {
+  delete require.cache[require.resolve("../app/js/engine.js")];
+  const R = require("../app/js/engine.js");
+  window.SAT_BANK_LAZY = true;
+  require("../app/js/rw_questions.js");
+  const RQ = window.SAT_BANKS.rw.questions;
+  assert.strictEqual(window.SAT_QUESTIONS, Q, "loading the R&W bank lazily leaves the math globals alone");
+  R.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 }, blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 },
+    moduleLen: 27, moduleSec: 1920, baseline: 700, sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17 });
+  for (let seed = 1; seed <= 10; seed++) {
+    for (const second of ["m2hard", "m2std"]) {
+      const st = R.defaultState(), used = new Set();
+      const m1 = R.buildModule(st, RQ, "m1", used, rng(seed)), m2 = R.buildModule(st, RQ, second, used, rng(seed + 100));
+      assert.strictEqual(m1.length + m2.length, 54);
+      assert.strictEqual(used.size, 54);
+      for (const m of [m1, m2]) {
+        const c = {};
+        for (const q of m) c[q.domain] = (c[q.domain] || 0) + 1;
+        assert.deepStrictEqual(c, { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, `seed ${seed} ${second}: ${JSON.stringify(c)}`);
+      }
+    }
+  }
+  assert.strictEqual(R.route(Array.from({ length: 27 }, (_, i) => ({ correct: i < 17 }))), "m2hard");
+  assert.strictEqual(R.route(Array.from({ length: 27 }, (_, i) => ({ correct: i < 16 }))), "m2std");
+  const r = runPlacement(1.5, 3, 14, RQ, R);
+  assert.deepStrictEqual(new Set(r.doms), new Set(["CRAFT", "INFO", "SEC", "EXPR"]));
+});
+
 console.log(`\n${passed} tests passed`);

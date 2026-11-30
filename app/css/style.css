@@ -151,7 +151,7 @@ table.data th { background: var(--soft); font-weight: 600; }
 .hero h1 { margin: 0; font-size: 30px; letter-spacing: -.01em; }
 .hero p { margin: 6px 0 0; color: var(--muted); }
 .namefield { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); }
-.namefield input, .form input, .form select { font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: #fff; }
+.namefield input, .namefield select, .form input, .form select { font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: #fff; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
 .card { border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; background: #fff; display: flex; flex-direction: column; gap: 10px; }
 .card h2 { margin: 0; font-size: 19px; }
@@ -275,3 +275,15 @@ svg.fig { max-width: 100%; height: auto; display: inline-block; }
 
 /* coaching summary */
 .coachtext { width: 100%; font: 12.5px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border: 1px solid var(--line); border-radius: 8px; padding: 10px; resize: vertical; background: var(--soft); color: var(--ink); }
+
+.namefield select { max-width: 200px; }
+.warnmsg { color: var(--red); }
+.coachopts { margin: 8px 0 4px; }
+.placement { border: 2px solid var(--blue); }
+
+.welcome { grid-column: 1 / -1; max-width: 640px; }
+.testnext { margin-top: 14px; line-height: 1.8; }
+.breakclock { font-variant-numeric: tabular-nums; font-weight: 600; margin-left: 8px; }
+.testtotal { margin-top: 14px; border: 2px solid var(--blue); }
+
+.focuslist { margin: 4px 0 10px; padding-left: 20px; line-height: 1.6; }

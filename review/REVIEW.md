@@ -49,7 +49,7 @@ Every stem, choice, key, and explanation was re-read and re-solved, looking for 
 
 ## Reading & Writing questions
 
-English answers can't be computed, so these 67 questions went through different rounds. They are labeled "reviewed", not "computer-verified".
+English answers can't be computed, so these questions (67 in the first batch) went through different rounds. They are labeled "reviewed", not "computer-verified".
 
 1. **Automated consistency checks** (`tools/build_rw.py`, run on every build and in CI):
    - every question links to a real rule
@@ -66,6 +66,69 @@ English answers can't be computed, so these 67 questions went through different 
 4. **Browser check:** all 67 questions render in the app, in the Parent area and in practice.
 
 Passages use well-established facts (for example the 1815 Tambora eruption, the 1994 Card–Krueger study, and Fleming's 1928 observation). The quoted literary texts are public domain (Dickinson; Austen's *Pride and Prejudice*) and were checked against their standard wording.
+
+## Questions for a newer student (third batch)
+
+38 math questions (`bank/more_math.py`, ids `MM-xx`) and 51 Reading & Writing questions (`bank_rw/more.py`, ids `RW-M-xx`) were added. They give a second student without a score yet a Medium tier, and give Reading & Writing enough questions for full two-module sections.
+
+**Math.** The same rounds as the earlier batches:
+- **Computation:** every answer is re-derived by code. For example:
+  - MM-09 tries every combination of notebooks and pens
+  - MM-20 checks which value of \(c\) leaves the cubic with exactly two distinct real roots
+  - MM-36 solves the sector equations
+
+  Wrong keys planted in two questions (one grid-in, one multiple choice) were both caught.
+- **Rendering:** all 2,571 math snippets compile in KaTeX, and all 220 questions render in the browser.
+- **Read-through:** every explanation was checked against its own numbers. Three fixes were made before they shipped:
+  - MM-14 named the wrong trap in its explanation
+  - MM-19 gave the wrong point of tangency
+  - MM-05 had a confusing note about rounding
+
+**Reading & Writing.**
+- **Automated checks:** all 51 questions pass the same checks as the rest of the bank.
+- **A gap in the checks, now closed:** a planted wrong key on RW-M-24 (*its* → *their*) slipped through. The explanation quotes the wrong choice too ("“their” is plural"), so "the key is quoted somewhere" wasn't enough. The check now requires the keyed choice to be quoted **before** any wrong choice, and a quote can't be a different choice plus punctuation ("“Earth;”" no longer counts for "Earth"). One older explanation (RW-SEC-27) was reordered to meet the rule.
+- **How much the checks catch:** every possible wrong-letter key on every question was tested, 465 in all.
+  - The checks catch every wrong key on short-answer questions except three. Those three (RW-INF-01, RW-SEC-02, RW-SEC-33) have choices that contain quotation marks, so they were checked by hand.
+  - Long-answer questions (sentences, quotations) can't be key-checked mechanically. For those, the review below is the check.
+- **Key-by-key review:** every new question was re-read against its key, distractor by distractor. The review looked for any wrong choice that could also be defended. Examples:
+  - RW-M-11 offers no other choice that states size
+  - RW-M-15's awards choice is a similarity between the writers, not their themes
+  - RW-M-42's "never encountered" finding is what the hypothesis predicts, so it doesn't weaken it
+- **Facts and quotations:** facts were checked, including the 1858 telegraph cable, Wu's 1956 experiment, the 1977 Daphne Major drought, the 2018 Spanish cave-art dates and the critique of them, and Patterson's 1956 age of Earth. Literary quotations are public domain:
+  - Austen's *Emma*
+  - Alcott's *Little Women*
+  - Douglass's *Narrative*
+
+  Each was checked against its standard text.
+
+## At least 100 questions per domain (fourth batch)
+
+This batch added 181 math questions and 248 Reading & Writing questions, bringing every domain to at least 100.
+
+**Math: question families** (`bank/fam_*.py`, ids `FA`/`FD`/`FP`/`FG`).
+- **How a family works:** each family is one SAT pattern with several sets of numbers. Its code writes the stem, the explanation, and the key from the numbers.
+- **An independent check:** a separate `verify()` re-solves each question from the raw numbers in a different way (SymPy `solve`, geometry objects, brute-force search, or `statistics`). A slip in a formula or in how a number is printed fails the build.
+- **Bugs caught before shipping:**
+  - The first build found a gym-membership question that divided by zero.
+  - Ticket and coin problems counted the wrong kind of ticket or coin.
+  - Two price totals didn't give whole-number answers.
+  - Two "infinitely many / no solution" checks would always have failed.
+  - A missing space after `\ge` would have broken rendering.
+  - A geometry check returned the wrong value.
+- **Multiple-choice conversion:** 116 family questions were converted to multiple choice. Each distractor comes from a named mistake, and the build checks that exactly one choice equals the computed answer.
+- **Why it mattered:** before the conversion, simulated back-to-back full sections went from 27% grid-in to 70–90% grid-in after the third test, as the multiple-choice questions ran out. Afterward, the first four tests come out at about 27% grid-in, close to the real test's 25%. Tests 5–8 still vary (from 30% to 70%) because the hardest multiple-choice questions run low.
+- **Read-through:** every family's text was read in its rendered form. Fixes included "subtract \(-4\)" (now "add 4"), awkward group names in mean problems, and the right noun in each probability explanation.
+
+**Reading & Writing** (`bank_rw/sec2.py`, `expr2.py`, `craft2.py`, `info2.py`).
+- **Automated checks:** every question passes them, including the stricter key check.
+- **Key-first listing:** in these files, the keyed choice is always listed first in the code (the app shuffles choices), so a key can't be typed with the wrong letter.
+- **Planted wrong keys:** every possible wrong key on all 402 questions was tested, 1,206 in all.
+  - The checks catch every wrong key on short-answer questions except five whose choices contain quotation marks or long phrases.
+  - For the 142 long-answer questions (sentences and quotations), the key can't be checked mechanically. Key-first listing and the review below cover those.
+- **Second review:** a second read-through of the types most prone to a defensible wrong answer: transitions, words in context, and inferences.
+  - Each transition was checked for a second choice that could also fit (for example, "Moreover" vs. "Similarly," "As a result" vs. "Nevertheless").
+  - One modifier distractor (&ldquo;Tutankhamun's treasures numbered&rdquo;) could arguably have been correct and was replaced.
+- **Facts:** passages use well-documented research and history, and data tables use invented data, as many official data questions do. Literary quotations come from public-domain works (Shelley, Dickens, Thoreau, Whitman, Rossetti, Shakespeare, London, Alcott, Austen) and were checked against their standard texts.
 
 ## Your round
 
