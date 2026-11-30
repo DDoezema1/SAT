@@ -44,8 +44,8 @@ EV(2, "In autumn, the leaves of many trees turn brilliant red or yellow before t
    ["In experiments, aphids landed far less often on branches with bright red leaves than on branches with green leaves from trees of the same species.",
     "Some tree species keep their leaves green until they fall.",
     "Aphids lay their eggs on many kinds of plants besides trees.",
-    "The pigments that produce red autumn colors are made in the leaves in late summer."],
-   "The proposal predicts that aphids avoid brightly colored trees. A finding that aphids land less often on bright red branches is exactly what the proposal predicts. The other findings are true facts about trees or aphids but don't test the warning-signal idea.")
+    "The pigments that produce red autumn colors are made in the leaves as the weather cools."],
+   "The proposal predicts that aphids avoid brightly colored trees. A finding that aphids land less often on bright red branches is exactly what the proposal predicts. The other findings, even if true, don't test the warning-signal idea.")
 EV(2, "African elephants have enormous ears, each up to about 2 meters long. Many biologists think the ears help the animals stay cool: blood flowing through the thin, wide ears can release heat into the air, especially when an elephant flaps them.",
    WEAKEN.format("biologists' view"),
    ["Elephants flap their ears no more often on hot days than on cool days, and blood flow to their ears does not increase as the air gets warmer.",
@@ -57,9 +57,9 @@ EV(3, "Green roofs, which are covered with soil and plants, are known to lower t
    SUPPORT.format("argument that insulation is the main reason"),
    ["During a dry summer, green roofs that were not watered lowered buildings' cooling costs nearly as much as green roofs that were watered regularly.",
     "Green roofs with more kinds of plants lowered cooling costs more than green roofs with fewer kinds of plants.",
-    "Buildings with green roofs needed less heating in winter than buildings with ordinary roofs.",
+    "Green roofs cost more to install than ordinary roofs did.",
     "Water evaporated faster from green roofs on hot days than on cool days."],
-   "Evaporation needs water. If dry, unwatered roofs cut cooling costs almost as much as watered ones, evaporation can't be doing most of the work, which supports insulation. Faster evaporation on hot days fits the evaporation explanation instead.")
+   "Evaporation needs water. If dry, unwatered roofs cut cooling costs almost as much as watered ones, evaporation can't be doing most of the work, which supports insulation. Faster evaporation on hot days fits the evaporation explanation instead, and installation cost says nothing about why the roofs cool buildings.")
 EV(3, "In one well-known line of research, scientists wearing a particular rubber mask captured and released a number of wild crows. For years afterward, crows in the area scolded and dived at anyone wearing that mask, even though the people wearing it had never harmed them. The researchers concluded that crows can recognize and remember individual human faces that they associate with danger.",
    WEAKEN.format("researchers' conclusion"),
    ["Crows that had been captured by someone wearing the mask scolded people wearing a completely different mask just as often as people wearing the original one.",
@@ -95,7 +95,7 @@ EV(3, "Psychologists have proposed that sleep does more than simply rest the bra
     "Students recalled more words from short lists than from long lists, regardless of when they slept.",
     "Students who studied in quiet rooms recalled more words than students who studied in noisy rooms."],
    "The proposal is that sleep after learning strengthens memory. Comparing equal twelve-hour gaps with and without sleep isolates that effect, and the sleep group remembered more. Feeling alert, list length, and noise don't address it.")
-EV(2, "Ecologists studying a lake have proposed that a plant's sticky hairs protect it from crawling insects, such as ants, that steal nectar from its flowers without pollinating them.",
+EV(2, "Ecologists studying a lakeside plant whose stems are covered in sticky hairs have proposed that the hairs protect it from crawling insects, such as ants, that steal nectar from its flowers without pollinating them.",
    SUPPORT.format("ecologists' proposal"),
    ["When researchers removed the hairs from some stems, ants reached the flowers on those stems far more often than on stems with the hairs left in place.",
     "Bees, which pollinate the plant, visit its flowers mostly in the morning.",
@@ -108,13 +108,13 @@ EV(3, "Researchers studying how young children learn words have long counted how
     "Children who heard more words each day also tended to take part in more conversational turns.",
     "Children's vocabularies grow fastest between the ages of two and four.",
     "Adults speak more slowly to young children than to other adults."],
-   "To show turns matter more than words heard, you need to compare children who heard the same number of words but differed in turns. The first finding does that. The second finding links the two measures without separating their effects.")
+   "To show turns matter more than words heard, you need to compare children who heard the same number of words but differed in turns. The finding “Among children who heard similar numbers of…” does that. The finding “Children who heard more words each day…” links the two measures without separating their effects.")
 EV(2, "Archaeologists studying a stone structure built more than 4,000 years ago have suggested that it was designed to mark the winter solstice, the shortest day of the year.",
    SUPPORT.format("archaeologists' suggestion"),
    ["On the winter solstice, sunlight enters a narrow opening in the structure's east wall and lights up a carved spiral on the back wall, which sunlight does not reach on any other day.",
     "The structure was built from stones carried from a site several kilometers away.",
     "People continued to visit the structure for centuries after it was built.",
-    "Similar carved spirals have been found on stones at other sites in the region."],
+    "Carved spirals have also been found on stones at other sites in the region."],
    "A beam of light that reaches a carving only on the solstice shows the structure is aligned to that day. Where the stones came from and how long people visited don't connect the structure to the solstice.")
 EV(3, "When a town raised its minimum wage, employment at its restaurants fell by about 4 percent over the next year. Some economists concluded that the higher wage caused restaurants to cut jobs.",
    WEAKEN.format("economists' conclusion"),
@@ -139,7 +139,7 @@ EV(2, "&ldquo;O Captain! My Captain!&rdquo; is an 1865 poem by Walt Whitman, wri
     "&ldquo;The port is near, the bells I hear, the people all exulting,&rdquo;",
     "&ldquo;Here Captain! dear father! / This arm beneath your head!&rdquo;"],
    "The claim has two parts, the crowd's joy and the speaker's grief. The &ldquo;Exult O shores&rdquo; lines set the celebrating shore (&ldquo;ring O bells&rdquo;) against the speaker's &ldquo;mournful tread.&rdquo; The other quotations show only celebration or only grief.")
-EV(2, "&ldquo;Remember&rdquo; is an 1862 sonnet by Christina Rossetti. In the poem, the speaker ultimately values the happiness of the person she is addressing more than being remembered after her death.",
+EV(2, "&ldquo;Remember&rdquo; is a sonnet by Christina Rossetti, first published in 1862. In the poem, the speaker ultimately values the happiness of the person she is addressing more than being remembered after her death.",
    QUOTE.format("poem"),
    ["&ldquo;Better by far you should forget and smile / Than that you should remember and be sad.&rdquo;",
     "&ldquo;Remember me when I am gone away, / Gone far away into the silent land;&rdquo;",
@@ -161,98 +161,98 @@ QT(1, "For a school newspaper article about study habits, a student surveyed 200
     "35% of students chose to study at home.",
     "Fewer students chose the park than chose any other location.",
     "Together, the caf&eacute; and the park were chosen by 23% of students."],
-   "The claim is that the library was the <i>most popular</i>, so the support must show the library beat every other choice. Only the first choice does.")
+   "The claim is that the library was the <i>most popular</i>, so the support must show the library beat every other choice. Only the choice “42% of students chose the library, more…” does.")
 QT(1, "Farmers in the area pay close attention to spring rain, which affects when they can plant. A town's weather station recorded rainfall during the spring. A local reporter claims that April was the wettest month of the spring.",
    ["Month", "Rainfall (inches)"], [["March", "3.1"], ["April", "4.6"], ["May", "3.8"]], "reporter's claim",
    ["April had 4.6 inches of rain, more than March (3.1 inches) or May (3.8 inches).",
     "May had 3.8 inches of rain.",
     "March had less rain than May.",
     "The total rainfall for the spring was 11.5 inches."],
-   "Showing April was the <i>wettest</i> requires comparing it with both other months, as the first choice does.")
+   "Showing April was the <i>wettest</i> requires comparing it with both other months, as the choice “April had 4.6 inches of rain, more…” does.")
 QT(2, "A city transit agency is replacing its diesel buses with electric ones. An agency official claims that the number of electric buses more than doubled from 2018 to 2023 while the number of diesel buses fell.",
    ["Year", "Electric buses", "Diesel buses"], [["2018", "40", "310"], ["2023", "85", "240"]], "official's claim",
    ["Electric buses increased from 40 to 85, while diesel buses decreased from 310 to 240.",
     "Electric buses increased from 40 to 85.",
     "In 2023, the agency had 240 diesel buses and 85 electric buses.",
     "In both years, the agency had more diesel buses than electric buses."],
-   "The claim has two parts: electric buses more than doubled (40 to 85) <i>and</i> diesel buses fell (310 to 240). Only the first choice supports both.")
+   "The claim has two parts: electric buses more than doubled (40 to 85) <i>and</i> diesel buses fell (310 to 240). Only the choice “Electric buses increased from 40 to 85,…” supports both.")
 QT(2, "Like many museums, the city history museum closed for several months in 2020 and then reopened gradually. It tracked its annual attendance. The museum's director claims that the largest one-year increase in attendance came between 2021 and 2022.",
    ["Year", "Attendance"], [["2019", "12,400"], ["2020", "3,100"], ["2021", "7,900"], ["2022", "13,200"], ["2023", "14,000"]], "director's claim",
    ["Attendance rose by 5,300 from 2021 to 2022, more than it rose from 2020 to 2021 (4,800) or from 2022 to 2023 (800).",
     "Attendance in 2022 was higher than in any earlier year.",
     "Attendance fell from 12,400 in 2019 to 3,100 in 2020.",
     "Attendance in 2023 was 14,000, the highest of any year shown."],
-   "The claim is about the largest <i>increase</i>, so the support must compare year-to-year changes. Only the first choice does; the others describe levels, not increases.")
+   "The claim is about the largest <i>increase</i>, so the support must compare year-to-year changes. Only the choice “Attendance rose by 5,300 from 2021 to…” does; the others describe levels, not increases.")
 QT(2, "Ecologists studying a river valley counted bird species at four sites with different amounts of tree cover. They claim that sites with more tree cover had more bird species.",
    ["Site", "Tree cover", "Bird species"], [["A", "20%", "12"], ["B", "45%", "19"], ["C", "70%", "27"], ["D", "85%", "31"]], "ecologists' claim",
    ["As tree cover increased from 20% at Site A to 85% at Site D, the number of bird species rose steadily from 12 to 31.",
     "Site D had 31 bird species.",
     "Site B had 45% tree cover.",
     "Site A had both the least tree cover and the fewest bird species."],
-   "The claim describes a pattern across sites. The first choice shows species rising steadily as tree cover rises across all four sites; one site alone can't show a pattern.")
+   "The claim describes a pattern across sites. The choice “As tree cover increased from 20% at…” shows species rising steadily as tree cover rises across all four sites; one site alone can't show a pattern.")
 QT(3, "A student grew tomatoes in four plots that received different amounts of water. The student claims that, in general, plots that received more water produced more tomatoes, but the plot with the most water did not produce the most.",
    ["Plot", "Water (liters per day)", "Tomatoes harvested (kilograms)"], [["1", "10", "4.1"], ["2", "15", "5.6"], ["3", "20", "6.8"], ["4", "25", "6.2"]], "student's claim",
    ["Yields rose from 4.1 to 6.8 kilograms as water increased from 10 to 20 liters, but Plot 4, which got the most water (25 liters), produced only 6.2 kilograms.",
     "Plot 3 produced 6.8 kilograms of tomatoes, the most of any plot.",
     "Plot 1 received the least water and produced the fewest tomatoes.",
     "Each plot received 5 more liters of water per day than the plot before it."],
-   "The claim has a general trend <i>and</i> an exception. Only the first choice shows both: rising yields up to 20 liters, then a lower yield for the 25-liter plot.")
+   "The claim has a general trend <i>and</i> an exception. Only the choice “Yields rose from 4.1 to 6.8 kilograms…” shows both: rising yields up to 20 liters, then a lower yield for the 25-liter plot.")
 QT(3, "A transportation researcher compared commuting by bicycle in two cities. She claims that although City B has more bicycle commuters, a larger share of City A's commuters ride bicycles.",
    ["City", "Total commuters", "Bicycle commuters", "Share who cycle"], [["A", "80,000", "9,600", "12%"], ["B", "400,000", "20,000", "5%"]], "researcher's claim",
    ["City B has more bicycle commuters (20,000 to 9,600), but 12% of City A's commuters cycle, compared with 5% of City B's.",
     "City B has 400,000 commuters, five times as many as City A.",
     "12% of City A's commuters ride bicycles.",
     "City B has 20,000 bicycle commuters."],
-   "The claim contrasts the <i>number</i> of cyclists with the <i>share</i> who cycle. Only the first choice gives both comparisons.")
+   "The claim contrasts the <i>number</i> of cyclists with the <i>share</i> who cycle. Only the choice “City B has more bicycle commuters (20,000…” gives both comparisons.")
 QT(2, "In a sleep study, 120 adults kept a daily record for one month of when they exercised and how long they slept. A researcher claims that participants who exercised in the morning slept longer, on average, than those who exercised in the evening.",
    ["Exercise time", "Average sleep (hours)"], [["Morning", "7.4"], ["Afternoon", "7.2"], ["Evening", "6.8"], ["No exercise", "6.9"]], "researcher's claim",
    ["Morning exercisers slept an average of 7.4 hours, compared with 6.8 hours for evening exercisers.",
     "Afternoon exercisers slept an average of 7.2 hours.",
     "Participants who did not exercise slept an average of 6.9 hours.",
     "Evening exercisers slept less than participants who did not exercise."],
-   "The claim compares morning and evening exercisers, and only the first choice gives both of those averages.")
+   "The claim compares morning and evening exercisers, and only the choice “Morning exercisers slept an average of 7.4…” gives both of those averages.")
 QT(3, "An agricultural researcher tested a new fertilizer on three crops, measuring yields in bushels per acre on matched test plots. She claims that the new fertilizer increased yields for corn but not for wheat.",
    ["Crop", "Yield with old fertilizer", "Yield with new fertilizer"], [["Corn", "150", "172"], ["Wheat", "61", "60"], ["Soybeans", "48", "55"]], "researcher's claim",
    ["Corn yields rose from 150 to 172 with the new fertilizer, while wheat yields stayed about the same (61 compared with 60).",
     "Soybean yields rose from 48 to 55 with the new fertilizer.",
     "Corn had the highest yields of the three crops with both fertilizers.",
     "Wheat yields were higher than soybean yields with both fertilizers."],
-   "The claim names two crops: corn improved and wheat didn't. Only the first choice addresses both. Soybeans aren't part of the claim.")
+   "The claim names two crops: corn improved and wheat didn't. Only the choice “Corn yields rose from 150 to 172…” addresses both. Soybeans aren't part of the claim.")
 QT(2, "Public libraries have been adding services beyond lending books. One library surveyed visitors about the main reason for their visit in 2023. The librarian claims that most visitors came to use computers or attend events rather than to borrow books.",
    ["Main reason for visit", "Percent of visitors"], [["Borrow books", "38%"], ["Use computers", "27%"], ["Attend an event", "24%"], ["Study", "11%"]], "librarian's claim",
    ["Together, 51% of visitors came to use computers (27%) or attend an event (24%), compared with 38% who came to borrow books.",
     "38% of visitors came to borrow books, more than came for any other single reason.",
     "Only 11% of visitors came to study.",
     "More visitors came to use computers than to attend an event."],
-   "&ldquo;Most&rdquo; means more than half. Computers and events together account for 51%, a majority, as the first choice shows. The second choice is accurate but cuts against the claim.")
+   "&ldquo;Most&rdquo; means more than half. Computers and events together account for 51%, a majority, as the choice “Together, 51% of visitors came to use…” shows. The choice “38% of visitors came to borrow books,…” is accurate but cuts against the claim.")
 QT(3, "Using old photographs and satellite images, scientists measured how far a mountain glacier's front edge retreated in each decade. They claim that the glacier's retreat has sped up over time.",
    ["Decade", "Retreat (meters)"], [["1980s", "120"], ["1990s", "180"], ["2000s", "260"], ["2010s", "410"]], "scientists' claim",
    ["The glacier retreated more in each decade than in the one before, rising from 120 meters in the 1980s to 410 meters in the 2010s.",
     "The glacier retreated a total of 970 meters from the 1980s through the 2010s.",
     "The glacier retreated 410 meters in the 2010s.",
     "The glacier retreated 260 meters in the 2000s."],
-   "&ldquo;Sped up&rdquo; means the retreat in each decade grew, as the first choice shows. A total distance or one decade's figure can't show acceleration.")
+   "&ldquo;Sped up&rdquo; means the retreat in each decade grew, as the choice “The glacier retreated more in each decade…” shows. A total distance or one decade's figure can't show acceleration.")
 QT(2, "A grocery chain tested where on its shelves to place a new cereal. A marketing analyst claims that shoppers were most likely to buy the cereal when it was placed at eye level.",
    ["Shelf position", "Percent of shoppers who bought the cereal"], [["Top shelf", "4.2%"], ["Eye level", "9.8%"], ["Waist level", "6.1%"], ["Bottom shelf", "2.3%"]], "analyst's claim",
    ["9.8% of shoppers bought the cereal at eye level, a higher rate than at any other shelf position.",
     "Only 2.3% of shoppers bought the cereal when it was on the bottom shelf.",
     "More shoppers bought the cereal at waist level than on the top shelf.",
     "4.2% of shoppers bought the cereal on the top shelf."],
-   "The claim says eye level was <i>best</i>, so the support must compare it with every other position, as the first choice does.")
+   "The claim says eye level was <i>best</i>, so the support must compare it with every other position, as the choice “9.8% of shoppers bought the cereal at…” does.")
 QT(3, "A university tracked graduates of its engineering program. An administrator claims that women made up a growing share of the program's graduates even though the total number of graduates declined.",
    ["Year", "Total graduates", "Women graduates"], [["2015", "400", "120"], ["2019", "360", "144"], ["2023", "320", "160"]], "administrator's claim",
    ["Total graduates fell from 400 to 320, while the share who were women rose from 30% (120 of 400) to 50% (160 of 320).",
     "The number of women graduates rose from 120 in 2015 to 160 in 2023.",
     "The program had 80 fewer graduates in 2023 than in 2015.",
     "In 2019, 144 of the program's 360 graduates were women."],
-   "The claim has two parts: total graduates declined <i>and</i> women's share grew. The first choice shows both. A rising number of women alone doesn't prove a rising share.")
+   "The claim has two parts: total graduates declined <i>and</i> women's share grew. The choice “Total graduates fell from 400 to 320,…” shows both. A rising number of women alone doesn't prove a rising share.")
 QT(2, "A conservation group restored a wetland next to a lake in 2019 and counted the bird species seen at the lake each year. The group claims that more bird species were seen at the lake after the restoration than before it.",
    ["Year", "Bird species seen"], [["2016", "41"], ["2017", "38"], ["2018", "44"], ["2020", "57"], ["2021", "61"], ["2022", "63"]], "group's claim",
    ["Before the restoration, 38 to 44 species were seen each year; afterward, 57 to 63 species were seen each year.",
     "63 species were seen in 2022.",
     "Fewer species were seen in 2017 than in 2016.",
     "More species were seen in 2021 than in 2020."],
-   "The claim compares before and after the restoration. Only the first choice gives both ranges, showing every later year beat every earlier one.")
+   "The claim compares before and after the restoration. Only the choice “Before the restoration, 38 to 44 species…” gives both ranges, showing every later year beat every earlier one.")
 QT(1, "A community center is deciding which day to close early for staff training. It counted its visitors each weekday for one week. The center's manager claims that Tuesday was the least busy day.",
    ["Day", "Visitors"], [["Monday", "310"], ["Tuesday", "185"], ["Wednesday", "240"], ["Thursday", "260"], ["Friday", "420"]], "manager's claim",
    ["Tuesday had 185 visitors, fewer than any other weekday.",
@@ -266,21 +266,21 @@ QT(3, "Researchers measured how well a vaccine prevented illness in three age gr
     "The vaccine was 91% effective for people aged 18 to 39.",
     "The vaccine was least effective for people 65 and older.",
     "Effectiveness was lower for each older age group."],
-   "&ldquo;Similar across all three groups&rdquo; is best shown by the narrow range, 87% to 91%. The third and fourth choices are accurate but emphasize differences, which cuts against the claim.")
+   "&ldquo;Similar across all three groups&rdquo; is best shown by the narrow range in the choice “Effectiveness ranged only from 87% to 91%…”. The choices “The vaccine was least effective for people…” and “Effectiveness was lower for each older age…” are accurate but emphasize differences, which cuts against the claim.")
 QT(2, "An energy analyst compared changes in the cost of solar panels and wind turbines, using a cost index that sets each technology's 2010 cost at 100. The analyst claims that the cost of solar panels fell faster than the cost of wind turbines.",
    ["Year", "Solar panels", "Wind turbines"], [["2010", "100", "100"], ["2015", "45", "80"], ["2020", "18", "62"]], "analyst's claim",
    ["From 2010 to 2020, the solar index fell from 100 to 18, while the wind index fell only to 62.",
     "The wind index fell from 100 to 80 between 2010 and 2015.",
     "Both indexes were lower in 2020 than in 2010.",
     "The solar index was 45 in 2015."],
-   "The claim compares how fast the two costs fell. Only the first choice gives both changes over the same period.")
+   "The claim compares how fast the two costs fell. Only the choice “From 2010 to 2020, the solar index…” gives both changes over the same period.")
 QT(3, "A school district compared students' reading scores with the time they spent reading for pleasure each day. A researcher claims that students who read for pleasure scored higher, but that reading for more than two hours a day brought no further gain.",
    ["Daily reading for pleasure", "Average reading score"], [["None", "480"], ["Less than 1 hour", "505"], ["1&ndash;2 hours", "540"], ["More than 2 hours", "538"]], "researcher's claim",
    ["Scores rose from 480 for students who didn't read for pleasure to 540 for those who read 1&ndash;2 hours, but students who read more than 2 hours averaged 538.",
     "Students who read 1&ndash;2 hours a day had the highest average score, 540.",
     "Students who didn't read for pleasure had the lowest average score, 480.",
     "Students who read less than 1 hour a day averaged 505."],
-   "The claim has two parts: reading helps, and more than two hours adds nothing. Only the first choice shows the rise and then the leveling off.")
+   "The claim has two parts: reading helps, and more than two hours adds nothing. Only the choice “Scores rose from 480 for students who…” shows the rise and then the leveling off.")
 
 # ====================================================================== inferences
 IN(1, "Nearly all bananas sold in supermarkets belong to a single variety, the Cavendish. Because Cavendish plants are grown from cuttings rather than seeds, they are genetically identical to one another. A disease able to kill one Cavendish plant could therefore",
@@ -314,7 +314,7 @@ IN(3, "Researchers fed two groups of honeybee colonies sugar syrup for two month
 IN(2, "The flavor of olive oil depends heavily on how ripe the olives are when they are picked: early-harvest oils tend to taste sharp and peppery, while late-harvest oils taste mild and buttery. A taster notices that two oils pressed from the same variety of olive, grown in the same grove, taste very different. The taster could reasonably conclude that",
    ["the olives for the two oils were probably picked at different stages of ripeness.", "the two oils were made from different varieties of olive.",
     "one of the oils was made from olives grown in a different grove.", "olive oil loses its flavor quickly after it is pressed."],
-   "Variety and grove were the same, and the text says ripeness strongly affects flavor, so a difference in ripeness is the best explanation. The other choices contradict the passage.")
+   "Variety and grove were the same, and the text says ripeness strongly affects flavor, so a difference in ripeness is the best explanation. The variety and grove choices contradict the passage, and nothing suggests that either oil lost its flavor after pressing.")
 IN(3, "After the Norman Conquest of 1066, French-speaking Normans formed England's ruling class, while most English-speaking people worked the land and raised livestock. Modern English reflects this division: the names of many living animals (cow, pig, sheep) come from Old English, while the words for their meat as it is served at the table (beef, pork, mutton) come from French. This pattern suggests that",
    ["the words people used depended on whether they raised the animals or ate the meat at their tables.", "the Normans did not raise any animals of their own.",
     "English speakers never ate beef, pork, or mutton.", "Old English had no words for meat."],
@@ -330,7 +330,7 @@ IN(3, "In a well-known experiment, children solved a set of puzzles and then wer
 IN(2, "Meteorites fall fairly evenly over Earth's surface, yet most of the meteorites that scientists have collected were found in Antarctica. Dark meteorites are easy to spot against white ice, and in some areas the slow flow of the ice sheet carries meteorites together and leaves them exposed at the surface. This suggests that the large number of meteorites found in Antarctica mainly reflects",
    ["how easy meteorites are to find there, not how many fall there.", "an unusually large number of meteorites falling on Antarctica.",
     "the strong pull of Earth's magnetic field near the South Pole.", "the fact that meteorites are attracted to ice."],
-   "The text says meteorites fall evenly, then explains why they're easy to spot and gather in Antarctica, so the large count reflects ease of finding them. The second choice contradicts the first sentence.")
+   "The text says meteorites fall evenly, then explains why they're easy to spot and gather in Antarctica, so the large count reflects “how easy meteorites are to find there, not how many fall there.” The choice “an unusually large number of meteorites falling…” contradicts the first sentence.")
 IN(3, "An astronomer observing a distant star notices that its brightness dips by about 1 percent for roughly three hours, and that the dip repeats exactly every 9.6 days. The star is otherwise steady. The most likely explanation for this pattern is that",
    ["an object, probably a planet, passes in front of the star once every 9.6 days.", "the star is about to explode.",
     "the star's brightness is changing randomly.", "the astronomer's telescope is malfunctioning every few hours."],
@@ -409,13 +409,13 @@ MI(3, "In 1991, hikers in the Alps between Austria and Italy found the body of a
     "Hikers often find ancient remains in the ice of the Alps.",
     "Tattoos were used as a medical treatment about 5,300 years ago."],
    "The text lists several discoveries (how he died, what he ate, what his tattoos may mean), so the main idea is what studies of &Ouml;tzi have revealed. The arrow is one detail, and the text says only that the tattoos <i>may</i> have been a treatment.")
-MI(2, "Most animals in the deep ocean can produce their own light. A 2017 survey of animals filmed off the coast of California found that about three-quarters of the species observed were bioluminescent. They use the light in many ways: some fish dangle glowing lures to attract prey, some shrimp release clouds of glowing fluid to confuse predators, and some species flash patterns to find mates in the dark.",
+MI(2, "Most animals in the deep ocean can produce their own light. A 2017 survey of animals filmed off the coast of California found that about three-quarters of the animals observed were bioluminescent. They use the light in many ways: some fish dangle glowing lures to attract prey, some shrimp release clouds of glowing fluid to confuse predators, and some species flash patterns to find mates in the dark.",
    MAIN,
    ["Most deep-sea animals produce light, which they use for a variety of purposes.",
     "Some shrimp release glowing fluid to confuse predators.",
     "Scientists filmed deep-sea animals off the coast of California in 2017.",
     "Deep-sea fish use light mainly to find mates."],
-   "The text says most deep-sea animals make light and then lists several uses for it. The last choice is wrong because mate-finding is just one of several uses.")
+   "The text says most deep-sea animals make light and then lists several uses for it, which is the choice “Most deep-sea animals produce light, which they…”. The choice “Deep-sea fish use light mainly to find…” is wrong because mate-finding is just one of several uses.")
 MI(3, "More than ninety years after her death, many of Marie Curie's notebooks, papers, and even her cookbook remain radioactive, contaminated by the radium she handled for years without protection. In France, they are kept in lead-lined boxes, and researchers who wish to consult them must sign a waiver and wear protective clothing. Radium-226, the form she worked with most, takes about 1,600 years for half of it to decay, so the materials will remain hazardous for centuries to come.",
    MAIN,
    ["Because of the radium Marie Curie handled, many of her personal materials remain radioactive and must be handled with special precautions.",
@@ -436,13 +436,13 @@ MI(3, "Astronauts who see Earth from orbit often describe a sudden shift in how 
     "Frank White interviewed dozens of astronauts in the 1980s.",
     "Earth's atmosphere looks like a thin blue line from space.",
     "All astronauts become environmental activists after returning to Earth."],
-   "The text describes the shift in perspective astronauts experience and its lasting effects on some of them. The last choice overstates (&ldquo;all&rdquo;); the others are details.")
+   "The text describes the shift in perspective astronauts experience and its lasting effects on some of them, as the choice “Seeing Earth from space has led many…” says. The choice “All astronauts become environmental activists after returning…” overstates (&ldquo;all&rdquo;); the others are details.")
 MI(2, "When an octopus is threatened, it can squirt a cloud of dark ink into the water. The ink hides the octopus as it escapes, and some scientists think the dark blob may also distract a predator, which attacks the cloud instead of the fleeing animal. The ink also contains a chemical that can irritate a predator's eyes and dull its sense of smell, making the octopus harder to track.",
    "According to the text, what is one way octopus ink helps an octopus escape?",
    ["It can dull a predator's sense of smell, making the octopus harder to track.", "It makes the octopus swim faster.",
     "It poisons and kills predators.", "It changes the color of the octopus's skin."],
    "The text says the ink contains a chemical that can dull a predator's sense of smell, making the octopus harder to follow. It never says the ink kills predators or speeds up the octopus.")
-IN(2, "A scholar examining a poet's handwritten drafts finds that the final line of nearly every poem was rewritten many times, sometimes more than a dozen, while the other lines were rarely changed after the first draft. The scholar concludes that the poet",
+IN(2, "A scholar examining one poet's handwritten drafts finds that the final line of nearly every one of her poems was rewritten many times, sometimes more than a dozen, while the other lines were rarely changed after the first draft. The scholar concludes that the poet",
    ["probably considered the endings of her poems especially important.", "never revised any of her poems.",
     "wrote the final lines of her poems first.", "was dissatisfied with most of her published poems."],
    "&ldquo;probably considered the endings of her poems especially important.&rdquo; is the modest conclusion: she reworked final lines far more than any others. The drafts show heavy revision, so &ldquo;never revised&rdquo; is false, and nothing shows the order she wrote lines in or how she felt about published work.")

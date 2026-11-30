@@ -146,13 +146,13 @@ Q(id="PSD-13", domain="PSD", skill=IF, diff=1, desmos=False, reasoning=True,
           r"&ldquo;Exactly 54%&rdquo; ignores the uncertainty. The statement about the 400 sampled voters is wrong because the sample percentage is exactly 54%. The &ldquo;proves&rdquo; statement overstates the result (&ldquo;proves&rdquo;) and switches the population from registered voters to all residents.")
 
 Q(id="PSD-14", domain="PSD", skill=IF, diff=2, desmos=False, reasoning=True,
-  stem=r"A researcher wanted to estimate the average number of hours of sleep per night of high school students in a state. The researcher surveyed 250 randomly selected students from the members of one high school's varsity sports teams. The mean was 7.1 hours. Which of the following is the most appropriate conclusion?",
+  stem=r"A researcher wanted to estimate the average number of hours of sleep per night of high school students in a state. The researcher surveyed 250 randomly selected members of varsity sports teams at high schools in one county. The mean was 7.1 hours. Which of the following is the most appropriate conclusion?",
   choices=["The mean sleep of all high school students in the state is about 7.1 hours.",
            "The mean sleep of all high school students in the state is less than 7.1 hours.",
            "The results can't be generalized to all high school students in the state, because the sample was not selected at random from that population.",
            "The sample size of 250 is too small to draw any conclusion about any group."],
   answer="C", verify=None,
-  explain=r"A sample supports conclusions only about the population it was randomly selected from: here, varsity athletes at one school. "
+  explain=r"A sample supports conclusions only about the population it was randomly selected from: here, varsity athletes in one county. "
           r"That group is not representative of all high school students in the state. 250 is a reasonable sample size for the population that was actually sampled, so the claim that the sample is too small is wrong.")
 
 Q(id="PSD-15", domain="PSD", skill=EV, diff=2, desmos=False, reasoning=True,

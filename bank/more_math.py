@@ -279,7 +279,7 @@ Q(id="MM-34", domain="GEO", skill="Circles", diff=2, desmos=True,
   answer="6", verify=lambda: sqrt(7 + 5 ** 2 + 2 ** 2),
   explain=r"Complete the square for each variable: \((x^2-10x+25)+(y^2+4y+4)=7+25+4\), so \((x-5)^2+(y+2)^2=36\). The radius is \(\sqrt{36}=6\). "
           r"Answering 36 (\(r^2\)) or forgetting to add 25 and 4 to the right side are the common mistakes.",
-  tip=r"Type the equation exactly as given. Click the leftmost and rightmost points, \((-1,-2)\) and \((11,-2)\): the diameter is 12, so the radius is 6.")
+  tip=r"Type the equation exactly as given, then add the line <code>y=-2</code> through the middle of the circle and click where it crosses the circle: \((-1,-2)\) and \((11,-2)\). The diameter is 12, so the radius is 6.")
 
 Q(id="MM-35", domain="GEO", skill="Lines, angles, and triangles", diff=2, desmos=False,
   stem=r"In triangle \(ABC\), point \(D\) is on side \(\overline{AB}\) and point \(E\) is on side \(\overline{AC}\), so that \(\overline{DE}\) is parallel to \(\overline{BC}\). If \(AD=6\), \(DB=9\), and \(DE=8\), what is the length of \(\overline{BC}\)?",

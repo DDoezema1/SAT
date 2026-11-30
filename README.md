@@ -183,6 +183,8 @@ node tools/check_render.js      # compile every math snippet with KaTeX
 node tools/test_engine.js       # grading, adaptivity, pacing, and scoring tests
 node tools/e2e.js               # drives the Math page in a browser (needs Playwright)
 node tools/e2e_rw.js            # drives the Reading & Writing page
+node tools/e2e_edge.js          # reloads mid-test, time running out, two tabs, switching students, full storage
+node tools/sim_students.js math # simulated students: six months of practice through the real engine (also: rw)
 ```
 
 Math goes inside `\( ... \)` or `\[ ... \]`. A plain `$` is just a dollar sign.
@@ -193,4 +195,6 @@ Math goes inside `\( ... \)` or `\[ ... \]`. A plain `$` is just a dollar sign.
 - Target times per question: 1:00 for Medium, 1:30 for Hard, 2:00 for Very hard. A correct answer more than 30% over its target is counted as "slow".
 - Most geometry questions describe their figures in words; 13 math questions (FIG-01 to FIG-13) include a drawn graph, chart, or diagram.
 - The bank has enough questions for about seven or eight full-length tests (both sections) without repeating a question, plus many short timed sets. Once a student has seen everything at her level, the app re-serves trouble spots first.
+- Progress is saved in the browser on this device (about 150–200 KB per subject per student after six months of daily practice; browsers allow about 5 MB). If the browser's storage ever fills, the app keeps the latest 40 sessions question by question and the older ones as summary statistics, and warns once if it still can't save. Safari on iPhone and iPad may clear a site's saved data after about a week without a visit, so export a backup from the Parent area now and then.
+- Using the app in two tabs at once is safe: each tab picks up the other's saved progress. Keep one session going at a time per student, though; only one in-progress session can be resumed.
 - This is an independent practice tool and isn't affiliated with or endorsed by College Board. SAT is a trademark of College Board.

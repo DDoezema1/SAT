@@ -32,7 +32,7 @@ Q(id="RW-SEC-02", domain="SEC", skill="Boundaries", diff=2, rule="clauses",
   stem=CONV, choices=["dance,&rdquo;", "dance&rdquo;:", "dance,&rdquo; and,", "dance&rdquo;"], answer="B",
   explain="The second clause explains <i>how</i> the dance communicates location, and both clauses are complete, so a colon fits: &ldquo;dance&rdquo;:&rdquo;. A comma alone is a comma splice, &ldquo;and,&rdquo; puts a comma in the wrong place, and no punctuation makes a run-on.")
 
-Q(id="RW-SEC-03", domain="SEC", skill="Boundaries", diff=3, rule="clauses",
+Q(id="RW-SEC-03", domain="SEC", skill="Boundaries", diff=2, rule="clauses",
   passage=f"<p>Architect Zaha Hadid became the first woman to win the Pritzker Architecture Prize in {B} her designs, known for their sweeping curves, include the aquatics center built for the 2012 London Olympics.</p>",
   stem=CONV, choices=["2004,", "2004, and", "2004, which", "2004"], answer="B",
   explain="Two independent clauses need a comma plus a coordinating conjunction: &ldquo;2004, and&rdquo;. A comma alone is a splice, &ldquo;which her designs include&hellip;&rdquo; is ungrammatical here, and no punctuation is a run-on.")
@@ -40,7 +40,7 @@ Q(id="RW-SEC-03", domain="SEC", skill="Boundaries", diff=3, rule="clauses",
 Q(id="RW-SEC-04", domain="SEC", skill="Boundaries", diff=3, rule="however",
   passage=f"<p>Early critics dismissed the novel as too experimental to find an {B} within a decade, it had become required reading in many university literature courses.</p>",
   stem=CONV, choices=["audience, however,", "audience; however,", "audience, however;", "audience however,"], answer="B",
-  explain="&ldquo;However&rdquo; can't join two complete sentences on its own. The semicolon must come <i>before</i> it, ending the first clause, and a comma follows it: &ldquo;audience; however,&rdquo;. &ldquo;audience, however;&rdquo; would attach &ldquo;however&rdquo; to the wrong clause and reverse the logic.")
+  explain="&ldquo;However&rdquo; can't join two complete sentences on its own. The semicolon must come <i>before</i> it, ending the first clause, and a comma follows it: &ldquo;audience; however,&rdquo;. &ldquo;audience, however;&rdquo; attaches &ldquo;however&rdquo; to the first clause, but the contrast is between the critics' dismissal and the novel's later success, so &ldquo;however&rdquo; must open the second clause. &ldquo;audience, however,&rdquo; is a comma splice, and &ldquo;audience however,&rdquo; is a run-on.")
 
 Q(id="RW-SEC-05", domain="SEC", skill="Boundaries", diff=2, rule="clauses",
   passage=f"<p>The Great Pacific Garbage Patch is not a solid island of floating {B} consists mostly of tiny plastic particles suspended in the water, which makes it difficult to see even from a ship passing through it.</p>",
@@ -53,7 +53,7 @@ Q(id="RW-SEC-06", domain="SEC", skill="Boundaries", diff=2, rule="colon",
   explain="A complete sentence introduces a list, so a colon is correct: &ldquo;event:&rdquo;. A semicolon must be followed by a complete sentence, and the list isn't one. A comma creates a confusing run-on list. A colon after &ldquo;such as&rdquo; is always wrong.")
 
 Q(id="RW-SEC-07", domain="SEC", skill="Boundaries", diff=3, rule="colon",
-  passage=f"<p>The museum's new exhibit on twentieth-century Mexican art focuses on painters who helped shape the country's cultural identity after the Mexican Revolution. It features works by {B} Frida Kahlo, Diego Rivera, and Rufino Tamayo.</p>",
+  passage=f"<p>One museum's new exhibit on twentieth-century Mexican art focuses on painters who helped shape the country's cultural identity after the Mexican Revolution. It features works by {B} Frida Kahlo, Diego Rivera, and Rufino Tamayo.</p>",
   stem=CONV, choices=["artists such as:", "artists such as", "artists, such as:", "artists; such as"], answer="B",
   explain="&ldquo;Works by artists such as&rdquo; isn't a complete sentence, so no colon can follow it, and a semicolon can't either. The phrase flows straight into its list: &ldquo;artists such as&rdquo;.")
 
@@ -224,7 +224,7 @@ Q(id="RW-EXP-01", domain="EXPR", skill="Transitions", diff=2, rule="transitions"
   stem=TRANS, choices=["For example,", "However,", "Nevertheless,", "In contrast,"], answer="A",
   explain="The saguaro is a specific case of the general claim about desert plants storing water, so the relationship is example: &ldquo;For example,&rdquo;.")
 
-Q(id="RW-EXP-02", domain="EXPR", skill="Transitions", diff=3, rule="transitions",
+Q(id="RW-EXP-02", domain="EXPR", skill="Transitions", diff=2, rule="transitions",
   passage=f"<p>Because octopuses are solitary animals that rarely interact, scientists long assumed that they had little capacity to learn from one another. {B} a 1992 study found that octopuses could learn to choose an object of a particular color simply by watching another octopus do so.</p>",
   stem=TRANS, choices=["Similarly,", "Therefore,", "However,", "Moreover,"], answer="C",
   explain="The study's finding contradicts the long-held assumption, so the relationship is contrast: &ldquo;However,&rdquo;.")
@@ -232,7 +232,7 @@ Q(id="RW-EXP-02", domain="EXPR", skill="Transitions", diff=3, rule="transitions"
 Q(id="RW-EXP-03", domain="EXPR", skill="Transitions", diff=3, rule="transitions",
   passage=f"<p>The city's new subway line opened two years late and cost nearly twice its original budget. {B} ridership in its first year exceeded projections by 40 percent, and city officials now describe the project as a success.</p>",
   stem=TRANS, choices=["Still,", "Consequently,", "For instance,", "Likewise,"], answer="A",
-  explain="The second sentence acknowledges the problems but presents a positive outcome despite them. That's a concession: &ldquo;Still,&rdquo;. The delays didn't <i>cause</i> high ridership, so &ldquo;Consequently&rdquo; is wrong.")
+  explain="The sentence with the blank acknowledges the problems but presents a positive outcome despite them. That's a concession: &ldquo;Still,&rdquo;. The delays didn't <i>cause</i> high ridership, so &ldquo;Consequently&rdquo; is wrong.")
 
 Q(id="RW-EXP-04", domain="EXPR", skill="Transitions", diff=2, rule="transitions",
   passage=f"<p>Some species of bamboo can grow more than 30 inches in a single day. {B} these species can reach their full height in just a few months, far faster than any tree.</p>",
@@ -252,7 +252,7 @@ Q(id="RW-EXP-06", domain="EXPR", skill="Transitions", diff=3, rule="transitions"
 Q(id="RW-EXP-07", domain="EXPR", skill="Transitions", diff=3, rule="transitions",
   passage=f"<p>The theory of plate tectonics holds that Earth's outer shell is divided into large rigid plates that move slowly over the hotter, softer layer beneath them. {B} the continents are not fixed in place but drift, typically a few centimeters each year.</p>",
   stem=TRANS, choices=["In other words,", "Nevertheless,", "By contrast,", "Previously,"], answer="A",
-  explain="The second sentence restates the theory's meaning in plainer terms, so &ldquo;In other words,&rdquo;.")
+  explain="The sentence with the blank restates the theory's meaning in plainer terms, so &ldquo;In other words,&rdquo;.")
 
 # ====================================================================== Rhetorical synthesis
 Q(id="RW-EXP-08", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synthesis",
@@ -266,7 +266,7 @@ Q(id="RW-EXP-08", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="syn
            "In 1811&ndash;1812, Anning and her brother found the first correctly identified ichthyosaur skeleton.",
            "Anning made important discoveries in 1811&ndash;1812 and in 1823."],
   answer="B",
-  explain="The goal asks for an <i>obstacle</i> she faced <i>despite</i> her achievements. Only the second choice pairs an achievement with an obstacle (&ldquo;Although&hellip; she was barred&rdquo;). The others are accurate but list only facts or achievements.")
+  explain="The goal asks for an <i>obstacle</i> she faced <i>despite</i> her achievements. Only the choice “Although Anning discovered the first complete plesiosaur…” pairs an achievement with an obstacle (&ldquo;Although&hellip; she was barred&rdquo;). The others are accurate but list only facts or achievements.")
 
 Q(id="RW-EXP-09", domain="EXPR", skill="Rhetorical Synthesis", diff=3, rule="synthesis",
   passage=notes(["The Svalbard Global Seed Vault is a secure facility built into a mountain on a Norwegian island in the Arctic.",
@@ -280,7 +280,7 @@ Q(id="RW-EXP-09", domain="EXPR", skill="Rhetorical Synthesis", diff=3, rule="syn
            "The Svalbard Global Seed Vault, a secure facility on a Norwegian Arctic island, stores backup seed samples from around the world to protect crop diversity in case of disasters.",
            "Opened in 2008, the vault is located on an island in the Arctic."],
   answer="C",
-  explain="An unfamiliar audience needs to know <i>what</i> the vault is and <i>why</i> it exists. Only the third choice gives both: a secure facility that stores backup seeds to protect crop diversity. The others assume the reader already knows what the vault is.")
+  explain="An unfamiliar audience needs to know <i>what</i> the vault is and <i>why</i> it exists. Only the choice “The Svalbard Global Seed Vault, a secure…” gives both: a secure facility that stores backup seeds to protect crop diversity. The others assume the reader already knows what the vault is.")
 
 Q(id="RW-EXP-10", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synthesis",
   passage=notes(["The Hubble Space Telescope was launched in 1990.",
@@ -295,7 +295,7 @@ Q(id="RW-EXP-10", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="syn
            "Hubble observes mainly visible and ultraviolet light, while Webb observes mainly infrared light.",
            "Both Hubble and Webb are space telescopes that orbit far above Earth's surface."],
   answer="B",
-  explain="The goal is a difference in <i>location</i>. The second choice contrasts their positions (&ldquo;Whereas&rdquo;). The first choice gives a difference in launch dates, the third a difference in light, and the fourth a similarity.")
+  explain="The goal is a difference in <i>location</i>. The choice “Whereas Hubble orbits Earth about 540 kilometers…” contrasts their positions (&ldquo;Whereas&rdquo;). The choice “Hubble was launched in 1990, and Webb…” gives a difference in launch dates, the choice “Hubble observes mainly visible and ultraviolet light,…” a difference in light, and the choice “Both Hubble and Webb are space telescopes…” a similarity.")
 
 Q(id="RW-EXP-11", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synthesis",
   passage=notes(["The Rosetta Stone was found in 1799 near the town of Rashid (Rosetta) in Egypt.",
@@ -309,7 +309,7 @@ Q(id="RW-EXP-11", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="syn
            "The Rosetta Stone is inscribed in hieroglyphic, Demotic, and ancient Greek scripts.",
            "Because the Rosetta Stone carries the same decree in hieroglyphs and in ancient Greek, a language scholars could already read, it gave them a key for decoding the hieroglyphs."],
   answer="D",
-  explain="The goal asks <i>why</i> it helped. Only the last choice gives the reason: the same text appears in a language scholars could already read. The third choice lists the scripts but never says why that mattered.")
+  explain="The goal asks <i>why</i> it helped. Only the choice “Because the Rosetta Stone carries the same…” gives the reason: the same text appears in a language scholars could already read. The choice “The Rosetta Stone is inscribed in hieroglyphic,…” lists the scripts but never says why that mattered.")
 
 Q(id="RW-EXP-12", domain="EXPR", skill="Rhetorical Synthesis", diff=3, rule="synthesis",
   passage=notes(["Emily Dickinson (1830&ndash;1886) published fewer than a dozen poems during her lifetime.",
@@ -322,7 +322,7 @@ Q(id="RW-EXP-12", domain="EXPR", skill="Rhetorical Synthesis", diff=3, rule="syn
            "Kafka's friend Max Brod published <i>The Trial</i> instead of burning it.",
            "Dickinson was born in 1830, more than fifty years before Kafka was born in 1883."],
   answer="B",
-  explain="Only the second choice states something the two writers <i>share</i> (&ldquo;Both&hellip;&rdquo;): much of their writing was published only after they died, which both sets of notes support. The first and fourth choices present differences, and the third is about Kafka alone.")
+  explain="Only the choice “Both Dickinson and Kafka had much of…” states something the two writers <i>share</i> (&ldquo;Both&hellip;&rdquo;): much of their writing was published only after they died, which both sets of notes support. The choices “Dickinson published fewer than a dozen poems,…” and “Dickinson was born in 1830, more than…” present differences, and the choice “Kafka's friend Max Brod published The Trial…” is about Kafka alone.")
 
 Q(id="RW-EXP-13", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synthesis",
   passage=notes(["A pangram is a sentence that uses every letter of the alphabet at least once.",
@@ -335,11 +335,11 @@ Q(id="RW-EXP-13", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="syn
            "A pangram, such as &ldquo;The quick brown fox jumps over the lazy dog,&rdquo; is a sentence that uses every letter of the alphabet at least once.",
            "Pangrams are useful for testing typewriters and keyboards."],
   answer="C",
-  explain="The goal has two parts, a definition and an example. Only the third choice does both. The others give an example or a use without defining the term.")
+  explain="The goal has two parts, a definition and an example. Only the choice “A pangram, such as ‘The quick brown…” does both. The others give an example or a use without defining the term.")
 
 # ====================================================================== Craft and Structure
 Q(id="RW-CRF-01", domain="CRAFT", skill="Words in Context", diff=2, rule="wordsincontext",
-  passage=f"<p>Although the senator's speech ran for nearly an hour, her central argument was {B} she believed that public libraries deserved more funding, and she said so plainly and repeatedly.</p>",
+  passage=f"<p>Although the senator's speech ran for nearly an hour, her central argument was {B}: she believed that public libraries deserved more funding, and she said so plainly and repeatedly.</p>",
   stem=WORD, choices=["convoluted", "straightforward", "ambiguous", "tentative"], answer="B",
   explain="The colon introduces a description of the argument: she said it &ldquo;plainly and repeatedly.&rdquo; Your own word might be &ldquo;simple,&rdquo; which matches &ldquo;straightforward.&rdquo; &ldquo;Although&rdquo; contrasts the argument with the long speech.")
 
@@ -351,13 +351,13 @@ Q(id="RW-CRF-02", domain="CRAFT", skill="Words in Context", diff=3, rule="wordsi
 Q(id="RW-CRF-03", domain="CRAFT", skill="Words in Context", diff=3, rule="wordsincontext",
   passage="<p>The photographer's large prints of glaciers collapsing into the sea are arresting: in the gallery, visitors often stand in front of a single image for several minutes without moving on.</p>",
   stem="As used in the text, what does the word &ldquo;arresting&rdquo; most nearly mean?",
-  choices=["stopping", "captivating", "detaining", "alarming"], answer="B",
-  explain="The colon explains the word: visitors are held by the images for minutes. That means they are &ldquo;captivating&rdquo;. &ldquo;Stopping&rdquo; and &ldquo;detaining&rdquo; are the common-meaning traps.")
+  choices=["seizing", "captivating", "detaining", "alarming"], answer="B",
+  explain="The colon explains the word: visitors are held by the images for minutes. That means they are &ldquo;captivating&rdquo;. &ldquo;Seizing&rdquo; and &ldquo;detaining&rdquo; describe what a police officer does, the common meaning of &ldquo;arrest,&rdquo; so they're the traps.")
 
 Q(id="RW-CRF-04", domain="CRAFT", skill="Words in Context", diff=3, rule="wordsincontext",
   passage=f"<p>Reporters hoping for a clear answer were disappointed: the committee's report was notably {B} offering no firm recommendations and hedging nearly every claim with qualifications.</p>",
   stem=WORD, choices=["equivocal,", "incisive,", "exhaustive,", "partisan,"], answer="A",
-  explain="The report offered &ldquo;no firm recommendations&rdquo; and hedged every claim, so it was vague and noncommittal: &ldquo;equivocal,&rdquo;. &ldquo;Incisive&rdquo; means the opposite (sharp and clear).")
+  explain="The report offered &ldquo;no firm recommendations&rdquo; and hedged nearly every claim, so it was vague and noncommittal: &ldquo;equivocal,&rdquo;. &ldquo;Incisive&rdquo; means the opposite (sharp and clear).")
 
 Q(id="RW-CRF-05", domain="CRAFT", skill="Text Structure and Purpose", diff=3, rule="structure",
   passage="<p>In April 1815, Mount Tambora in present-day Indonesia produced the largest volcanic eruption in recorded history. The ash and sulfur gases it sent into the atmosphere lowered temperatures around the world, and the following year, 1816, became known in parts of Europe and North America as &ldquo;the Year Without a Summer.&rdquo; Snow fell in New England in June, and crops failed across both continents. Some historians have even linked the gloomy weather to the creation of Mary Shelley's <i>Frankenstein</i>, which she began writing that summer while kept indoors by cold, stormy weather near Lake Geneva.</p>",
@@ -446,7 +446,7 @@ Q(id="RW-INF-04", domain="INFO", skill="Command of Evidence", diff=3, rule="quan
            "Buses remained the second most common way to travel in both years.",
            "The share of trips made by car fell from 72 percent to 54 percent."],
   answer="B",
-  explain="The claim compares the bicycle increase to the car decline. The bicycle share rose by 6 percentage points while the car share fell by 8 percentage points: 6 of the 8 points is &ldquo;most.&rdquo; The walking and bus choices are accurate but don't address the claim, and the last choice misreads 64 as 54.")
+  explain="The claim compares the bicycle increase to the car decline. The bicycle share rose by 6 percentage points while the car share fell by 8 percentage points: 6 of the 8 points is &ldquo;most.&rdquo; The walking and bus choices are accurate but don't address the claim, and the choice “The share of trips made by car…” misreads 64 as 54.")
 
 Q(id="RW-INF-05", domain="INFO", skill="Inferences", diff=3, rule="inference",
   passage=f"<p>Many crops rely on bees for pollination. Tomato flowers release pollen most effectively when they are vibrated, a process called buzz pollination. Bumblebees grab the flowers and vibrate their flight muscles to shake the pollen loose, but honeybees cannot perform buzz pollination. In greenhouse studies, tomato plants visited by bumblebees produced larger fruit than plants left to pollinate without bees. These findings suggest that {B}</p>",
@@ -476,7 +476,7 @@ Q(id="RW-INF-07", domain="INFO", skill="Inferences", diff=2, rule="inference",
            "Mercury has a thicker atmosphere than Venus does.",
            "Venus is actually closer to the Sun than Mercury is."],
   answer="A",
-  explain="&ldquo;However&rdquo; signals that the expectation (Venus is cooler) is wrong, and &ldquo;traps heat so effectively&rdquo; explains why: Venus's surface is hotter than Mercury's. The second choice contradicts the &ldquo;thick clouds&rdquo; that reflect light, and the last choice contradicts the first sentence.")
+  explain="&ldquo;However&rdquo; signals that the expectation (Venus is cooler) is wrong, and &ldquo;traps heat so effectively&rdquo; explains why: Venus's surface is hotter than Mercury's. The choice “Venus reflects less sunlight than any other…” contradicts the &ldquo;thick clouds&rdquo; that reflect light, and the choice “Venus is actually closer to the Sun…” contradicts the first sentence.")
 
 Q(id="RW-INF-08", domain="INFO", skill="Central Ideas and Details", diff=2, rule="mainidea",
   passage="<p>Tardigrades are microscopic animals that can survive conditions that would kill most other life forms. When their surroundings dry out, they curl into a dehydrated state called a tun and slow their metabolism almost to a stop. In this state, tardigrades have survived extreme cold, intense radiation, and even, in a 2007 experiment, exposure to the vacuum of space, reviving once they were rehydrated.</p>",
@@ -496,7 +496,7 @@ Q(id="RW-INF-09", domain="INFO", skill="Central Ideas and Details", diff=3, rule
            "The narrator believes that newcomers to a neighborhood should share their views with local families.",
            "Families in the neighborhood resent wealthy newcomers and avoid them."],
   answer="A",
-  explain="The narrator is ironic: the &ldquo;truth&rdquo; is really the families' assumption, made &ldquo;however little known&rdquo; the man's own feelings may be. So the main idea is that local families assume he'll marry one of their daughters, whatever his wishes. The second choice takes the ironic first sentence literally, which is the classic trap.")
+  explain="The narrator is ironic: the &ldquo;truth&rdquo; is really the families' assumption, made &ldquo;however little known&rdquo; the man's own feelings may be. So the main idea is the choice “Local families assume that any wealthy single man…”: they expect him to marry one of their daughters, whatever his wishes. The choice “Wealthy single men always want to find…” takes the ironic first sentence literally, which is the classic trap.")
 
 Q(id="RW-INF-10", domain="INFO", skill="Central Ideas and Details", diff=2, rule="mainidea",
   passage="<p>For centuries, sailors navigated by the stars, but determining longitude at sea remained a dangerous guessing game. Finding longitude required knowing the exact time at a reference location while far from it, and pendulum clocks failed on rolling ships. In the eighteenth century, English clockmaker John Harrison spent decades building a series of increasingly precise sea clocks, or marine chronometers. His fourth design, completed in 1759, kept time accurately enough on long voyages to make reliable longitude measurements possible.</p>",
@@ -506,7 +506,7 @@ Q(id="RW-INF-10", domain="INFO", skill="Central Ideas and Details", diff=2, rule
            "Pendulum clocks were the most accurate timekeeping devices of the eighteenth century.",
            "Harrison completed his fourth sea clock design in 1759."],
   answer="A",
-  explain="The text sets up a problem (longitude) and presents its solution (Harrison's accurate sea clocks). The first choice covers both. The second and fourth choices are details, and the third contradicts the text, since pendulum clocks failed at sea.")
+  explain="The text sets up a problem (longitude) and presents its solution (Harrison's accurate sea clocks). The choice “John Harrison's marine chronometers solved the long-standing…” covers both. The choices “Sailors in earlier centuries relied mainly on…” and “Harrison completed his fourth sea clock design…” are details, and the choice “Pendulum clocks were the most accurate timekeeping…” contradicts the text, since pendulum clocks failed at sea.")
 
 
 # ====================================================================== Calibration additions
@@ -574,7 +574,7 @@ Q(id="RW-CRF-19", domain="CRAFT", skill="Text Structure and Purpose", diff=2, ru
            "To compare Maathai's work with the work of other Nobel Peace Prize winners",
            "To explain how the trees planted by the program are used for firewood"],
   answer="A",
-  explain="The text presents the Green Belt Movement and stresses that Maathai saw it as &ldquo;more than an environmental project,&rdquo; because it gave women income and a voice. The first choice captures both parts. No argument about the &ldquo;most effective&rdquo; method is made, no comparison appears, and firewood is a minor detail.")
+  explain="The text presents the Green Belt Movement and stresses that Maathai saw it as &ldquo;more than an environmental project,&rdquo; because it gave women income and a voice. The choice “To describe an environmental program and show…” captures both parts. No argument about the &ldquo;most effective&rdquo; method is made, no comparison appears, and firewood is a minor detail.")
 
 Q(id="RW-CRF-20", domain="CRAFT", skill="Text Structure and Purpose", diff=3, rule="structure",
   passage="<p>The Venus flytrap's leaves snap shut when an insect touches the small trigger hairs on their inner surface. A single touch, however, is not enough: the trap closes only if a second hair is touched within about 20 seconds of the first. This two-touch requirement likely keeps the plant from wasting energy by closing on raindrops or bits of debris that brush against it only once.</p>",
@@ -594,7 +594,7 @@ Q(id="RW-INF-11", domain="INFO", skill="Inferences", diff=2, rule="inference",
            "white-crowned sparrows cannot learn songs from recordings.",
            "adult sparrows deliberately teach songs to young birds through demonstration."],
   answer="A",
-  explain="Birds that heard adult songs early developed normal songs, and birds that didn't developed abnormal ones, so hearing adult songs early in life is important for typical songs. The second choice is contradicted (the isolated birds' songs were abnormal), the third is contradicted (recordings worked), and the text never says adults teach deliberately.")
+  explain="Birds that heard adult songs early developed normal songs, and birds that didn't developed abnormal ones, so hearing adult songs early in life is important for typical songs. The choice “all songbirds are born knowing the songs…” is contradicted (the isolated birds' songs were abnormal), the choice “white-crowned sparrows cannot learn songs from recordings” is contradicted (recordings worked), and the text never says adults teach deliberately.")
 
 Q(id="RW-INF-12", domain="INFO", skill="Inferences", diff=3, rule="inference",
   passage=f"<p>Coral reefs cover less than 1 percent of the ocean floor, yet they are home to roughly a quarter of all known marine species. Because so many species depend on such a small area, {B}</p>",
@@ -616,7 +616,7 @@ Q(id="RW-INF-13", domain="INFO", skill="Command of Evidence", diff=3, rule="quan
            "Wind production was highest in 2020.",
            "Solar produced more electricity than wind in every year shown."],
   answer="A",
-  explain="&ldquo;Overtook&rdquo; requires wind to be ahead first and solar to be ahead later. Only the first choice shows both: wind led in 2018 (14 vs. 12), and solar led in 2019 and 2020. The second and third choices are true but don't show solar passing wind. The last choice is false, because wind led in 2018.")
+  explain="&ldquo;Overtook&rdquo; requires wind to be ahead first and solar to be ahead later. Only the choice “Wind produced more electricity than solar in…” shows both: wind led in 2018 (14 vs. 12), and solar led in 2019 and 2020. The choices “Solar production increased every year from 2018…” and “Wind production was highest in 2020” are true but don't show solar passing wind. The choice “Solar produced more electricity than wind in…” is false, because wind led in 2018.")
 
 Q(id="RW-SEC-37", domain="SEC", skill="Form, Structure, and Sense", diff=2, rule="tense",
   passage=f"<p>The first transcontinental railroad in the United States was completed in May 1869. By that time, workers {B} nearly 2,000 miles of track across mountains, deserts, and plains, connecting the eastern rail network to California.</p>",
@@ -628,7 +628,7 @@ Q(id="RW-SEC-38", domain="SEC", skill="Form, Structure, and Sense", diff=2, rule
   stem=CONV, choices=["captures", "has captured", "captured", "will capture"], answer="C",
   explain="The passage describes a mission that is over (&ldquo;orbited,&rdquo; &ldquo;ended &hellip; in 2017&rdquo;), so the simple past matches: &ldquo;captured&rdquo;. The present, present perfect, and future forms don't fit a finished past mission.")
 
-Q(id="RW-SEC-39", domain="SEC", skill="Form, Structure, and Sense", diff=3, rule="verbform",
+Q(id="RW-SEC-39", domain="SEC", skill="Form, Structure, and Sense", diff=2, rule="verbform",
   passage=f"<p>After examining the chemical makeup of the glass ingots recovered from the ancient shipwreck, the archaeologists {B} that the glass had most likely been produced in workshops hundreds of miles from where the ship sank.</p>",
   stem=CONV, choices=["concluding", "to conclude", "concluded", "having concluded"], answer="C",
   explain="The subject &ldquo;the archaeologists&rdquo; needs a main verb, and only &ldquo;concluded&rdquo; is a finite verb. The other choices leave the sentence without one, making it a fragment.")

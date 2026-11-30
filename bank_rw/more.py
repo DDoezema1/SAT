@@ -35,17 +35,17 @@ Q(id="RW-M-03", domain="EXPR", skill="Transitions", diff=1, rule="transitions",
 Q(id="RW-M-04", domain="EXPR", skill="Transitions", diff=2, rule="transitions",
   passage=f"<p>Linguists classify Basque, which is spoken by several hundred thousand people in northern Spain and southwestern France, as a language isolate. {B} Basque has no demonstrated relationship to any other living language, including the Spanish and French spoken all around it.</p>",
   stem=TRANS, choices=["In other words,", "In contrast,", "Meanwhile,", "Regardless,"], answer="A",
-  explain="The second sentence explains what &ldquo;language isolate&rdquo; means; it says the same thing in plainer terms. That's restatement: &ldquo;In other words,&rdquo;.")
+  explain="The sentence with the blank explains what &ldquo;language isolate&rdquo; means; it says the same thing in plainer terms. That's restatement: &ldquo;In other words,&rdquo;.")
 
 Q(id="RW-M-05", domain="EXPR", skill="Transitions", diff=2, rule="transitions",
   passage=f"<p>The first transatlantic telegraph cable, completed in 1858, carried messages painfully slowly, and it failed completely after about three weeks. {B} its brief success convinced investors that a lasting connection between Europe and North America was possible, and a durable cable was laid in 1866.</p>",
   stem=TRANS, choices=["Even so,", "As a result,", "For example,", "Likewise,"], answer="A",
-  explain="The first sentence gives the cable's failures; the second gives a positive outcome <i>despite</i> them. That's concession: &ldquo;Even so,&rdquo;. The failures didn't <i>cause</i> investors' confidence, so &ldquo;As a result&rdquo; is wrong.")
+  explain="The sentence before the blank gives the cable's failures; the sentence with the blank gives a positive outcome <i>despite</i> them. That's concession: &ldquo;Even so,&rdquo;. The failures didn't <i>cause</i> investors' confidence, so &ldquo;As a result&rdquo; is wrong.")
 
 Q(id="RW-M-06", domain="EXPR", skill="Transitions", diff=2, rule="transitions",
   passage=f"<p>Planting trees along city streets lowers summer air temperatures, because the trees shade pavement that would otherwise absorb and radiate heat. {B} the trees' roots and leaves soak up rainwater that would otherwise rush into storm drains, which reduces flooding during heavy storms.</p>",
   stem=TRANS, choices=["Moreover,", "Similarly,", "Thus,", "Instead,"], answer="A",
-  explain="The second sentence adds a second, different benefit of street trees. That's addition: &ldquo;Moreover,&rdquo;. &ldquo;Similarly&rdquo; would need a parallel situation, not just another benefit, and nothing in the first benefit causes the second, so &ldquo;Thus&rdquo; is wrong.")
+  explain="The sentence with the blank adds a second, different benefit of street trees. That's addition: &ldquo;Moreover,&rdquo;. &ldquo;Similarly&rdquo; would need a parallel situation, not just another benefit, and nothing in the first benefit causes the second, so &ldquo;Thus&rdquo; is wrong.")
 
 Q(id="RW-M-07", domain="EXPR", skill="Transitions", diff=2, rule="transitions",
   passage=f"<p>In a Shakespearean sonnet, the final two lines often deliver a twist that makes readers rethink the twelve lines before them. {B} many of O. Henry's short stories end with a surprise that changes the meaning of everything that came before it.</p>",
@@ -75,7 +75,7 @@ Q(id="RW-M-10", domain="EXPR", skill="Rhetorical Synthesis", diff=1, rule="synth
            "Bessie Coleman was the first African American woman and the first Native American woman to earn a pilot's license.",
            "In 1921, Bessie Coleman became a licensed pilot who later performed in air shows."],
   answer="A",
-  explain="The goal has two parts: <i>where</i> (France) and <i>why</i> (U.S. flight schools wouldn't admit her). Only the first choice gives both. The others are accurate, but none explains why she went abroad.")
+  explain="The goal has two parts: <i>where</i> (France) and <i>why</i> (U.S. flight schools wouldn't admit her). Only the choice “Because flight schools in the United States…” gives both. The others are accurate, but none explains why she went abroad.")
 
 Q(id="RW-M-11", domain="EXPR", skill="Rhetorical Synthesis", diff=1, rule="synthesis",
   passage=notes(["The Great Barrier Reef is the world's largest coral reef system.",
@@ -88,7 +88,7 @@ Q(id="RW-M-11", domain="EXPR", skill="Rhetorical Synthesis", diff=1, rule="synth
            "Queensland, Australia, is home to the Great Barrier Reef.",
            "The Great Barrier Reef is a coral reef system off the coast of Australia."],
   answer="A",
-  explain="The goal is <i>size</i>. Only the first choice gives size information: more than 2,900 reefs stretching about 2,300 kilometers. The others give only its location.")
+  explain="The goal is <i>size</i>. Only the choice “The Great Barrier Reef, made up of…” gives size information: more than 2,900 reefs stretching about 2,300 kilometers. The others give only its location.")
 
 Q(id="RW-M-12", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synthesis",
   passage=notes(["The Sahara is a desert in northern Africa.",
@@ -102,7 +102,7 @@ Q(id="RW-M-12", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synth
            "Winter temperatures in the Gobi, a desert in China and Mongolia, can fall below &minus;40&deg;C.",
            "Both the Sahara and the Gobi are deserts, and each covers more than a million square kilometers."],
   answer="A",
-  explain="The goal is a <i>difference in size</i>. Only the first choice compares the two areas (about seven times as large). The second choice states a difference in location, and the last choice states a similarity.")
+  explain="The goal is a <i>difference in size</i>. Only the choice “At about 9.2 million square kilometers, the…” compares the two areas (about seven times as large). The choice “The Sahara is in northern Africa, while…” states a difference in location, and the choice “Both the Sahara and the Gobi are…” states a similarity.")
 
 Q(id="RW-M-13", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synthesis",
   passage=notes(["From 1856 to 1863, Gregor Mendel bred thousands of pea plants.",
@@ -116,7 +116,7 @@ Q(id="RW-M-13", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synth
            "In Mendel's experiments, traits appeared in predictable ratios, such as 3 to 1.",
            "Mendel's work on pea plants was largely ignored until 1900."],
   answer="A",
-  explain="The goal is Mendel's <i>conclusion</i>, not his method, his data, or what happened to his work. Only the first choice states what he concluded. The 3-to-1 ratio is the evidence that led to it.")
+  explain="The goal is Mendel's <i>conclusion</i>, not his method, his data, or what happened to his work. Only the choice “Mendel concluded that traits are passed from…” states what he concluded. The 3-to-1 ratio is the evidence that led to it.")
 
 Q(id="RW-M-14", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synthesis",
   passage=notes(["Louis Braille (1809&ndash;1852) lost his sight in a childhood accident.",
@@ -129,7 +129,7 @@ Q(id="RW-M-14", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synth
            "In the Braille system, each character is a cell of up to six raised dots.",
            "Louis Braille was only 15 years old when he developed his system."],
   answer="A",
-  explain="A <i>purpose</i> answers &ldquo;what is it for?&rdquo; Only the first choice says what the system does: it lets people who are blind read and write by touch. Describing how the cells work is not the same as explaining the purpose.")
+  explain="A <i>purpose</i> answers &ldquo;what is it for?&rdquo; Only the choice “Louis Braille developed his system of raised…” says what the system does: it lets people who are blind read and write by touch. Describing how the cells work is not the same as explaining the purpose.")
 
 Q(id="RW-M-15", domain="EXPR", skill="Rhetorical Synthesis", diff=3, rule="synthesis",
   passage=notes(["Octavia E. Butler (1947&ndash;2006) wrote the novel <i>Kindred</i> (1979).",
@@ -144,7 +144,7 @@ Q(id="RW-M-15", domain="EXPR", skill="Rhetorical Synthesis", diff=3, rule="synth
            "Butler's fiction often explores race and power, whereas Le Guin's often explores gender and society.",
            "Le Guin's <i>The Left Hand of Darkness</i> was published ten years before Butler's <i>Kindred</i>."],
   answer="A",
-  explain="The goal is a similarity in <i>themes</i>. Only the first choice names a shared theme: using imagined settings to examine real social issues. The awards are a similarity between the writers, but not between the themes of their work, and the third choice emphasizes a difference.")
+  explain="The goal is a similarity in <i>themes</i>. Only the choice “Both Octavia E. Butler and Ursula K. Le Guin used…” names a shared theme: using imagined settings to examine real social issues. The awards are a similarity between the writers, but not between the themes of their work, and the choice “Butler's fiction often explores race and power,…” emphasizes a difference.")
 
 Q(id="RW-M-16", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synthesis",
   passage=notes(["Tu Youyou is a Chinese pharmaceutical chemist.",
@@ -158,7 +158,7 @@ Q(id="RW-M-16", domain="EXPR", skill="Rhetorical Synthesis", diff=2, rule="synth
            "Artemisinin-based drugs have saved millions of lives.",
            "In the 1970s, Tu Youyou searched ancient Chinese medical texts."],
   answer="A",
-  explain="An unfamiliar audience needs to know <i>who</i> made the discovery, <i>what</i> it is, and what it's <i>for</i>. Only the first choice gives all three. The others mention the prize, the drugs, or the search without saying what was discovered.")
+  explain="An unfamiliar audience needs to know <i>who</i> made the discovery, <i>what</i> it is, and what it's <i>for</i>. Only the choice “Chinese chemist Tu Youyou discovered artemisinin, a…” gives all three. The others mention the prize, the drugs, or the search without saying what was discovered.")
 
 # ====================================================================== Boundaries
 Q(id="RW-M-17", domain="SEC", skill="Boundaries", diff=1, rule="clauses",
@@ -188,10 +188,10 @@ Q(id="RW-M-20", domain="SEC", skill="Boundaries", diff=2, rule="clauses",
 Q(id="RW-M-21", domain="SEC", skill="Boundaries", diff=2, rule="however",
   passage=f"<p>Hummingbirds have one of the highest metabolic rates of any animal relative to their body {B} to survive cold nights without food, many species enter torpor, a deep, sleep-like state in which body temperature and heart rate drop sharply.</p>",
   stem=CONV, choices=["size; consequently,", "size, consequently,", "size consequently,", "size, consequently"], answer="A",
-  explain="&ldquo;Consequently&rdquo; can't join two complete sentences with commas alone. Put a semicolon before it and a comma after: &ldquo;size; consequently,&rdquo;. The comma versions are comma splices.")
+  explain="&ldquo;Consequently&rdquo; can't join two complete sentences with commas alone. Put a semicolon before it and a comma after: &ldquo;size; consequently,&rdquo;. The versions with only commas are comma splices, and &ldquo;size consequently,&rdquo; with no punctuation is a run-on.")
 
 Q(id="RW-M-22", domain="SEC", skill="Boundaries", diff=2, rule="possessive",
-  passage=f"<p>Two research teams, one in Brazil and one in Kenya, independently tested the same drought-resistant variety of beans. Both {B} findings were published in the same issue of the journal, and the results were strikingly similar.</p>",
+  passage=f"<p>Two research teams, one in Brazil and one in Kenya, independently tested the same drought-resistant variety of beans. Both {B} findings were published in the same issue of a scientific journal, and the results were strikingly similar.</p>",
   stem=CONV, choices=["teams'", "team's", "teams", "teams's"], answer="A",
   explain="The findings belong to the teams (more than one, as &ldquo;Both&rdquo; shows), so use the plural possessive: &ldquo;teams'&rdquo;. &ldquo;team's&rdquo; is singular, and &ldquo;teams&rdquo; with no apostrophe isn't possessive.")
 
@@ -371,7 +371,7 @@ Q(id="RW-M-43", domain="INFO", skill="Command of Evidence", diff=1, rule="quant"
            "In 2022, the library lent 3,650 print books and 3,400 e-books.",
            "In every year from 2019 to 2022, more print books than e-books were borrowed."],
   answer="A",
-  explain="The claim is that e-book loans increased <i>every year</i>, so the support must show each year's e-book number going up. Only the first choice does: 1,100, then 2,300, 2,900, and 3,400. "
+  explain="The claim is that e-book loans increased <i>every year</i>, so the support must show each year's e-book number going up. Only the choice “E-book loans rose from 1,100 in 2019…” does: 1,100, then 2,300, 2,900, and 3,400. "
           "The other choices are accurate but describe print books or a single year.")
 
 Q(id="RW-M-44", domain="INFO", skill="Command of Evidence", diff=2, rule="quant",
@@ -385,8 +385,8 @@ Q(id="RW-M-44", domain="INFO", skill="Command of Evidence", diff=2, rule="quant"
            "In 2023, paper had the highest recycling rate of any material, at 61%.",
            "The glass recycling rate fell from 33% in 2015 to 30% in 2023."],
   answer="A",
-  explain="The claim has two parts: plastic's rate more than doubled, <i>and</i> it stayed the lowest. Only the first choice supports both (9% to 21%, and 21% is below every other 2023 rate). "
-          "The second choice shows the increase but not that plastic stayed lowest.")
+  explain="The claim has two parts: plastic's rate more than doubled, <i>and</i> it stayed the lowest. Only the choice “The plastic recycling rate rose from 9% in 2015 to 21% in 2023, but…” supports both (9% to 21%, and 21% is below every other 2023 rate). "
+          "The choice “The plastic recycling rate rose from 9% in 2015 to 21% in 2023, the…” shows the increase but not that plastic stayed lowest.")
 
 Q(id="RW-M-45", domain="INFO", skill="Command of Evidence", diff=3, rule="quant",
   passage="<p>A student grew bean plants in three types of soil, giving half the plants in each soil type a fertilizer and the other half none, and measured their growth after six weeks. The student concludes that the fertilizer's effect on growth depended strongly on the type of soil.</p>"
@@ -398,8 +398,8 @@ Q(id="RW-M-45", domain="INFO", skill="Command of Evidence", diff=3, rule="quant"
            "Unfertilized plants grew the most in loam, reaching 18 centimeters.",
            "Fertilized plants in loam grew 24 centimeters, more than any other group of plants."],
   answer="A",
-  explain="&ldquo;Depended on the type of soil&rdquo; means the fertilizer's <i>effect</i> (the difference it made) varied from soil to soil. Only the first choice compares those effects: 9 centimeters in sandy soil but just 1 in clay. "
-          "Fertilized plants growing more in every soil shows the fertilizer helped, not that its effect varied, and the last two choices describe single groups.")
+  explain="&ldquo;Depended on the type of soil&rdquo; means the fertilizer's <i>effect</i> (the difference it made) varied from soil to soil. Only the choice “In sandy soil, fertilized plants grew 9…” compares those effects: 9 centimeters in sandy soil but just 1 in clay. "
+          "Fertilized plants growing more in every soil shows the fertilizer helped, not that its effect varied, and the choices “Unfertilized plants grew the most in loam,…” and “Fertilized plants in loam grew 24 centimeters,…” describe single groups.")
 
 Q(id="RW-M-46", domain="INFO", skill="Inferences", diff=1, rule="inference",
   passage=f"<p>Sloths move so slowly that algae grow in their fur, giving them a greenish tint. In the forest canopy where sloths live, this greenish coloring makes them harder to pick out among the leaves. Since harpy eagles, one of the sloth's main predators, hunt largely by sight, the algae in a sloth's fur {B}</p>",
@@ -438,7 +438,7 @@ Q(id="RW-M-49", domain="INFO", skill="Central Ideas and Details", diff=1, rule="
            "Komodo dragons are the largest lizards in the world, growing up to 3 meters long.",
            "Deer and pigs often escape from Komodo dragons."],
   answer="A",
-  explain="Most of the text describes how the Komodo dragon hunts: ambush, then venom that weakens prey. The first choice covers the whole text. Its location and its size are single details, and the text says escaped prey may still be tracked down.")
+  explain="Most of the text describes how the Komodo dragon hunts: ambush, then venom that weakens prey. The choice “The Komodo dragon is a large lizard…” covers the whole text. Its location and its size are single details, and the text says escaped prey may still be tracked down.")
 
 Q(id="RW-M-50", domain="INFO", skill="Central Ideas and Details", diff=2, rule="mainidea",
   passage="<p>The following text is from Louisa May Alcott's 1868 novel <i>Little Women</i>.</p>"
@@ -452,16 +452,16 @@ Q(id="RW-M-50", domain="INFO", skill="Central Ideas and Details", diff=2, rule="
            "Amy is the only sister who feels that the family's situation is unfair.",
            "The sisters argue about how to spend the little money the family has."],
   answer="A",
-  explain="Jo, Meg, and Amy each complain about having no money or pretty things, and Beth answers that they have their parents and one another. The first choice captures that contrast. "
+  explain="Jo, Meg, and Amy each complain about having no money or pretty things, and Beth answers that they have their parents and one another. The choice “While three of the sisters complain about…” captures that contrast. "
           "There are no presents to expect, Jo and Meg complain too, and no one discusses how to spend money.")
 
 Q(id="RW-M-51", domain="INFO", skill="Central Ideas and Details", diff=3, rule="mainidea",
-  passage="<p>In the late 1940s, geochemist Clair Patterson set out to determine the age of Earth by measuring lead in meteorites. His early measurements made no sense: his samples kept showing far more lead than they should have. Patterson traced the problem to contamination. Lead was everywhere, in the air, the water, and the dust of his laboratory, so he built one of the first ultraclean laboratories to keep it out. In 1956 he published an age for Earth of about 4.55 billion years, a figure still accepted today. The contamination puzzle stayed with him, though. He went on to show that most of the lead in the environment came from leaded gasoline, and his decades of campaigning helped lead to the fuel's eventual ban.</p>",
+  passage="<p>In the late 1940s, geochemist Clair Patterson set out to determine the age of Earth by measuring lead in tiny samples of ancient rock and, later, meteorites. His early measurements made no sense: his samples kept showing far more lead than they should have. Patterson traced the problem to contamination. Lead was everywhere, in the air, the water, and the dust of his laboratory, so he built one of the first ultraclean laboratories to keep it out. In 1956 he published an age for Earth of about 4.55 billion years, a figure still accepted today. The contamination puzzle stayed with him, though. He went on to show that most of the lead in the environment came from leaded gasoline, and his decades of campaigning helped lead to the fuel's eventual ban.</p>",
   stem=MAIN,
   choices=["A problem that Patterson encountered while measuring Earth's age led him both to solve that problem and to expose a widespread environmental hazard.",
            "Patterson's estimate of Earth's age is still accepted today.",
            "Lead contamination made it impossible for scientists in the 1940s to measure the age of Earth.",
            "Leaded gasoline was banned because it interfered with scientific measurements."],
   answer="A",
-  explain="The text follows one thread: contamination first blocked Patterson's measurement, he solved it to date Earth, and the same puzzle led him to expose lead pollution from gasoline. The first choice covers all of that. "
+  explain="The text follows one thread: contamination first blocked Patterson's measurement, he solved it to date Earth, and the same puzzle led him to expose lead pollution from gasoline. The choice “A problem that Patterson encountered while measuring…” covers all of that. "
           "The accepted age is one detail; contamination didn't make the measurement impossible (he succeeded), and the gasoline ban was about pollution, not lab measurements.")

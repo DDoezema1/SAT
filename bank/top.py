@@ -163,7 +163,7 @@ Q(id="TOP-17", domain="ADV", skill=NF, diff=2, desmos=True,
   stem=r"An investment earns 4.5% interest, compounded annually. What is the least whole number of years after which the value of the investment will be at least double its initial value?",
   choices=[r"\(14\)", r"\(15\)", r"\(16\)", r"\(22\)"], vals=[14, 15, 16, 22], answer="C", verify=_t17,
   explain=r"Solve \(1.045^n\ge2\). \(1.045^{15}\approx1.935\), which is not yet double, and \(1.045^{16}\approx2.022\). So 16 years. "
-          r"(22 is the trap from \(100\div4.5\), which ignores compounding.)",
+          r"(22 is the trap from \(100\div4.5\approx22.2\) rounded down, which ignores compounding.)",
   tip=r"Graph \(y=1.045^x\) and \(y=2\). They intersect at \(x\approx15.75\), so the first whole year is 16.")
 
 Q(id="TOP-21", domain="ADV", skill=NF, diff=2, desmos=False,
@@ -303,7 +303,7 @@ Q(id="TOP-23", domain="PSD", skill=D1, diff=2, desmos=True,
   choices=["2, 4, 6, 8, 10", "1, 5, 6, 7, 11", "4, 5, 6, 7, 8", "1, 1, 6, 11, 11"], answer="D", verify=_t23,
   explain=r"Standard deviation measures typical distance from the mean. In 1, 1, 6, 11, 11, four of the five values are 5 away from the mean, more than in any other set. "
           r"(1, 5, 6, 7, 11 has the same range, but most of its values are clustered near 6.)",
-  tip=r"Type <code>stdev([1,1,6,11,11])</code> (and the same for each set) into Desmos: 4.47 for D, compared with 3.16, 3.16, and 1.58. Desmos also has <code>mean()</code>, <code>median()</code>, and <code>stdevp()</code>.")
+  tip=r"Type <code>stdevp([1,1,6,11,11])</code> (and the same for each set) into Desmos: 4.47 for D, compared with 2.83, 3.22, and 1.41 for the others. (<code>stdev()</code> gives the sample version, slightly larger for every set, with the same order.)")
 
 # --------------------------------------------------------------------------- Geometry & Trig
 def _t08():
@@ -336,11 +336,13 @@ Q(id="TOP-18", domain="GEO", skill=CI, diff=3, desmos=True,
   tip=r"Graph both circles and click the two intersections: \((4,3)\) and \((4,-3)\). They're 6 apart vertically.")
 
 def _t22():
-    T = Line(Point(10, 0), Point(4, 8))
-    return Point(0, 0).distance(T)
+    T = Line(Point(10, 0), Point(6, 8))
+    d = Point(0, 0).distance(T)
+    return "ABCD"[[bool((v - d).simplify() == 0) for v in (2 * sqrt(5), 8, 4 * sqrt(5), 10)].index(True)]
 
-Q(id="TOP-22", domain="GEO", skill=LT, diff=3, desmos=False,
-  stem=r"In the \(xy\)-plane, a triangle has vertices at \((0,0)\), \((10,0)\), and \((4,8)\). What is the length of the altitude from \((0,0)\) to the opposite side?",
-  answer="8", verify=_t22,
-  explain=r"Area using the base on the \(x\)-axis: \(\frac12(10)(8)=40\). The side opposite \((0,0)\) runs from \((10,0)\) to \((4,8)\) and has length \(\sqrt{36+64}=10\). "
-          r"The same area with that side as the base: \(\frac12(10)h=40\), so \(h=8\).")
+Q(id="TOP-22", domain="GEO", skill=LT, diff=2, desmos=False,
+  stem=r"In the \(xy\)-plane, a triangle has vertices at \((0,0)\), \((10,0)\), and \((6,8)\). What is the length of the altitude from \((0,0)\) to the opposite side?",
+  choices=[r"\(2\sqrt5\)", r"\(8\)", r"\(4\sqrt5\)", r"\(10\)"], answer="C", verify=_t22,
+  explain=r"Area using the base on the \(x\)-axis: \(\frac12(10)(8)=40\). The side opposite \((0,0)\) runs from \((10,0)\) to \((6,8)\) and has length \(\sqrt{16+64}=\sqrt{80}=4\sqrt5\). "
+          r"The same area with that side as the base: \(\frac12(4\sqrt5)h=40\), so \(h=\frac{80}{4\sqrt5}=\frac{20}{\sqrt5}=4\sqrt5\approx8.94\). "
+          r"\(8\) is the trap: it's the altitude from \((6,8)\) down to the \(x\)-axis, not the one the question asks for.")

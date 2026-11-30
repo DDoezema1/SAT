@@ -33,12 +33,17 @@ jobs:
         run: node tools/check_render.js
       - name: "Engine tests (grading, adaptivity, scoring)"
         run: node tools/test_engine.js
+      - name: "Simulated students: six months of practice in each subject"
+        run: |
+          node tools/sim_students.js math
+          node tools/sim_students.js rw
       - name: "End-to-end browser test"
         run: |
           npx --yes playwright@1.48.2 install --with-deps chromium
           npm install --no-save playwright@1.48.2
           node e2e.js
           node e2e_rw.js
+          node e2e_edge.js
         working-directory: tools
 
   deploy:

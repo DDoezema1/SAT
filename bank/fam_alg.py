@@ -1,4 +1,6 @@
 """Algebra question families (ids FA-xxx). See famkit.py for how families are verified."""
+import re
+
 import sympy as sp
 from sympy import Rational as R, Eq, solve, floor, ceiling, Line, Point
 
@@ -17,7 +19,7 @@ def frac(num, den):
 
 
 # ---------------------------------------------------------------- 1. equations with fractions
-for (a, b, c, d, e, f, g, diff) in [(3, 5, 4, 1, -2, 6, 2, 2), (2, -3, 5, 1, 4, 3, -1, 2), (5, 1, 6, 2, -3, 4, 3, 3), (4, -7, 3, 3, 1, 5, 1, 3)]:
+for (a, b, c, d, e, f, g, diff) in [(3, 5, 4, 1, -2, 6, 2, 2), (2, -3, 5, 1, 4, 3, -1, 2), (5, 1, 6, 2, -3, 4, 3, 2), (4, -7, 3, 3, 1, 5, 1, 2)]:
     L_ = sp.ilcm(c, f)
     lhs = sp.expand(L_ // c * (a * x + b) - L_ // f * (d * x + e))
     sol = solve(Eq(lhs, g * L_), x)[0]
@@ -29,7 +31,7 @@ for (a, b, c, d, e, f, g, diff) in [(3, 5, 4, 1, -2, 6, 2, 2), (2, -3, 5, 1, 4, 
               rf"\({L_ // c}({lin(a, b)})-{L_ // f}({lin(d, e)})={T(g * L_)}\). "
               rf"Distribute carefully, including the minus sign in front of the second group: \({sp.latex(lhs)}={T(g * L_)}\), so \(x={T(sol)}\). "
               rf"Forgetting to distribute the minus sign to the \({T(abs(e))}\) is the most common error.",
-      tip=r"Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click it, or type <code>x</code> into a table to see the exact value.")
+      tip=r"Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click where it crosses the \(x\)-axis to read the solution as a decimal, then type the fraction choices into Desmos to see which one matches.")
 
 # ---------------------------------------------------------------- 2. infinitely many / no solution
 for (a, b, c, d, kind, diff) in [(4, 3, -2, -5, "inf", 2), (3, 2, 5, 4, "inf", 2), (5, -2, 3, 7, "none", 3), (6, 1, -4, -2, "none", 3)]:
@@ -67,23 +69,24 @@ CTX3 = [
      "What will the balance be, in dollars, after {x3} months?", 4, 1310, 10, 1640, 18),
 ]
 for (s1, s2, x1, y1, x2, y2, x3) in CTX3:
+    unit = re.search(r"(hour|minute|month)s", s1).group(1)
     y1, y2 = R(str(y1)), R(str(y2))
     m = (y2 - y1) / (x2 - x1)
     val = y1 + m * (x3 - x1)
-    F(P, 3, domain="ALG", skill=SKF, diff=2, desmos=True,
+    F(P, 3, domain="ALG", skill=SKF, diff=2, desmos=True, decimals=True,
       stem=s1.format(x1=x1, y1=D(y1).replace("{,}", ","), x2=x2, y2=D(y2).replace("{,}", ",")) + " " + s2.format(x3=x3),
       mc=pick(val, [y1 - m * (x3 - x1), y1 + m * x3, y2]), answer=A(val),
       verify=(lambda x1=x1, y1=y1, x2=x2, y2=y2, x3=x3: Line(Point(x1, y1), Point(x2, y2)).intersection(Line(Point(x3, 0), Point(x3, 1)))[0].y),
-      explain=rf"The rate of change is \(\frac{{{D(y2)}-{D(y1)}}}{{{x2}-{x1}}}={D(m)}\) per unit of time. "
-              rf"From \({x1}\) to \({x3}\) is \({x3 - x1}\) units, so the value changes by \({x3 - x1}\times({D(m)})={D(m * (x3 - x1))}\): "
+      explain=rf"The rate of change is \(\frac{{{D(y2)}-{D(y1)}}}{{{x2}-{x1}}}={D(m)}\) per {unit}. "
+              rf"From \({x1}\) to \({x3}\) is \({x3 - x1}\) {unit}s, so the value changes by \({x3 - x1}\times({D(m)})={D(m * (x3 - x1))}\): "
               rf"\({D(y1)}+({D(m * (x3 - x1))})={D(val)}\).",
-      tip=r"Make a table with the two points and type <code>y_1 ~ m x_1 + b</code>, then evaluate <code>m*X+b</code> at the requested time.")
+      tip=rf"Make a table with the two points and type <code>y_1 ~ m x_1 + b</code>, then type <code>m*{x3}+b</code> to evaluate the model at \({x3}\) {unit}s.")
 
 # ---------------------------------------------------------------- 4. shifted linear function
 for (m, b, h, kk) in [(2, -5, 3, 4), (-3, 7, -2, -1), (R(1, 2), 4, 6, -3)]:
     g = m * (x - h) + b + kk
     xi = solve(Eq(g, 0), x)[0]
-    F(P, 4, domain="ALG", skill=SKF, diff=3, desmos=True,
+    F(P, 4, domain="ALG", skill=SKF, diff=2, desmos=True,
       stem=rf"The function \(f\) is defined by \(f(x)={lin(m, b)}\). The function \(g\) is defined by \(g(x)=f({lin(1, -h)}){const(kk)}\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?",
       mc=pick(xi, [solve(Eq(m * (x + h) + b + kk, 0), x)[0], solve(Eq(m * (x - h) + b, 0), x)[0], solve(Eq(m * x + b, 0), x)[0]]), answer=A(xi),
       verify=(lambda m=m, b=b, h=h, kk=kk: solve(Eq((m * x + b).subs(x, x - h) + kk, 0), x)[0]),
@@ -92,7 +95,7 @@ for (m, b, h, kk) in [(2, -5, 3, 4), (-3, 7, -2, -1), (R(1, 2), 4, 6, -3)]:
       tip=r"Define <code>f(x)=...</code> in Desmos, then graph <code>g(x)=f(x-h)+k</code> with the given numbers and click the \(x\)-intercept.")
 
 # ---------------------------------------------------------------- 5. x-intercept of a line through two points
-for (p1, p2, diff) in [((-2, 7), (4, -2), 2), ((1, -3), (6, 7), 2), ((-5, -4), (3, 2), 2), ((2, 9), (8, 5), 3)]:
+for (p1, p2, diff) in [((-2, 7), (4, -2), 2), ((1, -3), (6, 7), 2), ((-5, -4), (3, 2), 2), ((2, 9), (8, 5), 2)]:
     ln = Line(Point(*p1), Point(*p2))
     xi = ln.intersection(Line(Point(0, 0), Point(1, 0)))[0].x
     m = R(p2[1] - p1[1], p2[0] - p1[0])
@@ -214,7 +217,7 @@ for (s, cap, fixed, per, kind) in CTX10:
         ex = (rf"After \(m\) months the first gym costs \({T(fee)}+{m1}m\) and the second costs \({m2}m\). The second is greater when \({m2}m\gt{T(fee)}+{m1}m\), "
               rf"so \({m2 - m1}m\gt{T(fee)}\) and \(m\gt{D(R(fee, m2 - m1), 2)}\). The first whole month that works is \({T(ans)}\). "
               rf"(At \({T(ans - 1)}\) months the costs are \({T(fee + m1 * (ans - 1))}\) and \({T(m2 * (ans - 1))}\); at \({T(ans)}\) they are \({T(fee + m1 * ans)}\) and \({T(m2 * ans)}\).)")
-    F(P, 10, domain="ALG", skill=SKI, diff=2 if kind != "cross" else 3, desmos=False, stem=st, mc=pick(ans, {"max": [ans + 1, ans - 1, floor(R(cap, per))], "min_pct": [ceiling(R(cap) / R(per, 100)), ceiling(R(cap + fixed) / R(per, 100)), ans / 10],
+    F(P, 10, domain="ALG", skill=SKI, diff=2, desmos=False, stem=st, mc=pick(ans, {"max": [ans + 1, ans - 1, floor(R(cap, per))], "min_pct": [ceiling(R(cap) / R(per, 100)), ceiling(R(cap + fixed) / R(per, 100)), ans / 10],
                  "max_lb": [ans + 1, ans - 1, floor(R(cap, per))], "cross": [ans - 1, ans + 1, floor(R(cap, fixed))]}[kind]), answer=A(ans), verify=vf, explain=ex)
 
 # ---------------------------------------------------------------- 11. which point satisfies a system of inequalities
@@ -240,7 +243,7 @@ for (i1, i2, pts) in SYS11:
       tip=r"Type both inequalities into Desmos (<code>&lt;=</code> for \(\le\)) and the four points; the right one sits in the overlapping shaded region. A dashed boundary line means points on it don't count.")
 
 # ---------------------------------------------------------------- 12. change in y from a change in x
-for (a, b, c, dx, diff) in [(4, 3, 60, 6, 2), (5, 2, 40, 8, 2), (3, 7, 84, 14, 3)]:
+for (a, b, c, dx, diff) in [(4, 3, 60, 6, 2), (5, 2, 40, 8, 2), (3, 7, 84, 14, 2)]:
     dy = R(-a * dx, b)
     F(P, 12, domain="ALG", skill=SK2, diff=diff, desmos=False,
       stem=rf"The equation \({a}x+{b}y={c}\) relates two quantities \(x\) and \(y\). If \(x\) increases by \({dx}\), by how much does \(y\) decrease?",
@@ -256,24 +259,26 @@ for (lo, a, b, hi, strict_lo, strict_hi) in [(-7, 3, -4, 14, True, False), (-9, 
     s1 = r"\lt " if strict_lo else r"\le "
     s2 = r"\lt " if strict_hi else r"\le "
     bnd = sorted([R(lo - b, a), R(hi - b, a)])
+    # after dividing, the sign that was next to lo ends up on the low side only when a > 0
+    l1, l2 = (s1, s2) if a > 0 else (s2, s1)
     F(P, 13, domain="ALG", skill=SKI, diff=2 if a > 0 else 3, desmos=False,
       stem=rf"How many integers \(x\) satisfy \({T(lo)}{s1}{lin(a, b)}{s2}{T(hi)}\)?",
       mc=pick(len(sols), [len(sols) + 1, len(sols) - 1, len(sols) + 2]), answer=str(len(sols)),
       verify=(lambda lo=lo, a=a, b=b, hi=hi, sl=strict_lo, sh=strict_hi: len([n for n in range(-1000, 1001)
               if (lo < a * n + b if sl else lo <= a * n + b) and (a * n + b < hi if sh else a * n + b <= hi)])),
       explain=rf"{'Add' if b < 0 else 'Subtract'} \({T(abs(b))}\) {'to' if b < 0 else 'from'} all three parts and divide by \({a}\){' (dividing by a negative number reverses both inequality signs)' if a < 0 else ''}: "
-              rf"\(x\) lies between \({T(bnd[0])}\) and \({T(bnd[1])}\), with the endpoints included or not as the original signs say. "
+              rf"\({T(bnd[0])}{l1}x{l2}{T(bnd[1])}\). "
               rf"The integers that work are \({sols[0]}\) through \({sols[-1]}\): \({len(sols)}\) integers. Check each endpoint against the original inequality before counting it.")
 
 # ---------------------------------------------------------------- 14. one-step linear models (Medium)
 CTX14 = [
     ("A phone plan charges \\(\\$35\\) per month plus \\(\\$0.10\\) for each text message. One month's bill was \\(\\$47.40\\). How many text messages were sent that month?", 35, R("0.10"), R("47.40")),
     ("A plumber charges a \\(\\$75\\) visit fee plus \\(\\$60\\) per hour. A repair cost \\(\\$255\\) in all. How many hours did the repair take?", 75, 60, 255),
-    ("A taxi ride costs \\(\\$3.50\\) plus \\(\\$2.25\\) per mile. A ride cost \\(\\$24.20\\). How many miles long was the ride?", R("3.50"), R("2.25"), R("24.20")),
+    ("A taxi ride costs \\(\\$3.50\\) plus \\(\\$2.50\\) per mile. A ride cost \\(\\$26.50\\). How many miles long was the ride?", R("3.50"), R("2.50"), R("26.50")),
     ("A pool holds \\(1{,}200\\) gallons of water when a hose begins filling it at a rate of \\(15\\) gallons per minute. After how many minutes will the pool hold \\(3{,}000\\) gallons?", 1200, 15, 3000),
 ]
 for (s, fixed, rate, total) in CTX14:
     ans = (total - fixed) / rate
-    F(P, 14, domain="ALG", skill=SK1, diff=1, desmos=False, stem=s, mc=pick(ans, [R(total) / rate, R(total + fixed) / rate, ans + 10]), answer=A(ans),
+    F(P, 14, domain="ALG", skill=SK1, diff=1, desmos=False, decimals=True, stem=s, mc=pick(ans, [R(total) / rate, R(total + fixed) / rate, ans + 10]), answer=A(ans),
       verify=(lambda fixed=fixed, rate=rate, total=total: solve(Eq(fixed + rate * x, total), x)[0]),
       explain=rf"Write the equation \({D(fixed)}+{D(rate)}x={D(total)}\). Subtract \({D(fixed)}\): \({D(rate)}x={D(total - fixed)}\). Divide: \(x={D(ans)}\).")

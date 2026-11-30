@@ -35,7 +35,7 @@ for (a, b) in [(20, 25), (60, 25), (25, 30), (10, 10)]:
               rf"So \(m={D(1 + R(a, 100))}({D(1 - R(b, 100))}q)={D(p / 100)}q\), which is \({D(p)}\%\) of \(q\). Enter {A(p)}{' or ' + D(p) if not sp.nsimplify(p).is_Integer else ''}.")
 
 # ---------------------------------------------------------------- 3. unit conversions (including squared and cubed units)
-F(P, 3, domain="PSD", skill=SKR, diff=3, desmos=False,
+F(P, 3, domain="PSD", skill=SKR, diff=1, desmos=False,
   stem=r"A rectangular room measures \(15\) feet by \(12\) feet. Carpet costs \(\$27\) per square yard. What is the cost, in dollars, of carpet to cover the entire floor of the room? \((1\text{ yard}=3\text{ feet})\)",
   mc=[1620, 180, 60], answer="540", verify=lambda: R(15 * 12, 3 * 3) * 27,
   explain=r"The area is \(15\times12=180\) square feet. One square yard is \(3\times3=9\) square feet, so the area is \(\frac{180}{9}=20\) square yards, and the cost is \(20\times\$27=\$540\). "
@@ -44,11 +44,11 @@ F(P, 3, domain="PSD", skill=SKR, diff=2, desmos=False,
   stem=r"A train travels at a constant speed of \(90\) kilometers per hour. What is this speed in meters per second?",
   mc=[324, 1500, 150], answer="25", verify=lambda: R(90 * 1000, 3600),
   explain=r"\(90\) kilometers is \(90{,}000\) meters, and 1 hour is \(3{,}600\) seconds: \(\frac{90{,}000}{3{,}600}=25\) meters per second.")
-F(P, 3, domain="PSD", skill=SKR, diff=3, desmos=False,
+F(P, 3, domain="PSD", skill=SKR, diff=1, desmos=False,
   stem=r"A leaky faucet drips at a constant rate of \(15\) milliliters per minute. How many liters of water drip from the faucet in one week? \((1\text{ liter}=1{,}000\text{ milliliters})\)",
   mc=[R("15.12"), 1512, R("21.6")], answer="756/5", verify=lambda: R(15 * 60 * 24 * 7, 1000),
   explain=r"One week is \(7\times24\times60=10{,}080\) minutes. \(15\times10{,}080=151{,}200\) milliliters, which is \(151.2\) liters. Enter 151.2 or 756/5.")
-F(P, 3, domain="PSD", skill=SKR, diff=3, desmos=False,
+F(P, 3, domain="PSD", skill=SKR, diff=2, desmos=False,
   stem=r"A storage box is \(2\) feet long, \(3\) feet wide, and \(4\) feet high. What is the volume of the box in cubic inches? \((1\text{ foot}=12\text{ inches})\)",
   mc=[288, 3456, 24], answer="41472", verify=lambda: (2 * 12) * (3 * 12) * (4 * 12),
   explain=r"Convert each dimension first: \(24\), \(36\), and \(48\) inches. The volume is \(24\times36\times48=41{,}472\) cubic inches. "
@@ -113,7 +113,7 @@ for (intro, cols, rows, given, q, want, noun) in TABLES6:
     head = "<tr><th></th>" + "".join(f"<th>{c}</th>" for c in cols) + "<th>Total</th></tr>"
     body = "".join(f"<tr><th>{name}</th>" + "".join(f"<td>{v}</td>" for v in vals_) + f"<td>{sum(vals_)}</td></tr>" for name, vals_ in rows)
     foot = "<tr><th>Total</th>" + "".join(f"<td>{sum(r[i] for r in grid)}</td>" for i in range(len(cols))) + f"<td>{total}</td></tr>"
-    F(P, 6, domain="PSD", skill=SKB, diff=2 if given[0] == "row" else 3, desmos=False,
+    F(P, 6, domain="PSD", skill=SKB, diff=1, desmos=False,
       stem=intro + TB + head + body + foot + "</table>" + q,
       choices=[rf"\({T(v)}\)" for v in vals], vals=vals, answer="A",
       verify=(lambda grid=grid, given=given, want=want: R(grid[want[1]][given[1]], sum(r[given[1]] for r in grid)) if given[0] == "col"
@@ -173,25 +173,25 @@ for (intro, q, est, moe, opts, unit) in MOE9:
 
 # ---------------------------------------------------------------- 10. comparing standard deviations
 SD10 = [([10, 20, 30, 40, 50], [28, 29, 30, 31, 32]), ([5, 5, 5, 5, 9], [1, 3, 5, 7, 9]), ([3, 7, 11, 15], [103, 107, 111, 115])]
-for (la, lb) in SD10:
+for (la, lb), sddiff in zip(SD10, [1, 2, 2]):
     sa, sb = statistics.pstdev(la), statistics.pstdev(lb)
     cmp_ = 0 if abs(sa - sb) < 1e-9 else (1 if sa > sb else 2)
     key = {1: "A", 2: "B", 0: "C"}[cmp_]
     why = {1: "List A's values are spread far from their mean, while List B's are bunched close to theirs",
            2: "List B's values are spread out across its whole range, while most of List A's values are identical",
            0: "List B is List A with 100 added to every value. Adding a constant shifts the data but doesn't change how spread out it is"}[cmp_]
-    F(P, 10, domain="PSD", skill=SK1, diff=3, desmos=True,
+    F(P, 10, domain="PSD", skill=SK1, diff=sddiff, desmos=True,
       stem=rf"List A: \({', '.join(map(str, la))}\)<br>List B: \({', '.join(map(str, lb))}\)<br>Which statement correctly compares the standard deviations of the two lists?",
       choices=["The standard deviation of List A is greater.", "The standard deviation of List B is greater.",
-               "The two lists have the same standard deviation.", "The standard deviations can't be compared because the lists have different means."],
+               "The two lists have the same standard deviation.", "The standard deviations can't be compared without more information."],
       answer=key,
       verify=(lambda la=la, lb=lb: {1: "A", 2: "B", 0: "C"}[0 if abs(statistics.pstdev(la) - statistics.pstdev(lb)) < 1e-9 else (1 if statistics.pstdev(la) > statistics.pstdev(lb) else 2)]),
       explain=rf"Standard deviation measures how far values typically are from the mean. {why}. "
-              rf"(The standard deviations are about \({sa:.2f}\) for List A and \({sb:.2f}\) for List B.) No calculation is needed on the test, just a look at the spread.",
-      tip=r"To check, type <code>A=[...]</code> and <code>B=[...]</code> into Desmos, then <code>stdev(A)</code> and <code>stdev(B)</code>.")
+              rf"(The population standard deviations are about \({sa:.2f}\) for List A and \({sb:.2f}\) for List B.) No calculation is needed on the test, just a look at the spread.",
+      tip=r"To check, type <code>A=[...]</code> and <code>B=[...]</code> into Desmos, then <code>stdevp(A)</code> and <code>stdevp(B)</code> for the population standard deviations. (<code>stdev</code> gives the sample version, which is slightly larger but ranks the lists the same way.)")
 
 # ---------------------------------------------------------------- 11. density
-F(P, 11, domain="PSD", skill=SKR, diff=3, desmos=False,
+F(P, 11, domain="PSD", skill=SKR, diff=1, desmos=False,
   stem=r"A solid metal cube has edges of length \(4\) centimeters and a mass of \(691.2\) grams. What is the density of the metal, in grams per cubic centimeter?",
   mc=[R("43.2"), R("57.6"), 64], answer="54/5", verify=lambda: R("691.2") / 4**3,
   explain=r"The volume is \(4^3=64\) cubic centimeters. Density is mass divided by volume: \(\frac{691.2}{64}=10.8\) grams per cubic centimeter. Using \(4^2\) (the area of one face) is the trap.")

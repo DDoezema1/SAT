@@ -44,10 +44,10 @@ for (eq, expr, ask, diff) in CIRC1:
       explain=(rf"{'Divide every term by 2 first so the squared terms have coefficient 1. ' if diff == 3 and ask == 'center_sum' else ''}"
                rf"Complete the square in \(x\) and in \(y\): \((x{'+' if h < 0 else '-'}{T(abs(h))})^2+(y{'+' if kk < 0 else '-'}{T(abs(kk))})^2={T(r**2)}\). "
                rf"So the center is \(({T(h)},{T(kk)})\) and the radius is \(\sqrt{{{T(r**2)}}}={T(r)}\). "
-               + {"radius": "Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.",
+               + {"radius": rf"Answering \({T(r**2)}\), the value of \(r^2\), instead of its square root is the trap. Remember to add the completed-square constants to both sides{' after moving the constant term to the right' if expr.subs({x: 0, y: 0}) > 0 else ''}.",
                   "center_sum": rf"So \(h+k={T(h)}+({T(kk)})={T(h + kk)}\). Watch the signs: \((x-2)^2\) means \(h=2\).",
                   "area": rf"The area is \(\pi r^2={T(r**2)}\pi\), so \(m={T(r**2)}\)."}[ask]),
-      tip=r"Type the equation exactly as given. Click the leftmost and rightmost points to read the diameter and the center's \(x\)-coordinate, and the top and bottom points for the \(y\)-coordinate.")
+      tip=rf"Type the equation exactly as given and read the circle off the grid: its leftmost and rightmost \(x\)-values give the diameter and the center's \(x\)-coordinate, and its top and bottom give the center's \(y\)-coordinate. To get exact points, add the horizontal line through the middle of the circle, <code>y={T(kk)}</code>, and click where it crosses the circle.")
 
 # ---------------------------------------------------------------- 2. arcs and sectors in degrees
 F(P, 2, domain="GEO", skill=SKC, diff=2, desmos=False,
@@ -126,11 +126,11 @@ F(P, 5, domain="GEO", skill=SKT, diff=2, desmos=False,
   explain=r"\(\sin x=\frac{7}{25}\) with hypotenuse 25 means the opposite leg is 7. The adjacent leg is \(\sqrt{25^2-7^2}=\sqrt{576}=24\).")
 
 # ---------------------------------------------------------------- 6. volume
-F(P, 6, domain="GEO", skill=SKA, diff=3, desmos=False,
+F(P, 6, domain="GEO", skill=SKA, diff=1, desmos=False,
   stem=r"A solid is made of a right circular cylinder with a right circular cone on top. The cylinder and the cone each have radius \(3\). The cylinder's height is \(10\) and the cone's height is \(4\). The volume of the solid is \(k\pi\). What is the value of \(k\)?",
   mc=[126, 90, 138], answer="102", verify=lambda: (pi * 3**2 * 10 + R(1, 3) * pi * 3**2 * 4) / pi,
   explain=r"Cylinder: \(\pi(3^2)(10)=90\pi\). Cone: \(\frac13\pi(3^2)(4)=12\pi\). Total: \(102\pi\). Forgetting the \(\frac13\) for the cone gives \(126\pi\).")
-F(P, 6, domain="GEO", skill=SKA, diff=3, desmos=False,
+F(P, 6, domain="GEO", skill=SKA, diff=1, desmos=False,
   stem=r"A sphere has a diameter of \(12\) centimeters. Its volume is \(k\pi\) cubic centimeters. What is the value of \(k\)?",
   mc=[2304, 216, 144], answer="288", verify=lambda: (R(4, 3) * pi * 6**3) / pi,
   explain=r"The radius is \(6\). The volume is \(\frac43\pi(6^3)=\frac43\pi(216)=288\pi\). Using the diameter in the formula is the trap.")
@@ -138,7 +138,7 @@ F(P, 6, domain="GEO", skill=SKA, diff=2, desmos=False,
   stem=r"A right circular cylinder has a volume of \(72\pi\) cubic inches and a radius of \(3\) inches. What is the height of the cylinder, in inches?",
   mc=[24, R(8, 3), 4], answer="8", verify=lambda: solve(Eq(pi * 9 * x, 72 * pi), x)[0],
   explain=r"\(V=\pi r^2h\): \(72\pi=\pi(9)h\), so \(h=8\).")
-F(P, 6, domain="GEO", skill=SKA, diff=3, desmos=False,
+F(P, 6, domain="GEO", skill=SKA, diff=1, desmos=False,
   stem=r"A right circular cone has a volume of \(96\pi\) cubic centimeters and a height of \(8\) centimeters. What is the radius of the base of the cone, in centimeters?",
   mc=[36, 12, 3], answer="6", verify=lambda: [v for v in solve(Eq(R(1, 3) * pi * x**2 * 8, 96 * pi), x) if v > 0][0],
   explain=r"\(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). Leaving out the \(\frac13\) gives \(r=\sqrt{12}\).")
@@ -208,11 +208,11 @@ F(P, 10, domain="GEO", skill=SKC, diff=3, desmos=False,
   explain=r"The arc is \(\frac{100}{360}=\frac{5}{18}\) of the circumference \(18\pi\): \(\frac{5}{18}(18\pi)=5\pi\), so \(k=5\).")
 
 # ---------------------------------------------------------------- 11. radians and special angles
-F(P, 11, domain="GEO", skill=SKT, diff=3, desmos=False,
+F(P, 11, domain="GEO", skill=SKT, diff=1, desmos=False,
   stem=r"An angle measures \(\dfrac{5\pi}{6}\) radians. What is the measure of the angle in degrees?",
   answer="150", verify=lambda: R(5, 6) * 180,
   explain=r"\(\pi\) radians is \(180^\circ\), so multiply by \(\frac{180}{\pi}\): \(\frac{5\pi}{6}\times\frac{180}{\pi}=150^\circ\).")
-F(P, 11, domain="GEO", skill=SKT, diff=3, desmos=False,
+F(P, 11, domain="GEO", skill=SKT, diff=1, desmos=False,
   stem=r"An angle measures \(135^\circ\). Its measure in radians is \(k\pi\). What is the value of \(k\)?",
   answer="3/4", verify=lambda: R(135, 180),
   explain=r"Multiply by \(\frac{\pi}{180}\): \(135\times\frac{\pi}{180}=\frac34\pi\), so \(k=\frac34\) (enter 3/4 or .75).")

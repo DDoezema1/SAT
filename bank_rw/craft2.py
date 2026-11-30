@@ -40,7 +40,7 @@ WC(1, "Doctors had expected the new medication to work quickly, but its effects 
 WC(1, "The bakery's owner is known throughout the neighborhood as {B}: at the end of every day, she gives whatever bread is left to a shelter down the street.",
    ["generous", "cautious", "punctual", "secretive"],
    "&ldquo;generous&rdquo; matches the example after the colon, giving away her leftover bread every day.")
-WC(1, "The repairs were expected to take about three months. Because the island's only bridge was closed for repairs, residents had to rely on a {B} ferry service that the city set up for the summer months.",
+WC(1, "Because the island's only bridge was closed for repairs expected to take about three months, residents had to rely on a {B} ferry service that the city set up for the summer months.",
    ["temporary", "historic", "luxurious", "private"],
    "&ldquo;temporary&rdquo; fits because the ferry was set up only for the summer, while the bridge was being repaired.")
 WC(1, "The vote on the downtown parking plan was closely watched. The mayor's plan received {B} support from the city council: all nine members voted for it, including several who usually oppose her proposals.",
@@ -57,8 +57,8 @@ WC(2, "The scientist was careful not to {B} her results. In interviews, she desc
    "&ldquo;overstate&rdquo; fits: describing the effect as &ldquo;modest&rdquo; and refusing to call it a breakthrough shows she avoided exaggerating. She did discuss the results, so she didn't conceal or dismiss them.")
 WC(2, "Unlike her earlier novels, which sprawl across hundreds of pages and dozens of characters, the author's latest book is strikingly {B}: it follows a single family over a single weekend in fewer than 200 pages.",
    ["compact", "ambitious", "chaotic", "conventional"],
-   "&ldquo;compact&rdquo; matches the contrast with the &ldquo;sprawling&rdquo; earlier novels and the details after the colon: one family, one weekend, under 200 pages.")
-WC(2, "The researchers had proposed that the effect appeared in all mammals. The new data did not overturn the researchers' theory, but they did {B} it, showing that the effect held only for animals living in cold climates.",
+   "&ldquo;compact&rdquo; matches the contrast with the earlier novels that &ldquo;sprawl&rdquo; and the details after the colon: one family, one weekend, under 200 pages.")
+WC(2, "The biologists had proposed that this effect appears in all mammals. New data from more than a hundred species did not overturn the biologists' theory, but the data did {B} it, showing that the effect held only for animals living in cold climates.",
    ["qualify", "confirm", "abandon", "popularize"],
    "&ldquo;qualify&rdquo; means to limit a claim, which is what the data did: the theory still stands, but only for cold-climate animals. &ldquo;Confirm&rdquo; misses the limit, and &ldquo;abandon&rdquo; contradicts &ldquo;did not overturn.&rdquo;")
 WC(2, "Some critics found the painter's use of color {B}, but others argued that the clashing oranges and purples were exactly what gave the work its energy.",
@@ -76,7 +76,7 @@ WC(3, "Economists had predicted that the city's new tax on sugary drinks would s
 WC(3, "In her memoir, the architect is unusually {B} about her failures, devoting an entire chapter to a library she designed whose roof leaked so badly that part of the building had to be rebuilt.",
    ["candid", "defensive", "vague", "boastful"],
    "&ldquo;candid&rdquo; means open and honest. Devoting a whole chapter to a failure shows openness, not defensiveness or vagueness.")
-WC(3, "When researchers first described a deep-sea snail with a shell reinforced by iron minerals, they regarded the trait as an {B}, a one-time oddity of a single population. Later surveys found the same iron-plated shells at several hydrothermal vents in the Indian Ocean.",
+WC(3, "When researchers first found a population of deep-sea snails with shells reinforced by iron minerals, some suspected that the trait was an {B}, a one-time oddity of a single population. Later surveys found the same iron-plated shells at several hydrothermal vents in the Indian Ocean.",
    ["anomaly", "adaptation", "ornament", "advantage"],
    "&ldquo;anomaly&rdquo; is defined right in the sentence: &ldquo;a one-time oddity.&rdquo; &ldquo;Adaptation&rdquo; and &ldquo;advantage&rdquo; may describe the shell, but they don't mean a one-time oddity.")
 WC(3, "Though the senator's speech was {B} in tone, avoiding any direct criticism of her opponents, its proposals marked a sharp break from her party's long-standing positions.",
@@ -108,18 +108,18 @@ WN(3, "<p>The critic praised the novel's inventive plot but found its characters
 WN(2, "<p>The new measurements do not settle the question of where Earth's water came from. They do, however, lend weight to the hypothesis that much of it was delivered by asteroids that formed in the outer solar system.</p>",
    "lend weight to", ["support", "burden", "borrow from", "measure"],
    "The measurements make the hypothesis more convincing without settling the question, so &ldquo;lend weight to&rdquo; means &ldquo;support&rdquo;.", kind="phrase")
-WN(3, "<p>The following text is from Mary Shelley's 1818 novel <i>Frankenstein</i>. Victor Frankenstein, having brought his creature to life, has fled to his bedroom and fallen into a troubled sleep. He wakes to find the creature standing over his bed.</p><p>I beheld the wretch&mdash;the miserable monster whom I had created.</p>",
+WN(2, "<p>The following text is from Mary Shelley's 1818 novel <i>Frankenstein</i>. Victor Frankenstein, having brought his creature to life, has fled to his bedroom and fallen into a troubled sleep. He wakes to find the creature standing over his bed.</p><p>I beheld the wretch&mdash;the miserable monster whom I had created.</p>",
    "beheld", ["saw", "held", "owned", "grasped"],
-   "Victor wakes and finds the creature standing over him, so &ldquo;beheld&rdquo; means &ldquo;saw&rdquo;. Despite the spelling, it has nothing to do with holding or grasping.")
+   "Victor wakes and finds the creature standing over him, so &ldquo;beheld&rdquo; means &ldquo;saw&rdquo;. Despite the spelling, it doesn't mean holding or grasping here.")
 WN(3, "<p>The following text is from Charles Dickens's 1861 novel <i>Great Expectations</i>. The narrator explains how he came by his name.</p><p>My father's family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip. So, I called myself Pip, and came to be called Pip.</p>",
-   "explicit", ["clear", "rude", "detailed", "forbidden"],
-   "As a small child, the narrator could only manage the short sound &ldquo;Pip&rdquo; instead of saying his names fully and clearly, so &ldquo;explicit&rdquo; means &ldquo;clear&rdquo;. The modern sense of &ldquo;rude&rdquo; or &ldquo;forbidden&rdquo; doesn't fit.")
+   "explicit", ["clear", "rude", "colorful", "forbidden"],
+   "As a small child, the narrator could only manage the short sound &ldquo;Pip&rdquo; instead of saying his names fully and clearly, so &ldquo;explicit&rdquo; means &ldquo;clear&rdquo;. The modern sense of &ldquo;rude&rdquo; or &ldquo;forbidden&rdquo; doesn't fit, and nothing suggests he wanted a more &ldquo;colorful&rdquo; name.")
 WN(2, "<p>The following text is from Henry David Thoreau's 1854 book <i>Walden</i>.</p><p>I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.</p>",
    "deliberately", ["with careful purpose", "slowly", "stubbornly", "in order to cause harm"],
    "Thoreau wanted to live thoughtfully, facing &ldquo;only the essential facts of life,&rdquo; so &ldquo;deliberately&rdquo; means &ldquo;with careful purpose&rdquo;. Nothing suggests he meant slowly or with intent to harm.")
 WN(3, "<p>The mayor's announcement of the new parking fees met with a reception that could only be described as cool: few people in the audience applauded, and several council members left the room before she had finished speaking.</p>",
-   "cool", ["unenthusiastic", "chilly", "fashionable", "calm"],
-   "Little applause and people walking out show a lack of enthusiasm, so &ldquo;cool&rdquo; means &ldquo;unenthusiastic&rdquo;. &ldquo;Chilly&rdquo; is the temperature sense, and &ldquo;fashionable&rdquo; is slang.")
+   "cool", ["unenthusiastic", "breezy", "fashionable", "calm"],
+   "Little applause and people walking out show a lack of enthusiasm, so &ldquo;cool&rdquo; means &ldquo;unenthusiastic&rdquo;. &ldquo;Breezy&rdquo; means lighthearted, &ldquo;calm&rdquo; describes a mood rather than a reaction, and &ldquo;fashionable&rdquo; is slang.")
 WN(3, "<p>The laboratory's new electron microscope can resolve structures only a few nanometers across, revealing details of the cell's machinery that earlier instruments blurred together.</p>",
    "resolve", ["distinguish", "settle", "decide", "dissolve"],
    "The microscope shows separate details that older instruments &ldquo;blurred together,&rdquo; so &ldquo;resolve&rdquo; means &ldquo;distinguish.&rdquo; &ldquo;Settle&rdquo; and &ldquo;decide&rdquo; are meanings used for problems or disputes.")
@@ -163,7 +163,7 @@ ST(2, "<p>If the universe were infinitely old and filled with stars in every dir
     "To describe how astronomers measure the distances to stars",
     "To explain why the Sun is brighter than other stars"],
    "The text sets up a puzzle (why isn't the night sky bright?) and gives the solution (the universe's finite age). It argues against an infinitely old universe, not for one.")
-ST(3, "<p>For 76 years after its discovery in 1930, Pluto was counted as the ninth planet. Then, in 2005, astronomers found Eris, an icy body in the outer solar system with nearly the same mass as Pluto and more massive than it. If Pluto was a planet, it seemed, Eris should be one too, and there were likely many more such bodies waiting to be found. In 2006 the International Astronomical Union responded by adopting a formal definition of &ldquo;planet&rdquo; that requires a body to have cleared the neighborhood around its orbit. Pluto, which shares its region with many other icy objects, did not qualify.</p>",
+ST(3, "<p>For 76 years after its discovery in 1930, Pluto was counted as the ninth planet. Then, in 2005, astronomers found Eris, an icy body in the outer solar system about the same size as Pluto but somewhat more massive. If Pluto was a planet, it seemed, Eris should be one too, and there were likely many more such bodies waiting to be found. In 2006 the International Astronomical Union responded by adopting a formal definition of &ldquo;planet&rdquo; that requires a body to have cleared the neighborhood around its orbit. Pluto, which shares its region with many other icy objects, did not qualify.</p>",
    STRUCT,
    ["It describes a long-standing classification, explains a discovery that called it into question, and reports how a scientific body resolved the issue.",
     "It argues that Pluto should be restored to the list of planets and explains why.",
@@ -191,14 +191,14 @@ ST(2, "<p>Forest managers once tried to put out every wildfire as quickly as pos
     "It describes a problem and argues that it cannot be solved.",
     "It presents a scientific debate and explains which side is supported by evidence."],
    "The text moves from fire suppression (the old practice), to the fuel buildup it caused (unintended consequence), to prescribed burns (the newer approach).")
-ST(3, "<p>The earliest known writing, which appeared in Mesopotamia more than 5,000 years ago, recorded not poems or prayers but quantities of grain, livestock, and beer. Archaeologist Denise Schmandt-Besserat has proposed that writing grew out of an even older accounting system: small clay tokens, each shaped to stand for a particular good, that people used to keep track of trades and debts. Over time, she argues, people began pressing the tokens into clay envelopes to record what was inside, and eventually they drew the marks directly on clay tablets, doing away with the tokens altogether.</p>",
+ST(3, "<p>The earliest known writing, which appeared in Mesopotamia more than 5,000 years ago, recorded not poems or prayers but quantities of grain, livestock, and beer. Archaeologist Denise Schmandt-Besserat has proposed that writing grew out of an even older accounting system: small clay tokens, each shaped to stand for a particular good, that people used to keep track of trades and debts. Over time, she argues, people began sealing the tokens inside hollow clay envelopes and pressing them into the outside to record what was inside, and eventually they drew the marks directly on clay tablets, doing away with the tokens altogether.</p>",
    PURPOSE,
    ["To describe a theory that writing developed from a practical system of record keeping",
     "To argue that the earliest writing was mainly used for poetry and religion",
     "To explain how archaeologists date ancient clay tablets",
     "To compare writing in Mesopotamia with writing in other early civilizations"],
    "The text presents Schmandt-Besserat's theory that writing grew out of clay accounting tokens. The first sentence explicitly says early writing recorded goods, not poems or prayers.")
-ST(1, "<p>Last spring, the city painted protected bicycle lanes along four of its busiest streets. In the six months that followed, the number of people cycling on those streets nearly doubled, and the number of crashes involving cyclists fell by about a third. City officials now plan to add protected lanes to ten more streets next year.</p>",
+ST(1, "<p>Last spring, the city built protected bicycle lanes along four of its busiest streets. In the six months that followed, the number of people cycling on those streets nearly doubled, and the number of crashes involving cyclists fell by about a third. City officials now plan to add protected lanes to ten more streets next year.</p>",
    PURPOSE,
    ["To report the results of a city program and the city's plans to expand it",
     "To argue that cycling is safer than driving",
@@ -319,7 +319,7 @@ XT(2, "Some educators argue that because students now take notes on laptops, the
     "By agreeing that handwriting has no remaining purpose",
     "By arguing that laptops should be banned from all schools",
     "By claiming that typed notes are always more complete"],
-   "Text 2's study suggests handwriting helps students understand lectures, a reason to keep teaching it. It doesn't call for banning laptops, and it found typed notes were more word-for-word, not that they were always better.")
+   "Text 2's study suggests handwriting helps students understand lectures, a reason to keep teaching it. It doesn't call for banning laptops, and it found typed notes were more word-for-word, not less complete, so it gives no reason to say typed notes are &ldquo;always more complete.&rdquo;")
 XT(3, "For most of the twentieth century, doctors believed that stomach ulcers were caused mainly by stress and excess stomach acid, and patients were treated with bland diets and antacids.",
    "In the early 1980s, Australian researchers Barry Marshall and Robin Warren reported that most ulcers were caused by a bacterium, <i>Helicobacter pylori</i>. To convince skeptical colleagues, Marshall drank a culture of the bacteria and developed stomach inflammation. Ulcers are now commonly cured with antibiotics, and the two researchers received the 2005 Nobel Prize in Physiology or Medicine.",
    X2.format("belief described"),
@@ -352,14 +352,14 @@ XT(3, "In 2022, more than 60 companies in the United Kingdom took part in a six-
     "By arguing that the trial lasted too long to be useful",
     "By claiming that productivity fell at most of the companies"],
    "Text 2 doesn't dispute the trial's results; it questions whether they generalize, because the companies chose to take part.")
-XT(2, "For centuries, many scientists assumed that the round craters on the Moon and the large crater in the Arizona desert had been formed by volcanoes.",
-   "In the 1960s, geologist Eugene Shoemaker found forms of quartz at the Arizona crater, now called Meteor Crater, that are created only under extreme pressure, the kind produced by a high-speed impact. His work helped convince scientists that such craters were formed by impacts from space, not by volcanoes.",
+XT(2, "For many years, scientists assumed that the round craters on the Moon and the large crater in the Arizona desert had been formed by volcanoes.",
+   "In 1960, geologist Eugene Shoemaker and his colleagues found a mineral at the Arizona crater, now called Meteor Crater, that forms only under extreme pressure, the kind produced by a high-speed impact. His work helped convince scientists that such craters were formed by impacts from space, not by volcanoes.",
    X2.format("assumption"),
    ["By noting that evidence of extreme pressure showed the Arizona crater was formed by an impact rather than a volcano",
     "By agreeing that volcanoes formed the craters on the Moon",
     "By arguing that the Arizona crater is not round",
     "By claiming that quartz forms only inside volcanoes"],
-   "Shoemaker's discovery of quartz formed only under impact-level pressure showed the crater came from an impact, which contradicts the volcanic assumption in Text 1.")
+   "The discovery of a mineral formed only under impact-level pressure showed the crater came from an impact, which contradicts the volcanic assumption in Text 1.")
 XT(3, "Archaeologists long held that people began building large monuments only after they started farming, because farming produced the food surpluses and settled communities that big construction projects required.",
    "G&ouml;bekli Tepe, in southeastern Turkey, features massive carved stone pillars arranged in circular enclosures. The oldest parts were built around 9500 BCE, before farming had taken hold in the region, by people who appear to have lived mainly by hunting and gathering.",
    X2.format("view"),

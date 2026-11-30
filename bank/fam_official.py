@@ -23,7 +23,7 @@ def table(xs, ys, xl=r"\(x\)", yl=r"\(f(x)\)"):
 
 
 # ---------------------------------------------------------------- Linear functions: table of values -> a + b or f(k)
-for (a, b, xs, ask, diff) in [(R(5, 2), -7, [-2, 4, 10], "a+b", 3), (-3, 22, [1, 5, 9], "f(k)", 2), (R(-4, 3), 9, [-6, 3, 12], "a+b", 3), (7, -31, [3, 6, 11], "f(k)", 2)]:
+for (a, b, xs, ask, diff) in [(R(5, 2), -7, [-2, 4, 10], "a+b", 2), (-3, 22, [1, 5, 9], "f(k)", 2), (R(-4, 3), 9, [-6, 3, 12], "a+b", 2), (7, -31, [3, 6, 11], "f(k)", 2)]:
     ys = [a * v + b for v in xs]
     if ask == "a+b":
         ans, q = a + b, r"Function \(f\) is defined by \(f(x)=ax+b\), where \(a\) and \(b\) are constants. What is the value of \(a+b\)?"
@@ -36,12 +36,12 @@ for (a, b, xs, ask, diff) in [(R(5, 2), -7, [-2, 4, 10], "a+b", 3), (-3, 22, [1,
       explain=rf"The slope is \(a=\frac{{{T(ys[1])}-({T(ys[0])})}}{{{xs[1]}-({xs[0]})}}={T(a)}\). Substitute a point: \({T(ys[0])}={T(a)}({xs[0]})+b\), so \(b={T(b)}\). "
               + (rf"Then \(a+b={T(a)}+({T(b)})={T(ans)}\)." if ask == "a+b" else rf"Then \(f(20)={T(a)}(20)+({T(b)})={T(ans)}\).")
               + r" Check the third row to make sure the equation fits every point.",
-      tip=r"Enter the table in Desmos and type <code>y_1 ~ a x_1 + b</code>; Desmos reports \(a\) and \(b\) exactly.")
+      tip=r"Enter the table in Desmos and type <code>y_1 ~ a x_1 + b</code>; Desmos reports \(a\) and \(b\) (a fraction such as \(-\frac43\) appears as a decimal, \(-1.33333\)).")
 
 # ---------------------------------------------------------------- Linear functions: linear model between two years, rounded
-for (thing, unit, y1, v1, y2, v2, y3, diff) in [("the population of a city", "thousand", 1995, 64, 2015, 231, 2020, 3),
-                                                  ("the number of members of a hiking club", "", 2004, 312, 2016, 579, 2021, 3),
-                                                  ("the average price of a used car in a certain region", "hundred dollars", 2010, 118, 2018, 163, 2023, 3)]:
+for (thing, unit, y1, v1, y2, v2, y3, diff) in [("the population of a city", "thousand", 1995, 64, 2015, 231, 2020, 2),
+                                                  ("the number of members of a hiking club", "", 2004, 312, 2016, 579, 2021, 2),
+                                                  ("the average price of a used car in a certain region", "hundred dollars", 2010, 118, 2018, 163, 2023, 2)]:
     val = v1 + R(v2 - v1, y2 - y1) * (y3 - y1)
     ans = int(sp.floor(val + R(1, 2)))
     u = f" {unit}" if unit else ""
@@ -99,10 +99,10 @@ F("FA", 20, domain="ALG", skill=SKLE, diff=2, desmos=True,
   answer="-12", verify=lambda: Line(Point(-9, 0), slope=R(-4, 3)).intersection(Line(Point(0, 0), Point(0, 1)))[0].y,
   explain=r"From \((-9,0)\) to \(x=0\) is 9 units to the right, and the slope says \(y\) falls \(\frac43\) for each unit: \(0-\frac43(9)=-12\).",
   tip=r"Graph <code>y=-4/3(x+9)</code> and click the \(y\)-intercept.")
-F("FA", 20, domain="ALG", skill=SKLE, diff=3, desmos=False,
-  stem=r"A volunteer signed up for \(96\) hours of service at a food bank. The equation \(12x+18y=96\) represents this situation, where \(x\) is the number of weekday shifts and \(y\) is the number of weekend shifts the volunteer signed up for. How many more hours long is each weekend shift than each weekday shift?",
-  answer="6", verify=lambda: (lambda e: e.coeff(y_) - e.coeff(x))(12 * x + 18 * y_),
-  explain=r"In \(12x+18y=96\), each weekday shift contributes 12 hours and each weekend shift 18 hours (the coefficients). So each weekend shift is \(18-12=6\) hours longer. Solving for \(x\) or \(y\) isn't needed.")
+F("FA", 20, domain="ALG", skill=SKLE, diff=1, desmos=False,
+  stem=r"A volunteer signed up for \(34\) hours of service at a food bank. The equation \(3x+5y=34\) represents this situation, where \(x\) is the number of weekday shifts and \(y\) is the number of weekend shifts the volunteer signed up for. How many more hours long is each weekend shift than each weekday shift?",
+  answer="2", verify=lambda: (lambda e: e.coeff(y_) - e.coeff(x))(3 * x + 5 * y_),
+  explain=r"In \(3x+5y=34\), each weekday shift contributes 3 hours and each weekend shift 5 hours (the coefficients). So each weekend shift is \(5-3=2\) hours longer. Solving for \(x\) or \(y\) isn't needed.")
 F("FA", 20, domain="ALG", skill=SKLE, diff=2, desmos=False,
   stem=r"\[24x+60y=300\]The given equation relates the volume of sand \(x\), in cubic feet, and the volume of gravel \(y\), in cubic feet, in a mixture that weighs \(300\) pounds. If the mixture contains \(2\) cubic feet of gravel, how many cubic feet of sand does it contain?",
   answer="15/2", verify=lambda: solve(Eq(24 * x + 60 * 2, 300), x)[0],
@@ -116,7 +116,7 @@ F("FA", 20, domain="ALG", skill=SKLE, diff=3, desmos=True,
   explain=r"Perpendicular slopes multiply to \(-1\). The given lines have slopes \(-\frac38\) and \(-\frac ab\), so \(\left(-\frac38\right)\left(-\frac ab\right)=-1\), which means \(\frac ab=-\frac83\). "
           r"For \(6x+8y=2\) and \(ax+2by=2\), the slopes are \(-\frac34\) and \(-\frac{a}{2b}=-\frac12\left(-\frac83\right)=\frac43\), and \(\left(-\frac34\right)\left(\frac43\right)=-1\). ✓ "
           r"In the other choices the product of the slopes is \(1\), \(-2\), or \(1\), so those lines aren't perpendicular.",
-  tip=r"Pick numbers that work for the original pair, such as \(a=7\) and \(b=-5\), then graph each choice and see which pair meets at a right angle.")
+  tip=r"Pick numbers that work for the original pair, such as \(a=8\) and \(b=-3\) (so \(\frac ab=-\frac83\)), then graph each choice and see which pair meets at a right angle.")
 F("FA", 20, domain="ALG", skill=SKLE, diff=2, desmos=False,
   stem=r"\[2x+2y=58\]A rectangular garden has a length of \(x\) meters and a width of \(y\) meters. The given equation represents this situation. Which of the following is the best interpretation of \(58\) in this context?",
   choices=["The perimeter, in meters, of the garden", "The length, in meters, of the garden", "The area, in square meters, of the garden", "The combined length, in meters, of one length and one width"],
@@ -129,7 +129,7 @@ for (a, b, c, d, diff) in [(7, -2, -5, 9, 1), (-2, 9, 7, -14, 2)]:
     F("FD", 10, domain="ADV", skill=SKEE, diff=diff, desmos=False,
       stem=rf"\[({lin(a, b, 'x^3')})-({lin(c, d, 'x^3')})\]The given expression is equivalent to \(bx^3{'+' if k >= 0 else '-'}{abs(k)}\), where \(b\) is a constant. What is the value of \(b\)?",
       answer=A(bb), verify=(lambda a=a, b=b, c=c, d=d: sp.expand((a * x**3 + b) - (c * x**3 + d)).coeff(x, 3)),
-      explain=rf"Distribute the minus sign to both terms in the second group: \({lin(a, b, 'x^3')}{lin(-c, -d, 'x^3') if -c < 0 else '+' + lin(-c, -d, 'x^3')}={lin(bb, k, 'x^3')}\). So \(b={T(bb)}\). Subtracting only the first term of the second group is the trap.")
+      explain=rf"Distribute the minus sign to both terms in the second group: \({lin(a, b, 'x^3')}{lin(-c, -d, 'x^3') if -c < 0 else '+' + lin(-c, -d, 'x^3')}={lin(bb, k, 'x^3')}\). So \(b={T(bb)}\). Forgetting to distribute the minus sign to \({T(c)}x^3\) gives \({T(a + c)}\), the trap.")
 for (p, q, r_, diff) in [(2, 30, 112, 3), (3, 39, 108, 3)]:
     roots = sorted(-v for v in solve(p * x**2 + q * x + r_, x))
     F("FD", 10, domain="ADV", skill=SKEE, diff=diff, desmos=True,
@@ -154,7 +154,7 @@ for (xs, ys, a, b, diff) in [([2, 5, 9, 14], [31, 40, 58, 71], 5, 14, 2), ([1, 4
       stem=r"The table shows four data points that lie on the graph of a function in the \(xy\)-plane." + table(xs, ys, yl=r"\(y\)") +
            rf"What is the average rate of change of \(y\) with respect to \(x\) from \(x={a}\) to \(x={b}\)?",
       answer=A(rate), verify=(lambda xs=xs, ys=ys, a=a, b=b: R(ys[xs.index(b)] - ys[xs.index(a)], b - a)),
-      explain=rf"Average rate of change is the change in \(y\) divided by the change in \(x\): \(\frac{{{ys[xs.index(b)]}-{ys[xs.index(a)]}}}{{{b}-{a}}}={D(rate, 3)}\). Only the two endpoints matter.")
+      explain=rf"Average rate of change is the change in \(y\) divided by the change in \(x\): \(\frac{{{ys[xs.index(b)]}-{ys[xs.index(a)]}}}{{{b}-{a}}}={T(rate)}\){'' if rate.q == 1 else rf', about \({D(rate, 3)}\)'}. Only the two endpoints matter.")
 F("FP", 13, domain="PSD", skill=SK2V, diff=3, desmos=False,
   stem=r"For \(x\gt 0\), the function \(f\) is defined as follows: \(f(x)\) equals \(85\%\) of \(x\). Which of the following could describe this function?",
   choices=["Increasing linear", "Decreasing linear", "Increasing exponential", "Decreasing exponential"], answer="A",

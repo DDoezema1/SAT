@@ -21,9 +21,9 @@ S("clauses", BND, 2, "The Venus flytrap is native to a small region of the coast
   "Both parts are complete sentences, so a semicolon joins them: &ldquo;States;&rdquo;. A comma alone is a comma splice, no punctuation is a run-on, and a semicolon can't be followed by &ldquo;and&rdquo; here.")
 S("clauses", BND, 3, "The Rosetta spacecraft, launched by the European Space Agency in 2004, spent ten years chasing comet 67P/Churyumov&ndash;Gerasimenko before finally reaching it in ",
   " in November of that year, its lander, Philae, became the first spacecraft to land on the surface of a comet.",
-  ["2014;", "2014,", "2014", "2014, and,"],
+  ["2014;", "2014,", "2014", "2014, then"],
   "&ldquo;2014;&rdquo; is right: the first part is a complete sentence about Rosetta, and &ldquo;its lander, Philae, became the first spacecraft&hellip;&rdquo; is a complete sentence too, so they need a semicolon. "
-  "A comma makes a comma splice, no punctuation makes a run-on, and &ldquo;and,&rdquo; puts the comma in the wrong place. The long first clause is the distraction.")
+  "A comma makes a comma splice, no punctuation makes a run-on, and &ldquo;then&rdquo; is an adverb, not a conjunction, so &ldquo;2014, then&rdquo; is still a comma splice. The long first clause is the distraction.")
 S("clauses", BND, 2, "Most stars in the Milky Way are red dwarfs, small stars that are much cooler and dimmer than the ",
   " of them are too faint to be seen from Earth without a telescope.",
   ["Sun; most", "Sun, most", "Sun most", "Sun, and, most"],
@@ -59,17 +59,17 @@ S("colon", BND, 1, "New members are often surprised by how short the list is. Th
   "&ldquo;trip:&rdquo; is right: a complete sentence introduces a list. A semicolon needs a complete sentence after it, a colon can't follow &ldquo;such as,&rdquo; and &ldquo;these are&rdquo; after a comma makes a comma splice.")
 S("colon", BND, 2, "Marie Tharp's maps of the ocean floor, drawn in the 1950s from thousands of depth measurements, revealed a feature that many geologists had not expected to ",
   " a deep rift valley running down the center of the Mid-Atlantic Ridge.",
-  ["find:", "find;", "find, which was", "find, it was"],
-  "&ldquo;find:&rdquo; is right: the first part is a complete sentence that promises &ldquo;a feature,&rdquo; and the phrase after the colon names it. A semicolon can't introduce a phrase, &ldquo;which was&rdquo; leaves the sentence ungrammatical, and &ldquo;it was&rdquo; makes a comma splice.")
-S("colon", BND, 3, "During a walk in the snow in the winter of 1938, physicist Lise Meitner worked out an explanation for a puzzling experimental result with her nephew, physicist Otto ",
-  " the uranium nucleus had not merely chipped but had split into two lighter nuclei.",
-  ["Frisch:", "Frisch,", "Frisch", "Frisch, which"],
-  "&ldquo;Frisch:&rdquo; is right. The second part is a complete sentence that states the explanation the first part mentions, which is exactly what a colon introduces. "
+  ["find:", "find;", "find, and", "find, it was"],
+  "&ldquo;find:&rdquo; is right: the first part is a complete sentence that promises &ldquo;a feature,&rdquo; and the phrase after the colon names it. A semicolon can't introduce a phrase, &ldquo;and&rdquo; leaves the phrase after it without a verb, and &ldquo;it was&rdquo; makes a comma splice.")
+S("colon", BND, 3, "During a winter walk in 1938, physicist Lise Meitner and her nephew Otto Frisch worked out an explanation for a puzzling result reported by chemist Otto ",
+  " the uranium nucleus had not merely lost a small fragment but had split into two lighter nuclei.",
+  ["Hahn:", "Hahn,", "Hahn", "Hahn, which"],
+  "&ldquo;Hahn:&rdquo; is right. The second part is a complete sentence that states the explanation the first part mentions, which is exactly what a colon introduces. "
   "A comma makes a comma splice, no punctuation is a run-on, and &ldquo;which&rdquo; makes the second part ungrammatical.")
 S("colon", BND, 2, "The winning entry looked like an ordinary chocolate layer cake. The recipe's secret ingredient surprised every judge at the regional baking ",
   " a pinch of black pepper stirred into the chocolate frosting.",
   ["contest:", "contest;", "contest, it was", "contest, that was"],
-  "&ldquo;contest:&rdquo; is right: the complete first sentence is followed by a phrase that names the secret ingredient. A semicolon can't introduce a phrase, and the two comma versions are comma splices.")
+  "&ldquo;contest:&rdquo; is right: the complete sentence before the colon is followed by a phrase that names the secret ingredient. A semicolon can't introduce a phrase, and the two comma versions are comma splices.")
 
 # ------------------------------------------------------------------ extra information
 S("nonessential", BND, 2, "Wangari Maathai, the Kenyan environmentalist who founded the Green Belt ",
@@ -108,7 +108,7 @@ S("nopunct", BND, 3, "Researchers studying honeybee navigation wanted to test ",
   ["whether", "whether,", ", whether", ": whether"],
   "&ldquo;whether&rdquo; with no punctuation is right: &ldquo;whether bees could still find their way back&rdquo; is the object of &ldquo;test,&rdquo; and nothing goes between a verb and its object.")
 S("nopunct", BND, 3, "Drawing on sediment layers and the shapes of ancient riverbeds, a team of geologists has proposed ",
-  " the canyon was carved in a few thousand years by a catastrophic flood rather than over millions of years by a slowly flowing river.",
+  " one desert canyon was carved in a few thousand years by a catastrophic flood rather than over millions of years by a slowly flowing river.",
   ["that", "that,", ": that", ", that"],
   "&ldquo;that&rdquo; with no punctuation is right: the that-clause is what the geologists proposed, the object of the verb. No punctuation goes before or right after &ldquo;that&rdquo; here.")
 
@@ -167,10 +167,10 @@ S("pronoun", FSS, 2, "Honeybees regulate the temperature of the comb where their
   "&ldquo;their&rdquo; is right because the wings belong to the worker bees, a plural noun. &ldquo;Its&rdquo; is singular, &ldquo;it's&rdquo; means &ldquo;it is,&rdquo; and &ldquo;there&rdquo; is a place.")
 
 # ------------------------------------------------------------------ verb tense
-S("tense", FSS, 2, "Since its protection under federal law in the 1970s, the American alligator ",
-  " recovered so dramatically that the species was removed from the endangered species list in 1987.",
+S("tense", FSS, 2, "Since it was first protected under federal law in 1967, the American alligator ",
+  " recovered so dramatically that more than a million now live in Florida alone.",
   ["has", "had", "will have", "is"],
-  "&ldquo;has&rdquo; fits &ldquo;Since&rdquo;: the recovery began in the past and continues to the present, so the present perfect, &ldquo;has recovered,&rdquo; is right. &ldquo;Will have&rdquo; is future, and &ldquo;is recovered&rdquo; changes the meaning.")
+  "&ldquo;has&rdquo; fits &ldquo;Since&rdquo;: the recovery began in the past and continues to the present, so the present perfect, &ldquo;has recovered,&rdquo; is right; &ldquo;now live&rdquo; confirms that the result reaches the present. &ldquo;Had&rdquo; would place the whole recovery before some earlier past moment, &ldquo;will have&rdquo; is future, and &ldquo;is recovered&rdquo; changes the meaning.")
 S("tense", FSS, 2, "The miners survived on emergency supplies and food sent down a narrow borehole. In October 2010, rescuers in Chile finally pulled 33 miners to the surface. By then, the men ",
   " trapped underground for 69 days.",
   ["had been", "have been", "are", "will be"],
@@ -189,7 +189,7 @@ S("modifier", FSS, 2, "Discovered in 1922 by the archaeologist Howard Carter and
   " more than 5,000 objects, including furniture, jewelry, and a solid gold coffin.",
   ["the tomb of Tutankhamun contained", "Howard Carter found that the tomb of Tutankhamun contained", "there were, in the tomb of Tutankhamun,", "the excavation team catalogued"],
   "&ldquo;the tomb of Tutankhamun contained&rdquo; is right. What was discovered in 1922? The tomb, so it must come right after the comma. Putting Carter or the excavation team there says <i>they</i> were discovered in 1922, and &ldquo;there were&rdquo; leaves the opening phrase with nothing to describe.")
-S("modifier", FSS, 2, "Having studied the monarch butterflies that spend the winter in central Mexico for more than fifty years, ",
+S("modifier", FSS, 2, "Having studied the monarch butterflies that spend the winter in central Mexico for decades, ",
   " that logging in their mountain forests threatened the species.",
   ["biologist Lincoln Brower warned", "the threat that logging posed was clear to biologist Lincoln Brower,", "it was biologist Lincoln Brower's warning", "the forests, according to biologist Lincoln Brower, showed"],
   "&ldquo;biologist Lincoln Brower warned&rdquo; is right because Brower is the one who studied the butterflies, so his name must come right after the opening phrase. The other choices make the threat, a warning, or the forests the ones that studied the butterflies.")
@@ -204,10 +204,10 @@ S("modifier", FSS, 1, "The trail climbed steadily for six miles to the edge of a
   "&ldquo;the students rested&rdquo; is right. Who was tired? The students, so they must come right after the comma. The other choices make the lake, a rest, or &ldquo;resting&rdquo; the thing that was tired.")
 
 # ------------------------------------------------------------------ complete sentences & parallel forms
-S("verbform", FSS, 2, "The race was held on a cool, windless morning. The marathon runner, who had trained at high altitude in Kenya for several months before the race, ",
+S("verbform", FSS, 2, "The race was held on a cool, windless morning. The winner, who had trained at high altitude in Kenya for several months before the race, ",
   " the course in just over two hours.",
   ["finished", "finishing", "having finished", "to finish"],
-  "&ldquo;finished&rdquo; gives the subject, &ldquo;The marathon runner,&rdquo; a main verb. Without it the sentence is a fragment: &ldquo;finishing,&rdquo; &ldquo;having finished,&rdquo; and &ldquo;to finish&rdquo; can't be main verbs.")
+  "&ldquo;finished&rdquo; gives the subject, &ldquo;The winner,&rdquo; a main verb. Without it the sentence is a fragment: &ldquo;finishing,&rdquo; &ldquo;having finished,&rdquo; and &ldquo;to finish&rdquo; can't be main verbs.")
 S("verbform", FSS, 3, "The city's new transportation plan aims to reduce traffic in the downtown core, to improve air quality near schools, and ",
   " more residents to walk or ride bicycles for short trips.",
   ["to encourage", "encouraging", "encourages", "it will encourage"],

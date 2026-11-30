@@ -79,7 +79,7 @@ RULES = [
     dict(id="wordsincontext", group="Reading (Craft and Structure)", title="Words in context: predict, then match",
          rule="Cover the choices and fill the blank with <b>your own word</b> based on the clues (a colon, <i>but/although</i>, a definition later in the sentence). Then pick the choice closest to your word.",
          example="&ldquo;&hellip;her argument was ______: she said so plainly.&rdquo; Your word: <i>simple</i>. Answer: <b>straightforward</b>.",
-         trap="The most common meaning of a word is often the trap (&ldquo;arresting&rdquo; meaning &ldquo;stopping&rdquo;). Watch whether the passage sets up a positive or negative tone, too.",
+         trap="The most common meaning of a word is often the trap (&ldquo;arresting&rdquo; meaning &ldquo;detaining&rdquo;). Watch whether the passage sets up a positive or negative tone, too.",
          freq="Very common"),
     dict(id="structure", group="Reading (Craft and Structure)", title="Purpose & structure: what does it DO?",
          rule="Describe the <b>job</b> a sentence or text does with a verb: <i>introduces, illustrates, qualifies, challenges, presents a consequence of</i>. The right answer is usually a fairly abstract description of the text's moves.",
