@@ -304,7 +304,7 @@ Q(id="MM-37", domain="GEO", skill="Area and volume", diff=3, desmos=False,
           r"Forgetting to square the 1.5 gives \(600\times1.5\times0.8=720\).")
 
 Q(id="MM-38", domain="GEO", skill="Right triangles and trigonometry", diff=3, desmos=False,
-  stem=r"In the equation \(\sin(x^\circ)=\cos\big((2x-30)^\circ\big)\), \(x\) is a constant and \(0\lt x\lt90\). What is the value of \(x\)?",
+  stem=r"In the equation \(\sin(x^\circ)=\cos\big((2x-30)^\circ\big)\), \(x\) is a constant and \(0\lt x\lt 90\). What is the value of \(x\)?",
   choices=[r"\(20\)", r"\(30\)", r"\(40\)", r"\(60\)"], vals=[20, 30, 40, 60], answer="C",
   verify=lambda: [s for s in solve(Eq(x + 2 * x - 30, 90), x) if 0 < s < 90 and 0 < 2 * s - 30 < 90][0],
   explain=r"\(\sin a=\cos b\) for acute angles exactly when \(a+b=90\) (complementary angles). So \(x+(2x-30)=90\), \(3x=120\), and \(x=40\). "

@@ -171,6 +171,9 @@ const server = http.createServer((req, res) => {
   assert.match(coach, /\d+\. WRONG \| [A-Z]+-\d+ \|/);
   assert.match(coach, /Answer given: .* \| Correct: /);
   assert(!/\\lt|\{,\}/.test(coach), "math codes converted to plain symbols");
+  const leftover = await page.evaluate(() => window.SAT_QUESTIONS.filter((q) =>
+    [q.stem, ...(q.choices || [])].some((h) => /\\(lt|gt|le|ge)(?![a-zA-Z])|\{,\}/.test(window.SATApp.plain(h)))).map((q) => q.id));
+  assert.deepStrictEqual(leftover, [], "every question's text converts to plain symbols for summaries");
   assert.match(coach, /Please act as my SAT Math coach/);
   if (process.env.COACH_OUT) require("fs").writeFileSync(process.env.COACH_OUT, coach);
   await shot("08b-coach");

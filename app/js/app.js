@@ -1226,7 +1226,7 @@
   function plain(h, max) {
     const d = document.createElement("textarea");
     d.innerHTML = String(h || "").replace(/<svg[\s\S]*?<\/svg>/gi, " [figure] ").replace(/<(table|tr|p|li|br|div)[^>]*>/gi, " ").replace(/<[^>]+>/g, "");
-    let t = d.value.replace(/\\[()[\]]/g, "").replace(/\\lt\b/g, "<").replace(/\\gt\b/g, ">").replace(/\\le\b/g, "≤").replace(/\\ge\b/g, "≥")
+    let t = d.value.replace(/\\[()[\]]/g, "").replace(/\\lt(?![a-zA-Z])/g, "<").replace(/\\gt(?![a-zA-Z])/g, ">").replace(/\\le(?![a-zA-Z])/g, "≤").replace(/\\ge(?![a-zA-Z])/g, "≥")
       .replace(/\{,\}/g, ",").replace(/\\(?:tfrac|dfrac)/g, "\\frac").replace(/\s+/g, " ").trim();
     if (max && t.length > max) t = t.slice(0, max - 1) + "…";
     return t;
@@ -1594,6 +1594,6 @@
   // ------------------------------------------------------------------ boot
   window.addEventListener("beforeunload", () => { if (S) save(); });
   window.addEventListener("resize", () => { if (desmosCalc) desmosCalc.resize(); });
-  window.SATApp = { home, state: () => state, session: () => S };
+  window.SATApp = { home, state: () => state, session: () => S, plain };
   home();
 })();

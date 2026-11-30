@@ -2344,7 +2344,7 @@ A right circular cylinder has a volume of \(600\pi\) cubic centimeters. If the c
 
 ### MM-38 · Right triangles and trigonometry · Very hard · By hand · computed
 
-In the equation \(\sin(x^\circ)=\cos\big((2x-30)^\circ\big)\), \(x\) is a constant and \(0\lt x\lt90\). What is the value of \(x\)?
+In the equation \(\sin(x^\circ)=\cos\big((2x-30)^\circ\big)\), \(x\) is a constant and \(0\lt x\lt 90\). What is the value of \(x\)?
 
 - A) \(20\)
 - B) \(30\)
