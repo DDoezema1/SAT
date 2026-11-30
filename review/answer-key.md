@@ -3508,3 +3508,418 @@ In the equation \(\sin(x^\circ)=\cos\big((2x-30)^\circ\big)\), \(x\) is a consta
 
 **Explanation:** \(\sin a=\cos b\) for acute angles exactly when \(a+b=90\) (complementary angles). So \(x+(2x-30)=90\), \(3x=120\), and \(x=40\). Check: \(\sin40^\circ=\cos50^\circ\) ✓. Setting the angles equal (\(x=2x-30\), so \(x=30\)) is the trap.
 
+### FG-011 · Circles · Hard · Desmos · computed
+
+A circle in the \(xy\)-plane has the equation \(x^2+y^2+6x-8y=11\). What is the radius of the circle?
+
+**Answer:** 6
+
+**Explanation:** Complete the square in \(x\) and in \(y\): \((x+3)^2+(y-4)^2=36\). So the center is \((-3,4)\) and the radius is \(\sqrt{36}=6\). Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.
+
+### FG-012 · Circles · Hard · Desmos · computed
+
+A circle in the \(xy\)-plane has the equation \(x^2+y^2-14x+2y+34=0\). What is the radius of the circle?
+
+**Answer:** 4
+
+**Explanation:** Complete the square in \(x\) and in \(y\): \((x-7)^2+(y+1)^2=16\). So the center is \((7,-1)\) and the radius is \(\sqrt{16}=4\). Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.
+
+### FG-013 · Circles · Very hard · Desmos · computed
+
+A circle in the \(xy\)-plane has the equation \(2x^2+2y^2-8x+12y=6\). The center of the circle is \((h,k)\). What is the value of \(h+k\)?
+
+**Answer:** -1
+
+**Explanation:** Divide every term by 2 first so the squared terms have coefficient 1. Complete the square in \(x\) and in \(y\): \((x-2)^2+(y+3)^2=16\). So the center is \((2,-3)\) and the radius is \(\sqrt{16}=4\). So \(h+k=2+(-3)=-1\). Watch the signs: \((x-2)^2\) means \(h=2\).
+
+### FG-014 · Circles · Very hard · Desmos · computed
+
+A circle in the \(xy\)-plane has the equation \(x^2+10x+y^2-4y=-20\). The area of the circle is \(m\pi\). What is the value of \(m\)?
+
+**Answer:** 9
+
+**Explanation:** Complete the square in \(x\) and in \(y\): \((x+5)^2+(y-2)^2=9\). So the center is \((-5,2)\) and the radius is \(\sqrt{9}=3\). The area is \(\pi r^2=9\pi\), so \(m=9\).
+
+### FG-021 · Circles · Hard · By hand · computed
+
+A circle has a radius of \(9\) inches. An arc of the circle has a central angle of \(80^\circ\). The length of the arc is \(k\pi\) inches. What is the value of \(k\)?
+
+**Answer:** 4
+
+**Explanation:** An \(80^\circ\) arc is \(\frac{80}{360}=\frac29\) of the circle. The circumference is \(2\pi(9)=18\pi\), so the arc length is \(\frac29(18\pi)=4\pi\), and \(k=4\).
+
+### FG-022 · Circles · Hard · By hand · computed
+
+A sector of a circle with radius \(12\) centimeters has a central angle of \(150^\circ\). The area of the sector is \(k\pi\) square centimeters. What is the value of \(k\)?
+
+**Answer:** 60
+
+**Explanation:** The sector is \(\frac{150}{360}=\frac{5}{12}\) of the circle, whose area is \(144\pi\). So the sector's area is \(\frac{5}{12}(144\pi)=60\pi\).
+
+### FG-023 · Circles · Very hard · By hand · computed
+
+In a circle with radius \(10\), an arc has length \(5\pi\). What is the measure, in degrees, of the arc's central angle?
+
+**Answer:** 90
+
+**Explanation:** The circumference is \(20\pi\), and \(\frac{5\pi}{20\pi}=\frac14\) of it. A quarter of the circle has a central angle of \(\frac14(360^\circ)=90^\circ\).
+
+### FG-024 · Circles · Very hard · By hand · computed
+
+A sector of a circle with radius \(6\) has an area of \(15\pi\). What is the measure, in degrees, of the sector's central angle?
+
+**Answer:** 150
+
+**Explanation:** The whole circle has area \(36\pi\), and the sector is \(\frac{15\pi}{36\pi}=\frac{5}{12}\) of it. So the central angle is \(\frac{5}{12}(360^\circ)=150^\circ\).
+
+### FG-031 · Lines, angles, and triangles · Hard · By hand · computed
+
+At the same time of day, a \(6\)-foot-tall person casts a shadow \(4\) feet long and a flagpole casts a shadow \(18\) feet long. Assuming the person and the flagpole stand vertically on level ground, what is the height of the flagpole, in feet?
+
+**Answer:** 27
+
+**Explanation:** The sun's rays make similar right triangles, so height is proportional to shadow length: \(\frac{6}{4}=\frac{h}{18}\), and \(h=27\) feet.
+
+### FG-032 · Lines, angles, and triangles · Hard · By hand · computed
+
+Triangle \(ABC\) is similar to triangle \(DEF\), where \(A\), \(B\), and \(C\) correspond to \(D\), \(E\), and \(F\), respectively. The perimeter of triangle \(ABC\) is \(36\), \(AB=9\), and \(DE=12\). What is the perimeter of triangle \(DEF\)?
+
+**Answer:** 48
+
+**Explanation:** The scale factor from \(ABC\) to \(DEF\) is \(\frac{12}{9}=\frac43\). Perimeters scale by the same factor as sides: \(36\times\frac43=48\).
+
+### FG-033 · Lines, angles, and triangles · Very hard · By hand · computed
+
+In triangle \(ABC\), point \(D\) lies on \(\overline{AB}\) and point \(E\) lies on \(\overline{AC}\) so that \(\overline{DE}\) is parallel to \(\overline{BC}\). If \(AD=4\), \(AB=10\), and \(AE=6\), what is the length of \(\overline{EC}\)?
+
+**Answer:** 9
+
+**Explanation:** Triangle \(ADE\) is similar to triangle \(ABC\), so \(\frac{AD}{AB}=\frac{AE}{AC}\): \(\frac{4}{10}=\frac{6}{AC}\), so \(AC=15\). The question asks for \(EC=AC-AE=15-6=9\). Stopping at \(AC=15\) is the trap.
+
+### FG-034 · Lines, angles, and triangles · Very hard · By hand · computed
+
+Two similar triangles have areas of \(50\) square centimeters and \(72\) square centimeters. The shortest side of the smaller triangle is \(10\) centimeters long. How long, in centimeters, is the shortest side of the larger triangle?
+
+**Answer:** 12
+
+**Explanation:** Areas scale by the square of the length scale factor. The area ratio is \(\frac{72}{50}=\frac{36}{25}\), so the length ratio is \(\sqrt{\frac{36}{25}}=\frac65\). The side is \(10\times\frac65=12\). Using \(\frac{72}{50}\) directly gives \(14.4\), the trap.
+
+### FG-041 · Right triangles and trigonometry · Hard · By hand · computed
+
+In a right triangle, one angle measures \(30^\circ\) and the hypotenuse has length \(14\). The length of the longer leg is \(k\sqrt{3}\). What is the value of \(k\)?
+
+**Answer:** 7
+
+**Explanation:** In a \(30^\circ\)-\(60^\circ\)-\(90^\circ\) triangle, the sides are in the ratio \(1:\sqrt3:2\). The hypotenuse is \(14\), so the short leg is \(7\) and the longer leg is \(7\sqrt3\): \(k=7\).
+
+### FG-042 · Right triangles and trigonometry · Hard · By hand · computed
+
+The diagonal of a square has length \(10\sqrt{2}\). What is the area of the square?
+
+**Answer:** 100
+
+**Explanation:** A diagonal splits the square into two \(45^\circ\)-\(45^\circ\)-\(90^\circ\) triangles, where the hypotenuse is \(\sqrt2\) times a leg. So the side is \(10\) and the area is \(100\).
+
+### FG-043 · Right triangles and trigonometry · Hard · By hand · computed
+
+An equilateral triangle has sides of length \(12\). Its height is \(k\sqrt{3}\). What is the value of \(k\)?
+
+**Answer:** 6
+
+**Explanation:** The height splits the triangle into two \(30^\circ\)-\(60^\circ\)-\(90^\circ\) triangles with hypotenuse \(12\) and short leg \(6\). The height is the longer leg: \(6\sqrt3\), so \(k=6\).
+
+### FG-044 · Right triangles and trigonometry · Medium · By hand · computed
+
+In a right triangle, the side opposite a \(30^\circ\) angle has length \(8\). What is the length of the hypotenuse?
+
+**Answer:** 16
+
+**Explanation:** In a \(30^\circ\)-\(60^\circ\)-\(90^\circ\) triangle, the hypotenuse is twice the side opposite the \(30^\circ\) angle: \(16\). (Equivalently, \(\sin30^\circ=\frac{8}{c}=\frac12\).)
+
+### FG-051 · Right triangles and trigonometry · Hard · By hand · computed
+
+A right triangle has legs of lengths \(20\) and \(21\) and a hypotenuse of length \(29\). What is the sine of the angle opposite the side of length \(20\)?
+
+- A) \(\dfrac{20}{29}\)
+- B) \(\dfrac{21}{29}\)
+- C) \(\dfrac{20}{21}\)
+- D) \(\dfrac{29}{20}\)
+
+**Answer:** A
+
+**Explanation:** Sine is opposite over hypotenuse: \(\frac{20}{29}\). \(\frac{21}{29}\) is the cosine of that angle, and \(\frac{20}{21}\) is its tangent.
+
+### FG-052 · Right triangles and trigonometry · Hard · By hand · computed
+
+In right triangle \(ABC\), angle \(C\) is the right angle and \(\tan A=\dfrac{5}{12}\). What is the value of \(\sin A\)?
+
+- A) \(\dfrac{5}{13}\)
+- B) \(\dfrac{12}{13}\)
+- C) \(\dfrac{5}{12}\)
+- D) \(\dfrac{13}{5}\)
+
+**Answer:** A
+
+**Explanation:** \(\tan A=\frac{5}{12}\) means the opposite side is 5 and the adjacent side is 12 (or a multiple). The hypotenuse is \(\sqrt{5^2+12^2}=13\), so \(\sin A=\frac{5}{13}\).
+
+### FG-053 · Right triangles and trigonometry · Hard · By hand · computed
+
+In a right triangle, \(\cos B=0.6\) for one of the acute angles \(B\). What is the value of \(\sin B\)?
+
+- A) \(0.8\)
+- B) \(0.6\)
+- C) \(0.4\)
+- D) \(0.75\)
+
+**Answer:** A
+
+**Explanation:** \(0.6=\frac35\), so think of a 3-4-5 triangle with the side adjacent to \(B\) equal to 3 and the hypotenuse 5. The opposite side is 4, so \(\sin B=\frac45=0.8\). (Also, \(\sin^2B+\cos^2B=1\).) \(0.4=1-0.6\) is the trap.
+
+### FG-054 · Right triangles and trigonometry · Hard · By hand · computed
+
+In a right triangle with a hypotenuse of length \(25\), the sine of acute angle \(x\) is \(\dfrac{7}{25}\). What is the length of the leg adjacent to angle \(x\)?
+
+**Answer:** 24
+
+**Explanation:** \(\sin x=\frac{7}{25}\) with hypotenuse 25 means the opposite leg is 7. The adjacent leg is \(\sqrt{25^2-7^2}=\sqrt{576}=24\).
+
+### FG-061 · Area and volume · Very hard · By hand · computed
+
+A solid is made of a right circular cylinder with a right circular cone on top. The cylinder and the cone each have radius \(3\). The cylinder's height is \(10\) and the cone's height is \(4\). The volume of the solid is \(k\pi\). What is the value of \(k\)?
+
+**Answer:** 102
+
+**Explanation:** Cylinder: \(\pi(3^2)(10)=90\pi\). Cone: \(\frac13\pi(3^2)(4)=12\pi\). Total: \(102\pi\). Forgetting the \(\frac13\) for the cone gives \(126\pi\).
+
+### FG-062 · Area and volume · Very hard · By hand · computed
+
+A sphere has a diameter of \(12\) centimeters. Its volume is \(k\pi\) cubic centimeters. What is the value of \(k\)?
+
+**Answer:** 288
+
+**Explanation:** The radius is \(6\). The volume is \(\frac43\pi(6^3)=\frac43\pi(216)=288\pi\). Using the diameter in the formula is the trap.
+
+### FG-063 · Area and volume · Hard · By hand · computed
+
+A right circular cylinder has a volume of \(72\pi\) cubic inches and a radius of \(3\) inches. What is the height of the cylinder, in inches?
+
+**Answer:** 8
+
+**Explanation:** \(V=\pi r^2h\): \(72\pi=\pi(9)h\), so \(h=8\).
+
+### FG-064 · Area and volume · Very hard · By hand · computed
+
+A right circular cone has a volume of \(96\pi\) cubic centimeters and a height of \(8\) centimeters. What is the radius of the base of the cone, in centimeters?
+
+**Answer:** 6
+
+**Explanation:** \(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). Leaving out the \(\frac13\) gives \(r=\sqrt{12}\).
+
+### FG-071 · Lines, angles, and triangles · Medium · By hand · computed
+
+Two parallel lines are cut by a transversal. Two alternate interior angles formed by the lines measure \((5x+10)^\circ\) and \((3x+30)^\circ\). What is the value of \(x\)?
+
+**Answer:** 10
+
+**Explanation:** Alternate interior angles formed by parallel lines are equal: \(5x+10=3x+30\), so \(2x=20\) and \(x=10\). (Each angle measures \(60^\circ\).)
+
+### FG-072 · Lines, angles, and triangles · Hard · By hand · computed
+
+Two parallel lines are cut by a transversal. Two same-side interior angles formed by the lines measure \((2x+15)^\circ\) and \((4x-3)^\circ\). What is the value of \(x\)?
+
+**Answer:** 28
+
+**Explanation:** Same-side interior angles are supplementary: \((2x+15)+(4x-3)=180\), so \(6x+12=180\) and \(x=28\). Setting them equal (as for alternate angles) is the trap.
+
+### FG-073 · Lines, angles, and triangles · Hard · By hand · computed
+
+An exterior angle of a triangle measures \(120^\circ\). The two interior angles of the triangle that are not adjacent to it measure \((x+20)^\circ\) and \((2x+10)^\circ\). What is the value of \(x\)?
+
+**Answer:** 30
+
+**Explanation:** An exterior angle equals the sum of the two remote interior angles: \((x+20)+(2x+10)=120\), so \(3x=90\) and \(x=30\).
+
+### FG-074 · Lines, angles, and triangles · Medium · By hand · computed
+
+In an isosceles triangle, the angle between the two equal sides measures \(40^\circ\). What is the measure, in degrees, of each of the other two angles?
+
+**Answer:** 70
+
+**Explanation:** The two base angles are equal and the three angles add up to \(180^\circ\): \(40+2x=180\), so \(x=70\).
+
+### FG-081 · Area and volume · Very hard · By hand · computed
+
+A triangle has an area of \(14\) square units. Each side length of the triangle is multiplied by \(3\) to form a new triangle. What is the area of the new triangle, in square units?
+
+**Answer:** 126
+
+**Explanation:** When lengths are multiplied by 3, area is multiplied by \(3^2=9\): \(14\times9=126\). Multiplying the area by 3 is the trap.
+
+### FG-082 · Area and volume · Very hard · By hand · computed
+
+The radius of a circle is increased by \(50\%\). By what percent does the area of the circle increase?
+
+**Answer:** 125
+
+**Explanation:** The new radius is \(1.5r\), so the new area is \(\pi(1.5r)^2=2.25\pi r^2\), which is \(225\%\) of the original area: an increase of \(125\%\). Answering 50 or 225 are the traps.
+
+### FG-083 · Area and volume · Very hard · By hand · computed
+
+Each side of a square is decreased by \(20\%\). The area of the new square is \(p\%\) of the area of the original square. What is the value of \(p\)?
+
+**Answer:** 64
+
+**Explanation:** The new side is \(0.8s\), so the new area is \((0.8s)^2=0.64s^2\), which is \(64\%\) of the original. Subtracting 20% from the area (80) is the trap.
+
+### FG-091 · Right triangles and trigonometry · Hard · By hand · computed
+
+What is the distance between the points \((-3,5)\) and \((9,0)\) in the \(xy\)-plane?
+
+**Answer:** 13
+
+**Explanation:** The horizontal change is \(12\) and the vertical change is \(5\). By the Pythagorean theorem, the distance is \(\sqrt{12^2+5^2}=\sqrt{169}=13\).
+
+### FG-092 · Right triangles and trigonometry · Hard · By hand · computed
+
+What is the distance between the points \((2,-1)\) and \((10,14)\) in the \(xy\)-plane?
+
+**Answer:** 17
+
+**Explanation:** The changes are \(8\) and \(15\), so the distance is \(\sqrt{8^2+15^2}=\sqrt{289}=17\).
+
+### FG-093 · Lines, angles, and triangles · Hard · By hand · computed
+
+The midpoint of the segment with endpoints \((-4,7)\) and \((10,-3)\) is \((a,b)\). What is the value of \(a+b\)?
+
+**Answer:** 5
+
+**Explanation:** The midpoint averages the coordinates: \(a=\frac{-4+10}{2}=3\) and \(b=\frac{7+(-3)}{2}=2\), so \(a+b=5\).
+
+### FG-101 · Circles · Hard · By hand · computed
+
+In a circle, an inscribed angle measures \(34^\circ\). What is the measure, in degrees, of the central angle that intercepts the same arc?
+
+**Answer:** 68
+
+**Explanation:** A central angle is twice any inscribed angle that intercepts the same arc: \(2\times34^\circ=68^\circ\).
+
+### FG-102 · Circles · Hard · By hand · computed
+
+In a circle, a central angle measures \(110^\circ\). What is the measure, in degrees, of an inscribed angle that intercepts the same arc?
+
+**Answer:** 55
+
+**Explanation:** An inscribed angle is half the central angle that intercepts the same arc: \(\frac{110^\circ}{2}=55^\circ\).
+
+### FG-103 · Circles · Hard · By hand · computed
+
+Triangle \(ABC\) is inscribed in a circle, and side \(\overline{AB}\) is a diameter of the circle. If angle \(A\) measures \(35^\circ\), what is the measure, in degrees, of angle \(B\)?
+
+**Answer:** 55
+
+**Explanation:** An angle inscribed in a semicircle is a right angle, so angle \(C=90^\circ\). Then \(B=180-90-35=55^\circ\).
+
+### FG-104 · Circles · Very hard · By hand · computed
+
+In a circle with radius \(9\), an arc has a measure of \(100^\circ\). The length of the arc is \(k\pi\). What is the value of \(k\)?
+
+**Answer:** 5
+
+**Explanation:** The arc is \(\frac{100}{360}=\frac{5}{18}\) of the circumference \(18\pi\): \(\frac{5}{18}(18\pi)=5\pi\), so \(k=5\).
+
+### FG-111 · Right triangles and trigonometry · Very hard · By hand · computed
+
+An angle measures \(\dfrac{5\pi}{6}\) radians. What is the measure of the angle in degrees?
+
+**Answer:** 150
+
+**Explanation:** \(\pi\) radians is \(180^\circ\), so multiply by \(\frac{180}{\pi}\): \(\frac{5\pi}{6}\times\frac{180}{\pi}=150^\circ\).
+
+### FG-112 · Right triangles and trigonometry · Very hard · By hand · computed
+
+An angle measures \(135^\circ\). Its measure in radians is \(k\pi\). What is the value of \(k\)?
+
+**Answer:** 3/4
+
+**Explanation:** Multiply by \(\frac{\pi}{180}\): \(135\times\frac{\pi}{180}=\frac34\pi\), so \(k=\frac34\) (enter 3/4 or .75).
+
+### FG-113 · Right triangles and trigonometry · Hard · By hand · computed
+
+What is the value of \(\sin\left(\dfrac{\pi}{6}\right)+\cos\left(\dfrac{\pi}{3}\right)\)?
+
+**Answer:** 1
+
+**Explanation:** \(\frac{\pi}{6}\) is \(30^\circ\) and \(\frac{\pi}{3}\) is \(60^\circ\). \(\sin30^\circ=\frac12\) and \(\cos60^\circ=\frac12\), so the sum is 1. (A calculator in degree mode gives the wrong answer here; check the mode.)
+
+### FG-121 · Lines, angles, and triangles · Hard · By hand · computed
+
+Each interior angle of a regular polygon measures \(156^\circ\). How many sides does the polygon have?
+
+**Answer:** 15
+
+**Explanation:** Each exterior angle is \(180^\circ-156^\circ=24^\circ\), and the exterior angles of any polygon add up to \(360^\circ\), so there are \(\frac{360}{24}=15\) sides.
+
+### FG-122 · Lines, angles, and triangles · Hard · By hand · computed
+
+What is the sum of the measures, in degrees, of the interior angles of an octagon?
+
+**Answer:** 1080
+
+**Explanation:** A polygon with \(n\) sides can be cut into \(n-2\) triangles, so the angle sum is \(180(n-2)\). For an octagon: \(180\times6=1{,}080^\circ\).
+
+### FG-123 · Area and volume · Very hard · By hand · computed
+
+A regular hexagon has sides of length \(4\). Its area is \(k\sqrt{3}\). What is the value of \(k\)?
+
+**Answer:** 24
+
+**Explanation:** A regular hexagon is six equilateral triangles with side 4. Each has area \(\frac{\sqrt3}{4}(4^2)=4\sqrt3\), so the hexagon's area is \(24\sqrt3\).
+
+### FG-131 · Circles · Very hard · By hand · computed
+
+Point \(P\) lies outside a circle with radius \(9\). A segment from \(P\) is tangent to the circle at point \(T\), and \(PT=12\). What is the distance from \(P\) to the center of the circle?
+
+**Answer:** 15
+
+**Explanation:** A radius drawn to a point of tangency is perpendicular to the tangent, so the radius (9), the tangent segment (12), and the segment from \(P\) to the center form a right triangle with the last one as hypotenuse: \(\sqrt{81+144}=15\).
+
+### FG-132 · Circles · Very hard · By hand · computed
+
+Point \(P\) is \(26\) units from the center of a circle with radius \(10\). A line through \(P\) is tangent to the circle at point \(T\). What is the length of \(\overline{PT}\)?
+
+**Answer:** 24
+
+**Explanation:** The radius to \(T\) is perpendicular to the tangent, so \(PT^2+10^2=26^2\): \(PT=\sqrt{676-100}=\sqrt{576}=24\).
+
+### FG-133 · Circles · Very hard · Desmos · computed
+
+The circle \(x^2+y^2=25\) and a line that is tangent to it at the point \((3,4)\) are graphed in the \(xy\)-plane. What is the \(y\)-coordinate of the \(y\)-intercept of the tangent line?
+
+**Answer:** 25/4
+
+**Explanation:** The radius to \((3,4)\) has slope \(\frac43\). The tangent is perpendicular to it, so its slope is \(-\frac34\): \(y-4=-\frac34(x-3)\). At \(x=0\), \(y=4+\frac94=\frac{25}{4}\). Enter 25/4 or 6.25.
+
+### FG-151 · Circles · Hard · Desmos · computed
+
+In the \(xy\)-plane, the points \((1,2)\) and \((7,10)\) are the endpoints of a diameter of a circle. The area of the circle is \(k\pi\). What is the value of \(k\)?
+
+**Answer:** 25
+
+**Explanation:** The diameter is \(\sqrt{6^2+8^2}=10\), so the radius is 5 and the area is \(25\pi\). Using the diameter as the radius (giving 100) is the trap.
+
+### FG-152 · Circles · Hard · Desmos · computed
+
+In the \(xy\)-plane, the points \((-3,4)\) and \((5,-2)\) are the endpoints of a diameter of a circle. The circumference of the circle is \(k\pi\). What is the value of \(k\)?
+
+**Answer:** 10
+
+**Explanation:** The diameter is \(\sqrt{8^2+6^2}=10\), and the circumference is \(\pi d=10\pi\).
+
+### FG-153 · Circles · Very hard · Desmos · computed
+
+In the \(xy\)-plane, the points \((2,-1)\) and \((8,7)\) are the endpoints of a diameter of a circle. An equation of the circle is \((x-h)^2+(y-k)^2=r^2\). What is the value of \(h+k+r^2\)?
+
+**Answer:** 33
+
+**Explanation:** The center is the midpoint: \((5,3)\). The radius is half the diameter \(\sqrt{6^2+8^2}=10\), so \(r=5\) and \(r^2=25\). Then \(h+k+r^2=5+3+25=33\).
+
