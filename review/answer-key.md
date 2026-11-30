@@ -493,6 +493,450 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 **Explanation:** With \(n\) notebooks and \(p\) pens: \(n+p\ge20\) and \(3n+1.25p\le40\). To fit as many notebooks as possible, buy only as many pens as needed to reach 20 items: \(p=20-n\). Then \(3n+1.25(20-n)\le40\), so \(1.75n\le15\) and \(n\le8.57\). The greatest whole number is 8 (8 notebooks and 12 pens cost \(\$39\)). Nine notebooks and 11 pens would cost \(\$40.75\).
 
+### FA-011 · Linear equations in one variable · Hard · Desmos · computed
+
+\[\dfrac{3x+5}{4}-\dfrac{x-2}{6}=2\]What value of \(x\) is the solution to the equation above?
+
+**Answer:** 5/7
+
+**Explanation:** Multiply both sides by \(12\), the least common multiple of \(4\) and \(6\), to clear the fractions: \(3(3x+5)-2(x-2)=24\). Distribute carefully, including the minus sign in front of the second group: \(7 x + 19=24\), so \(x=\frac{5}{7}\). Forgetting to distribute the minus sign to the \(2\) is the most common error.
+
+### FA-012 · Linear equations in one variable · Hard · Desmos · computed
+
+\[\dfrac{2x-3}{5}-\dfrac{x+4}{3}=-1\]What value of \(x\) is the solution to the equation above?
+
+**Answer:** 14
+
+**Explanation:** Multiply both sides by \(15\), the least common multiple of \(5\) and \(3\), to clear the fractions: \(3(2x-3)-5(x+4)=-15\). Distribute carefully, including the minus sign in front of the second group: \(x - 29=-15\), so \(x=14\). Forgetting to distribute the minus sign to the \(4\) is the most common error.
+
+### FA-013 · Linear equations in one variable · Very hard · Desmos · computed
+
+\[\dfrac{5x+1}{6}-\dfrac{2x-3}{4}=3\]What value of \(x\) is the solution to the equation above?
+
+**Answer:** 25/4
+
+**Explanation:** Multiply both sides by \(12\), the least common multiple of \(6\) and \(4\), to clear the fractions: \(2(5x+1)-3(2x-3)=36\). Distribute carefully, including the minus sign in front of the second group: \(4 x + 11=36\), so \(x=\frac{25}{4}\). Forgetting to distribute the minus sign to the \(3\) is the most common error.
+
+### FA-014 · Linear equations in one variable · Very hard · Desmos · computed
+
+\[\dfrac{4x-7}{3}-\dfrac{3x+1}{5}=1\]What value of \(x\) is the solution to the equation above?
+
+**Answer:** 53/11
+
+**Explanation:** Multiply both sides by \(15\), the least common multiple of \(3\) and \(5\), to clear the fractions: \(5(4x-7)-3(3x+1)=15\). Distribute carefully, including the minus sign in front of the second group: \(11 x - 38=15\), so \(x=\frac{53}{11}\). Forgetting to distribute the minus sign to the \(1\) is the most common error.
+
+### FA-021 · Linear equations in one variable · Hard · By hand · computed
+
+\[4(3x-2)-5x=7x+k\]In the equation above, \(k\) is a constant. If the equation has infinitely many solutions, what is the value of \(k\)?
+
+**Answer:** -8
+
+**Explanation:** Simplify the left side: \(4(3x-2)-5x=7x-8\). An equation has infinitely many solutions when both sides are identical, so the \(x\)-terms already match (\(7x\)) and the constants must match too: \(k=-8\).
+
+### FA-022 · Linear equations in one variable · Hard · By hand · computed
+
+\[3(2x+5)+4x=10x+k\]In the equation above, \(k\) is a constant. If the equation has infinitely many solutions, what is the value of \(k\)?
+
+**Answer:** 15
+
+**Explanation:** Simplify the left side: \(3(2x+5)+4x=10x+15\). An equation has infinitely many solutions when both sides are identical, so the \(x\)-terms already match (\(10x\)) and the constants must match too: \(k=15\).
+
+### FA-023 · Linear equations in one variable · Very hard · By hand · computed
+
+\[5(-2x+3)+7x=px+9\]In the equation above, \(p\) is a constant. If the equation has no solution, what is the value of \(p\)?
+
+**Answer:** -3
+
+**Explanation:** Simplify the left side: \(-3x+15\). A linear equation has no solution when the \(x\)-coefficients are equal but the constants are different. So \(p=-3\); then the equation becomes \(-3x+15=-3x+9\), and since \(15\ne9\), no value of \(x\) works. (If the constants also matched, there would be infinitely many solutions instead.)
+
+### FA-024 · Linear equations in one variable · Very hard · By hand · computed
+
+\[6(x-4)-2x=px+9\]In the equation above, \(p\) is a constant. If the equation has no solution, what is the value of \(p\)?
+
+**Answer:** 4
+
+**Explanation:** Simplify the left side: \(4x-24\). A linear equation has no solution when the \(x\)-coefficients are equal but the constants are different. So \(p=4\); then the equation becomes \(4x-24=4x+9\), and since \(-24\ne9\), no value of \(x\) works. (If the constants also matched, there would be infinitely many solutions instead.)
+
+### FA-031 · Linear functions · Hard · Desmos · computed
+
+A candle burns at a constant rate. Its height is 22 centimeters 2 hours after it is lit and 14.5 centimeters 7 hours after it is lit. What is the height of the candle, in centimeters, 9 hours after it is lit?
+
+**Answer:** 23/2
+
+**Explanation:** The rate of change is \(\frac{14.5-22}{7-2}=-1.5\) per unit of time. From \(2\) to \(9\) is \(7\) units, so the value changes by \(7\times(-1.5)=-10.5\): \(22+(-10.5)=11.5\).
+
+### FA-032 · Linear functions · Hard · Desmos · computed
+
+The temperature in a laboratory freezer decreased at a constant rate after it was switched on. The temperature was 38&deg;F 10 minutes after it was switched on and 8&deg;F 25 minutes after it was switched on. What was the temperature, in degrees Fahrenheit, 40 minutes after the freezer was switched on?
+
+**Answer:** -22
+
+**Explanation:** The rate of change is \(\frac{8-38}{25-10}=-2\) per unit of time. From \(10\) to \(40\) is \(30\) units, so the value changes by \(30\times(-2)=-60\): \(38+(-60)=-22\).
+
+### FA-033 · Linear functions · Hard · Desmos · computed
+
+A hiker descends a mountain trail at a constant rate. She is at an elevation of 2,250 meters 15 minutes after starting and at 1,900 meters 40 minutes after starting. At what elevation, in meters, did she start her descent?
+
+**Answer:** 2460
+
+**Explanation:** The rate of change is \(\frac{1{,}900-2{,}250}{40-15}=-14\) per unit of time. From \(15\) to \(0\) is \(-15\) units, so the value changes by \(-15\times(-14)=210\): \(2{,}250+(210)=2{,}460\).
+
+### FA-034 · Linear functions · Hard · Desmos · computed
+
+The balance in a savings account increases by the same amount each month. The balance is 1,310 dollars after 4 months and 1,640 dollars after 10 months. What will the balance be, in dollars, after 18 months?
+
+**Answer:** 2080
+
+**Explanation:** The rate of change is \(\frac{1{,}640-1{,}310}{10-4}=55\) per unit of time. From \(4\) to \(18\) is \(14\) units, so the value changes by \(14\times(55)=770\): \(1{,}310+(770)=2{,}080\).
+
+### FA-041 · Linear functions · Very hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=2x-5\). The function \(g\) is defined by \(g(x)=f(x-3)+4\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
+
+**Answer:** 7/2
+
+**Explanation:** Substitute \(x-3\) for \(x\) in \(f\), then add \(4\): \(g(x)=2(x-3)-5+4=2x-7\). Set \(g(x)=0\): \(x=\frac{7}{2}\). A common slip is shifting the graph the wrong way: \(f(x-3)\) moves the graph right by \(3\).
+
+### FA-042 · Linear functions · Very hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=-3x+7\). The function \(g\) is defined by \(g(x)=f(x+2)-1\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
+
+**Answer:** 0
+
+**Explanation:** Substitute \(x+2\) for \(x\) in \(f\), then add \(-1\): \(g(x)=-3(x+2)+7-1=-3x\). Set \(g(x)=0\): \(x=0\). A common slip is shifting the graph the wrong way: \(f(x+2)\) moves the graph left by \(2\).
+
+### FA-043 · Linear functions · Very hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=\frac{1}{2}x+4\). The function \(g\) is defined by \(g(x)=f(x-6)-3\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
+
+**Answer:** 4
+
+**Explanation:** Substitute \(x-6\) for \(x\) in \(f\), then add \(-3\): \(g(x)=\frac{1}{2}(x-6)+4-3=\frac{1}{2}x-2\). Set \(g(x)=0\): \(x=4\). A common slip is shifting the graph the wrong way: \(f(x-6)\) moves the graph right by \(6\).
+
+### FA-051 · Linear equations in two variables · Hard · Desmos · computed
+
+In the \(xy\)-plane, a line passes through the points \((-2,7)\) and \((4,-2)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
+
+**Answer:** 8/3
+
+**Explanation:** The slope is \(\frac{-2-(7)}{4-(-2)}=-\frac{3}{2}\), so the line is \(y-(7)=-\frac{3}{2}(x-(-2))\). Set \(y=0\) and solve: \(x=\frac{8}{3}\).
+
+### FA-052 · Linear equations in two variables · Hard · Desmos · computed
+
+In the \(xy\)-plane, a line passes through the points \((1,-3)\) and \((6,7)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
+
+**Answer:** 5/2
+
+**Explanation:** The slope is \(\frac{7-(-3)}{6-(1)}=2\), so the line is \(y-(-3)=2(x-(1))\). Set \(y=0\) and solve: \(x=\frac{5}{2}\).
+
+### FA-053 · Linear equations in two variables · Hard · Desmos · computed
+
+In the \(xy\)-plane, a line passes through the points \((-5,-4)\) and \((3,2)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
+
+**Answer:** 1/3
+
+**Explanation:** The slope is \(\frac{2-(-4)}{3-(-5)}=\frac{3}{4}\), so the line is \(y-(-4)=\frac{3}{4}(x-(-5))\). Set \(y=0\) and solve: \(x=\frac{1}{3}\).
+
+### FA-054 · Linear equations in two variables · Very hard · Desmos · computed
+
+In the \(xy\)-plane, a line passes through the points \((2,9)\) and \((8,5)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
+
+**Answer:** 31/2
+
+**Explanation:** The slope is \(\frac{5-(9)}{8-(2)}=-\frac{2}{3}\), so the line is \(y-(9)=-\frac{2}{3}(x-(2))\). Set \(y=0\) and solve: \(x=\frac{31}{2}\).
+
+### FA-061 · Linear equations in two variables · Very hard · By hand · computed
+
+Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(3x-4y=7\) and passes through the point \((6,-1)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?
+
+**Answer:** 7
+
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{3}{4}x-\frac{7}{4}\), so its slope is \(\frac{3}{4}\). A perpendicular line has the negative reciprocal slope, \(-\frac{4}{3}\). Through \((6,-1)\): \(y-(-1)=-\frac{4}{3}(x-(6))\), and at \(x=0\), \(y=-1-(-\frac{4}{3})(6)=7\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+
+### FA-062 · Linear equations in two variables · Very hard · By hand · computed
+
+Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(2x+5y=10\) and passes through the point \((-4,3)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?
+
+**Answer:** 13
+
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{2}{5}x+2\), so its slope is \(-\frac{2}{5}\). A perpendicular line has the negative reciprocal slope, \(\frac{5}{2}\). Through \((-4,3)\): \(y-(3)=\frac{5}{2}(x-(-4))\), and at \(x=0\), \(y=3-(\frac{5}{2})(-4)=13\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+
+### FA-063 · Linear equations in two variables · Very hard · By hand · computed
+
+Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(5x+2y=-8\) and passes through the point \((10,1)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?
+
+**Answer:** -3
+
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{5}{2}x-4\), so its slope is \(-\frac{5}{2}\). A perpendicular line has the negative reciprocal slope, \(\frac{2}{5}\). Through \((10,1)\): \(y-(1)=\frac{2}{5}(x-(10))\), and at \(x=0\), \(y=1-(\frac{2}{5})(10)=-3\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+
+### FA-064 · Linear equations in two variables · Very hard · By hand · computed
+
+Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(x-3y=6\) and passes through the point \((2,-5)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?
+
+**Answer:** 1
+
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{1}{3}x-2\), so its slope is \(\frac{1}{3}\). A perpendicular line has the negative reciprocal slope, \(-3\). Through \((2,-5)\): \(y-(-5)=-3(x-(2))\), and at \(x=0\), \(y=-5-(-3)(2)=1\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+
+### FA-071 · Systems of two linear equations in two variables · Hard · Desmos · computed
+
+A test has 30 questions. Each multiple-choice question is worth 2 points and each essay question is worth 5 points, for a total of 81 points. How many essay questions are on the test?
+
+**Answer:** 7
+
+**Explanation:** Let \(a\) be the number of the first kind and \(b\) the number of the second kind: \(a+b=30\) and \(2a+5b=81\). Substitute \(a=30-b\): \(2(30-b)+5b=81\), which gives \(b=7\) and \(a=23\). The question asks for the essay count: \(7\). (Check: \(7+23=30\).)
+
+### FA-072 · Systems of two linear equations in two variables · Hard · Desmos · computed
+
+A florist sold 64 bouquets on Saturday. Small bouquets cost \(\$18\) each and large bouquets cost \(\$32\) each. The florist's total sales of bouquets were \(\$1{,}516\). How many large bouquets were sold?
+
+**Answer:** 26
+
+**Explanation:** Let \(a\) be the number of the first kind and \(b\) the number of the second kind: \(a+b=64\) and \(18a+32b=1{,}516\). Substitute \(a=64-b\): \(18(64-b)+32b=1{,}516\), which gives \(b=26\) and \(a=38\). The question asks for the large count: \(26\). (Check: \(26+38=64\).)
+
+### FA-073 · Systems of two linear equations in two variables · Hard · Desmos · computed
+
+A jar contains only dimes and quarters. There are 52 coins in the jar, and their total value is \(\$8.50\). How many quarters are in the jar?
+
+**Answer:** 22
+
+**Explanation:** Let \(a\) be the number of the first kind and \(b\) the number of the second kind: \(a+b=52\) and \(0.1a+0.25b=8.50\). Substitute \(a=52-b\): \(0.1(52-b)+0.25b=8.50\), which gives \(b=22\) and \(a=30\). The question asks for the quarters count: \(22\). (Check: \(22+30=52\).)
+
+### FA-074 · Systems of two linear equations in two variables · Hard · Desmos · computed
+
+A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) and child tickets cost \(\$9\). Ticket sales totaled \(\$2{,}750\). How many child tickets were sold?
+
+**Answer:** 80
+
+**Explanation:** Let \(a\) be the number of the first kind and \(b\) the number of the second kind: \(a+b=220\) and \(14.5a+9b=2{,}750\). Substitute \(a=220-b\): \(14.5(220-b)+9b=2{,}750\), which gives \(b=80\) and \(a=140\). The question asks for the child count: \(80\). (Check: \(80+140=220\).)
+
+### FA-081 · Systems of two linear equations in two variables · Very hard · Desmos · computed
+
+\[kx+6y=9\]\[2x+3y=5\]In the system of equations above, \(k\) is a constant. For what value of \(k\) does the system have no solution?
+
+**Answer:** 4
+
+**Explanation:** No solution means parallel lines: the coefficients are proportional but the constants are not. \(6\) is \(2\) times \(3\), so \(k\) must be \(2\times2=4\). Then the first equation's left side is twice the second's, but \(9\ne2\times5\), so the lines are parallel and never meet.
+
+### FA-082 · Systems of two linear equations in two variables · Very hard · By hand · computed
+
+\[3x+ay=12\]\[bx-2y=8\]In the system of equations above, \(a\) and \(b\) are constants. If the system has infinitely many solutions, what is the value of \(a+b\)?
+
+**Answer:** -1
+
+**Explanation:** Infinitely many solutions means the two equations describe the same line, so one is a multiple of the other. Compare the constants: \(8=\frac23\times12\). So every coefficient of the second equation is \(\frac23\) of the first's: \(b=\frac23(3)=2\) and \(-2=\frac23a\), so \(a=-3\). Then \(a+b=-1\).
+
+### FA-083 · Systems of two linear equations in two variables · Very hard · By hand · computed
+
+\[4x-ky=10\]\[6x+9y=c\]In the system of equations above, \(k\) and \(c\) are constants. If the system has infinitely many solutions, what is the value of \(kc\)?
+
+**Answer:** -90
+
+**Explanation:** The second equation must be a multiple of the first. The \(x\)-coefficients give the multiplier: \(\frac64=\frac32\). Then \(9=\frac32(-k)\), so \(k=-6\), and \(c=\frac32(10)=15\). So \(kc=(-6)(15)=-90\).
+
+### FA-084 · Systems of two linear equations in two variables · Very hard · Desmos · computed
+
+\[ax+5y=7\]\[3x+10y=11\]In the system of equations above, \(a\) is a constant. For what value of \(a\) does the system have no solution?
+
+**Answer:** 3/2
+
+**Explanation:** For no solution, the lines must be parallel: \(\frac{a}{3}=\frac{5}{10}\), so \(a=\frac32\). The constants aren't in the same ratio (\(\frac{7}{11}\ne\frac12\)), so the lines are distinct parallel lines. Enter 3/2 or 1.5.
+
+### FA-091 · Systems of two linear equations in two variables · Hard · By hand · computed
+
+\[3x+5y=41\]\[5x+3y=39\]If \((x,y)\) is the solution to the system of equations above, what is the value of \(x+y\)?
+
+**Answer:** 10
+
+**Explanation:** Add the equations: \(8x+8y=80\), so \(x+y=\frac{80}{8}=10\). Solving for \(x\) and \(y\) separately (\(x=\frac{9}{2}\), \(y=\frac{11}{2}\)) also works but takes longer; the coefficients are swapped on purpose so that combining the equations is faster.
+
+### FA-092 · Systems of two linear equations in two variables · Very hard · By hand · computed
+
+\[7x+4y=50\]\[4x+7y=38\]If \((x,y)\) is the solution to the system of equations above, what is the value of \(x-y\)?
+
+**Answer:** 4
+
+**Explanation:** Subtract the second equation from the first: \(3x-3y=12\), so \(3(x-y)=12\) and \(x-y=4\). Solving for \(x\) and \(y\) separately (\(x=6\), \(y=2\)) also works but takes longer; the coefficients are swapped on purpose so that combining the equations is faster.
+
+### FA-093 · Systems of two linear equations in two variables · Hard · By hand · computed
+
+\[9x+2y=64\]\[2x+9y=24\]If \((x,y)\) is the solution to the system of equations above, what is the value of \(x+y\)?
+
+**Answer:** 8
+
+**Explanation:** Add the equations: \(11x+11y=88\), so \(x+y=\frac{88}{11}=8\). Solving for \(x\) and \(y\) separately (\(x=\frac{48}{7}\), \(y=\frac{8}{7}\)) also works but takes longer; the coefficients are swapped on purpose so that combining the equations is faster.
+
+### FA-094 · Systems of two linear equations in two variables · Very hard · By hand · computed
+
+\[6x+11y=13\]\[11x+6y=43\]If \((x,y)\) is the solution to the system of equations above, what is the value of \(x-y\)?
+
+**Answer:** 6
+
+**Explanation:** Subtract the second equation from the first: \(-5x+5y=-30\), so \(-5(x-y)=-30\) and \(x-y=6\). Solving for \(x\) and \(y\) separately (\(x=\frac{79}{17}\), \(y=-\frac{23}{17}\)) also works but takes longer; the coefficients are swapped on purpose so that combining the equations is faster.
+
+### FA-101 · Linear inequalities in one or two variables · Hard · By hand · computed
+
+A school has \(\$2{,}400\) to spend on a field trip. The bus costs \(\$650\), and admission is \(\$28.50\) per student. What is the greatest number of students who can go on the trip?
+
+**Answer:** 61
+
+**Explanation:** \(\$650+\$28.50n\le\$2{,}400\), so \(28.5n\le1{,}750\) and \(n\le61.4\ldots\) The number of students must be a whole number, so round  down : \(61\). Rounding up would go over budget.
+
+### FA-102 · Linear inequalities in one or two variables · Hard · By hand · computed
+
+A salesperson earns a monthly base salary of \(\$1{,}400\) plus a commission of 6% of her sales. What is the least amount of sales, in dollars, she needs in a month to earn at least \(\$3{,}200\)?
+
+**Answer:** 30000
+
+**Explanation:** Earnings are \(1{,}400+0.06s\). Set \(1{,}400+0.06s\ge3{,}200\): \(0.06s\ge1{,}800\), so \(s\ge\frac{1{,}800}{0.06}=30{,}000\). The least amount of sales is \(\$30{,}000\). Using the whole \(\$3{,}200\) instead of subtracting the base salary first is the trap.
+
+### FA-103 · Linear inequalities in one or two variables · Hard · By hand · computed
+
+An elevator can safely carry at most 2,000 pounds. A worker who weighs 205 pounds is moving boxes that each weigh 65 pounds. What is the greatest number of boxes the worker can take in the elevator in one trip?
+
+**Answer:** 27
+
+**Explanation:** \(205+65b\le2{,}000\), so \(65b\le1{,}795\) and \(b\le27.62\ldots\) Round down to a whole number of boxes: \(27\). Check: \(27\) boxes bring the total to \(1{,}960\) pounds; one more would make \(2{,}025\).
+
+### FA-104 · Linear inequalities in one or two variables · Very hard · By hand · computed
+
+A gym charges a \(\$120\) sign-up fee plus \(\$29\) per month. A second gym charges no sign-up fee and \(\$45\) per month. After how many months will the total cost at the second gym first be greater than at the first gym?
+
+**Answer:** 8
+
+**Explanation:** After \(m\) months the first gym costs \(120+29m\) and the second costs \(45m\). The second is greater when \(45m\gt120+29m\), so \(16m\gt120\) and \(m\gt7.5\). The first whole month that works is \(8\). (At \(7\) months the costs are \(323\) and \(315\); at \(8\) they are \(352\) and \(360\).)
+
+### FA-111 · Linear inequalities in one or two variables · Hard · Desmos · computed
+
+\[y\lt -2x+7\]\[y\ge x-5\]Which point \((x,y)\) is a solution to the system of inequalities above?
+
+- A) \((1,3)\)
+- B) \((3,2)\)
+- C) \((4,1)\)
+- D) \((0,-6)\)
+
+**Answer:** A
+
+**Explanation:** Test each point in both inequalities. For \((1,3)\): \(3\lt 5\) ✓ and \(3\ge -4\) ✓. Each of the other points fails at least one inequality. Watch the boundary: a strict inequality (\(\lt\) or \(\gt\)) excludes points on its line.
+
+### FA-112 · Linear inequalities in one or two variables · Hard · Desmos · computed
+
+\[y\gt 3x-4\]\[y\le -x+6\]Which point \((x,y)\) is a solution to the system of inequalities above?
+
+- A) \((2,3)\)
+- B) \((2,5)\)
+- C) \((4,1)\)
+- D) \((-1,-8)\)
+
+**Answer:** A
+
+**Explanation:** Test each point in both inequalities. For \((2,3)\): \(3\gt 2\) ✓ and \(3\le 4\) ✓. Each of the other points fails at least one inequality. Watch the boundary: a strict inequality (\(\lt\) or \(\gt\)) excludes points on its line.
+
+### FA-113 · Linear inequalities in one or two variables · Hard · Desmos · computed
+
+\[y\ge \frac{1}{2}x+1\]\[y\lt -2x+9\]Which point \((x,y)\) is a solution to the system of inequalities above?
+
+- A) \((2,3)\)
+- B) \((4,2)\)
+- C) \((0,0)\)
+- D) \((5,-2)\)
+
+**Answer:** A
+
+**Explanation:** Test each point in both inequalities. For \((2,3)\): \(3\ge 2\) ✓ and \(3\lt 5\) ✓. Each of the other points fails at least one inequality. Watch the boundary: a strict inequality (\(\lt\) or \(\gt\)) excludes points on its line.
+
+### FA-114 · Linear inequalities in one or two variables · Hard · Desmos · computed
+
+\[y\le -x+2\]\[y\gt 2x-7\]Which point \((x,y)\) is a solution to the system of inequalities above?
+
+- A) \((3,-2)\)
+- B) \((1,-6)\)
+- C) \((5,0)\)
+- D) \((0,2)\)
+
+**Answer:** D
+
+**Explanation:** Test each point in both inequalities. For \((0,2)\): \(2\le 2\) ✓ and \(2\gt -7\) ✓. Each of the other points fails at least one inequality. Watch the boundary: a strict inequality (\(\lt\) or \(\gt\)) excludes points on its line.
+
+### FA-121 · Linear equations in two variables · Hard · By hand · computed
+
+The equation \(4x+3y=60\) relates two quantities \(x\) and \(y\). If \(x\) increases by \(6\), by how much does \(y\) decrease?
+
+**Answer:** 8
+
+**Explanation:** Solve for \(y\): \(y=-\frac{4}{3}x+20\). The slope is \(-\frac{4}{3}\), so each 1-unit increase in \(x\) lowers \(y\) by \(\frac{4}{3}\). An increase of \(6\) lowers \(y\) by \(6\times\frac{4}{3}=8\). The constant \(60\) doesn't matter.
+
+### FA-122 · Linear equations in two variables · Hard · By hand · computed
+
+The equation \(5x+2y=40\) relates two quantities \(x\) and \(y\). If \(x\) increases by \(8\), by how much does \(y\) decrease?
+
+**Answer:** 20
+
+**Explanation:** Solve for \(y\): \(y=-\frac{5}{2}x+20\). The slope is \(-\frac{5}{2}\), so each 1-unit increase in \(x\) lowers \(y\) by \(\frac{5}{2}\). An increase of \(8\) lowers \(y\) by \(8\times\frac{5}{2}=20\). The constant \(40\) doesn't matter.
+
+### FA-123 · Linear equations in two variables · Very hard · By hand · computed
+
+The equation \(3x+7y=84\) relates two quantities \(x\) and \(y\). If \(x\) increases by \(14\), by how much does \(y\) decrease?
+
+**Answer:** 6
+
+**Explanation:** Solve for \(y\): \(y=-\frac{3}{7}x+12\). The slope is \(-\frac{3}{7}\), so each 1-unit increase in \(x\) lowers \(y\) by \(\frac{3}{7}\). An increase of \(14\) lowers \(y\) by \(14\times\frac{3}{7}=6\). The constant \(84\) doesn't matter.
+
+### FA-131 · Linear inequalities in one or two variables · Hard · By hand · computed
+
+How many integers \(x\) satisfy \(-7\lt 3x-4\le 14\)?
+
+**Answer:** 7
+
+**Explanation:** Add \(4\) to all three parts and divide by \(3\): \(x\) lies between \(-1\) and \(6\), with the endpoints included or not as the original signs say. The integers that work are \(0\) through \(6\): \(7\) integers. Check each endpoint against the original inequality before counting it.
+
+### FA-132 · Linear inequalities in one or two variables · Hard · By hand · computed
+
+How many integers \(x\) satisfy \(-9\le 2x+5\lt 17\)?
+
+**Answer:** 13
+
+**Explanation:** Subtract \(5\) from all three parts and divide by \(2\): \(x\) lies between \(-7\) and \(6\), with the endpoints included or not as the original signs say. The integers that work are \(-7\) through \(5\): \(13\) integers. Check each endpoint against the original inequality before counting it.
+
+### FA-133 · Linear inequalities in one or two variables · Very hard · By hand · computed
+
+How many integers \(x\) satisfy \(1\lt -4x+9\lt 25\)?
+
+**Answer:** 5
+
+**Explanation:** Subtract \(9\) from all three parts and divide by \(-4\) (dividing by a negative number reverses both inequality signs): \(x\) lies between \(-4\) and \(2\), with the endpoints included or not as the original signs say. The integers that work are \(-3\) through \(1\): \(5\) integers. Check each endpoint against the original inequality before counting it.
+
+### FA-141 · Linear equations in one variable · Medium · By hand · computed
+
+A phone plan charges \(\$35\) per month plus \(\$0.10\) for each text message. One month's bill was \(\$47.40\). How many text messages were sent that month?
+
+**Answer:** 124
+
+**Explanation:** Write the equation \(35+0.1x=47.4\). Subtract \(35\): \(0.1x=12.4\). Divide: \(x=124\).
+
+### FA-142 · Linear equations in one variable · Medium · By hand · computed
+
+A plumber charges a \(\$75\) visit fee plus \(\$60\) per hour. A repair cost \(\$255\) in all. How many hours did the repair take?
+
+**Answer:** 3
+
+**Explanation:** Write the equation \(75+60x=255\). Subtract \(75\): \(60x=180\). Divide: \(x=3\).
+
+### FA-143 · Linear equations in one variable · Medium · By hand · computed
+
+A taxi ride costs \(\$3.50\) plus \(\$2.25\) per mile. A ride cost \(\$24.20\). How many miles long was the ride?
+
+**Answer:** 46/5
+
+**Explanation:** Write the equation \(3.5+2.25x=24.2\). Subtract \(3.5\): \(2.25x=20.7\). Divide: \(x=9.2\).
+
+### FA-144 · Linear equations in one variable · Medium · By hand · computed
+
+A pool holds \(1{,}200\) gallons of water when a hose begins filling it at a rate of \(15\) gallons per minute. After how many minutes will the pool hold \(3{,}000\) gallons?
+
+**Answer:** 120
+
+**Explanation:** Write the equation \(1{,}200+15x=3{,}000\). Subtract \(1{,}200\): \(15x=1{,}800\). Divide: \(x=120\).
+
 ## Advanced Math
 
 ### ADV-01 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed

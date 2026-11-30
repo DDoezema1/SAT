@@ -30,15 +30,13 @@ sys.dont_write_bytecode = True   # never run a stale cached copy of the bank
 
 from bank.common import QUESTIONS, SKILLS  # noqa: E402
 import bank.algebra, bank.advanced, bank.psda, bank.geometry  # noqa: E402,F401
-try:
-    import bank.extra  # noqa: F401
-    import bank.top  # noqa: F401
-    import bank.figures  # noqa: F401
-    import bank.hard_math  # noqa: F401
-    import bank.more_math  # noqa: F401
-    import bank.desmos_alt  # noqa: F401
-except ImportError:
-    pass
+import bank.extra  # noqa: F401
+import bank.top  # noqa: F401
+import bank.figures  # noqa: F401
+import bank.hard_math  # noqa: F401
+import bank.more_math  # noqa: F401
+import bank.fam_alg  # noqa: F401
+import bank.desmos_alt  # noqa: F401
 
 DOMAIN_NAMES = {"ALG": "Algebra", "ADV": "Advanced Math",
                 "PSD": "Problem-Solving and Data Analysis", "GEO": "Geometry and Trigonometry"}
