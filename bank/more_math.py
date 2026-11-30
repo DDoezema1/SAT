@@ -35,7 +35,7 @@ Q(id="MM-03", domain="ALG", skill="Linear equations in two variables", diff=1, d
   explain=r"On the \(y\)-axis, \(x=0\): \(-5y=20\), so \(y=-4\). The value 10 is the \(x\)-intercept (set \(y=0\)), a common mix-up.")
 
 Q(id="MM-04", domain="ALG", skill="Systems of two linear equations in two variables", diff=1, desmos=True,
-  stem=r"\[x+y=17\]\[3x-y=11\]What is the value of \(x\) in the solution \((x,y)\) to the system of equations above?",
+  stem=r"\[x+y=17\]\[3x-y=11\]What is the value of \(x\) in the solution \((x,y)\) to the given system of equations?",
   answer="7", verify=lambda: solve([Eq(x + y, 17), Eq(3 * x - y, 11)], [x, y])[x],
   explain=r"Add the equations to eliminate \(y\): \(4x=28\), so \(x=7\) (and \(y=10\)).",
   tip=r"Type both equations into Desmos and click the intersection: \((7,10)\).")
@@ -64,7 +64,7 @@ Q(id="MM-07", domain="ALG", skill="Systems of two linear equations in two variab
   tip=r"Type <code>x+y=410</code> and <code>6x+11y=3135</code>; zoom out and click the intersection, \((275,135)\). The question asks for adults, the \(y\)-value.")
 
 Q(id="MM-08", domain="ALG", skill="Systems of two linear equations in two variables", diff=3, desmos=False,
-  stem=r"\[3x+ky=7\]\[12x-8y=5\]In the system of equations above, \(k\) is a constant. For what value of \(k\) does the system have no solution?",
+  stem=r"\[3x+ky=7\]\[12x-8y=5\]In the given system of equations, \(k\) is a constant. For what value of \(k\) does the system have no solution?",
   answer="-2",
   verify=lambda: (lambda kk: kk if R(7, 5) != R(3, 12) else None)(solve(Eq(R(3, 12), k / -8), k)[0]),
   explain=r"No solution means parallel lines: the \(x\)- and \(y\)-coefficients are proportional, but the constants are not. "
@@ -121,7 +121,7 @@ Q(id="MM-14", domain="ADV", skill="Equivalent expressions", diff=1, desmos=False
           r"Adding the 2 instead of subtracting it (\(5+a+2=9\)) gives 2, the most common mistake.")
 
 Q(id="MM-15", domain="ADV", skill="Nonlinear equations in one variable and systems of equations in two variables", diff=2, desmos=True,
-  stem=r"\[y=x^2-4x+1\]\[y=2x-7\]The graphs of the equations above intersect at two points. What is the sum of the \(x\)-coordinates of the two points?",
+  stem=r"\[y=x^2-4x+1\]\[y=2x-7\]The graphs of the given equations intersect at two points. What is the sum of the \(x\)-coordinates of the two points?",
   answer="6", verify=lambda: sum(solve(Eq(x ** 2 - 4 * x + 1, 2 * x - 7), x)),
   explain=r"Set the expressions equal: \(x^2-4x+1=2x-7\), so \(x^2-6x+8=0\), which factors as \((x-2)(x-4)=0\). The \(x\)-coordinates are 2 and 4, and their sum is 6. "
           r"(Shortcut: for \(x^2+bx+c=0\), the solutions add up to \(-b\).)",

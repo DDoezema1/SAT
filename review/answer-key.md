@@ -442,7 +442,7 @@ The graph of \(2x-5y=20\) in the \(xy\)-plane crosses the \(y\)-axis at the poin
 
 ### MM-04 · Systems of two linear equations in two variables · Medium · Desmos · computed
 
-\[x+y=17\]\[3x-y=11\]What is the value of \(x\) in the solution \((x,y)\) to the system of equations above?
+\[x+y=17\]\[3x-y=11\]What is the value of \(x\) in the solution \((x,y)\) to the given system of equations?
 
 **Answer:** 7
 
@@ -479,7 +479,7 @@ A school sold \(410\) tickets to its spring play. Student tickets cost \(\$6\) e
 
 ### MM-08 · Systems of two linear equations in two variables · Very hard · By hand · computed
 
-\[3x+ky=7\]\[12x-8y=5\]In the system of equations above, \(k\) is a constant. For what value of \(k\) does the system have no solution?
+\[3x+ky=7\]\[12x-8y=5\]In the given system of equations, \(k\) is a constant. For what value of \(k\) does the system have no solution?
 
 **Answer:** -2
 
@@ -495,7 +495,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 ### FA-011 · Linear equations in one variable · Hard · Desmos · computed
 
-\[\dfrac{3x+5}{4}-\dfrac{x-2}{6}=2\]What value of \(x\) is the solution to the equation above?
+\[\dfrac{3x+5}{4}-\dfrac{x-2}{6}=2\]What value of \(x\) is the solution to the given equation?
 
 - A) \(-\frac{17}{7}\)
 - B) \(\frac{5}{7}\)
@@ -508,7 +508,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 ### FA-012 · Linear equations in one variable · Hard · Desmos · computed
 
-\[\dfrac{2x-3}{5}-\dfrac{x+4}{3}=-1\]What value of \(x\) is the solution to the equation above?
+\[\dfrac{2x-3}{5}-\dfrac{x+4}{3}=-1\]What value of \(x\) is the solution to the given equation?
 
 - A) \(-26\)
 - B) \(-\frac{2}{5}\)
@@ -521,7 +521,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 ### FA-013 · Linear equations in one variable · Very hard · Desmos · computed
 
-\[\dfrac{5x+1}{6}-\dfrac{2x-3}{4}=3\]What value of \(x\) is the solution to the equation above?
+\[\dfrac{5x+1}{6}-\dfrac{2x-3}{4}=3\]What value of \(x\) is the solution to the given equation?
 
 - A) \(-2\)
 - B) \(\frac{31}{8}\)
@@ -534,7 +534,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 ### FA-014 · Linear equations in one variable · Very hard · Desmos · computed
 
-\[\dfrac{4x-7}{3}-\dfrac{3x+1}{5}=1\]What value of \(x\) is the solution to the equation above?
+\[\dfrac{4x-7}{3}-\dfrac{3x+1}{5}=1\]What value of \(x\) is the solution to the given equation?
 
 - A) \(3\)
 - B) \(\frac{39}{11}\)
@@ -547,7 +547,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 ### FA-021 · Linear equations in one variable · Hard · By hand · computed
 
-\[4(3x-2)-5x=7x+k\]In the equation above, \(k\) is a constant. If the equation has infinitely many solutions, what is the value of \(k\)?
+\[4(3x-2)-5x=7x+k\]In the given equation, \(k\) is a constant. If the equation has infinitely many solutions, what is the value of \(k\)?
 
 **Answer:** -8
 
@@ -555,7 +555,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 ### FA-022 · Linear equations in one variable · Hard · By hand · computed
 
-\[3(2x+5)+4x=10x+k\]In the equation above, \(k\) is a constant. If the equation has infinitely many solutions, what is the value of \(k\)?
+\[3(2x+5)+4x=10x+k\]In the given equation, \(k\) is a constant. If the equation has infinitely many solutions, what is the value of \(k\)?
 
 **Answer:** 15
 
@@ -563,7 +563,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 ### FA-023 · Linear equations in one variable · Very hard · By hand · computed
 
-\[5(-2x+3)+7x=px+9\]In the equation above, \(p\) is a constant. If the equation has no solution, what is the value of \(p\)?
+\[5(-2x+3)+7x=px+9\]In the given equation, \(p\) is a constant. If the equation has no solution, what is the value of \(p\)?
 
 **Answer:** -3
 
@@ -571,7 +571,7 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 ### FA-024 · Linear equations in one variable · Very hard · By hand · computed
 
-\[6(x-4)-2x=px+9\]In the equation above, \(p\) is a constant. If the equation has no solution, what is the value of \(p\)?
+\[6(x-4)-2x=px+9\]In the given equation, \(p\) is a constant. If the equation has no solution, what is the value of \(p\)?
 
 **Answer:** 4
 
@@ -806,7 +806,7 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 ### FA-081 · Systems of two linear equations in two variables · Very hard · Desmos · computed
 
-\[kx+6y=9\]\[2x+3y=5\]In the system of equations above, \(k\) is a constant. For what value of \(k\) does the system have no solution?
+\[kx+6y=9\]\[2x+3y=5\]In the given system of equations, \(k\) is a constant. For what value of \(k\) does the system have no solution?
 
 **Answer:** 4
 
@@ -814,7 +814,7 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 ### FA-082 · Systems of two linear equations in two variables · Very hard · By hand · computed
 
-\[3x+ay=12\]\[bx-2y=8\]In the system of equations above, \(a\) and \(b\) are constants. If the system has infinitely many solutions, what is the value of \(a+b\)?
+\[3x+ay=12\]\[bx-2y=8\]In the given system of equations, \(a\) and \(b\) are constants. If the system has infinitely many solutions, what is the value of \(a+b\)?
 
 **Answer:** -1
 
@@ -822,7 +822,7 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 ### FA-083 · Systems of two linear equations in two variables · Very hard · By hand · computed
 
-\[4x-ky=10\]\[6x+9y=c\]In the system of equations above, \(k\) and \(c\) are constants. If the system has infinitely many solutions, what is the value of \(kc\)?
+\[4x-ky=10\]\[6x+9y=c\]In the given system of equations, \(k\) and \(c\) are constants. If the system has infinitely many solutions, what is the value of \(kc\)?
 
 **Answer:** -90
 
@@ -830,7 +830,7 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 ### FA-084 · Systems of two linear equations in two variables · Very hard · Desmos · computed
 
-\[ax+5y=7\]\[3x+10y=11\]In the system of equations above, \(a\) is a constant. For what value of \(a\) does the system have no solution?
+\[ax+5y=7\]\[3x+10y=11\]In the given system of equations, \(a\) is a constant. For what value of \(a\) does the system have no solution?
 
 **Answer:** 3/2
 
@@ -838,7 +838,7 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 ### FA-091 · Systems of two linear equations in two variables · Hard · By hand · computed
 
-\[3x+5y=41\]\[5x+3y=39\]If \((x,y)\) is the solution to the system of equations above, what is the value of \(x+y\)?
+\[3x+5y=41\]\[5x+3y=39\]If \((x,y)\) is the solution to the given system of equations, what is the value of \(x+y\)?
 
 **Answer:** 10
 
@@ -846,7 +846,7 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 ### FA-092 · Systems of two linear equations in two variables · Very hard · By hand · computed
 
-\[7x+4y=50\]\[4x+7y=38\]If \((x,y)\) is the solution to the system of equations above, what is the value of \(x-y\)?
+\[7x+4y=50\]\[4x+7y=38\]If \((x,y)\) is the solution to the given system of equations, what is the value of \(x-y\)?
 
 **Answer:** 4
 
@@ -854,7 +854,7 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 ### FA-093 · Systems of two linear equations in two variables · Hard · By hand · computed
 
-\[9x+2y=64\]\[2x+9y=24\]If \((x,y)\) is the solution to the system of equations above, what is the value of \(x+y\)?
+\[9x+2y=64\]\[2x+9y=24\]If \((x,y)\) is the solution to the given system of equations, what is the value of \(x+y\)?
 
 **Answer:** 8
 
@@ -862,7 +862,7 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 ### FA-094 · Systems of two linear equations in two variables · Very hard · By hand · computed
 
-\[6x+11y=13\]\[11x+6y=43\]If \((x,y)\) is the solution to the system of equations above, what is the value of \(x-y\)?
+\[6x+11y=13\]\[11x+6y=43\]If \((x,y)\) is the solution to the given system of equations, what is the value of \(x-y\)?
 
 **Answer:** 6
 
@@ -922,7 +922,7 @@ A gym charges a \(\$120\) sign-up fee plus \(\$29\) per month. A second gym char
 
 ### FA-111 · Linear inequalities in one or two variables · Hard · Desmos · computed
 
-\[y\lt -2x+7\]\[y\ge x-5\]Which point \((x,y)\) is a solution to the system of inequalities above?
+\[y\lt -2x+7\]\[y\ge x-5\]Which point \((x,y)\) is a solution to the given system of inequalities?
 
 - A) \((1,3)\)
 - B) \((3,2)\)
@@ -935,7 +935,7 @@ A gym charges a \(\$120\) sign-up fee plus \(\$29\) per month. A second gym char
 
 ### FA-112 · Linear inequalities in one or two variables · Hard · Desmos · computed
 
-\[y\gt 3x-4\]\[y\le -x+6\]Which point \((x,y)\) is a solution to the system of inequalities above?
+\[y\gt 3x-4\]\[y\le -x+6\]Which point \((x,y)\) is a solution to the given system of inequalities?
 
 - A) \((2,3)\)
 - B) \((2,5)\)
@@ -948,7 +948,7 @@ A gym charges a \(\$120\) sign-up fee plus \(\$29\) per month. A second gym char
 
 ### FA-113 · Linear inequalities in one or two variables · Hard · Desmos · computed
 
-\[y\ge \frac{1}{2}x+1\]\[y\lt -2x+9\]Which point \((x,y)\) is a solution to the system of inequalities above?
+\[y\ge \frac{1}{2}x+1\]\[y\lt -2x+9\]Which point \((x,y)\) is a solution to the given system of inequalities?
 
 - A) \((2,3)\)
 - B) \((4,2)\)
@@ -961,7 +961,7 @@ A gym charges a \(\$120\) sign-up fee plus \(\$29\) per month. A second gym char
 
 ### FA-114 · Linear inequalities in one or two variables · Hard · Desmos · computed
 
-\[y\le -x+2\]\[y\gt 2x-7\]Which point \((x,y)\) is a solution to the system of inequalities above?
+\[y\le -x+2\]\[y\gt 2x-7\]Which point \((x,y)\) is a solution to the given system of inequalities?
 
 - A) \((3,-2)\)
 - B) \((1,-6)\)
@@ -1101,6 +1101,214 @@ A pool holds \(1{,}200\) gallons of water when a hose begins filling it at a rat
 **Answer:** A
 
 **Explanation:** Write the equation \(1{,}200+15x=3{,}000\). Subtract \(1{,}200\): \(15x=1{,}800\). Divide: \(x=120\).
+
+### FA-151 · Linear functions · Very hard · Desmos · computed
+
+For the linear function \(f\), the table shows three values of \(x\) and their corresponding values of \(f(x)\).   \(x\)  \(f(x)\)    \(-2\)  \(-12\)    \(4\)  \(3\)    \(10\)  \(18\)   Function \(f\) is defined by \(f(x)=ax+b\), where \(a\) and \(b\) are constants. What is the value of \(a+b\)?
+
+**Answer:** -9/2
+
+**Explanation:** The slope is \(a=\frac{3-(-12)}{4-(-2)}=\frac{5}{2}\). Substitute a point: \(-12=\frac{5}{2}(-2)+b\), so \(b=-7\). Then \(a+b=\frac{5}{2}+(-7)=-\frac{9}{2}\). Check the third row to make sure the equation fits every point.
+
+### FA-152 · Linear functions · Hard · Desmos · computed
+
+For the linear function \(f\), the table shows three values of \(x\) and their corresponding values of \(f(x)\).   \(x\)  \(f(x)\)    \(1\)  \(19\)    \(5\)  \(7\)    \(9\)  \(-5\)   What is the value of \(f(20)\)?
+
+**Answer:** -38
+
+**Explanation:** The slope is \(a=\frac{7-(19)}{5-(1)}=-3\). Substitute a point: \(19=-3(1)+b\), so \(b=22\). Then \(f(20)=-3(20)+(22)=-38\). Check the third row to make sure the equation fits every point.
+
+### FA-153 · Linear functions · Very hard · Desmos · computed
+
+For the linear function \(f\), the table shows three values of \(x\) and their corresponding values of \(f(x)\).   \(x\)  \(f(x)\)    \(-6\)  \(17\)    \(3\)  \(5\)    \(12\)  \(-7\)   Function \(f\) is defined by \(f(x)=ax+b\), where \(a\) and \(b\) are constants. What is the value of \(a+b\)?
+
+**Answer:** 23/3
+
+**Explanation:** The slope is \(a=\frac{5-(17)}{3-(-6)}=-\frac{4}{3}\). Substitute a point: \(17=-\frac{4}{3}(-6)+b\), so \(b=9\). Then \(a+b=-\frac{4}{3}+(9)=\frac{23}{3}\). Check the third row to make sure the equation fits every point.
+
+### FA-154 · Linear functions · Hard · Desmos · computed
+
+For the linear function \(f\), the table shows three values of \(x\) and their corresponding values of \(f(x)\).   \(x\)  \(f(x)\)    \(3\)  \(-10\)    \(6\)  \(11\)    \(11\)  \(46\)   What is the value of \(f(20)\)?
+
+**Answer:** 109
+
+**Explanation:** The slope is \(a=\frac{11-(-10)}{6-(3)}=7\). Substitute a point: \(-10=7(3)+b\), so \(b=-31\). Then \(f(20)=7(20)+(-31)=109\). Check the third row to make sure the equation fits every point.
+
+### FA-161 · Linear functions · Very hard · Desmos · computed
+
+A linear model estimates the population of a city from \(1995\) to \(2020\). The model estimates the value was \(64\) thousand in \(1995\), \(231\) thousand in \(2015\), and \(x\) thousand in \(2020\). To the nearest whole number, what is the value of \(x\)?
+
+**Answer:** 273
+
+**Explanation:** The model changes by \(\frac{231-64}{2015-1995}=8.35\) per year. From \(1995\) to \(2020\) is \(25\) years, so \(x=64+25\times8.35\approx272.75\), which rounds to \(273\). Using the change from \(2015\) instead of \(1995\) works too: \(231+5\times8.35\).
+
+### FA-162 · Linear functions · Very hard · Desmos · computed
+
+A linear model estimates the number of members of a hiking club from \(2004\) to \(2021\). The model estimates the value was \(312\) in \(2004\), \(579\) in \(2016\), and \(x\) in \(2021\). To the nearest whole number, what is the value of \(x\)?
+
+**Answer:** 690
+
+**Explanation:** The model changes by \(\frac{579-312}{2016-2004}=22.25\) per year. From \(2004\) to \(2021\) is \(17\) years, so \(x=312+17\times22.25\approx690.25\), which rounds to \(690\). Using the change from \(2016\) instead of \(2004\) works too: \(579+5\times22.25\).
+
+### FA-163 · Linear functions · Very hard · Desmos · computed
+
+A linear model estimates the average price of a used car in a certain region from \(2010\) to \(2023\). The model estimates the value was \(118\) hundred dollars in \(2010\), \(163\) hundred dollars in \(2018\), and \(x\) hundred dollars in \(2023\). To the nearest whole number, what is the value of \(x\)?
+
+**Answer:** 191
+
+**Explanation:** The model changes by \(\frac{163-118}{2018-2010}=5.625\) per year. From \(2010\) to \(2023\) is \(13\) years, so \(x=118+13\times5.625\approx191.12\), which rounds to \(191\). Using the change from \(2018\) instead of \(2010\) works too: \(163+5\times5.625\).
+
+### FA-171 · Linear functions · Medium · By hand · computed
+
+If \(f(x)=x+5\) and \(g(x)=4x\), what is the value of \(6f(3)-g(3)\)?
+
+- A) \(20\)
+- B) \(36\)
+- C) \(48\)
+- D) \(60\)
+
+**Answer:** B
+
+**Explanation:** \(f(3)=8\) and \(g(3)=12\), so \(6f(3)-g(3)=6(8)-1(12)=36\).
+
+### FA-172 · Linear functions · Medium · By hand · computed
+
+If \(f(x)=3x-4\) and \(g(x)=-2x+5\), what is the value of \(2f(4)+3g(4)\)?
+
+- A) \(5\)
+- B) \(7\)
+- C) \(16\)
+- D) \(25\)
+
+**Answer:** B
+
+**Explanation:** \(f(4)=8\) and \(g(4)=-3\), so \(2f(4)+3g(4)=2(8)+3(-3)=7\).
+
+### FA-173 · Linear functions · Medium · By hand · computed
+
+If \(f(x)=\frac{1}{2}x+8\) and \(g(x)=4x-3\), what is the value of \(6f(6)-g(6)\)?
+
+- A) \(32\)
+- B) \(45\)
+- C) \(66\)
+- D) \(87\)
+
+**Answer:** B
+
+**Explanation:** \(f(6)=11\) and \(g(6)=21\), so \(6f(6)-g(6)=6(11)-1(21)=45\).
+
+### FA-181 · Linear functions · Medium · Desmos · computed
+
+In the \(xy\)-plane, the graph of the linear function \(f\) contains the points \((0,-3)\) and \((6,21)\). Which equation defines \(f\)?
+
+- A) \(f(x)=4x-3\)
+- B) \(f(x)=4x+3\)
+- C) \(f(x)=\frac{1}{4}x-3\)
+- D) \(f(x)=-4x-3\)
+
+**Answer:** A
+
+**Explanation:** The slope is \(\frac{21-(-3)}{6-(0)}=4\), and substituting \((0,-3)\) gives \(b=-3\): \(f(x)=4x-3\). Check: \(f(6)=21\) ✓.
+
+### FA-182 · Linear functions · Medium · Desmos · computed
+
+In the \(xy\)-plane, the graph of the linear function \(f\) contains the points \((5,17)\) and \((8,26)\). Which equation defines \(f\)?
+
+- A) \(f(x)=3x+2\)
+- B) \(f(x)=3x-2\)
+- C) \(f(x)=\frac{1}{3}x+2\)
+- D) \(f(x)=-3x+32\)
+
+**Answer:** A
+
+**Explanation:** The slope is \(\frac{26-(17)}{8-(5)}=3\), and substituting \((5,17)\) gives \(b=2\): \(f(x)=3x+2\). Check: \(f(8)=26\) ✓.
+
+### FA-183 · Linear functions · Medium · Desmos · computed
+
+In the \(xy\)-plane, the graph of the linear function \(f\) contains the points \((-3,11)\) and \((5,-5)\). Which equation defines \(f\)?
+
+- A) \(f(x)=-2x+5\)
+- B) \(f(x)=-2x-5\)
+- C) \(f(x)=-\frac{1}{2}x+5\)
+- D) \(f(x)=2x+17\)
+
+**Answer:** A
+
+**Explanation:** The slope is \(\frac{-5-(11)}{5-(-3)}=-2\), and substituting \((-3,11)\) gives \(b=5\): \(f(x)=-2x+5\). Check: \(f(5)=-5\) ✓.
+
+### FA-191 · Linear functions · Very hard · Desmos · computed
+
+For line \(h\), the table shows three values of \(x\) and their corresponding values of \(y\).   \(x\)  \(y\)    \(-2\)  \(11\)    \(1\)  \(5\)    \(4\)  \(-1\)   Line \(k\) is the result of translating line \(h\) down \(5\) units in the \(xy\)-plane. What is the \(x\)-coordinate of the \(x\)-intercept of line \(k\)?
+
+**Answer:** 1
+
+**Explanation:** Line \(h\) has slope \(-2\) and \(y\)-intercept \(7\): \(y=-2x+7\). Translating down \(5\) gives line \(k\): \(y=-2x+2\). Set \(y=0\): \(x=1\). Finding line \(h\)'s \(x\)-intercept instead is the trap.
+
+### FA-192 · Linear functions · Very hard · Desmos · computed
+
+For line \(h\), the table shows three values of \(x\) and their corresponding values of \(y\).   \(x\)  \(y\)    \(0\)  \(-8\)    \(3\)  \(-2\)    \(6\)  \(4\)   Line \(k\) is the result of translating line \(h\) up \(7\) units in the \(xy\)-plane. What is the \(x\)-coordinate of the \(x\)-intercept of line \(k\)?
+
+**Answer:** 1/2
+
+**Explanation:** Line \(h\) has slope \(2\) and \(y\)-intercept \(-8\): \(y=2x-8\). Translating up \(7\) gives line \(k\): \(y=2x-1\). Set \(y=0\): \(x=\frac{1}{2}\). Finding line \(h\)'s \(x\)-intercept instead is the trap.
+
+### FA-201 · Linear equations in two variables · Medium · By hand · computed
+
+A line in the \(xy\)-plane has a slope of \(6\) and passes through the point \((0,-11)\). The equation \(y=px+r\) defines the line, where \(p\) and \(r\) are constants. What is the value of \(p+r\)?
+
+**Answer:** -5
+
+**Explanation:** The slope is \(p=6\), and the line passes through \((0,-11)\), which is its \(y\)-intercept, so \(r=-11\). Then \(p+r=-5\).
+
+### FA-202 · Linear equations in two variables · Hard · Desmos · computed
+
+In the \(xy\)-plane, line \(p\) has a slope of \(-\dfrac{4}{3}\) and an \(x\)-intercept of \((-9,0)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(p\)?
+
+**Answer:** -12
+
+**Explanation:** From \((-9,0)\) to \(x=0\) is 9 units to the right, and the slope says \(y\) falls \(\frac43\) for each unit: \(0-\frac43(9)=-12\).
+
+### FA-203 · Linear equations in two variables · Very hard · By hand · computed
+
+A volunteer signed up for \(96\) hours of service at a food bank. The equation \(12x+18y=96\) represents this situation, where \(x\) is the number of weekday shifts and \(y\) is the number of weekend shifts the volunteer signed up for. How many more hours long is each weekend shift than each weekday shift?
+
+**Answer:** 6
+
+**Explanation:** In \(12x+18y=96\), each weekday shift contributes 12 hours and each weekend shift 18 hours (the coefficients). So each weekend shift is \(18-12=6\) hours longer. Solving for \(x\) or \(y\) isn't needed.
+
+### FA-204 · Linear equations in two variables · Hard · By hand · computed
+
+\[24x+60y=300\]The given equation relates the volume of sand \(x\), in cubic feet, and the volume of gravel \(y\), in cubic feet, in a mixture that weighs \(300\) pounds. If the mixture contains \(2\) cubic feet of gravel, how many cubic feet of sand does it contain?
+
+**Answer:** 15/2
+
+**Explanation:** Substitute \(y=2\): \(24x+120=300\), so \(24x=180\) and \(x=7.5\) cubic feet.
+
+### FA-205 · Linear equations in two variables · Very hard · Desmos · computed
+
+\[3x+8y=2\]\[ax+by=2\]In the given pair of equations, \(a\) and \(b\) are constants. The graph of this pair of equations in the \(xy\)-plane is a pair of perpendicular lines. Which of the following pairs of equations also represents a pair of perpendicular lines?
+
+- A) \(6x+8y=2\) and \(ax+2by=2\)
+- B) \(6x+8y=2\) and \(ax-2by=2\)
+- C) \(3x+8y=2\) and \(2ax+by=2\)
+- D) \(3x-8y=2\) and \(ax+by=2\)
+
+**Answer:** A
+
+**Explanation:** Perpendicular slopes multiply to \(-1\). The given lines have slopes \(-\frac38\) and \(-\frac ab\), so \(\left(-\frac38\right)\left(-\frac ab\right)=-1\), which means \(\frac ab=-\frac83\). For \(6x+8y=2\) and \(ax+2by=2\), the slopes are \(-\frac34\) and \(-\frac{a}{2b}=-\frac12\left(-\frac83\right)=\frac43\), and \(\left(-\frac34\right)\left(\frac43\right)=-1\). ✓ In the other choices the product of the slopes is \(1\), \(-2\), or \(1\), so those lines aren't perpendicular.
+
+### FA-206 · Linear equations in two variables · Hard · By hand · reasoning
+
+\[2x+2y=58\]A rectangular garden has a length of \(x\) meters and a width of \(y\) meters. The given equation represents this situation. Which of the following is the best interpretation of \(58\) in this context?
+
+- A) The perimeter, in meters, of the garden
+- B) The length, in meters, of the garden
+- C) The area, in square meters, of the garden
+- D) The combined length, in meters, of one length and one width
+
+**Answer:** A
+
+**Explanation:** \(2x+2y\) is \(x+x+y+y\), the sum of all four side lengths, so \(58\) is the perimeter of the garden in meters. One length plus one width would be half of that, \(29\).
 
 ## Advanced Math
 
@@ -1754,7 +1962,7 @@ If \(\dfrac{x^5\cdot x^a}{x^2}=x^9\) for all positive values of \(x\), what is t
 
 ### MM-15 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
 
-\[y=x^2-4x+1\]\[y=2x-7\]The graphs of the equations above intersect at two points. What is the sum of the \(x\)-coordinates of the two points?
+\[y=x^2-4x+1\]\[y=2x-7\]The graphs of the given equations intersect at two points. What is the sum of the \(x\)-coordinates of the two points?
 
 **Answer:** 6
 
@@ -2163,6 +2371,54 @@ What value of \(x\) satisfies \(25^{x}\cdot5^{x+1}=125^{4}\)?
 **Answer:** 11/3
 
 **Explanation:** Write both sides as powers of \(5\) (\(25=5^2\), \(125=5^3\)): the exponents must then be equal, so \(3 x + 1=12\) and \(x=\frac{11}{3}\).
+
+### FD-101 · Equivalent expressions · Medium · By hand · computed
+
+\[(7x^3-2)-(-5x^3+9)\]The given expression is equivalent to \(bx^3-11\), where \(b\) is a constant. What is the value of \(b\)?
+
+**Answer:** 12
+
+**Explanation:** Distribute the minus sign to both terms in the second group: \(7x^3-2+5x^3-9=12x^3-11\). So \(b=12\). Subtracting only the first term of the second group is the trap.
+
+### FD-102 · Equivalent expressions · Hard · By hand · computed
+
+\[(-2x^3+9)-(7x^3-14)\]The given expression is equivalent to \(bx^3+23\), where \(b\) is a constant. What is the value of \(b\)?
+
+**Answer:** -9
+
+**Explanation:** Distribute the minus sign to both terms in the second group: \(-2x^3+9-7x^3+14=-9x^3+23\). So \(b=-9\). Subtracting only the first term of the second group is the trap.
+
+### FD-103 · Equivalent expressions · Very hard · Desmos · computed
+
+One of the factors of \(2x^3+30x^2+112x\) is \(x+b\), where \(b\) is a positive constant. What is the smallest possible value of \(b\)?
+
+**Answer:** 7
+
+**Explanation:** Factor out the GCF: \(2x(x^2+15x+56)\), and the quadratic factors as \((x+7)(x+8)\). The factors of the form \(x+b\) with \(b \gt 0\) are \(x+7\) and \(x+8\), so the smallest \(b\) is \(7\). (The factor \(x\) has \(b=0\), which isn't positive.)
+
+### FD-104 · Equivalent expressions · Very hard · Desmos · computed
+
+One of the factors of \(3x^3+39x^2+108x\) is \(x+b\), where \(b\) is a positive constant. What is the smallest possible value of \(b\)?
+
+**Answer:** 4
+
+**Explanation:** Factor out the GCF: \(3x(x^2+13x+36)\), and the quadratic factors as \((x+4)(x+9)\). The factors of the form \(x+b\) with \(b \gt 0\) are \(x+4\) and \(x+9\), so the smallest \(b\) is \(4\). (The factor \(x\) has \(b=0\), which isn't positive.)
+
+### FD-105 · Equivalent expressions · Very hard · By hand · computed
+
+The expression \(\dfrac{23 x + 148}{x(x+37)}\) is equivalent to \(\dfrac{p}{x}+\dfrac{w}{x+37}\), where \(p\) and \(w\) are constants and \(x\gt 0\). What is the value of \(p\)?
+
+**Answer:** 4
+
+**Explanation:** Combine the right side over the common denominator: \(\frac{p(x+37)+wx}{x(x+37)}=\frac{(p+w)x+37p}{x(x+37)}\). Matching constant terms, \(37p=148\), so \(p=4\). (Matching \(x\)-terms then gives \(w=19\).)
+
+### FD-106 · Equivalent expressions · Very hard · By hand · computed
+
+The expression \(\dfrac{2 x + 36}{x(x+12)}\) is equivalent to \(\dfrac{p}{x}+\dfrac{w}{x+12}\), where \(p\) and \(w\) are constants and \(x\gt 0\). What is the value of \(p\)?
+
+**Answer:** 3
+
+**Explanation:** Combine the right side over the common denominator: \(\frac{p(x+12)+wx}{x(x+12)}=\frac{(p+w)x+12p}{x(x+12)}\). Matching constant terms, \(12p=36\), so \(p=3\). (Matching \(x\)-terms then gives \(w=-1\).)
 
 ## Problem-Solving and Data Analysis
 
@@ -3335,6 +3591,61 @@ For the data set \(2, 3, 3, 4, 13\), what is the mean minus the median?
 **Answer:** B
 
 **Explanation:** The mean is \(\frac{25}{5}=5\) and the median (the middle value) is \(3\), so the difference is \(2\). The outlier 13 pulls the mean up but barely affects the median.
+
+### FP-131 · Two-variable data: models and scatterplots · Hard · By hand · computed
+
+The table shows four data points that lie on the graph of a function in the \(xy\)-plane.   \(x\)  \(y\)    \(2\)  \(31\)    \(5\)  \(40\)    \(9\)  \(58\)    \(14\)  \(71\)   What is the average rate of change of \(y\) with respect to \(x\) from \(x=5\) to \(x=14\)?
+
+**Answer:** 31/9
+
+**Explanation:** Average rate of change is the change in \(y\) divided by the change in \(x\): \(\frac{71-40}{14-5}=3.444\). Only the two endpoints matter.
+
+### FP-132 · Two-variable data: models and scatterplots · Hard · By hand · computed
+
+The table shows four data points that lie on the graph of a function in the \(xy\)-plane.   \(x\)  \(y\)    \(1\)  \(120\)    \(4\)  \(99\)    \(8\)  \(62\)    \(13\)  \(30\)   What is the average rate of change of \(y\) with respect to \(x\) from \(x=4\) to \(x=13\)?
+
+**Answer:** -23/3
+
+**Explanation:** Average rate of change is the change in \(y\) divided by the change in \(x\): \(\frac{30-99}{13-4}=-7.667\). Only the two endpoints matter.
+
+### FP-133 · Two-variable data: models and scatterplots · Very hard · By hand · computed
+
+For \(x\gt 0\), the function \(f\) is defined as follows: \(f(x)\) equals \(85\%\) of \(x\). Which of the following could describe this function?
+
+- A) Increasing linear
+- B) Decreasing linear
+- C) Increasing exponential
+- D) Decreasing exponential
+
+**Answer:** A
+
+**Explanation:** \(f(x)=0.85x\) is a constant multiple of \(x\), so it's linear, and since \(0.85\) is positive, \(f(x)\) gets larger as \(x\) does: increasing. &ldquo;85% of&rdquo; tempts you toward &ldquo;decreasing&rdquo; (each output is less than its input) or exponential, but nothing is raised to a power of \(x\).
+
+### FP-134 · Two-variable data: models and scatterplots · Hard · By hand · computed
+
+A scatterplot shows the relationship between the number of hours \(x\) that a group of students studied and their scores \(y\) on a test. The line of best fit is \(y=4.2x+61\). Based on the line of best fit, what is the predicted score for a student who studied \(7.5\) hours?
+
+- A) \(65.2\)
+- B) \(72.2\)
+- C) \(92.5\)
+- D) \(98\)
+
+**Answer:** C
+
+**Explanation:** Substitute \(x=7.5\): \(y=4.2(7.5)+61=31.5+61=92.5\).
+
+### FP-135 · Two-variable data: models and scatterplots · Very hard · Desmos · computed
+
+The table shows the value \(y\), in dollars, of a collectible card \(x\) years after it was first sold.   \(x\)  \(y\)    \(0\)  \(40\)    \(2\)  \(52\)    \(4\)  \(68\)    \(6\)  \(88\)   Which type of model best fits these data?
+
+- A) Increasing exponential
+- B) Increasing linear
+- C) Decreasing exponential
+- D) Decreasing linear
+
+**Answer:** A
+
+**Explanation:** The value grows by \(12\), then \(16\), then \(20\) every two years, so the change isn't constant (not linear). But the ratio is nearly constant: \(\frac{52}{40}=1.3\), \(\frac{68}{52}\approx1.31\), \(\frac{88}{68}\approx1.29\). Growth by about the same  percent  each period means an increasing exponential model.
 
 ## Geometry and Trigonometry
 

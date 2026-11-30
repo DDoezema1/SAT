@@ -22,7 +22,7 @@ for (a, b, c, d, e, f, g, diff) in [(3, 5, 4, 1, -2, 6, 2, 2), (2, -3, 5, 1, 4, 
     lhs = sp.expand(L_ // c * (a * x + b) - L_ // f * (d * x + e))
     sol = solve(Eq(lhs, g * L_), x)[0]
     F(P, 1, domain="ALG", skill=SK1, diff=diff, desmos=True,
-      stem=rf"\[{frac(lin(a, b), c)}-{frac(lin(d, e), f)}={T(g)}\]What value of \(x\) is the solution to the equation above?",
+      stem=rf"\[{frac(lin(a, b), c)}-{frac(lin(d, e), f)}={T(g)}\]What value of \(x\) is the solution to the given equation?",
       mc=pick(sol, [solve(Eq(L_ // c * (a * x + b) - L_ // f * (d * x - e), g * L_), x)[0], solve(Eq(L_ // c * (a * x + b) - L_ // f * (d * x + e), g), x)[0], solve(Eq(L_ // c * (a * x + b) - (d * x + e), g * L_), x)[0]]), answer=A(sol),
       verify=(lambda a=a, b=b, c=c, d=d, e=e, f=f, g=g: solve(Eq((a * x + b) / c - (d * x + e) / f, g), x)[0]),
       explain=rf"Multiply both sides by \({L_}\), the least common multiple of \({c}\) and \({f}\), to clear the fractions: "
@@ -37,7 +37,7 @@ for (a, b, c, d, kind, diff) in [(4, 3, -2, -5, "inf", 2), (3, 2, 5, 4, "inf", 2
         e = a * b + d   # x-coefficients match; k is then forced
         kk = a * c
         F(P, 2, domain="ALG", skill=SK1, diff=diff, desmos=False,
-          stem=rf"\[{a}({lin(b, c)}){coef(d)}={lin(e, 0)}+k\]In the equation above, \(k\) is a constant. If the equation has infinitely many solutions, what is the value of \(k\)?",
+          stem=rf"\[{a}({lin(b, c)}){coef(d)}={lin(e, 0)}+k\]In the given equation, \(k\) is a constant. If the equation has infinitely many solutions, what is the value of \(k\)?",
           answer=A(kk),
           verify=(lambda a=a, b=b, c=c, d=d, e=e: (lambda ex: solve(ex.subs(x, 0), k)[0] if ex.coeff(x) == 0 else None)(
               sp.expand(a * (b * x + c) + d * x - (e * x + k)))),
@@ -47,7 +47,7 @@ for (a, b, c, d, kind, diff) in [(4, 3, -2, -5, "inf", 2), (3, 2, 5, 4, "inf", 2
         bad = 9 if a * c != 9 else 11   # constant on the right that does NOT match
         pp = a * b + d
         F(P, 2, domain="ALG", skill=SK1, diff=diff, desmos=False,
-          stem=rf"\[{a}({lin(b, c)}){coef(d)}=px{const(bad)}\]In the equation above, \(p\) is a constant. If the equation has no solution, what is the value of \(p\)?",
+          stem=rf"\[{a}({lin(b, c)}){coef(d)}=px{const(bad)}\]In the given equation, \(p\) is a constant. If the equation has no solution, what is the value of \(p\)?",
           answer=A(pp),
           verify=(lambda a=a, b=b, c=c, d=d, bad=bad: (lambda ex: (lambda pv: pv if ex.subs({x: 0, k: pv}) != 0 else None)(solve(ex.coeff(x), k)[0]))(
               sp.expand(a * (b * x + c) + d * x - (k * x + bad)))),
@@ -142,26 +142,26 @@ for (s, p1, p2, n, tot, ask) in CTX7:
 a_, b_, c_ = sp.symbols("a b c")
 # none_k
 F(P, 8, domain="ALG", skill=SKS, diff=3, desmos=True,
-  stem=r"\[kx+6y=9\]\[2x+3y=5\]In the system of equations above, \(k\) is a constant. For what value of \(k\) does the system have no solution?",
+  stem=r"\[kx+6y=9\]\[2x+3y=5\]In the given system of equations, \(k\) is a constant. For what value of \(k\) does the system have no solution?",
   answer="4", verify=lambda: [kv for kv in solve(sp.Matrix([[k, 6], [2, 3]]).det(), k) if R(9, 5) != R(6, 3)][0],
   explain=r"No solution means parallel lines: the coefficients are proportional but the constants are not. \(6\) is \(2\) times \(3\), so \(k\) must be \(2\times2=4\). "
           r"Then the first equation's left side is twice the second's, but \(9\ne2\times5\), so the lines are parallel and never meet.",
   tip=r"Graph both equations with a slider for \(k\). The lines become parallel at \(k=4\).")
 # inf_sum: 3x+ay=12, bx-2y=8 -> second = (2/3) first
 F(P, 8, domain="ALG", skill=SKS, diff=3, desmos=False,
-  stem=r"\[3x+ay=12\]\[bx-2y=8\]In the system of equations above, \(a\) and \(b\) are constants. If the system has infinitely many solutions, what is the value of \(a+b\)?",
+  stem=r"\[3x+ay=12\]\[bx-2y=8\]In the given system of equations, \(a\) and \(b\) are constants. If the system has infinitely many solutions, what is the value of \(a+b\)?",
   answer="-1", verify=lambda: (lambda s: s[a_] + s[b_])(solve([Eq(R(8, 12) * 3, b_), Eq(R(8, 12) * a_, -2)], [a_, b_])),
   explain=r"Infinitely many solutions means the two equations describe the same line, so one is a multiple of the other. Compare the constants: \(8=\frac23\times12\). "
           r"So every coefficient of the second equation is \(\frac23\) of the first's: \(b=\frac23(3)=2\) and \(-2=\frac23a\), so \(a=-3\). Then \(a+b=-1\).")
 # inf_kc: 4x - ky = 10, 6x + 9y = c -> multiplier 3/2
 F(P, 8, domain="ALG", skill=SKS, diff=3, desmos=False,
-  stem=r"\[4x-ky=10\]\[6x+9y=c\]In the system of equations above, \(k\) and \(c\) are constants. If the system has infinitely many solutions, what is the value of \(kc\)?",
+  stem=r"\[4x-ky=10\]\[6x+9y=c\]In the given system of equations, \(k\) and \(c\) are constants. If the system has infinitely many solutions, what is the value of \(kc\)?",
   answer="-90", verify=lambda: (lambda s: s[k] * s[c_])(solve([Eq(R(6, 4) * (-k), 9), Eq(R(6, 4) * 10, c_)], [k, c_])),
   explain=r"The second equation must be a multiple of the first. The \(x\)-coefficients give the multiplier: \(\frac64=\frac32\). "
           r"Then \(9=\frac32(-k)\), so \(k=-6\), and \(c=\frac32(10)=15\). So \(kc=(-6)(15)=-90\).")
 # none_a: ax+5y=7, 3x+10y=11
 F(P, 8, domain="ALG", skill=SKS, diff=3, desmos=True,
-  stem=r"\[ax+5y=7\]\[3x+10y=11\]In the system of equations above, \(a\) is a constant. For what value of \(a\) does the system have no solution?",
+  stem=r"\[ax+5y=7\]\[3x+10y=11\]In the given system of equations, \(a\) is a constant. For what value of \(a\) does the system have no solution?",
   answer="3/2", verify=lambda: [av for av in solve(sp.Matrix([[a_, 5], [3, 10]]).det(), a_) if R(7, 11) != R(5, 10)][0],
   explain=r"For no solution, the lines must be parallel: \(\frac{a}{3}=\frac{5}{10}\), so \(a=\frac32\). "
           r"The constants aren't in the same ratio (\(\frac{7}{11}\ne\frac12\)), so the lines are distinct parallel lines. Enter 3/2 or 1.5.",
@@ -174,7 +174,7 @@ for (a, b, c, d, want, diff) in [(3, 5, 41, 39, "sum", 2), (7, 4, 50, 38, "diff"
     how = (rf"Add the equations: \({a + b}x+{a + b}y={c + d}\), so \(x+y=\frac{{{c + d}}}{{{a + b}}}={T(val)}\)." if want == "sum" else
            rf"Subtract the second equation from the first: \({a - b}x{coef(b - a, 'y')}={c - d}\), so \({a - b}(x-y)={c - d}\) and \(x-y={T(val)}\).")
     F(P, 9, domain="ALG", skill=SKS, diff=diff, desmos=False,
-      stem=rf"\[{a}x+{b}y={c}\]\[{b}x+{a}y={d}\]If \((x,y)\) is the solution to the system of equations above, what is the value of \({'x+y' if want == 'sum' else 'x-y'}\)?",
+      stem=rf"\[{a}x+{b}y={c}\]\[{b}x+{a}y={d}\]If \((x,y)\) is the solution to the given system of equations, what is the value of \({'x+y' if want == 'sum' else 'x-y'}\)?",
       answer=A(val),
       verify=(lambda a=a, b=b, c=c, d=d, want=want: (lambda s: s[x] + s[y] if want == "sum" else s[x] - s[y])(solve([Eq(a * x + b * y, c), Eq(b * x + a * y, d)], [x, y]))),
       explain=how + rf" Solving for \(x\) and \(y\) separately (\(x={T(sol[x])}\), \(y={T(sol[y])}\)) also works but takes longer; the coefficients are swapped on purpose so that combining the equations is faster.")
@@ -232,7 +232,7 @@ for (i1, i2, pts) in SYS11:
     key = "ABCD"[ok.index(True)]
     kp = pts[ok.index(True)]
     F(P, 11, domain="ALG", skill=SKI, diff=2, desmos=True,
-      stem=rf"\[y{SYM[i1[2]]}{lin(i1[0], i1[1])}\]\[y{SYM[i2[2]]}{lin(i2[0], i2[1])}\]Which point \((x,y)\) is a solution to the system of inequalities above?",
+      stem=rf"\[y{SYM[i1[2]]}{lin(i1[0], i1[1])}\]\[y{SYM[i2[2]]}{lin(i2[0], i2[1])}\]Which point \((x,y)\) is a solution to the given system of inequalities?",
       choices=[rf"\(({px},{py})\)" for px, py in pts], answer=key,
       verify=(lambda i1=i1, i2=i2, pts=pts: letter_of([OPS[i1[2]](py, i1[0] * px + i1[1]) and OPS[i2[2]](py, i2[0] * px + i2[1]) for px, py in pts])),
       explain=rf"Test each point in both inequalities. For \(({kp[0]},{kp[1]})\): \({kp[1]}{SYM[i1[2]]}{T(i1[0] * kp[0] + i1[1])}\) ✓ and \({kp[1]}{SYM[i2[2]]}{T(i2[0] * kp[0] + i2[1])}\) ✓. "
