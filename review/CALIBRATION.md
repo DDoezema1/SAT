@@ -88,6 +88,20 @@ The Placement Check uses the same question difficulty scale as everything else. 
 | Math answer format across repeated full sections | About 25% grid-in, like the real test | About 27% in each of the first four simulated full sections without repeats; tests 5&ndash;8 vary (30&ndash;70%) as the hardest multiple-choice questions run low |
 | Full sections without a repeated question | Several | About 8 math and 7 Reading & Writing |
 
+## Comparison with the full Question Bank (second round)
+
+This round compared the whole app with College Board's Question Bank. The comparison used the full official list (2,095 math and 2,030 Reading & Writing questions, each with its skill and difficulty) and a stratified sample of 145 math and 60 Reading & Writing questions read in full: up to four Medium and four Hard per skill in math, and three per skill in Reading & Writing.
+
+| What was measured | Official | App before | Action |
+|---|---|---|---|
+| Skill mix within each domain (math) | Linear functions 28% of Algebra; Nonlinear functions 49% of Advanced Math; Circles 18% of Geometry | Linear functions 18% of Algebra; Circles 35% of Geometry (the bank's mix carried into every set) | Sets and sections now draw skills in the official proportions. Over 200 simulated modules, each skill lands within about 7 points of its official share. 15 Linear functions questions were added |
+| Math wording | &ldquo;the given equation,&rdquo; &ldquo;the given system of equations&rdquo; | &ldquo;the equation above&rdquo; in about two dozen questions | Reworded throughout |
+| Math formats | Tables of values for linear functions; linear models rounded to the nearest whole number; partial fractions; &ldquo;which model type&rdquo;; interpreting a constant in context | Few of these | 32 questions added in these formats (Linear functions, Linear equations in two variables, Equivalent expressions, Two-variable data) |
+| R&W passage length (median words) | Grammar 46&ndash;52, transitions 51, words in context 52 | 30&ndash;37 | Context sentences added to 172 passages; now 45&ndash;47. A sentence placed before the tested sentence can't change the answer |
+| Copies of official questions | &mdash; | &mdash; | About a dozen of the newly written math questions first reused an official question's numbers or context; all were rewritten with new ones. A scan of every app question against all downloaded official questions found no remaining copies, only shared template wording (&ldquo;What is the solution to the given equation?&rdquo;), which official questions also repeat |
+
+Still shorter than official: cross-text pairs (median 82 words vs. 140) and inference passages (56 vs. 83).
+
 ## Still not verified
 
 - **Item-level statistics.** The app's difficulty labels are calibrated by comparison with the official Hard tier, but not with real student response data, so they are informed estimates.
