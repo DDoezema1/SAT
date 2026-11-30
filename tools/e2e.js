@@ -277,6 +277,21 @@ const server = http.createServer((req, res) => {
   await shot("16-playbook");
   await page.click("#homeBtn");
 
+  // ---------------------------------------------------------------- focus set
+  step("focus set: narrows to the weakest skills once there's a track record");
+  assert(await page.locator("#focusBtn").count(), "focus set available after enough answers");
+  const focusSkills = await page.evaluate(() => [...document.querySelectorAll(".focuslist b")].map((b) => b.textContent));
+  assert.strictEqual(focusSkills.length, 3);
+  await page.click("#focusBtn");
+  const fs = await page.evaluate(() => window.SATApp.session().items.map((i) => window.SAT_QUESTIONS.find((q) => q.id === i.id).skill));
+  assert.strictEqual(fs.length, 11);
+  assert(fs.every((sk) => focusSkills.includes(sk)), "focus set uses only the focus skills: " + fs);
+  assert.match(await page.textContent("#secTitle"), /Focus Set \(11 questions\)/);
+  await page.click("#moreBtn");
+  await page.click("#endNow");
+  await page.waitForSelector(".bigscore");
+  await page.click("#homeBtn");
+
   // ---------------------------------------------------------------- resume
   step("save & resume");
   await page.click("#practiceBtn");

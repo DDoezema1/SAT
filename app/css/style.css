@@ -285,3 +285,5 @@ svg.fig { max-width: 100%; height: auto; display: inline-block; }
 .testnext { margin-top: 14px; line-height: 1.8; }
 .breakclock { font-variant-numeric: tabular-nums; font-weight: 600; margin-left: 8px; }
 .testtotal { margin-top: 14px; border: 2px solid var(--blue); }
+
+.focuslist { margin: 4px 0 10px; padding-left: 20px; line-height: 1.6; }

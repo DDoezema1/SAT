@@ -319,6 +319,43 @@ test("harder full sections: harder Module 1, and Module 2 routes one level up", 
   assert.strictEqual(E.route(mk(14)), "m2hard");
 });
 
+test("modules follow the official Question Bank's mix of skills within each domain", () => {
+  const st = E.defaultState();
+  const c = {}, d = {};
+  for (let seed = 1; seed <= 150; seed++) for (const q of E.buildModule(st, Q, "m1", new Set(), rng(seed))) { c[q.skill] = (c[q.skill] || 0) + 1; d[q.domain] = (d[q.domain] || 0) + 1; }
+  const dom = Object.fromEntries(Q.map((q) => [q.skill, q.domain]));
+  // Linear functions is the most common Algebra skill officially (28%); every skill shows up.
+  for (const sk of Object.keys(dom)) assert(c[sk] > 0, "skill never served: " + sk);
+  assert(c["Linear functions"] / d.ALG > 0.2, "Linear functions share " + c["Linear functions"] / d.ALG);
+  assert(c["Nonlinear functions"] / d.ADV > 0.35, "Nonlinear functions share " + c["Nonlinear functions"] / d.ADV);
+  assert(c["Circles"] / d.GEO < 0.3, "Circles no longer over-represented: " + c["Circles"] / d.GEO);
+});
+
+test("focus sets: need a track record, then target the weakest skills, trouble spots first", () => {
+  const st = E.defaultState();
+  assert.strictEqual(E.focusSkills(st, Q), null, "no focus before any answers");
+  const now = Date.now() - 5 * 86400000;
+  // 30 answers, 6 in each of 5 skills: Circles and Percentages mostly wrong, the rest right.
+  const weak = new Set(["Circles", "Percentages"]);
+  const missed = [];
+  for (const sk of ["Circles", "Percentages", "Linear functions", "Area and volume", "Equivalent expressions"]) {
+    Q.filter((q) => q.skill === sk).slice(0, 6).forEach((q, j) => {
+      const ok = !weak.has(sk) || j === 0;
+      E.recordAnswer(st, q, ok, now, { secs: 60 });
+      if (!ok) missed.push(q.id);
+    });
+  }
+  const f = E.focusSkills(st, Q, 3);
+  assert(f && f.length >= 2, "focus available after 30 answers");
+  assert(weak.has(f[0].skill) && weak.has(f[1].skill), "weakest skills first: " + f.map((x) => x.skill));
+  const set = E.buildFocus(st, Q, f.map((x) => x.skill), 11, new Set(), rng(3));
+  assert.strictEqual(set.length, 11);
+  assert(set.every((q) => f.some((x) => x.skill === q.skill)), "only focus skills");
+  assert(set.filter((q) => missed.includes(q.id)).length >= 3, "missed questions come back in the focus set");
+  const des = E.buildFocus(st, Q, f.map((x) => x.skill), 11, new Set(), rng(3), null, { filter: (q) => q.desmos });
+  assert(des.length > 0 && des.every((q) => q.desmos), "Desmos-only focus set");
+});
+
 // Simulate a student whose true ability is `theta` answering placement questions (Rasch model).
 function runPlacement(theta, seed, n, questions, Eng) {
   const r = rng(seed);

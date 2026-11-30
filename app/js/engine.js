@@ -33,6 +33,21 @@
     top: { 1: 0, 2: 8, 3: 14 },   // for students already scoring 700+: hard and very hard only
     m1hard: { 1: 2, 2: 10, 3: 10 },   // "harder than the real test" full sections
   };
+  // Share of each skill within its domain in College Board's Question Bank (all 2,095 math
+  // questions; the Reading & Writing page replaces this with its own shares). Modules and sets
+  // follow these shares, so practice has the real test's mix of question types.
+  let SKILL_SHARE = {
+    "Linear equations in one variable": 0.178, "Linear functions": 0.28, "Linear equations in two variables": 0.214,
+    "Systems of two linear equations in two variables": 0.202, "Linear inequalities in one or two variables": 0.127,
+    "Equivalent expressions": 0.209, "Nonlinear equations in one variable and systems of equations in two variables": 0.306, "Nonlinear functions": 0.485,
+    "Ratios, rates, proportional relationships, and units": 0.231, "Percentages": 0.2,
+    "One-variable data: distributions and measures of center and spread": 0.198, "Two-variable data: models and scatterplots": 0.17,
+    "Probability and conditional probability": 0.112, "Inference from sample statistics and margin of error": 0.062,
+    "Evaluating statistical claims: observational studies and experiments": 0.026,
+    "Area and volume": 0.322, "Lines, angles, and triangles": 0.297, "Right triangles and trigonometry": 0.199, "Circles": 0.183,
+  };
+  // Focus sets: once a student has this many answers, practice can narrow to her weakest skills.
+  const FOCUS_MIN_ANSWERS = 25;
   // How far above the student's measured level practice aims (logits; 0.1 logit is about 10 points).
   const STRETCH = { level: 0, stretch: 0.2, max: 0.6 };
   let ROUTE_THRESHOLD = 14;       // correct answers in module 1 (of 22) to reach the harder module 2
@@ -234,6 +249,63 @@
     return best;
   }
 
+  /**
+   * Choose among candidates so the skills in a set follow the official mix: first pick the
+   * skill that is furthest below its share (with a little randomness), then the question the
+   * student most needs within that skill.
+   */
+  function pickSkillBalanced(cands, skillCount, state, now, rng) {
+    if (!cands.length) return null;
+    const skills = [...new Set(cands.map((q) => q.skill))];
+    // Sample a skill in proportion to its share, discounted for each time it's already in the set.
+    const w = skills.map((sk) => ((SKILL_SHARE[sk] == null ? 0.2 : SKILL_SHARE[sk]) + 0.005) * Math.pow(0.35, skillCount[sk] || 0));
+    let r = rand(rng) * w.reduce((a, b) => a + b, 0), best = skills[skills.length - 1];
+    for (let i = 0; i < skills.length; i++) { r -= w[i]; if (r <= 0) { best = skills[i]; break; } }
+    return pickBest(cands.filter((q) => q.skill === best), state, now, rng);
+  }
+
+  /**
+   * The skills that need the most work: the lowest chance on a hard question, among skills
+   * with at least 3 answers, once the student has FOCUS_MIN_ANSWERS answers in all.
+   * Returns null while there isn't enough of a track record yet.
+   */
+  function focusSkills(state, questions, k) {
+    k = k || 3;
+    if ((state.n || 0) < FOCUS_MIN_ANSWERS) return null;
+    const inBank = new Set(questions.filter((q) => !state.disabled[q.id]).map((q) => q.skill));
+    const cands = Object.entries(state.skills).filter(([sk, r]) => r.n >= 3 && inBank.has(sk))
+      .map(([sk]) => [sk, mastery(state, sk)]).sort((a, b) => a[1] - b[1]);
+    return cands.length ? cands.slice(0, k).map(([sk, p]) => ({ skill: sk, mastery: p })) : null;
+  }
+
+  /**
+   * A focus set: n questions spread across the given skills, each at a difficulty just above
+   * the student's level in that skill. Within a skill, questions she missed or answered slowly
+   * come back first (once a couple of days have passed), then ones she hasn't seen.
+   */
+  function buildFocus(state, questions, skills, n, used, rng, now, opts) {
+    now = now || Date.now();
+    opts = opts || {};
+    const base = opts.filter ? questions.filter(opts.filter) : questions;
+    const picked = [];
+    const stretch = stretchOf(state);
+    for (let i = 0; picked.length < n && i < n * 3; i++) {
+      const sk = skills[i % skills.length];
+      const pool = available(state, base, used).filter((q) => q.skill === sk);
+      if (!pool.length) continue;
+      const r = state.skills[sk];
+      const target = (r ? r.theta : state.theta) + stretch;
+      let best = null, bestP = -Infinity;
+      for (const q of pool) {
+        let p = priority(state, q, now, rng) - 1.5 * Math.abs(B[q.diff] - target);
+        if (isTrouble(state.items[q.id])) p += 2.5;     // the questions that need the most work come first
+        if (p > bestP) { bestP = p; best = q; }
+      }
+      picked.push(best); used.add(best.id);
+    }
+    return orderModule(picked, rng);
+  }
+
   /** Split n slots across difficulties in proportion to mix. */
   function allocate(n, mix) {
     const total = mix[1] + mix[2] + mix[3];
@@ -273,6 +345,7 @@
     const base = opts.filter ? questions.filter(opts.filter) : questions;
     const domains = opts.domain && opts.domain !== "ALL" ? [opts.domain] : null;
     const picked = [];
+    const skillCount = {};
     // Student-produced responses: aim for SPR_SHARE of the set, spread across domains.
     let sprLeft = SPR_SHARE == null ? null : Math.round(n * SPR_SHARE);
     let slotsLeft = n;
@@ -296,7 +369,7 @@
           let q = null;
           for (const dd of order) {
             for (const t of types) {
-              q = pickBest(pool.filter((x) => x.diff === dd && (t == null || x.type === t)), state, now, rng);
+              q = pickSkillBalanced(pool.filter((x) => x.diff === dd && (t == null || x.type === t)), skillCount, state, now, rng);
               if (q) break;
             }
             if (q) break;
@@ -307,6 +380,7 @@
           if (!q) q = pickBest(available(state, base, used), state, now, rng);
           if (!q) break;
           picked.push(q); used.add(q.id);
+          skillCount[q.skill] = (skillCount[q.skill] || 0) + 1;
           slotsLeft--; if (q.type === "spr" && sprLeft != null) sprLeft--;
         }
       }
@@ -451,6 +525,7 @@
     if (cfg.skillOrder) SKILL_ORDER = cfg.skillOrder;
     if (cfg.ungrouped) UNGROUPED_DOMAINS = cfg.ungrouped;
     if (cfg.routeThreshold) ROUTE_THRESHOLD = cfg.routeThreshold;
+    if (cfg.skillShare) SKILL_SHARE = cfg.skillShare;
     Object.assign(api, { PACE_SEC, SPEED_PACE_SEC, MODULE_LEN, MODULE_SEC, DEFAULT_BASELINE, ROUTE_THRESHOLD });
   }
 
@@ -459,7 +534,7 @@
     B, DIFF_NAME, PACE_SEC, SPEED_PACE_SEC, TARGET_SEC, SLOW_FACTOR, MODULE_SEC, MODULE_LEN, BLUEPRINT, ROUTE_THRESHOLD, DEFAULT_BASELINE,
     parseRational, sprInputAllowed, gradeSPR, isCorrect, isSlow, isTrouble, troubleIds,
     defaultState, setBaseline, scoreToTheta, thetaToScore, recordAnswer, mastery, levelMix, scaleBlueprint, domainTheta, adaptiveMix, STRETCH,
-    buildModule, orderModule, route, nextPractice, estimateScore, applyPlacement, UNKNOWN_START,
+    buildModule, orderModule, route, nextPractice, estimateScore, applyPlacement, UNKNOWN_START, focusSkills, buildFocus, FOCUS_MIN_ANSWERS,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Engine = api;

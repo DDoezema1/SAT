@@ -24,6 +24,9 @@
   if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 },
     blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, moduleLen: 27, moduleSec: 32 * 60, baseline: 700,
     sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17,
+    // share of each skill within its domain in College Board's Question Bank (2,030 questions)
+    skillShare: { "Words in Context": 0.56, "Text Structure and Purpose": 0.315, "Cross-Text Connections": 0.125, "Central Ideas and Details": 0.25,
+      "Command of Evidence": 0.499, "Inferences": 0.251, "Boundaries": 0.504, "Form, Structure, and Sense": 0.496, "Rhetorical Synthesis": 0.511, "Transitions": 0.489 },
     skillOrder: ["Words in Context", "Text Structure and Purpose", "Cross-Text Connections", "Central Ideas and Details",
       "Command of Evidence", "Inferences", "Boundaries", "Form, Structure, and Sense", "Transitions", "Rhetorical Synthesis"] });
   // Desmos's public demo API key. To use your own, replace it here (see README).
@@ -240,7 +243,7 @@
   function testCard(dis) {
     const t = activeTest();
     const next = t && (t.stage === "rw" ? "Reading &amp; Writing" : "Math");
-    return `<div class="card feature">
+    return `<div class="card">
           <h2>Full-Length Practice Test</h2>
           <p>The whole SAT in one sitting, like test day: Reading &amp; Writing (2 modules, 64 minutes), a 10-minute break, then Math (2 modules, 70 minutes). Every test draws questions you haven't seen yet, and ends with a total score.</p>
           ${t ? `<p class="grow"><b>Test in progress</b> (started ${fmtDateTime(t.started)}${t.harder ? ", harder version" : ""}). Next: the ${next} section.</p>
@@ -293,7 +296,41 @@
           <div><button class="btn primary" id="coachAll">Build summary</button></div>
         </div>`;
   }
+  function focusCard(dis) {
+    const f = Engine.focusSkills(state, QUESTIONS, 3);
+    if (!f) return `<div class="card feature">
+          <h2>Focus Set</h2>
+          <p class="grow">After about ${Engine.FOCUS_MIN_ANSWERS} answers, this set narrows in on the three skills that need the most work, and the questions you missed or answered slowly come back first. You've answered ${state.n || 0} so far.</p>
+          <div><button class="btn primary" disabled>Start focus set</button></div>
+        </div>`;
+    const pace = RW ? "1:11" : "1:35";
+    return `<div class="card feature">
+          <h2>Focus Set</h2>
+          <p>11 questions on the skills that need the most work right now, each a little above your level. Questions you missed or answered slowly come back first. Your focus areas:</p>
+          <ul class="focuslist">${f.map((x) => `<li><b>${esc(x.skill)}</b> <span class="muted small">(${Math.round(100 * x.mastery)}% chance on a hard question)</span></li>`).join("")}</ul>
+          <div class="form grow">
+            <label for="fLen">Length</label><select id="fLen"><option value="11">11 questions</option><option value="${Engine.MODULE_LEN}">${Engine.MODULE_LEN} questions (one module)</option></select>
+            <label for="fPace">Pace</label><select id="fPace"><option value="sat">SAT pace (${pace} each)</option><option value="speed">Speed training</option></select>
+            ${RW ? "" : `<label for="fDes">Questions</label><select id="fDes"><option value="all">All questions</option><option value="desmos">Desmos questions only</option></select>`}
+          </div>
+          <div><button class="btn primary" id="focusBtn" ${dis}>Start focus set</button></div>
+        </div>`;
+  }
+  function startFocus() {
+    const f = Engine.focusSkills(state, QUESTIONS, 3);
+    if (!f) return;
+    const len = +$("#fLen").value, pace = $("#fPace").value === "speed" ? Engine.SPEED_PACE_SEC : Engine.PACE_SEC;
+    const desmos = !RW && $("#fDes") && $("#fDes").value === "desmos";
+    const used = new Set();
+    const qs = Engine.buildFocus(state, QUESTIONS, f.map((x) => x.skill), len, used, null, null, desmos ? { filter: (q) => q.desmos } : {});
+    if (!qs.length) { alert("No questions match those settings."); return; }
+    S = newSession({ kind: "set", title: `Focus Set (${qs.length} questions${desmos ? " · Desmos" : ""})`, focus: f.map((x) => x.skill), timed: true, timeLeft: qs.length * pace, pace, coach: true,
+      feedback: false, items: qs.map(makeItem), used: [...used] });
+    save();
+    renderTest();
+  }
   function bindCommonHome() {
+    if ($("#focusBtn")) $("#focusBtn").onclick = startFocus;
     bindStudentPicker();
     if ($("#placeBtn")) $("#placeBtn").onclick = startPlacement;
     $("#fullBtn").onclick = () => startFull({ harder: $("#fullLevel").value === "hard" });
@@ -328,7 +365,7 @@
         ${placementCard(dis)}
         <div class="card ${needsPlacement() ? "" : "feature"}">
           <h2>Timed Set</h2>
-          <p>A short, test-like block built from the questions you most need. Difficulty follows your level in each area, set a little above it so you're always stretching. You can move freely between questions, and results come at the end.</p>
+          <p>The everyday format: 11 questions in 17:25, half a module, with the real test's mix of topics. Difficulty follows your level in each area, set a little above it so you're always stretching. You can move freely between questions, and results come at the end.</p>
           <div class="form grow">
             <label for="sLen">Length</label><select id="sLen"><option value="11">11 questions (half module)</option><option value="22">22 questions (one module)</option></select>
             <label for="sPace">Pace</label><select id="sPace"><option value="sat">SAT pace (1:35 each)</option><option value="speed">Speed training (1:20 each)</option></select>
@@ -337,6 +374,7 @@
           </div>
           <div><button class="btn primary" id="setBtn" ${dis}>Start timed set</button> <span class="small muted" id="setTime"></span></div>
         </div>
+        ${focusCard(dis)}
         <div class="card">
           <h2>Desmos Speed Drill</h2>
           <p class="grow">${DRILL_LEN} questions built for Desmos. The calculator opens automatically. Each question shows a target time, there's a hint button if you're stuck (it counts as half credit), and the Desmos solution appears after you answer.</p>
@@ -437,15 +475,16 @@
         </div>
         <div class="card">
           <h2>Timed Set</h2>
-          <p>A short, test-like block. Difficulty follows your level in each area, set a little above it. Results show which rules cost you points and where your time went.</p>
+          <p>The everyday format: 11 questions in about 13 minutes, in the real test's order and mix of question types. Difficulty follows your level in each area, set a little above it. Results show which rules cost you points and where your time went.</p>
           <div class="form grow">
-            <label for="sLen">Length</label><select id="sLen"><option value="9">9 questions</option><option value="13" selected>13 questions (half module)</option><option value="27">27 questions (one module)</option></select>
+            <label for="sLen">Length</label><select id="sLen"><option value="11" selected>11 questions</option><option value="13">13 questions (half module)</option><option value="27">27 questions (one module)</option></select>
             <label for="sPace">Pace</label><select id="sPace"><option value="sat">SAT pace (1:11 each)</option><option value="speed">Speed training (1:00 each)</option></select>
             <label for="sDom">Focus</label><select id="sDom">${domOpts}</select>
             <label for="sCoach">Coach</label><label class="check"><input type="checkbox" id="sCoach" checked> Show pacing coach</label>
           </div>
           <div><button class="btn primary" id="setBtn" ${dis}>Start timed set</button> <span class="small muted" id="setTime"></span></div>
         </div>
+        ${focusCard(dis)}
         <div class="card">
           <h2>Trouble Spots</h2>
           <p class="grow">${trouble ? `${trouble} question${trouble === 1 ? "" : "s"} you missed or answered slowly. Each one comes back with its rule.` : "Nothing yet. Questions you miss or answer slowly will show up here."}</p>
