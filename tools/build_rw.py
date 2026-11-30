@@ -28,6 +28,7 @@ from bank_rw.rules import RULES  # noqa: E402
 from bank_rw.questions import QUESTIONS  # noqa: E402
 import bank_rw.hard  # noqa: E402,F401  (adds the harder, calibrated questions)
 import bank_rw.more  # noqa: E402,F401  (Medium tier and enough questions for a full section)
+import bank_rw.sec2  # noqa: E402,F401
 
 DOMAINS = {"CRAFT": "Craft and Structure", "INFO": "Information and Ideas",
            "SEC": "Standard English Conventions", "EXPR": "Expression of Ideas"}

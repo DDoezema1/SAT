@@ -107,6 +107,66 @@ Biologist Kenneth Lohmann wanted to know how newly hatched loggerhead sea turtle
 
 **Why:** “Lohmann wanted to know how … turtles find their way” reports a question, but the sentence itself is a statement, so it ends with a period: “ocean. His”. A question mark is only for a direct question (“How do turtles find their way?”). The comma version is a splice, and no punctuation is a run-on.
 
+### RW-SB-01 · Boundaries · difficulty 2
+
+The Venus flytrap is native to a small region of the coastal Carolinas in the United ______ it grows in damp, sandy soil where nutrients are so scarce that catching insects helps it survive.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) States;
+- B) States,
+- C) States
+- D) States; and
+
+**Answer:** A
+
+**Why:** Both parts are complete sentences, so a semicolon joins them: “States;”. A comma alone is a comma splice, no punctuation is a run-on, and a semicolon can't be followed by “and” here.
+
+### RW-SB-02 · Boundaries · difficulty 3
+
+The Rosetta spacecraft, launched by the European Space Agency in 2004, spent ten years chasing comet 67P/Churyumov–Gerasimenko before finally reaching it in ______ in November of that year, its lander, Philae, became the first spacecraft to land on the surface of a comet.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) 2014;
+- B) 2014,
+- C) 2014
+- D) 2014, and,
+
+**Answer:** A
+
+**Why:** “2014;” is right: the first part is a complete sentence about Rosetta, and “its lander, Philae, became the first spacecraft…” is a complete sentence too, so they need a semicolon. A comma makes a comma splice, no punctuation makes a run-on, and “and,” puts the comma in the wrong place. The long first clause is the distraction.
+
+### RW-SB-03 · Boundaries · difficulty 2
+
+Most stars in the Milky Way are red dwarfs, small stars that are much cooler and dimmer than the ______ of them are too faint to be seen from Earth without a telescope.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Sun; most
+- B) Sun, most
+- C) Sun most
+- D) Sun, and, most
+
+**Answer:** A
+
+**Why:** “Sun; most” joins two complete sentences correctly. “Most of them are too faint…” can stand alone, so a comma alone is a splice and no punctuation is a run-on.
+
+### RW-SB-04 · Boundaries · difficulty 3
+
+Some languages, such as Hawaiian, use only about a dozen distinct sounds, while others use dozens. Recent studies have asked whether the number of sounds in a language is related to the size of the population that speaks ______ evidence so far has been mixed.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) it. The
+- B) it? The
+- C) it, the
+- D) it the
+
+**Answer:** A
+
+**Why:** The sentence reports what the studies asked; it isn't itself a question, so it ends with a period: “it. The”. A question mark is only for a direct question. The comma version is a splice, and no punctuation is a run-on.
+
 ## Colons
 
 ### RW-SEC-06 · Boundaries · difficulty 2
@@ -168,6 +228,66 @@ Traditional Neapolitan pizza dough is famously simple. According to the associat
 **Answer:** A
 
 **Why:** “It contains only four ingredients” is a complete sentence, and a list follows, so use a colon: “ingredients:”. A semicolon must be followed by a complete sentence. A colon can't come after “such as” or after a verb like “are.”
+
+### RW-SB-09 · Boundaries · difficulty 1
+
+New members are often surprised by how short the list is. The hiking club's checklist names only three items that every member must bring on every ______ water, a paper map, and a rain jacket.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) trip:
+- B) trip;
+- C) trip, such as:
+- D) trip, these are
+
+**Answer:** A
+
+**Why:** “trip:” is right: a complete sentence introduces a list. A semicolon needs a complete sentence after it, a colon can't follow “such as,” and “these are” after a comma makes a comma splice.
+
+### RW-SB-10 · Boundaries · difficulty 2
+
+Marie Tharp's maps of the ocean floor, drawn in the 1950s from thousands of depth measurements, revealed a feature that many geologists had not expected to ______ a deep rift valley running down the center of the Mid-Atlantic Ridge.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) find:
+- B) find;
+- C) find, which was
+- D) find, it was
+
+**Answer:** A
+
+**Why:** “find:” is right: the first part is a complete sentence that promises “a feature,” and the phrase after the colon names it. A semicolon can't introduce a phrase, “which was” leaves the sentence ungrammatical, and “it was” makes a comma splice.
+
+### RW-SB-11 · Boundaries · difficulty 3
+
+During a walk in the snow in the winter of 1938, physicist Lise Meitner worked out an explanation for a puzzling experimental result with her nephew, physicist Otto ______ the uranium nucleus had not merely chipped but had split into two lighter nuclei.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Frisch:
+- B) Frisch,
+- C) Frisch
+- D) Frisch, which
+
+**Answer:** A
+
+**Why:** “Frisch:” is right. The second part is a complete sentence that states the explanation the first part mentions, which is exactly what a colon introduces. A comma makes a comma splice, no punctuation is a run-on, and “which” makes the second part ungrammatical.
+
+### RW-SB-12 · Boundaries · difficulty 2
+
+The winning entry looked like an ordinary chocolate layer cake. The recipe's secret ingredient surprised every judge at the regional baking ______ a pinch of black pepper stirred into the chocolate frosting.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) contest:
+- B) contest;
+- C) contest, it was
+- D) contest, that was
+
+**Answer:** A
+
+**Why:** “contest:” is right: the complete first sentence is followed by a phrase that names the secret ingredient. A semicolon can't introduce a phrase, and the two comma versions are comma splices.
 
 ## Extra information: match the pair
 
@@ -276,6 +396,81 @@ Ada Lovelace's notes on Charles Babbage's proposed Analytical ______ which she p
 
 **Why:** “which she published in 1843 … about the machine” is extra information, and it closes with the comma before “include.” So it must open with a comma: “Engine,”. A dash would mismatch the closing comma, and a semicolon would cut the subject (“notes”) off from its verb (“include”).
 
+### RW-SB-13 · Boundaries · difficulty 2
+
+Wangari Maathai, the Kenyan environmentalist who founded the Green Belt ______ became the first African woman to receive the Nobel Peace Prize in 2004.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Movement,
+- B) Movement
+- C) Movement;
+- D) Movement—
+
+**Answer:** A
+
+**Why:** “Movement,” closes the description of Maathai, which opened with a comma after her name. A dash would mismatch the pair, a semicolon would separate the subject from its verb, and no punctuation leaves the description unclosed.
+
+### RW-SB-14 · Boundaries · difficulty 3
+
+The aye-aye—a nocturnal lemur found only on the island of ______ taps on tree bark with its long, thin middle finger and listens for the hollow sounds of insect larvae tunneling inside.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Madagascar—
+- B) Madagascar,
+- C) Madagascar
+- D) Madagascar;
+
+**Answer:** A
+
+**Why:** “Madagascar—” is right because the extra information opened with a dash, so it must close with one. A comma would mismatch the pair, and a semicolon would cut the subject off from its verb, “taps.”
+
+### RW-SB-15 · Boundaries · difficulty 3
+
+Many people are surprised to learn that the physicist ______ won the 1921 Nobel Prize in Physics for explaining the photoelectric effect, not for his theory of relativity.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Albert Einstein
+- B) , Albert Einstein,
+- C) Albert Einstein,
+- D) , Albert Einstein
+
+**Answer:** A
+
+**Why:** “Albert Einstein” with no commas is right because the name is essential: it tells us which physicist. Without it, “the physicist won the 1921 Nobel Prize” wouldn't identify anyone. Essential information takes no commas.
+
+### RW-SB-16 · Boundaries · difficulty 2
+
+Many of the highest peaks outside Asia belong to a single range. The Andes (the longest continental mountain range in the ______ stretch about 7,000 kilometers along the western edge of South America.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) world)
+- B) world),
+- C) world
+- D) world—
+
+**Answer:** A
+
+**Why:** “world)” closes the parenthesis that opened before “the longest.” Adding a comma after it would separate the subject from its verb, and a dash or nothing leaves the parentheses unmatched.
+
+### RW-SB-17 · Boundaries · difficulty 3
+
+The ancient city of Petra, carved into the rose-colored sandstone cliffs of what is now southern ______ home to as many as 20,000 people at its height in the first century CE.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Jordan, was
+- B) Jordan was
+- C) Jordan; was
+- D) Jordan, it was
+
+**Answer:** A
+
+**Why:** “Jordan, was” is right: the description “carved into … southern Jordan” opened with a comma after “Petra,” so a comma must close it before the verb “was.” Adding “it” gives the sentence two subjects for one verb.
+
 ## Don't punctuate the core
 
 ### RW-SEC-13 · Boundaries · difficulty 2
@@ -322,6 +517,66 @@ Because the canyon funnels strong spring winds through its narrowest point, the 
 **Answer:** C
 
 **Why:** A verb and its object (“withstand gusts”) are never separated by punctuation: “withstand”.
+
+### RW-SB-18 · Boundaries · difficulty 2
+
+The most surprising result of the decade-long study of urban foxes ______ the animals had learned to time their nightly foraging to the city's garbage collection schedule.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) was that
+- B) was, that
+- C) was: that
+- D) was that,
+
+**Answer:** A
+
+**Why:** “was that” with no punctuation is right. The verb “was” flows straight into what the result was; no punctuation goes between a verb and its complement or right after “that.”
+
+### RW-SB-19 · Boundaries · difficulty 2
+
+Many of the letters that the poet Elizabeth Bishop wrote to her friend and fellow poet Robert Lowell over three ______ candid discussions of the poems each of them was working on.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) decades contain
+- B) decades, contain
+- C) decades; contain
+- D) decades—contain
+
+**Answer:** A
+
+**Why:** “decades contain” is right. The long subject (“Many of the letters … over three decades”) must connect directly to its verb, “contain.” Any single mark between a subject and its verb is an error, however long the subject.
+
+### RW-SB-20 · Boundaries · difficulty 3
+
+Researchers studying honeybee navigation wanted to test ______ bees could still find their way back to the hive after being carried to an unfamiliar spot in a closed box.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) whether
+- B) whether,
+- C) , whether
+- D) : whether
+
+**Answer:** A
+
+**Why:** “whether” with no punctuation is right: “whether bees could still find their way back” is the object of “test,” and nothing goes between a verb and its object.
+
+### RW-SB-21 · Boundaries · difficulty 3
+
+Drawing on sediment layers and the shapes of ancient riverbeds, a team of geologists has proposed ______ the canyon was carved in a few thousand years by a catastrophic flood rather than over millions of years by a slowly flowing river.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) that
+- B) that,
+- C) : that
+- D) , that
+
+**Answer:** A
+
+**Why:** “that” with no punctuation is right: the that-clause is what the geologists proposed, the object of the verb. No punctuation goes before or right after “that” here.
 
 ## However, therefore & lists with commas
 
@@ -385,6 +640,66 @@ Hummingbirds have one of the highest metabolic rates of any animal relative to t
 
 **Why:** “Consequently” can't join two complete sentences with commas alone. Put a semicolon before it and a comma after: “size; consequently,”. The comma versions are comma splices.
 
+### RW-SB-05 · Boundaries · difficulty 2
+
+The renovation was the museum's largest in fifty years. The museum had planned to reopen its renovated west wing in ______ delays in shipping the new display cases pushed the opening back to September.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) May; however,
+- B) May, however,
+- C) May however
+- D) May, however
+
+**Answer:** A
+
+**Why:** “May; however,” is right: “however” can't join two complete sentences with commas alone, so a semicolon goes before it and a comma after. The comma versions are comma splices.
+
+### RW-SB-06 · Boundaries · difficulty 2
+
+Wind power is one of the fastest-growing sources of electricity in the world. Wind turbines release no greenhouse gases while they ______ manufacturing, transporting, and installing the turbines does produce some emissions.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) operate; nevertheless,
+- B) operate, nevertheless,
+- C) operate nevertheless
+- D) operate, nevertheless
+
+**Answer:** A
+
+**Why:** “operate; nevertheless,” correctly joins the two complete sentences. Like “however,” “nevertheless” needs a semicolon (or a period) before it; with commas alone, the sentence is a splice.
+
+### RW-SB-07 · Boundaries · difficulty 3
+
+Tickets for the book festival sold out within an hour of the announcement. The festival's three featured speakers were Ruth Wilson Gilmore, a ______ Rebecca Solnit, an essayist; and Ted Chiang, a science fiction writer.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) geographer;
+- B) geographer,
+- C) geographer:
+- D) geographer
+
+**Answer:** A
+
+**Why:** “geographer;” is needed because each item in the list already contains a comma (name, description), so the items are separated by semicolons, as the rest of the list shows. A comma would make it impossible to tell where one item ends and the next begins.
+
+### RW-SB-08 · Boundaries · difficulty 3
+
+The first powered flight by Orville and Wilbur Wright, in December 1903, lasted only twelve seconds and covered about 120 ______ it showed that a heavier-than-air machine could take off under its own power and be controlled in flight.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) feet; still,
+- B) feet, still,
+- C) feet still,
+- D) feet, still
+
+**Answer:** A
+
+**Why:** “feet; still,” is right. “Still” (meaning “even so”) works like “however”: it can't join two complete sentences with commas alone. Put a semicolon before it and a comma after.
+
 ## Possessives & its/it's
 
 ### RW-SEC-18 · Boundaries · difficulty 2
@@ -446,6 +761,66 @@ Two research teams, one in Brazil and one in Kenya, independently tested the sam
 **Answer:** A
 
 **Why:** The findings belong to the teams (more than one, as “Both” shows), so use the plural possessive: “teams'”. “team's” is singular, and “teams” with no apostrophe isn't possessive.
+
+### RW-SB-22 · Boundaries · difficulty 1
+
+Several pairs of bald eagles nest along the river each spring. The ______ enormous nests, some of which weigh more than a ton, are reused and enlarged year after year.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) eagles'
+- B) eagle's
+- C) eagles
+- D) eagles's
+
+**Answer:** A
+
+**Why:** “eagles'” is right: the nests belong to several eagles, so the plural possessive puts the apostrophe after the s. “eagle's” is singular, and “eagles” with no apostrophe isn't possessive.
+
+### RW-SB-23 · Boundaries · difficulty 2
+
+Halley's Comet passes close enough to the Sun to be seen from Earth only about once every 76 years. It last appeared in 1986, and ______ expected to return in 2061.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) it's
+- B) its
+- C) its'
+- D) they're
+
+**Answer:** A
+
+**Why:** “it's” (it is) is right: “it is expected to return.” “Its” is possessive, “its'” is never correct, and “they're” is plural.
+
+### RW-SB-24 · Boundaries · difficulty 2
+
+Agricultural researchers had waited years for a clear answer about the product. The two ______ findings, published within a week of each other, reached opposite conclusions about whether the new fertilizer increased crop yields.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) studies'
+- B) study's
+- C) studies
+- D) studys'
+
+**Answer:** A
+
+**Why:** “studies'” is the plural possessive: the findings belong to two studies. “study's” is singular, “studies” isn't possessive, and “studys'” misspells the plural.
+
+### RW-SB-25 · Boundaries · difficulty 2
+
+Arctic terns migrate farther than any other animal, as scientists have learned by tracking them with tiny geolocators. A single Arctic ______ yearly round trip between its breeding grounds in the Arctic and its feeding grounds in Antarctica can cover more than 70,000 kilometers.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) tern's
+- B) terns'
+- C) terns
+- D) terns's
+
+**Answer:** A
+
+**Why:** “tern's” is the singular possessive: “A single” and “its” show there is one tern. “terns'” is plural, and “terns” isn't possessive.
 
 ## Subject–verb agreement
 
@@ -569,6 +944,66 @@ Antarctica's ice sheet hides a surprising amount of liquid water. Beneath the ic
 
 **Why:** The sentence is inverted: the subject comes after the verb. What lies beneath the ice? “Hundreds of lakes,” which is plural, so the verb is “lie”. “The ice” is in a prepositional phrase and can't be the subject.
 
+### RW-SB-26 · Form, Structure, and Sense · difficulty 2
+
+The number of electric vehicles registered in the state ______ more than tripled since 2019, prompting officials to plan hundreds of new charging stations.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) has
+- B) have
+- C) are
+- D) were
+
+**Answer:** A
+
+**Why:** “has” agrees with the subject, “The number,” which is singular. (“Of electric vehicles” is a prepositional phrase.) Note the difference: the number is singular, but “ a number of vehicles” would be plural.
+
+### RW-SB-27 · Form, Structure, and Sense · difficulty 3
+
+The laboratory freezer had been working normally all week. Neither the lead researcher nor her two assistants ______ able to explain why the samples had changed color overnight.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) were
+- B) was
+- C) has been
+- D) is
+
+**Answer:** A
+
+**Why:** “were” is right. With “neither … nor,” the verb agrees with the nearer subject, “her two assistants,” which is plural.
+
+### RW-SB-28 · Form, Structure, and Sense · difficulty 3
+
+The collection of more than 4,000 handwritten recipes, many of them annotated by the cooks who used them over several generations, ______ now available to researchers through the library's digital archive.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) is
+- B) are
+- C) were
+- D) have been
+
+**Answer:** A
+
+**Why:** “is” agrees with the subject, “The collection,” which is singular. “Of … recipes” and the long description between the commas don't change the subject. The plural nouns right before the blank are the trap.
+
+### RW-SB-29 · Form, Structure, and Sense · difficulty 2
+
+Among the oldest known musical instruments ______ a set of flutes carved from bird bone and mammoth ivory more than 35,000 years ago, discovered in caves in southern Germany.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) is
+- B) are
+- C) were
+- D) have been
+
+**Answer:** A
+
+**Why:** “is” is right. The sentence is inverted; the subject comes after the verb: “a set of flutes … is among the oldest.” “A set” is singular, so the verb is singular. “Instruments” is in a prepositional phrase and isn't the subject.
+
 ## Pronoun agreement & clarity
 
 ### RW-SEC-25 · Form, Structure, and Sense · difficulty 2
@@ -630,6 +1065,66 @@ The city's symphony orchestra announced on Monday that ______ next season will i
 **Answer:** A
 
 **Why:** “Orchestra” is a single group, so the possessive pronoun is “its”. “It's” means “it is,” and “their” is plural.
+
+### RW-SB-30 · Form, Structure, and Sense · difficulty 1
+
+Residents had packed public hearings on the proposal for months. The city council debated the new transit plan for more than two years before finally approving ______ in a close vote last spring.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) it
+- B) them
+- C) they
+- D) those
+
+**Answer:** A
+
+**Why:** “it” is right: the pronoun refers to “the new transit plan,” which is singular. “Them,” “they,” and “those” are plural.
+
+### RW-SB-31 · Form, Structure, and Sense · difficulty 2
+
+After three years of fieldwork in the rainforest canopy, the research team published ______ findings on the region's tree frogs in a leading biology journal.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) its
+- B) their
+- C) it's
+- D) they're
+
+**Answer:** A
+
+**Why:** “its” is right: a team is a single group, so the possessive pronoun is singular. “It's” means “it is,” and “their” and “they're” are plural.
+
+### RW-SB-32 · Form, Structure, and Sense · difficulty 3
+
+After the architect met with the engineer to review the final drawings of the pedestrian bridge, ______ recommended adding a second support tower near the riverbank.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) the engineer
+- B) she
+- C) they
+- D) it
+
+**Answer:** A
+
+**Why:** “the engineer” is the only clear choice. “She” could refer to either the architect or the engineer, “they” suggests both, and “it” would mean the bridge or the drawings.
+
+### RW-SB-33 · Form, Structure, and Sense · difficulty 2
+
+Honeybees regulate the temperature of the comb where their young develop. On hot days, worker bees cool the comb by fanning ______ wings, and on cold days they warm it by shivering their flight muscles.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) their
+- B) its
+- C) it's
+- D) there
+
+**Answer:** A
+
+**Why:** “their” is right because the wings belong to the worker bees, a plural noun. “Its” is singular, “it's” means “it is,” and “there” is a place.
 
 ## Verb tense: follow the timeline
 
@@ -738,6 +1233,66 @@ By the time she died in 1934, Marie Curie, who shared the 1903 Nobel Prize in Ph
 
 **Why:** “By the time she died in 1934” sets a point in the past, and becoming a two-time winner happened before it. An action completed before another past event takes the past perfect: “had become”. “Has become” connects to the present, which doesn't fit an event that ended in 1934.
 
+### RW-SB-34 · Form, Structure, and Sense · difficulty 2
+
+Since its protection under federal law in the 1970s, the American alligator ______ recovered so dramatically that the species was removed from the endangered species list in 1987.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) has
+- B) had
+- C) will have
+- D) is
+
+**Answer:** A
+
+**Why:** “has” fits “Since”: the recovery began in the past and continues to the present, so the present perfect, “has recovered,” is right. “Will have” is future, and “is recovered” changes the meaning.
+
+### RW-SB-35 · Form, Structure, and Sense · difficulty 2
+
+The miners survived on emergency supplies and food sent down a narrow borehole. In October 2010, rescuers in Chile finally pulled 33 miners to the surface. By then, the men ______ trapped underground for 69 days.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) had been
+- B) have been
+- C) are
+- D) will be
+
+**Answer:** A
+
+**Why:** “had been” is right: “By then” points to a moment in the past (the rescue), and the men's time underground came before it. An action completed before another past event takes the past perfect.
+
+### RW-SB-36 · Form, Structure, and Sense · difficulty 3
+
+Scientists estimate that by the end of this century, rising seas ______ many coastal wetlands unless the wetlands can build up sediment quickly enough to keep pace with the water.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) will have submerged
+- B) had submerged
+- C) have submerged
+- D) submerged
+
+**Answer:** A
+
+**Why:** “will have submerged” is right: “by the end of this century” sets a deadline in the future, and an action completed before a future point takes the future perfect. The other choices place the flooding in the past.
+
+### RW-SB-37 · Form, Structure, and Sense · difficulty 3
+
+The novelist, who had published nothing for nearly a decade, suddenly ______ three books in the next two years, including the one that later won a major national award.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) released
+- B) releases
+- C) has released
+- D) will release
+
+**Answer:** A
+
+**Why:** “released” matches the passage's past-tense timeline (“had published,” “later won”): the simple past is right. The present, present perfect, and future break that timeline.
+
 ## Dangling modifiers
 
 ### RW-SEC-31 · Form, Structure, and Sense · difficulty 3
@@ -799,6 +1354,66 @@ The beach was nearly empty at sunrise except for a few gulls hunting in the shal
 **Answer:** A
 
 **Why:** Who was walking along the waterline with a camera? Ana, so her name must come right after the comma: “Ana spotted a pod of dolphins”. The other choices make it sound as if the dolphins were walking with a camera.
+
+### RW-SB-38 · Form, Structure, and Sense · difficulty 2
+
+Discovered in 1922 by the archaeologist Howard Carter and his team, ______ more than 5,000 objects, including furniture, jewelry, and a solid gold coffin.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) the tomb of Tutankhamun contained
+- B) Howard Carter found that the tomb of Tutankhamun contained
+- C) there were, in the tomb of Tutankhamun,
+- D) the excavation team catalogued
+
+**Answer:** A
+
+**Why:** “the tomb of Tutankhamun contained” is right. What was discovered in 1922? The tomb, so it must come right after the comma. Putting Carter or the excavation team there says they were discovered in 1922, and “there were” leaves the opening phrase with nothing to describe.
+
+### RW-SB-39 · Form, Structure, and Sense · difficulty 2
+
+Having studied the monarch butterflies that spend the winter in central Mexico for more than fifty years, ______ that logging in their mountain forests threatened the species.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) biologist Lincoln Brower warned
+- B) the threat that logging posed was clear to biologist Lincoln Brower,
+- C) it was biologist Lincoln Brower's warning
+- D) the forests, according to biologist Lincoln Brower, showed
+
+**Answer:** A
+
+**Why:** “biologist Lincoln Brower warned” is right because Brower is the one who studied the butterflies, so his name must come right after the opening phrase. The other choices make the threat, a warning, or the forests the ones that studied the butterflies.
+
+### RW-SB-40 · Form, Structure, and Sense · difficulty 3
+
+The rock seems to change color at sunrise and sunset. Rising from the flat desert of central Australia to a height of nearly 350 meters, ______ is sacred to the Anangu, the Aboriginal people of the area.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Uluru, a vast sandstone monolith,
+- B) the Anangu consider the vast sandstone monolith Uluru, which
+- C) a vast sandstone monolith called Uluru by the Anangu, it
+- D) the Anangu people's sacred monolith Uluru, which
+
+**Answer:** A
+
+**Why:** “Uluru, a vast sandstone monolith,” is right. What rises from the desert to nearly 350 meters? Uluru, so it must come right after the comma, and the sentence then needs a verb: “Uluru … is sacred.” Putting “the Anangu” first says the people rise 350 meters; the other choices also leave the sentence without a working subject and verb.
+
+### RW-SB-41 · Form, Structure, and Sense · difficulty 1
+
+The trail climbed steadily for six miles to the edge of a mountain lake. Tired after the long hike, ______ beside the water for nearly an hour before starting back.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) the students rested
+- B) the lake was where the students rested
+- C) the students' rest lasted
+- D) resting was what the students did
+
+**Answer:** A
+
+**Why:** “the students rested” is right. Who was tired? The students, so they must come right after the comma. The other choices make the lake, a rest, or “resting” the thing that was tired.
 
 ## Complete sentences & parallel forms
 
@@ -876,6 +1491,66 @@ Completed in 1883 after fourteen years of construction, the Brooklyn Bridge, who
 **Answer:** A
 
 **Why:** After two long “whose” clauses, the subject “the Brooklyn Bridge” still needs a main verb. Only “was” is a finite verb; the others leave the sentence a fragment.
+
+### RW-SB-42 · Form, Structure, and Sense · difficulty 2
+
+The race was held on a cool, windless morning. The marathon runner, who had trained at high altitude in Kenya for several months before the race, ______ the course in just over two hours.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) finished
+- B) finishing
+- C) having finished
+- D) to finish
+
+**Answer:** A
+
+**Why:** “finished” gives the subject, “The marathon runner,” a main verb. Without it the sentence is a fragment: “finishing,” “having finished,” and “to finish” can't be main verbs.
+
+### RW-SB-43 · Form, Structure, and Sense · difficulty 3
+
+The city's new transportation plan aims to reduce traffic in the downtown core, to improve air quality near schools, and ______ more residents to walk or ride bicycles for short trips.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) to encourage
+- B) encouraging
+- C) encourages
+- D) it will encourage
+
+**Answer:** A
+
+**Why:** “to encourage” keeps the list parallel: “to reduce …, to improve …, and to encourage.” Every item in a list must have the same form.
+
+### RW-SB-44 · Form, Structure, and Sense · difficulty 3
+
+Mangrove forests, which grow along tropical coastlines and shelter young fish among their tangled roots, ______ more carbon per acre than most tropical rainforests do, much of it in the waterlogged soil beneath them.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) store
+- B) storing
+- C) which store
+- D) having stored
+
+**Answer:** A
+
+**Why:** “store” is the main verb the subject, “Mangrove forests,” needs after the long “which” clause. The other choices leave the sentence without a main verb.
+
+### RW-SB-45 · Form, Structure, and Sense · difficulty 2
+
+Researchers analyzed recordings of fin whale songs collected off the Pacific Northwest over more than a decade, ______ that the songs had gradually dropped in pitch.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) finding
+- B) found
+- C) they found
+- D) and finding
+
+**Answer:** A
+
+**Why:** “finding” is right: after a comma, an -ing phrase can describe the result of the main clause (“Researchers analyzed …, finding that …”). “found” would give the sentence two verbs with no conjunction, “they found” makes a comma splice, and “and finding” isn't grammatical.
 
 ## Transitions: name the relationship first
 
