@@ -22,7 +22,13 @@ Rename or remove students in the Parent area. Progress that was in the browser b
 
 ## Math: what's in it
 
-**Timed Set (the everyday mode).** A short, test-like block: 11 questions (half a module, 17:25) or 22 (one module, 35:00). The questions are drawn from her trouble spots, weak skills, and questions she hasn't seen.
+**Timed Set (the everyday mode).** A short, test-like block: 11 questions (half a module, 17:25) or 22 (one module, 35:00). The 11-question set is the default in both subjects. Each set follows the real test's mix of question types: within each domain, skills appear in the same proportions as in College Board's Question Bank. Within each skill, it picks her trouble spots and questions she hasn't seen.
+
+**Focus Set (narrowing in).** Once a student has answered about 25 questions, the Focus Set builds 11 questions on the **three skills where she's weakest right now**, each a little above her level in that skill.
+- Questions she missed or answered slowly come back first.
+- The home page names the three focus areas and her current chance on a hard question in each.
+- In Math it can be limited to Desmos questions.
+- As she improves, the focus areas move on to whatever is weakest next.
 
 **How difficulty adapts to each student.** The app keeps a running estimate of each student's level in every skill, updated after every answer, with recent answers counting most.
 - **Timed sets:** each domain's difficulty follows her level in that domain. A strong Algebra student gets harder Algebra questions even while her Geometry questions stay a step easier, and a 740 student gets almost only Hard and Very hard questions.
@@ -100,22 +106,22 @@ The test moves between the two pages on its own. It ends with a total score, the
 
 ## Math question bank
 
-There are 401 original questions, at least 100 in every domain, weighted toward Hard and Very hard. 21 of them have a figure, graph, or table:
+There are 433 original questions, at least 100 in every domain, weighted toward Hard and Very hard. 30 of them have a figure, graph, or table:
 
 | Domain | Count | Medium / Hard / Very hard |
 |---|---|---|
-| Algebra | 101 | 16 / 51 / 34 |
-| Advanced Math | 100 | 9 / 44 / 47 |
-| Problem-Solving & Data Analysis | 100 | 13 / 54 / 33 |
+| Algebra | 122 | 23 / 56 / 43 |
+| Advanced Math | 106 | 10 / 45 / 51 |
+| Problem-Solving & Data Analysis | 105 | 13 / 57 / 35 |
 | Geometry & Trigonometry | 100 | 11 / 49 / 40 |
 
-- **136 are Desmos-route questions** (graphing is the intended fast route).
-- **23 by-hand questions also show a "Desmos alternative"**, so 159 questions teach a Desmos method.
-- **181 are question families** (`FA`, `FD`, `FP`, `FG` ids): 49 common SAT patterns, each with several sets of numbers.
+- **153 are Desmos-route questions** (graphing is the intended fast route).
+- **23 by-hand questions also show a "Desmos alternative"**, so 176 questions teach a Desmos method.
+- **213 are question families** (`FA`, `FD`, `FP`, `FG` ids): 57 common SAT patterns, each with several sets of numbers. The newest 32 are modeled on College Board's Question Bank, in the skills it uses most (Linear functions above all), with new numbers and contexts.
   - Each family's code writes the question and explanation.
   - A separate computer check re-solves every version from its raw numbers.
   - Multiple-choice distractors come from specific mistakes, such as a dropped minus sign, a unit converted with the wrong factor, or the extraneous root.
-- **About 64% are multiple choice**, so full sections can keep the real test's mix of about 75% multiple choice and 25% grid-in across several tests.
+- **About 62% are multiple choice**, so full sections can keep the real test's mix of about 75% multiple choice and 25% grid-in across several tests.
 - **38 were added for a newer student** (`MM-xx`): 16 Medium questions, which the bank had few of, plus Hard and Very hard ones in every domain.
 - A top-band set of 26 questions targets what separates 740 from 790: tangency and number-of-solutions conditions with parameters, regressions, cubic behavior, messy systems, and statistics from lists.
 - All 19 official SAT math skills are covered.

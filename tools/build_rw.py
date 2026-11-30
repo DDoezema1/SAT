@@ -32,6 +32,7 @@ import bank_rw.sec2  # noqa: E402,F401
 import bank_rw.expr2  # noqa: E402,F401
 import bank_rw.craft2  # noqa: E402,F401
 import bank_rw.info2  # noqa: E402,F401
+import bank_rw.context  # noqa: E402,F401  (context sentences: official passage lengths)
 
 DOMAINS = {"CRAFT": "Craft and Structure", "INFO": "Information and Ideas",
            "SEC": "Standard English Conventions", "EXPR": "Expression of Ideas"}

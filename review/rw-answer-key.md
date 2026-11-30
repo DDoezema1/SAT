@@ -4,7 +4,7 @@
 
 ### RW-SEC-01 · Boundaries · difficulty 2
 
-Monarch butterflies in eastern North America migrate up to 3,000 miles each fall to forests in central ______ no single butterfly completes the round trip, since the journey back north spans several generations.
+Each fall, millions of monarchs leave the northern United States and southern Canada, flying south for the winter. Monarch butterflies in eastern North America migrate up to 3,000 miles each fall to forests in central ______ no single butterfly completes the round trip, since the journey back north spans several generations.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -19,7 +19,7 @@ Monarch butterflies in eastern North America migrate up to 3,000 miles each fall
 
 ### RW-SEC-02 · Boundaries · difficulty 2
 
-Honeybees communicate the location of food through a “waggle ______ the angle of the dance relative to vertical indicates the direction of the food source relative to the sun.
+Honeybee colonies depend on foragers that leave the hive in search of flowers and then share what they've found. Honeybees communicate the location of food through a “waggle ______ the angle of the dance relative to vertical indicates the direction of the food source relative to the sun.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -34,7 +34,7 @@ Honeybees communicate the location of food through a “waggle ______ the angle 
 
 ### RW-SEC-03 · Boundaries · difficulty 3
 
-Architect Zaha Hadid became the first woman to win the Pritzker Architecture Prize in ______ her designs, known for their sweeping curves, include the aquatics center built for the 2012 London Olympics.
+Born in Baghdad in 1950, Hadid studied mathematics in Beirut before training as an architect in London. Architect Zaha Hadid became the first woman to win the Pritzker Architecture Prize in ______ her designs, known for their sweeping curves, include the aquatics center built for the 2012 London Olympics.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -49,7 +49,7 @@ Architect Zaha Hadid became the first woman to win the Pritzker Architecture Pri
 
 ### RW-SEC-05 · Boundaries · difficulty 2
 
-The Great Pacific Garbage Patch is not a solid island of floating ______ consists mostly of tiny plastic particles suspended in the water, which makes it difficult to see even from a ship passing through it.
+Floating debris collects in large rotating ocean currents called gyres, and the North Pacific gyre holds the most widely publicized patch. The Great Pacific Garbage Patch is not a solid island of floating ______ consists mostly of tiny plastic particles suspended in the water, which makes it difficult to see even from a ship passing through it.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -79,7 +79,7 @@ In 2011, researchers analyzing DNA preserved in 30,000-year-old permafrost from 
 
 ### RW-M-17 · Boundaries · difficulty 1
 
-The Atacama Desert in northern Chile is one of the driest places on ______ some of its weather stations have never recorded a single drop of rain since record keeping began.
+Cold ocean currents and mountain ranges on both sides of the region keep moist air from reaching it. The Atacama Desert in northern Chile is one of the driest places on ______ some of its weather stations have never recorded a single drop of rain since record keeping began.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -94,7 +94,7 @@ The Atacama Desert in northern Chile is one of the driest places on ______ some 
 
 ### RW-M-20 · Boundaries · difficulty 2
 
-Biologist Kenneth Lohmann wanted to know how newly hatched loggerhead sea turtles find their way across the open ______ experiments showed that the hatchlings can detect both the angle and the strength of Earth's magnetic field.
+Loggerhead hatchlings leave their nests on Florida beaches and swim into the Atlantic Ocean, where they spend years traveling. Biologist Kenneth Lohmann wanted to know how newly hatched loggerhead sea turtles find their way across the open ______ experiments showed that the hatchlings can detect both the angle and the strength of Earth's magnetic field.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -109,7 +109,7 @@ Biologist Kenneth Lohmann wanted to know how newly hatched loggerhead sea turtle
 
 ### RW-SB-01 · Boundaries · difficulty 2
 
-The Venus flytrap is native to a small region of the coastal Carolinas in the United ______ it grows in damp, sandy soil where nutrients are so scarce that catching insects helps it survive.
+Most plants get the nitrogen they need from the soil, but a few have found another source. The Venus flytrap is native to a small region of the coastal Carolinas in the United ______ it grows in damp, sandy soil where nutrients are so scarce that catching insects helps it survive.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -139,7 +139,7 @@ The Rosetta spacecraft, launched by the European Space Agency in 2004, spent ten
 
 ### RW-SB-03 · Boundaries · difficulty 2
 
-Most stars in the Milky Way are red dwarfs, small stars that are much cooler and dimmer than the ______ of them are too faint to be seen from Earth without a telescope.
+Astronomers classify stars by their temperature, size, and brightness. Most stars in the Milky Way are red dwarfs, small stars that are much cooler and dimmer than the ______ of them are too faint to be seen from Earth without a telescope.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -171,7 +171,7 @@ Some languages, such as Hawaiian, use only about a dozen distinct sounds, while 
 
 ### RW-SEC-06 · Boundaries · difficulty 2
 
-The ecologists identified three factors that predicted how quickly a coral reef recovered after a bleaching ______ water temperature, the abundance of plant-eating fish, and the reef's distance from human settlements.
+When ocean water stays unusually warm for weeks, corals expel the algae that live in their tissues and turn white, a process called bleaching. The ecologists identified three factors that predicted how quickly a coral reef recovered after a bleaching ______ water temperature, the abundance of plant-eating fish, and the reef's distance from human settlements.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -186,7 +186,7 @@ The ecologists identified three factors that predicted how quickly a coral reef 
 
 ### RW-SEC-07 · Boundaries · difficulty 3
 
-The museum's new exhibit on twentieth-century Mexican art focuses on painters who helped shape the country's cultural identity after the Mexican Revolution. It features works by ______ Frida Kahlo, Diego Rivera, and Rufino Tamayo.
+The exhibit fills three galleries and includes more than eighty paintings, many of them lent by private collectors. The museum's new exhibit on twentieth-century Mexican art focuses on painters who helped shape the country's cultural identity after the Mexican Revolution. It features works by ______ Frida Kahlo, Diego Rivera, and Rufino Tamayo.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -216,7 +216,7 @@ Ornithologists who tracked Arctic terns with tiny geolocators were surprised by 
 
 ### RW-M-18 · Boundaries · difficulty 1
 
-Traditional Neapolitan pizza dough is famously simple. According to the association that certifies Naples-style pizzerias, it contains only four ______ flour, water, salt, and yeast.
+Naples, in southern Italy, is often called the birthplace of modern pizza. Traditional Neapolitan pizza dough is famously simple. According to the association that certifies Naples-style pizzerias, it contains only four ______ flour, water, salt, and yeast.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -231,7 +231,7 @@ Traditional Neapolitan pizza dough is famously simple. According to the associat
 
 ### RW-SB-09 · Boundaries · difficulty 1
 
-New members are often surprised by how short the list is. The hiking club's checklist names only three items that every member must bring on every ______ water, a paper map, and a rain jacket.
+The club organizes day hikes on mountain trails every weekend from April through October. New members are often surprised by how short the list is. The hiking club's checklist names only three items that every member must bring on every ______ water, a paper map, and a rain jacket.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -276,7 +276,7 @@ During a walk in the snow in the winter of 1938, physicist Lise Meitner worked o
 
 ### RW-SB-12 · Boundaries · difficulty 2
 
-The winning entry looked like an ordinary chocolate layer cake. The recipe's secret ingredient surprised every judge at the regional baking ______ a pinch of black pepper stirred into the chocolate frosting.
+Twenty bakers from across the state entered the competition. The winning entry looked like an ordinary chocolate layer cake. The recipe's secret ingredient surprised every judge at the regional baking ______ a pinch of black pepper stirred into the chocolate frosting.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -293,7 +293,7 @@ The winning entry looked like an ordinary chocolate layer cake. The recipe's sec
 
 ### RW-SEC-09 · Boundaries · difficulty 2
 
-Katherine Johnson, a mathematician whose calculations of orbital trajectories were critical to early NASA ______ received the Presidential Medal of Freedom in 2015.
+For years, Johnson's work at NASA was known mainly to her colleagues, but books and films have since brought it to a wide audience. Katherine Johnson, a mathematician whose calculations of orbital trajectories were critical to early NASA ______ received the Presidential Medal of Freedom in 2015.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -308,7 +308,7 @@ Katherine Johnson, a mathematician whose calculations of orbital trajectories we
 
 ### RW-SEC-10 · Boundaries · difficulty 3
 
-The axolotl—a salamander native to the lakes and canals around Mexico ______ can regenerate entire limbs, parts of its heart, and even portions of its brain.
+Most animals can repair only minor injuries, but a few have remarkable powers of regeneration. The axolotl—a salamander native to the lakes and canals around Mexico ______ can regenerate entire limbs, parts of its heart, and even portions of its brain.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -323,7 +323,7 @@ The axolotl—a salamander native to the lakes and canals around Mexico ______ c
 
 ### RW-SEC-11 · Boundaries · difficulty 3
 
-Nigerian author Chinua Achebe wrote several novels, but he is best known for his first. Achebe's ______ was published in 1958 and has since been translated into more than fifty languages.
+Achebe's fiction often depicts the effects of British colonial rule on Igbo communities in what is now Nigeria. Nigerian author Chinua Achebe wrote several novels, but he is best known for his first. Achebe's ______ was published in 1958 and has since been translated into more than fifty languages.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -338,7 +338,7 @@ Nigerian author Chinua Achebe wrote several novels, but he is best known for his
 
 ### RW-SEC-12 · Boundaries · difficulty 2
 
-The James Webb Space Telescope (launched on December 25, ______ observes the universe primarily in infrared light, which allows it to see through clouds of dust that block visible light.
+Built through a partnership of NASA, the European Space Agency, and the Canadian Space Agency, the telescope took more than two decades to develop. The James Webb Space Telescope (launched on December 25, ______ observes the universe primarily in infrared light, which allows it to see through clouds of dust that block visible light.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -368,7 +368,7 @@ Italian-born Brazilian architect Lina Bo Bardi's ______ admired in Brazil during
 
 ### RW-M-19 · Boundaries · difficulty 2
 
-Bacteria can share genes with one another, not just with their offspring. As a result, bacteria ______ resistance to an antibiotic can pass the genes for that resistance to neighboring cells, even to cells of other species.
+Antibiotics have saved millions of lives since the 1940s, but bacteria can evolve to survive them. Bacteria can share genes with one another, not just with their offspring. As a result, bacteria ______ resistance to an antibiotic can pass the genes for that resistance to neighboring cells, even to cells of other species.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -398,7 +398,7 @@ Ada Lovelace's notes on Charles Babbage's proposed Analytical ______ which she p
 
 ### RW-SB-13 · Boundaries · difficulty 2
 
-Wangari Maathai, the Kenyan environmentalist who founded the Green Belt ______ became the first African woman to receive the Nobel Peace Prize in 2004.
+Her organization has planted tens of millions of trees across Kenya since the late 1970s. Wangari Maathai, the Kenyan environmentalist who founded the Green Belt ______ became the first African woman to receive the Nobel Peace Prize in 2004.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -413,7 +413,7 @@ Wangari Maathai, the Kenyan environmentalist who founded the Green Belt ______ b
 
 ### RW-SB-14 · Boundaries · difficulty 3
 
-The aye-aye—a nocturnal lemur found only on the island of ______ taps on tree bark with its long, thin middle finger and listens for the hollow sounds of insect larvae tunneling inside.
+Lemurs are primates that live naturally in only one place on Earth. The aye-aye—a nocturnal lemur found only on the island of ______ taps on tree bark with its long, thin middle finger and listens for the hollow sounds of insect larvae tunneling inside.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -428,7 +428,7 @@ The aye-aye—a nocturnal lemur found only on the island of ______ taps on tree 
 
 ### RW-SB-15 · Boundaries · difficulty 3
 
-Many people are surprised to learn that the physicist ______ won the 1921 Nobel Prize in Physics for explaining the photoelectric effect, not for his theory of relativity.
+Albert Einstein's name is closely linked in the public imagination with the theory of relativity. Many people are surprised to learn that the physicist ______ won the 1921 Nobel Prize in Physics for explaining the photoelectric effect, not for his theory of relativity.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -443,7 +443,7 @@ Many people are surprised to learn that the physicist ______ won the 1921 Nobel 
 
 ### RW-SB-16 · Boundaries · difficulty 2
 
-Many of the highest peaks outside Asia belong to a single range. The Andes (the longest continental mountain range in the ______ stretch about 7,000 kilometers along the western edge of South America.
+The range's highest peak, Aconcagua in Argentina, rises nearly 7,000 meters above sea level. Many of the highest peaks outside Asia belong to a single range. The Andes (the longest continental mountain range in the ______ stretch about 7,000 kilometers along the western edge of South America.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -458,7 +458,7 @@ Many of the highest peaks outside Asia belong to a single range. The Andes (the 
 
 ### RW-SB-17 · Boundaries · difficulty 3
 
-The ancient city of Petra, carved into the rose-colored sandstone cliffs of what is now southern ______ home to as many as 20,000 people at its height in the first century CE.
+The city was a major center of trade for the Nabataeans, who controlled routes that carried incense and spices. The ancient city of Petra, carved into the rose-colored sandstone cliffs of what is now southern ______ home to as many as 20,000 people at its height in the first century CE.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -475,7 +475,7 @@ The ancient city of Petra, carved into the rose-colored sandstone cliffs of what
 
 ### RW-SEC-13 · Boundaries · difficulty 2
 
-The forest ecologists had expected young, fast-growing trees to absorb the most carbon. The study's most surprising finding was ______ the oldest and largest trees in the forest absorbed more carbon each year than younger ones did.
+For years, a team of ecologists measured the growth of thousands of trees in a temperate forest. The forest ecologists had expected young, fast-growing trees to absorb the most carbon. The study's most surprising finding was ______ the oldest and largest trees in the forest absorbed more carbon each year than younger ones did.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -490,7 +490,7 @@ The forest ecologists had expected young, fast-growing trees to absorb the most 
 
 ### RW-SEC-14 · Boundaries · difficulty 3
 
-The thousands of handwritten letters that the poet exchanged with her editor over three ______ a detailed record of how her poems evolved from first draft to publication.
+Scholars studying the poet's work have long wished they could see how her famous poems took shape. The thousands of handwritten letters that the poet exchanged with her editor over three ______ a detailed record of how her poems evolved from first draft to publication.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -505,7 +505,7 @@ The thousands of handwritten letters that the poet exchanged with her editor ove
 
 ### RW-SEC-15 · Boundaries · difficulty 1
 
-Because the canyon funnels strong spring winds through its narrowest point, the engineers designed the new suspension bridge's cables to ______ gusts of more than 100 miles per hour.
+The bridge would span a narrow canyon on a mountain highway that is often closed by winter storms. Because the canyon funnels strong spring winds through its narrowest point, the engineers designed the new suspension bridge's cables to ______ gusts of more than 100 miles per hour.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -520,7 +520,7 @@ Because the canyon funnels strong spring winds through its narrowest point, the 
 
 ### RW-SB-18 · Boundaries · difficulty 2
 
-The most surprising result of the decade-long study of urban foxes ______ the animals had learned to time their nightly foraging to the city's garbage collection schedule.
+Researchers fitted dozens of foxes in a large European city with GPS collars to track their movements at night. The most surprising result of the decade-long study of urban foxes ______ the animals had learned to time their nightly foraging to the city's garbage collection schedule.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -535,7 +535,7 @@ The most surprising result of the decade-long study of urban foxes ______ the an
 
 ### RW-SB-19 · Boundaries · difficulty 2
 
-Many of the letters that the poet Elizabeth Bishop wrote to her friend and fellow poet Robert Lowell over three ______ candid discussions of the poems each of them was working on.
+Both poets were known for revising their work many times before publishing it. Many of the letters that the poet Elizabeth Bishop wrote to her friend and fellow poet Robert Lowell over three ______ candid discussions of the poems each of them was working on.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -550,7 +550,7 @@ Many of the letters that the poet Elizabeth Bishop wrote to her friend and fello
 
 ### RW-SB-20 · Boundaries · difficulty 3
 
-Researchers studying honeybee navigation wanted to test ______ bees could still find their way back to the hive after being carried to an unfamiliar spot in a closed box.
+Honeybees are known to navigate using the position of the Sun and landmarks they have learned. Researchers studying honeybee navigation wanted to test ______ bees could still find their way back to the hive after being carried to an unfamiliar spot in a closed box.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -582,7 +582,7 @@ Drawing on sediment layers and the shapes of ancient riverbeds, a team of geolog
 
 ### RW-SEC-04 · Boundaries · difficulty 3
 
-Early critics dismissed the novel as too experimental to find an ______ within a decade, it had become required reading in many university literature courses.
+The novel tells its story through a series of letters, diary entries, and newspaper clippings arranged out of order. Early critics dismissed the novel as too experimental to find an ______ within a decade, it had become required reading in many university literature courses.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -597,7 +597,7 @@ Early critics dismissed the novel as too experimental to find an ______ within a
 
 ### RW-SEC-16 · Boundaries · difficulty 3
 
-The festival's opening night featured jazz pianist Hiromi Uehara, from ______ Senegalese singer Youssou N'Dour, a pioneer of mbalax; and Cuban percussionist Pedrito Martínez.
+The music festival, held each summer in a downtown park, is known for bringing together artists from very different traditions. The festival's opening night featured jazz pianist Hiromi Uehara, from ______ Senegalese singer Youssou N'Dour, a pioneer of mbalax; and Cuban percussionist Pedrito Martínez.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -612,7 +612,7 @@ The festival's opening night featured jazz pianist Hiromi Uehara, from ______ Se
 
 ### RW-SEC-17 · Boundaries · difficulty 2
 
-The bridge's original wooden supports had rotted after decades of exposure to salt ______ engineers replaced them with steel beams coated in a corrosion-resistant epoxy.
+The pier, built in the 1920s, had become one of the town's most popular places to fish and watch the sunset. The bridge's original wooden supports had rotted after decades of exposure to salt ______ engineers replaced them with steel beams coated in a corrosion-resistant epoxy.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -642,7 +642,7 @@ Hummingbirds have one of the highest metabolic rates of any animal relative to t
 
 ### RW-SB-05 · Boundaries · difficulty 2
 
-The renovation was the museum's largest in fifty years. The museum had planned to reopen its renovated west wing in ______ delays in shipping the new display cases pushed the opening back to September.
+The project replaced the building's heating system and added new galleries for the permanent collection. The renovation was the museum's largest in fifty years. The museum had planned to reopen its renovated west wing in ______ delays in shipping the new display cases pushed the opening back to September.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -657,7 +657,7 @@ The renovation was the museum's largest in fifty years. The museum had planned t
 
 ### RW-SB-06 · Boundaries · difficulty 2
 
-Wind power is one of the fastest-growing sources of electricity in the world. Wind turbines release no greenhouse gases while they ______ manufacturing, transporting, and installing the turbines does produce some emissions.
+Like every source of energy, wind power has costs as well as benefits. Wind power is one of the fastest-growing sources of electricity in the world. Wind turbines release no greenhouse gases while they ______ manufacturing, transporting, and installing the turbines does produce some emissions.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -672,7 +672,7 @@ Wind power is one of the fastest-growing sources of electricity in the world. Wi
 
 ### RW-SB-07 · Boundaries · difficulty 3
 
-Tickets for the book festival sold out within an hour of the announcement. The festival's three featured speakers were Ruth Wilson Gilmore, a ______ Rebecca Solnit, an essayist; and Ted Chiang, a science fiction writer.
+This year's theme was the future of cities. Tickets for the book festival sold out within an hour of the announcement. The festival's three featured speakers were Ruth Wilson Gilmore, a ______ Rebecca Solnit, an essayist; and Ted Chiang, a science fiction writer.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -704,7 +704,7 @@ The first powered flight by Orville and Wilbur Wright, in December 1903, lasted 
 
 ### RW-SEC-18 · Boundaries · difficulty 2
 
-Each spring, the city's community gardens open ______ gates to new volunteers, who are assigned plots in the order in which their applications were received.
+The program has grown quickly over the past five years, and many neighborhoods now have waiting lists. Each spring, the city's community gardens open ______ gates to new volunteers, who are assigned plots in the order in which their applications were received.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -719,7 +719,7 @@ Each spring, the city's community gardens open ______ gates to new volunteers, w
 
 ### RW-SEC-19 · Boundaries · difficulty 3
 
-Two independent groups, one in Canada and one in Japan, studied how sleep affects memory. Both research ______ findings suggest that sleep helps consolidate memories formed during the day.
+Scientists have long suspected that sleep does more than simply rest the brain. Two independent groups, one in Canada and one in Japan, studied how sleep affects memory. Both research ______ findings suggest that sleep helps consolidate memories formed during the day.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -734,7 +734,7 @@ Two independent groups, one in Canada and one in Japan, studied how sleep affect
 
 ### RW-SEC-20 · Boundaries · difficulty 2
 
-Andean condors are among the largest flying birds in the world. The Andean ______ wings, which can span ten feet, allow it to soar for hours over the mountains while barely flapping.
+These vultures, found along the length of the Andes mountains of South America, can weigh more than 30 pounds. Andean condors are among the largest flying birds in the world. The Andean ______ wings, which can span ten feet, allow it to soar for hours over the mountains while barely flapping.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -749,7 +749,7 @@ Andean condors are among the largest flying birds in the world. The Andean _____
 
 ### RW-M-22 · Boundaries · difficulty 2
 
-Two research teams, one in Brazil and one in Kenya, independently tested the same drought-resistant variety of beans. Both ______ findings were published in the same issue of the journal, and the results were strikingly similar.
+Droughts are becoming more frequent in many farming regions, and plant breeders are working to develop crops that need less water. Two research teams, one in Brazil and one in Kenya, independently tested the same drought-resistant variety of beans. Both ______ findings were published in the same issue of the journal, and the results were strikingly similar.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -764,7 +764,7 @@ Two research teams, one in Brazil and one in Kenya, independently tested the sam
 
 ### RW-SB-22 · Boundaries · difficulty 1
 
-Several pairs of bald eagles nest along the river each spring. The ______ enormous nests, some of which weigh more than a ton, are reused and enlarged year after year.
+Bald eagles typically mate for life and return to the same territory each year. Several pairs of bald eagles nest along the river each spring. The ______ enormous nests, some of which weigh more than a ton, are reused and enlarged year after year.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -779,7 +779,7 @@ Several pairs of bald eagles nest along the river each spring. The ______ enormo
 
 ### RW-SB-23 · Boundaries · difficulty 2
 
-Halley's Comet passes close enough to the Sun to be seen from Earth only about once every 76 years. It last appeared in 1986, and ______ expected to return in 2061.
+The comet is named for the English astronomer Edmond Halley, who predicted its return. Halley's Comet passes close enough to the Sun to be seen from Earth only about once every 76 years. It last appeared in 1986, and ______ expected to return in 2061.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -794,7 +794,7 @@ Halley's Comet passes close enough to the Sun to be seen from Earth only about o
 
 ### RW-SB-24 · Boundaries · difficulty 2
 
-Agricultural researchers had waited years for a clear answer about the product. The two ______ findings, published within a week of each other, reached opposite conclusions about whether the new fertilizer increased crop yields.
+The fertilizer was marketed as a way to raise yields without increasing water use. Agricultural researchers had waited years for a clear answer about the product. The two ______ findings, published within a week of each other, reached opposite conclusions about whether the new fertilizer increased crop yields.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -826,7 +826,7 @@ Arctic terns migrate farther than any other animal, as scientists have learned b
 
 ### RW-SEC-21 · Form, Structure, and Sense · difficulty 3
 
-The collection of ancient manuscripts, many of which were rescued from flooded monastery libraries, ______ now housed in a climate-controlled archive at the university.
+Over several decades, the university's library has collected rare books and documents from across the region. The collection of ancient manuscripts, many of which were rescued from flooded monastery libraries, ______ now housed in a climate-controlled archive at the university.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -871,7 +871,7 @@ Bird counts depend on volunteers who can identify species quickly and accurately
 
 ### RW-SEC-24 · Form, Structure, and Sense · difficulty 3
 
-The error went unnoticed through three printings: neither the author nor her editors ______ aware that one of the maps in the book placed a river on the wrong side of a mountain range.
+The atlas was praised for its detailed illustrations and quickly became a best seller. The error went unnoticed through three printings: neither the author nor her editors ______ aware that one of the maps in the book placed a river on the wrong side of a mountain range.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -886,7 +886,7 @@ The error went unnoticed through three printings: neither the author nor her edi
 
 ### RW-SEC-40 · Form, Structure, and Sense · difficulty 3
 
-The James Webb Space Telescope's primary mirror, made of eighteen gold-coated hexagonal segments that unfolded after launch, ______ more than six times as much light-collecting area as the Hubble Space Telescope's mirror.
+Because larger mirrors collect more light, they let telescopes detect fainter and more distant objects. The James Webb Space Telescope's primary mirror, made of eighteen gold-coated hexagonal segments that unfolded after launch, ______ more than six times as much light-collecting area as the Hubble Space Telescope's mirror.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -916,7 +916,7 @@ The collection of essays that the poet published late in her career, together wi
 
 ### RW-M-25 · Form, Structure, and Sense · difficulty 1
 
-Food labels are easy to read once you know how they are organized. On most packaged foods, the list of ingredients ______ ordered by weight, with the heaviest ingredient first.
+In the United States, the Food and Drug Administration sets the rules for what packaged food labels must include. Food labels are easy to read once you know how they are organized. On most packaged foods, the list of ingredients ______ ordered by weight, with the heaviest ingredient first.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -931,7 +931,7 @@ Food labels are easy to read once you know how they are organized. On most packa
 
 ### RW-M-28 · Form, Structure, and Sense · difficulty 2
 
-Antarctica's ice sheet hides a surprising amount of liquid water. Beneath the ice ______ hundreds of lakes, the largest of which, Lake Vostok, is roughly the size of Lake Ontario.
+Ice more than three kilometers thick covers much of the continent. Antarctica's ice sheet hides a surprising amount of liquid water. Beneath the ice ______ hundreds of lakes, the largest of which, Lake Vostok, is roughly the size of Lake Ontario.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -946,7 +946,7 @@ Antarctica's ice sheet hides a surprising amount of liquid water. Beneath the ic
 
 ### RW-SB-26 · Form, Structure, and Sense · difficulty 2
 
-The number of electric vehicles registered in the state ______ more than tripled since 2019, prompting officials to plan hundreds of new charging stations.
+State officials expect the number to keep growing as more models become available at lower prices. The number of electric vehicles registered in the state ______ more than tripled since 2019, prompting officials to plan hundreds of new charging stations.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -961,7 +961,7 @@ The number of electric vehicles registered in the state ______ more than tripled
 
 ### RW-SB-27 · Form, Structure, and Sense · difficulty 3
 
-The laboratory freezer had been working normally all week. Neither the lead researcher nor her two assistants ______ able to explain why the samples had changed color overnight.
+The team was studying how certain proteins react to changes in temperature. The laboratory freezer had been working normally all week. Neither the lead researcher nor her two assistants ______ able to explain why the samples had changed color overnight.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -976,7 +976,7 @@ The laboratory freezer had been working normally all week. Neither the lead rese
 
 ### RW-SB-28 · Form, Structure, and Sense · difficulty 3
 
-The collection of more than 4,000 handwritten recipes, many of them annotated by the cooks who used them over several generations, ______ now available to researchers through the library's digital archive.
+The recipes, most of them written between 1850 and 1950, were donated to the library by dozens of families. The collection of more than 4,000 handwritten recipes, many of them annotated by the cooks who used them over several generations, ______ now available to researchers through the library's digital archive.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -991,7 +991,7 @@ The collection of more than 4,000 handwritten recipes, many of them annotated by
 
 ### RW-SB-29 · Form, Structure, and Sense · difficulty 2
 
-Among the oldest known musical instruments ______ a set of flutes carved from bird bone and mammoth ivory more than 35,000 years ago, discovered in caves in southern Germany.
+People were making music long before they built cities or kept written records. Among the oldest known musical instruments ______ a set of flutes carved from bird bone and mammoth ivory more than 35,000 years ago, discovered in caves in southern Germany.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1008,7 +1008,7 @@ Among the oldest known musical instruments ______ a set of flutes carved from bi
 
 ### RW-SEC-25 · Form, Structure, and Sense · difficulty 2
 
-When the company released ______ first electric delivery truck, critics doubted that the vehicle could travel far enough on a single charge to be practical for long routes.
+The company had built gasoline-powered delivery vans for more than forty years. When the company released ______ first electric delivery truck, critics doubted that the vehicle could travel far enough on a single charge to be practical for long routes.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1023,7 +1023,7 @@ When the company released ______ first electric delivery truck, critics doubted 
 
 ### RW-SEC-26 · Form, Structure, and Sense · difficulty 3
 
-Sea otters use rocks as tools to crack open clams and sea urchins, and some otters keep a favorite rock tucked in a pouch of loose skin under ______ forelegs for repeated use.
+Sea otters live along the coasts of the northern Pacific Ocean and spend almost their entire lives in the water. Sea otters use rocks as tools to crack open clams and sea urchins, and some otters keep a favorite rock tucked in a pouch of loose skin under ______ forelegs for repeated use.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1038,7 +1038,7 @@ Sea otters use rocks as tools to crack open clams and sea urchins, and some otte
 
 ### RW-SEC-27 · Form, Structure, and Sense · difficulty 3
 
-Researchers compared the nests of house sparrows living in cities with the nests of house sparrows living on farms. They found that ______ contained far more synthetic materials, such as plastic and string.
+House sparrows build their nests from whatever materials are close at hand. Researchers compared the nests of house sparrows living in cities with the nests of house sparrows living on farms. They found that ______ contained far more synthetic materials, such as plastic and string.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1053,7 +1053,7 @@ Researchers compared the nests of house sparrows living in cities with the nests
 
 ### RW-M-24 · Form, Structure, and Sense · difficulty 1
 
-The city's symphony orchestra announced on Monday that ______ next season will include three new works by living composers, along with free concerts in neighborhood parks.
+The orchestra performs more than sixty concerts a year in its downtown concert hall. The city's symphony orchestra announced on Monday that ______ next season will include three new works by living composers, along with free concerts in neighborhood parks.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1068,7 +1068,7 @@ The city's symphony orchestra announced on Monday that ______ next season will i
 
 ### RW-SB-30 · Form, Structure, and Sense · difficulty 1
 
-Residents had packed public hearings on the proposal for months. The city council debated the new transit plan for more than two years before finally approving ______ in a close vote last spring.
+The plan includes three new bus lines and a light rail route connecting the airport to downtown. Residents had packed public hearings on the proposal for months. The city council debated the new transit plan for more than two years before finally approving ______ in a close vote last spring.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1083,7 +1083,7 @@ Residents had packed public hearings on the proposal for months. The city counci
 
 ### RW-SB-31 · Form, Structure, and Sense · difficulty 2
 
-After three years of fieldwork in the rainforest canopy, the research team published ______ findings on the region's tree frogs in a leading biology journal.
+Tree frogs are difficult to study because many species spend nearly their entire lives high in the forest canopy. After three years of fieldwork in the rainforest canopy, the research team published ______ findings on the region's tree frogs in a leading biology journal.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1098,7 +1098,7 @@ After three years of fieldwork in the rainforest canopy, the research team publi
 
 ### RW-SB-32 · Form, Structure, and Sense · difficulty 3
 
-After the architect met with the engineer to review the final drawings of the pedestrian bridge, ______ recommended adding a second support tower near the riverbank.
+The bridge would carry pedestrians and cyclists across a wide river that floods every spring. After the architect met with the engineer to review the final drawings of the pedestrian bridge, ______ recommended adding a second support tower near the riverbank.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1113,7 +1113,7 @@ After the architect met with the engineer to review the final drawings of the pe
 
 ### RW-SB-33 · Form, Structure, and Sense · difficulty 2
 
-Honeybees regulate the temperature of the comb where their young develop. On hot days, worker bees cool the comb by fanning ______ wings, and on cold days they warm it by shivering their flight muscles.
+The brood comb must stay at about 35 degrees Celsius for the young bees to develop properly. Honeybees regulate the temperature of the comb where their young develop. On hot days, worker bees cool the comb by fanning ______ wings, and on cold days they warm it by shivering their flight muscles.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1130,7 +1130,7 @@ Honeybees regulate the temperature of the comb where their young develop. On hot
 
 ### RW-SEC-28 · Form, Structure, and Sense · difficulty 2
 
-Returning to his laboratory in September 1928 after a vacation, Alexander Fleming noticed that a mold growing on one of his culture plates ______ the bacteria around it, an observation that led to the discovery of penicillin.
+Fleming, a Scottish physician, had been studying bacteria that cause infections in wounds. Returning to his laboratory in September 1928 after a vacation, Alexander Fleming noticed that a mold growing on one of his culture plates ______ the bacteria around it, an observation that led to the discovery of penicillin.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1145,7 +1145,7 @@ Returning to his laboratory in September 1928 after a vacation, Alexander Flemin
 
 ### RW-SEC-29 · Form, Structure, and Sense · difficulty 3
 
-Since its launch in 1990, the Hubble Space Telescope ______ more than 1.5 million observations, and astronomers have used its data in tens of thousands of scientific papers.
+Orbiting about 540 kilometers above Earth's surface, the telescope avoids the blurring caused by the atmosphere. Since its launch in 1990, the Hubble Space Telescope ______ more than 1.5 million observations, and astronomers have used its data in tens of thousands of scientific papers.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1160,7 +1160,7 @@ Since its launch in 1990, the Hubble Space Telescope ______ more than 1.5 millio
 
 ### RW-SEC-30 · Form, Structure, and Sense · difficulty 3
 
-Before the printing press arrived in Europe in the mid-1400s, scribes copied books by hand, a process that often ______ months of work for a single volume.
+Books were rare and expensive in medieval Europe, and most were owned by monasteries, universities, and wealthy families. Before the printing press arrived in Europe in the mid-1400s, scribes copied books by hand, a process that often ______ months of work for a single volume.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1175,7 +1175,7 @@ Before the printing press arrived in Europe in the mid-1400s, scribes copied boo
 
 ### RW-SEC-37 · Form, Structure, and Sense · difficulty 2
 
-The first transcontinental railroad in the United States was completed in May 1869. By that time, workers ______ nearly 2,000 miles of track across mountains, deserts, and plains, connecting the eastern rail network to California.
+Construction began in 1863, with one company building east from California and another building west from the Missouri River. The first transcontinental railroad in the United States was completed in May 1869. By that time, workers ______ nearly 2,000 miles of track across mountains, deserts, and plains, connecting the eastern rail network to California.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1205,7 +1205,7 @@ The Cassini spacecraft orbited Saturn for thirteen years. During that time, it _
 
 ### RW-M-26 · Form, Structure, and Sense · difficulty 1
 
-The Apollo 11 mission launched from Florida on July 16, 1969. Four days later, astronauts Neil Armstrong and Buzz Aldrin ______ the first people to walk on the surface of the Moon.
+The mission was the fifth crewed flight of NASA's Apollo program. The Apollo 11 mission launched from Florida on July 16, 1969. Four days later, astronauts Neil Armstrong and Buzz Aldrin ______ the first people to walk on the surface of the Moon.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1235,7 +1235,7 @@ By the time she died in 1934, Marie Curie, who shared the 1903 Nobel Prize in Ph
 
 ### RW-SB-34 · Form, Structure, and Sense · difficulty 2
 
-Since its protection under federal law in the 1970s, the American alligator ______ recovered so dramatically that the species was removed from the endangered species list in 1987.
+By the 1960s, hunting and habitat loss had reduced alligator populations in many parts of the southeastern United States. Since its protection under federal law in the 1970s, the American alligator ______ recovered so dramatically that the species was removed from the endangered species list in 1987.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1250,7 +1250,7 @@ Since its protection under federal law in the 1970s, the American alligator ____
 
 ### RW-SB-35 · Form, Structure, and Sense · difficulty 2
 
-The miners survived on emergency supplies and food sent down a narrow borehole. In October 2010, rescuers in Chile finally pulled 33 miners to the surface. By then, the men ______ trapped underground for 69 days.
+A collapse in a copper and gold mine in August 2010 left the men trapped about 700 meters below the surface. The miners survived on emergency supplies and food sent down a narrow borehole. In October 2010, rescuers in Chile finally pulled 33 miners to the surface. By then, the men ______ trapped underground for 69 days.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1265,7 +1265,7 @@ The miners survived on emergency supplies and food sent down a narrow borehole. 
 
 ### RW-SB-36 · Form, Structure, and Sense · difficulty 3
 
-Scientists estimate that by the end of this century, rising seas ______ many coastal wetlands unless the wetlands can build up sediment quickly enough to keep pace with the water.
+Coastal wetlands protect shorelines from storms and provide habitat for fish and birds. Scientists estimate that by the end of this century, rising seas ______ many coastal wetlands unless the wetlands can build up sediment quickly enough to keep pace with the water.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1280,7 +1280,7 @@ Scientists estimate that by the end of this century, rising seas ______ many coa
 
 ### RW-SB-37 · Form, Structure, and Sense · difficulty 3
 
-The novelist, who had published nothing for nearly a decade, suddenly ______ three books in the next two years, including the one that later won a major national award.
+Critics had begun to wonder whether the writer would ever publish again. The novelist, who had published nothing for nearly a decade, suddenly ______ three books in the next two years, including the one that later won a major national award.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1297,7 +1297,7 @@ The novelist, who had published nothing for nearly a decade, suddenly ______ thr
 
 ### RW-SEC-31 · Form, Structure, and Sense · difficulty 3
 
-Frida Kahlo is among the most celebrated painters of the twentieth century, and many of her best-known works are self-portraits. Born in 1907 in Coyoacán, Mexico, ______
+Kahlo began painting while recovering from a serious bus accident she suffered as a teenager. Frida Kahlo is among the most celebrated painters of the twentieth century, and many of her best-known works are self-portraits. Born in 1907 in Coyoacán, Mexico, ______
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1312,7 +1312,7 @@ Frida Kahlo is among the most celebrated painters of the twentieth century, and 
 
 ### RW-SEC-32 · Form, Structure, and Sense · difficulty 3
 
-Male humpback whales in a population sing a shared song, but the song does not stay the same from one season to the next. After analyzing thousands of hours of underwater recordings, ______
+Biologists have studied humpback whale songs since the 1960s, when recordings of them first reached a wide audience. Male humpback whales in a population sing a shared song, but the song does not stay the same from one season to the next. After analyzing thousands of hours of underwater recordings, ______
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1327,7 +1327,7 @@ Male humpback whales in a population sing a shared song, but the song does not s
 
 ### RW-SEC-33 · Form, Structure, and Sense · difficulty 2
 
-The Great Wall is not a single continuous structure but a network of walls and fortifications built and connected by different dynasties. Stretching thousands of miles across northern China, ______
+The Great Wall was built over roughly two thousand years to protect Chinese states and empires from northern invaders. The Great Wall is not a single continuous structure but a network of walls and fortifications built and connected by different dynasties. Stretching thousands of miles across northern China, ______
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1342,7 +1342,7 @@ The Great Wall is not a single continuous structure but a network of walls and f
 
 ### RW-M-27 · Form, Structure, and Sense · difficulty 1
 
-The beach was nearly empty at sunrise except for a few gulls hunting in the shallows. Walking along the waterline with her camera, ______ just beyond the breaking waves.
+Ana, an amateur photographer, had driven to the coast to take pictures of the sunrise. The beach was nearly empty at sunrise except for a few gulls hunting in the shallows. Walking along the waterline with her camera, ______ just beyond the breaking waves.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1357,7 +1357,7 @@ The beach was nearly empty at sunrise except for a few gulls hunting in the shal
 
 ### RW-SB-38 · Form, Structure, and Sense · difficulty 2
 
-Discovered in 1922 by the archaeologist Howard Carter and his team, ______ more than 5,000 objects, including furniture, jewelry, and a solid gold coffin.
+The tomb, in Egypt's Valley of the Kings, had escaped the attention of earlier explorers for more than 3,000 years. Discovered in 1922 by the archaeologist Howard Carter and his team, ______ more than 5,000 objects, including furniture, jewelry, and a solid gold coffin.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1372,7 +1372,7 @@ Discovered in 1922 by the archaeologist Howard Carter and his team, ______ more 
 
 ### RW-SB-39 · Form, Structure, and Sense · difficulty 2
 
-Having studied the monarch butterflies that spend the winter in central Mexico for more than fifty years, ______ that logging in their mountain forests threatened the species.
+The monarchs that migrate from eastern North America gather in just a few mountain forests in Mexico each winter. Having studied the monarch butterflies that spend the winter in central Mexico for more than fifty years, ______ that logging in their mountain forests threatened the species.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1387,7 +1387,7 @@ Having studied the monarch butterflies that spend the winter in central Mexico f
 
 ### RW-SB-40 · Form, Structure, and Sense · difficulty 3
 
-The rock seems to change color at sunrise and sunset. Rising from the flat desert of central Australia to a height of nearly 350 meters, ______ is sacred to the Anangu, the Aboriginal people of the area.
+Uluru is one of Australia's best-known landmarks. The rock seems to change color at sunrise and sunset. Rising from the flat desert of central Australia to a height of nearly 350 meters, ______ is sacred to the Anangu, the Aboriginal people of the area.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1402,7 +1402,7 @@ The rock seems to change color at sunrise and sunset. Rising from the flat deser
 
 ### RW-SB-41 · Form, Structure, and Sense · difficulty 1
 
-The trail climbed steadily for six miles to the edge of a mountain lake. Tired after the long hike, ______ beside the water for nearly an hour before starting back.
+A group of students from a high school science club spent the day studying plants along a mountain trail. The trail climbed steadily for six miles to the edge of a mountain lake. Tired after the long hike, ______ beside the water for nearly an hour before starting back.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1419,7 +1419,7 @@ The trail climbed steadily for six miles to the edge of a mountain lake. Tired a
 
 ### RW-SEC-34 · Form, Structure, and Sense · difficulty 3
 
-The coelacanth, a deep-sea fish that scientists once believed had gone extinct around the time of the dinosaurs, ______ rediscovered off the coast of South Africa in 1938.
+Coelacanths have lobed fins that resemble limbs, which makes them of great interest to scientists studying how animals first moved onto land. The coelacanth, a deep-sea fish that scientists once believed had gone extinct around the time of the dinosaurs, ______ rediscovered off the coast of South Africa in 1938.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1449,7 +1449,7 @@ In her 1962 book Silent Spring , Rachel Carson documented the harmful effects of
 
 ### RW-SEC-36 · Form, Structure, and Sense · difficulty 2
 
-The park's volunteer program trains participants to monitor water quality in the streams, ______ invasive plants along the trails, and to educate visitors about local wildlife.
+The state park covers more than 10,000 acres of forest, wetland, and meadow. The park's volunteer program trains participants to monitor water quality in the streams, ______ invasive plants along the trails, and to educate visitors about local wildlife.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1464,7 +1464,7 @@ The park's volunteer program trains participants to monitor water quality in the
 
 ### RW-SEC-39 · Form, Structure, and Sense · difficulty 3
 
-After examining the chemical makeup of the glass ingots recovered from the ancient shipwreck, the archaeologists ______ that the glass had most likely been produced in workshops hundreds of miles from where the ship sank.
+The ship sank in the eastern Mediterranean Sea more than 3,000 years ago, carrying a cargo of copper, tin, and glass. After examining the chemical makeup of the glass ingots recovered from the ancient shipwreck, the archaeologists ______ that the glass had most likely been produced in workshops hundreds of miles from where the ship sank.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1494,7 +1494,7 @@ Completed in 1883 after fourteen years of construction, the Brooklyn Bridge, who
 
 ### RW-SB-42 · Form, Structure, and Sense · difficulty 2
 
-The race was held on a cool, windless morning. The marathon runner, who had trained at high altitude in Kenya for several months before the race, ______ the course in just over two hours.
+Thousands of runners from around the world entered the city's annual marathon. The race was held on a cool, windless morning. The marathon runner, who had trained at high altitude in Kenya for several months before the race, ______ the course in just over two hours.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1509,7 +1509,7 @@ The race was held on a cool, windless morning. The marathon runner, who had trai
 
 ### RW-SB-43 · Form, Structure, and Sense · difficulty 3
 
-The city's new transportation plan aims to reduce traffic in the downtown core, to improve air quality near schools, and ______ more residents to walk or ride bicycles for short trips.
+The plan was developed after two years of public meetings with residents and business owners. The city's new transportation plan aims to reduce traffic in the downtown core, to improve air quality near schools, and ______ more residents to walk or ride bicycles for short trips.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1524,7 +1524,7 @@ The city's new transportation plan aims to reduce traffic in the downtown core, 
 
 ### RW-SB-44 · Form, Structure, and Sense · difficulty 3
 
-Mangrove forests, which grow along tropical coastlines and shelter young fish among their tangled roots, ______ more carbon per acre than most tropical rainforests do, much of it in the waterlogged soil beneath them.
+Mangroves are trees that can grow in salt water, where most trees would die. Mangrove forests, which grow along tropical coastlines and shelter young fish among their tangled roots, ______ more carbon per acre than most tropical rainforests do, much of it in the waterlogged soil beneath them.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1539,7 +1539,7 @@ Mangrove forests, which grow along tropical coastlines and shelter young fish am
 
 ### RW-SB-45 · Form, Structure, and Sense · difficulty 2
 
-Researchers analyzed recordings of fin whale songs collected off the Pacific Northwest over more than a decade, ______ that the songs had gradually dropped in pitch.
+Fin whales, the second-largest animals on Earth, produce some of the lowest-pitched sounds of any animal. Researchers analyzed recordings of fin whale songs collected off the Pacific Northwest over more than a decade, ______ that the songs had gradually dropped in pitch.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1586,7 +1586,7 @@ Because octopuses are solitary animals that rarely interact, scientists long ass
 
 ### RW-EXP-03 · Transitions · difficulty 3
 
-The city's new subway line opened two years late and cost nearly twice its original budget. ______ ridership in its first year exceeded projections by 40 percent, and city officials now describe the project as a success.
+Large public construction projects are often judged harshly when they run over schedule and over budget. The city's new subway line opened two years late and cost nearly twice its original budget. ______ ridership in its first year exceeded projections by 40 percent, and city officials now describe the project as a success.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1601,7 +1601,7 @@ The city's new subway line opened two years late and cost nearly twice its origi
 
 ### RW-EXP-04 · Transitions · difficulty 2
 
-Some species of bamboo can grow more than 30 inches in a single day. ______ these species can reach their full height in just a few months, far faster than any tree.
+Bamboo is a grass, not a tree, though some species grow taller than many trees. Some species of bamboo can grow more than 30 inches in a single day. ______ these species can reach their full height in just a few months, far faster than any tree.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1631,7 +1631,7 @@ To make paper, early Chinese craftspeople first soaked plant fibers, such as mul
 
 ### RW-EXP-06 · Transitions · difficulty 3
 
-Honeybees perform a “waggle dance” that tells other bees in the hive where to find food. ______ many ant species lay down chemical trails that guide their nestmates to food sources.
+Many social insects have evolved ways to share information about food with other members of their colonies. Honeybees perform a “waggle dance” that tells other bees in the hive where to find food. ______ many ant species lay down chemical trails that guide their nestmates to food sources.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1676,7 +1676,7 @@ Many plants defend themselves against hungry insects with chemicals rather than 
 
 ### RW-M-02 · Transitions · difficulty 1
 
-An inspection found that the steel cables supporting the old river bridge had corroded far more quickly than engineers had predicted. ______ the city closed the bridge to heavy trucks until the cables could be replaced.
+The bridge, which opened in 1958, carries thousands of vehicles across the river each day. An inspection found that the steel cables supporting the old river bridge had corroded far more quickly than engineers had predicted. ______ the city closed the bridge to heavy trucks until the cables could be replaced.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1826,7 +1826,7 @@ Apple trees bloom in spring, and each blossom that survives can become a fruit. 
 
 ### RW-EB-03 · Transitions · difficulty 1
 
-Spiders have many ways of catching food. Most spiders build webs to trap their prey. Jumping spiders, ______ stalk insects and pounce on them, relying on their sharp eyesight.
+Jumping spiders are found on every continent except Antarctica. Spiders have many ways of catching food. Most spiders build webs to trap their prey. Jumping spiders, ______ stalk insects and pounce on them, relying on their sharp eyesight.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1841,7 +1841,7 @@ Spiders have many ways of catching food. Most spiders build webs to trap their p
 
 ### RW-EB-04 · Transitions · difficulty 1
 
-To make sourdough bread, a baker first mixes flour and water with a spoonful of active starter and lets the dough rise for several hours. ______ the dough is shaped into a loaf and baked.
+Sourdough bread rises without commercial yeast, using wild yeast and bacteria instead. To make sourdough bread, a baker first mixes flour and water with a spoonful of active starter and lets the dough rise for several hours. ______ the dough is shaped into a loaf and baked.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1856,7 +1856,7 @@ To make sourdough bread, a baker first mixes flour and water with a spoonful of 
 
 ### RW-EB-05 · Transitions · difficulty 2
 
-The new library branch offers free evening classes in computer skills for adults. ______ it lends laptops and wireless hotspots to residents who don't have internet access at home.
+The branch opened last year in a neighborhood that had gone without a library for more than a decade. The new library branch offers free evening classes in computer skills for adults. ______ it lends laptops and wireless hotspots to residents who don't have internet access at home.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1886,7 +1886,7 @@ The documentary runs nearly three hours, and its slow opening scenes test the vi
 
 ### RW-EB-07 · Transitions · difficulty 2
 
-The poet's later work is marked by extreme economy. ______ her poems from that period rarely run longer than ten lines, and many contain only a few words per line.
+Early in her career, the poet was known for long poems that filled many pages. The poet's later work is marked by extreme economy. ______ her poems from that period rarely run longer than ten lines, and many contain only a few words per line.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1901,7 +1901,7 @@ The poet's later work is marked by extreme economy. ______ her poems from that p
 
 ### RW-EB-08 · Transitions · difficulty 2
 
-Early telescopes used glass lenses to bend light toward a focus. Isaac Newton's telescope, ______ used a curved mirror, which avoided the colored fringes that lenses produced around bright objects.
+In the 1600s, astronomers built ever-longer telescopes in an effort to see the planets more clearly. Early telescopes used glass lenses to bend light toward a focus. Isaac Newton's telescope, ______ used a curved mirror, which avoided the colored fringes that lenses produced around bright objects.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1916,7 +1916,7 @@ Early telescopes used glass lenses to bend light toward a focus. Isaac Newton's 
 
 ### RW-EB-09 · Transitions · difficulty 2
 
-A cat's whiskers are sensitive enough to detect slight changes in air currents, which helps the cat move through dark spaces. ______ harbor seals use their whiskers to sense the trails of water left by swimming fish.
+Whiskers are thick, stiff hairs with nerve endings at their roots. A cat's whiskers are sensitive enough to detect slight changes in air currents, which helps the cat move through dark spaces. ______ harbor seals use their whiskers to sense the trails of water left by swimming fish.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1931,7 +1931,7 @@ A cat's whiskers are sensitive enough to detect slight changes in air currents, 
 
 ### RW-EB-10 · Transitions · difficulty 2
 
-The bridge's open steel framework lets wind pass through it instead of pushing against a solid side. ______ the structure has remained stable even during the region's frequent winter storms.
+The bridge crosses a coastal inlet where winter winds often exceed 60 miles per hour. The bridge's open steel framework lets wind pass through it instead of pushing against a solid side. ______ the structure has remained stable even during the region's frequent winter storms.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1946,7 +1946,7 @@ The bridge's open steel framework lets wind pass through it instead of pushing a
 
 ### RW-EB-11 · Transitions · difficulty 2
 
-Many everyday products were invented by accident. ______ the microwave oven was developed after engineer Percy Spencer noticed that a radar device had melted a candy bar in his pocket.
+Inventors often set out to solve one problem and end up solving another. Many everyday products were invented by accident. ______ the microwave oven was developed after engineer Percy Spencer noticed that a radar device had melted a candy bar in his pocket.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1961,7 +1961,7 @@ Many everyday products were invented by accident. ______ the microwave oven was 
 
 ### RW-EB-12 · Transitions · difficulty 2
 
-The ancient Romans valued salt highly. ______ soldiers were sometimes given allowances to buy it, and some historians link the English word “salary” to the Latin word for salt.
+Before refrigeration, salt was one of the most important ways to preserve food. The ancient Romans valued salt highly. ______ soldiers were sometimes given allowances to buy it, and some historians link the English word “salary” to the Latin word for salt.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -1976,7 +1976,7 @@ The ancient Romans valued salt highly. ______ soldiers were sometimes given allo
 
 ### RW-EB-13 · Transitions · difficulty 2
 
-The architect didn't hide the building's heating pipes and air ducts behind walls and ceilings. ______ she painted them bright colors and left them exposed as part of the design.
+The building, a public library, opened in the city's arts district last spring. The architect didn't hide the building's heating pipes and air ducts behind walls and ceilings. ______ she painted them bright colors and left them exposed as part of the design.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2051,7 +2051,7 @@ An evaluation found that the new reading program helped some students much more 
 
 ### RW-EB-18 · Transitions · difficulty 3
 
-The first smallpox vaccinations, given in the late 1790s, were crude by modern standards and occasionally caused serious infections. ______ they saved so many lives that vaccination spread across Europe within a few years.
+Smallpox killed hundreds of thousands of people in Europe every year in the eighteenth century. The first smallpox vaccinations, given in the late 1790s, were crude by modern standards and occasionally caused serious infections. ______ they saved so many lives that vaccination spread across Europe within a few years.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2081,7 +2081,7 @@ In 1858, Charles Darwin was still at work on the long book in which he planned t
 
 ### RW-EB-20 · Transitions · difficulty 2
 
-Hospitals that adopted simple surgical checklists saw fewer complications after operations. ______ airlines that require pilots to work through preflight checklists have reduced errors before takeoff.
+Simple checklists can help experts avoid errors in complicated tasks. Hospitals that adopted simple surgical checklists saw fewer complications after operations. ______ airlines that require pilots to work through preflight checklists have reduced errors before takeoff.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2096,7 +2096,7 @@ Hospitals that adopted simple surgical checklists saw fewer complications after 
 
 ### RW-EB-21 · Transitions · difficulty 1
 
-The recipe has three steps. First, whisk the eggs and sugar together until pale. Second, gently fold in the flour. ______ bake the batter for twenty minutes.
+This sponge cake recipe is popular with beginning bakers because it needs only a few ingredients. The recipe has three steps. First, whisk the eggs and sugar together until pale. Second, gently fold in the flour. ______ bake the batter for twenty minutes.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2111,7 +2111,7 @@ The recipe has three steps. First, whisk the eggs and sugar together until pale.
 
 ### RW-EB-22 · Transitions · difficulty 2
 
-Today, many commercial airliners can fly across the Pacific Ocean without stopping. ______ planes flying from the United States to Asia often had to land on islands such as Hawaii and Guam to refuel.
+Long-distance air travel has changed a great deal since the first passenger flights across the Pacific in the 1930s. Today, many commercial airliners can fly across the Pacific Ocean without stopping. ______ planes flying from the United States to Asia often had to land on islands such as Hawaii and Guam to refuel.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2126,7 +2126,7 @@ Today, many commercial airliners can fly across the Pacific Ocean without stoppi
 
 ### RW-EB-23 · Transitions · difficulty 1
 
-The three angles of a triangle always add up to 180 degrees. In this triangle, two of the angles measure 70 degrees and 60 degrees. ______ the third angle must measure 50 degrees.
+A student is checking her work on a geometry homework problem. The three angles of a triangle always add up to 180 degrees. In this triangle, two of the angles measure 70 degrees and 60 degrees. ______ the third angle must measure 50 degrees.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2171,7 +2171,7 @@ To reach the island, visitors can take the ferry, which runs twice a day and tak
 
 ### RW-EB-26 · Transitions · difficulty 3
 
-Economists describe the demand for insulin as highly inelastic. ______ people who need the medication keep buying about the same amount of it even when its price rises sharply.
+Demand for a product is called inelastic when the amount people buy changes very little as its price changes. Economists describe the demand for insulin as highly inelastic. ______ people who need the medication keep buying about the same amount of it even when its price rises sharply.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2186,7 +2186,7 @@ Economists describe the demand for insulin as highly inelastic. ______ people wh
 
 ### RW-EB-27 · Transitions · difficulty 3
 
-The octopus has a remarkably decentralized nervous system. ______ about two-thirds of its neurons are located in its arms rather than in its brain, which allows each arm to respond to touch and taste on its own.
+Octopuses are mollusks, related to snails and clams, yet they are among the most intelligent invertebrates. The octopus has a remarkably decentralized nervous system. ______ about two-thirds of its neurons are located in its arms rather than in its brain, which allows each arm to respond to touch and taste on its own.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2201,7 +2201,7 @@ The octopus has a remarkably decentralized nervous system. ______ about two-thir
 
 ### RW-EB-28 · Transitions · difficulty 2
 
-The committee gave two reasons for rejecting the proposal. First, the plan would cost far more than the city's budget allowed. ______ it would have required closing the main road through downtown for nearly a year.
+The city council had asked a committee to review a plan for a new downtown parking garage. The committee gave two reasons for rejecting the proposal. First, the plan would cost far more than the city's budget allowed. ______ it would have required closing the main road through downtown for nearly a year.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2216,7 +2216,7 @@ The committee gave two reasons for rejecting the proposal. First, the plan would
 
 ### RW-EB-29 · Transitions · difficulty 2
 
-When the price of coffee beans rises, many cafés quickly raise the price of a cup of coffee. ______ when bean prices fall, cafés rarely lower their prices by the same amount.
+Economists have noticed an odd pattern in how some prices respond to changes in costs. When the price of coffee beans rises, many cafés quickly raise the price of a cup of coffee. ______ when bean prices fall, cafés rarely lower their prices by the same amount.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2231,7 +2231,7 @@ When the price of coffee beans rises, many cafés quickly raise the price of a c
 
 ### RW-EB-30 · Transitions · difficulty 3
 
-Unlike most metals, gold does not react with oxygen, so it does not tarnish or rust. ______ gold objects thousands of years old can still look almost new when archaeologists dig them up.
+Gold has been prized for thousands of years, partly for its color and partly for its durability. Unlike most metals, gold does not react with oxygen, so it does not tarnish or rust. ______ gold objects thousands of years old can still look almost new when archaeologists dig them up.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2246,7 +2246,7 @@ Unlike most metals, gold does not react with oxygen, so it does not tarnish or r
 
 ### RW-EB-31 · Transitions · difficulty 2
 
-More people in the city now ride bicycles to work than a decade ago. Cycling to work saves commuters money on gas and parking. ______ regular cycling lowers a person's risk of heart disease.
+Cycling to work has many benefits for commuters. More people in the city now ride bicycles to work than a decade ago. Cycling to work saves commuters money on gas and parking. ______ regular cycling lowers a person's risk of heart disease.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2261,7 +2261,7 @@ More people in the city now ride bicycles to work than a decade ago. Cycling to 
 
 ### RW-EB-32 · Transitions · difficulty 3
 
-The engineers tested more than a dozen designs for the solar car's body, adjusting its shape after each round of wind tunnel tests. ______ they chose a teardrop-shaped design that produced the least air resistance.
+A team of engineering students was building a solar-powered car for a race across the desert. The engineers tested more than a dozen designs for the solar car's body, adjusting its shape after each round of wind tunnel tests. ______ they chose a teardrop-shaped design that produced the least air resistance.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2276,7 +2276,7 @@ The engineers tested more than a dozen designs for the solar car's body, adjusti
 
 ### RW-EB-33 · Transitions · difficulty 2
 
-The museum's new wing is undeniably beautiful, with soaring ceilings and walls of glass. ______ visitors have complained that the bright sunlight makes some of the paintings hard to see.
+The art museum spent four years and more than $100 million on its expansion. The museum's new wing is undeniably beautiful, with soaring ceilings and walls of glass. ______ visitors have complained that the bright sunlight makes some of the paintings hard to see.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2351,7 +2351,7 @@ Large volcanic eruptions can affect weather around the world. Ash and gas from t
 
 ### RW-EB-38 · Transitions · difficulty 3
 
-A hummingbird's heart can beat more than 1,200 times per minute during flight. ______ a resting adult human's heart beats about 60 to 100 times per minute.
+Small animals tend to have faster heart rates than large ones. A hummingbird's heart can beat more than 1,200 times per minute during flight. ______ a resting adult human's heart beats about 60 to 100 times per minute.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -2381,7 +2381,7 @@ The four-day school week has clear benefits for some rural districts, which save
 
 ### RW-EB-40 · Transitions · difficulty 2
 
-Dictionaries record how words are used, and they are revised constantly because the meanings of words can change dramatically over time. ______ the English word “nice” once meant “foolish.”
+Lexicographers, the people who write dictionaries, track how words are actually used in books, newspapers, and speech. Dictionaries record how words are used, and they are revised constantly because the meanings of words can change dramatically over time. ______ the English word “nice” once meant “foolish.”
 
 *Which choice completes the text with the most logical transition?*
 
@@ -3060,7 +3060,7 @@ While researching a topic, a student has taken the following notes: The Endanger
 
 ### RW-CRF-01 · Words in Context · difficulty 1
 
-Although the senator's speech ran for nearly an hour, her central argument was ______ she believed that public libraries deserved more funding, and she said so plainly and repeatedly.
+The senator was speaking at a public hearing on the state's proposed budget for the coming year. Although the senator's speech ran for nearly an hour, her central argument was ______ she believed that public libraries deserved more funding, and she said so plainly and repeatedly.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3090,7 +3090,7 @@ When the composer's first symphony premiered, many critics found its dissonant c
 
 ### RW-CRF-03 · Words in Context · difficulty 2
 
-The photographer's large prints of glaciers collapsing into the sea are arresting: in the gallery, visitors often stand in front of a single image for several minutes without moving on.
+The photographer spent several summers in Greenland and Alaska documenting retreating glaciers. The photographer's large prints of glaciers collapsing into the sea are arresting: in the gallery, visitors often stand in front of a single image for several minutes without moving on.
 
 *As used in the text, what does the word “arresting” most nearly mean?*
 
@@ -3105,7 +3105,7 @@ The photographer's large prints of glaciers collapsing into the sea are arrestin
 
 ### RW-CRF-04 · Words in Context · difficulty 2
 
-Reporters hoping for a clear answer were disappointed: the committee's report was notably ______ offering no firm recommendations and hedging nearly every claim with qualifications.
+The committee had spent two years studying the causes of the region's rising housing costs. Reporters hoping for a clear answer were disappointed: the committee's report was notably ______ offering no firm recommendations and hedging nearly every claim with qualifications.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3120,7 +3120,7 @@ Reporters hoping for a clear answer were disappointed: the committee's report wa
 
 ### RW-CRF-09 · Words in Context · difficulty 1
 
-Although the new documentary covers the composer's entire career, it devotes the most attention to her early years in Havana, a period that earlier biographers had largely ______ in favor of her later international fame.
+The composer, who was born in Cuba and later settled in Spain, wrote more than two hundred works for piano and orchestra. Although the new documentary covers the composer's entire career, it devotes the most attention to her early years in Havana, a period that earlier biographers had largely ______ in favor of her later international fame.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3135,7 +3135,7 @@ Although the new documentary covers the composer's entire career, it devotes the
 
 ### RW-CRF-10 · Words in Context · difficulty 1
 
-The engineers' initial design for the pedestrian bridge proved remarkably ______ in load tests, it supported nearly three times the weight required by the city's safety codes without any measurable damage.
+The city required every new pedestrian bridge to pass a series of tests before it could open to the public. The engineers' initial design for the pedestrian bridge proved remarkably ______ in load tests, it supported nearly three times the weight required by the city's safety codes without any measurable damage.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3150,7 +3150,7 @@ The engineers' initial design for the pedestrian bridge proved remarkably ______
 
 ### RW-CRF-11 · Words in Context · difficulty 2
 
-Rather than ______ the earlier study's conclusions about sleep and memory, the new research builds on them, using a sample ten times larger to confirm the original findings and extend them to older adults.
+Several years ago, a small study reported that a good night's sleep helps people remember lists of words they learned the evening before. Rather than ______ the earlier study's conclusions about sleep and memory, the new research builds on them, using a sample ten times larger to confirm the original findings and extend them to older adults.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3165,7 +3165,7 @@ Rather than ______ the earlier study's conclusions about sleep and memory, the n
 
 ### RW-CRF-12 · Words in Context · difficulty 2
 
-Many reviewers found the novel's ending ______ after hundreds of pages of slowly building tension between the two families, the conflict is resolved in a single abrupt paragraph that leaves several major questions unanswered.
+The novel follows two rival families in a small fishing town over three generations. Many reviewers found the novel's ending ______ after hundreds of pages of slowly building tension between the two families, the conflict is resolved in a single abrupt paragraph that leaves several major questions unanswered.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3240,7 +3240,7 @@ The following text is from Herman Melville's 1851 novel Moby-Dick . Call me Ishm
 
 ### RW-CRF-17 · Words in Context · difficulty 1
 
-Because the theory makes ______ predictions, stating exactly how many arc seconds a planet's orbit should shift each century, scientists can test it directly against telescope observations.
+Some scientific theories describe only general tendencies, which makes them hard to test against observations. Because the theory makes ______ predictions, stating exactly how many arc seconds a planet's orbit should shift each century, scientists can test it directly against telescope observations.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3255,7 +3255,7 @@ Because the theory makes ______ predictions, stating exactly how many arc second
 
 ### RW-CRF-18 · Words in Context · difficulty 2
 
-The architect's designs are deliberately ______ although her buildings use the clean lines and glass walls of modern architecture, they are organized around open courtyards modeled on traditional homes found throughout the region.
+The architect has designed homes, schools, and libraries in several cities in North Africa. The architect's designs are deliberately ______ although her buildings use the clean lines and glass walls of modern architecture, they are organized around open courtyards modeled on traditional homes found throughout the region.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3285,7 +3285,7 @@ The expedition crossed thousands of miles of territory that Indigenous peoples h
 
 ### RW-M-30 · Words in Context · difficulty 1
 
-Although the bridge's unusual design was ______ when it was first proposed, critics who had called it impractical were won over once engineers demonstrated that a scale model could support many times its expected load.
+The bridge would cross a wide river with a single arch, with no supports in the water. Although the bridge's unusual design was ______ when it was first proposed, critics who had called it impractical were won over once engineers demonstrated that a scale model could support many times its expected load.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3300,7 +3300,7 @@ Although the bridge's unusual design was ______ when it was first proposed, crit
 
 ### RW-M-31 · Words in Context · difficulty 2
 
-The archivist's catalog of the collection was so ______ that researchers could locate a single letter among thousands of boxes in minutes: every item was numbered, dated, and cross-referenced by sender and recipient.
+The collection contains the letters of a nineteenth-century family of merchants, more than 40,000 documents in all. The archivist's catalog of the collection was so ______ that researchers could locate a single letter among thousands of boxes in minutes: every item was numbered, dated, and cross-referenced by sender and recipient.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3345,7 +3345,7 @@ The restoration of the wetland was meant to bring back native grasses and the bi
 
 ### RW-CB-01 · Words in Context · difficulty 1
 
-Doctors had expected the new medication to work quickly, but its effects turned out to be ______ : most patients showed no improvement at all until the third week of treatment.
+The medication was designed to reduce inflammation in patients with a chronic joint condition. Doctors had expected the new medication to work quickly, but its effects turned out to be ______ : most patients showed no improvement at all until the third week of treatment.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3360,7 +3360,7 @@ Doctors had expected the new medication to work quickly, but its effects turned 
 
 ### RW-CB-02 · Words in Context · difficulty 1
 
-The bakery's owner is known throughout the neighborhood as ______ : at the end of every day, she gives whatever bread is left to a shelter down the street.
+The bakery has been run by the same family for three generations. The bakery's owner is known throughout the neighborhood as ______ : at the end of every day, she gives whatever bread is left to a shelter down the street.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3375,7 +3375,7 @@ The bakery's owner is known throughout the neighborhood as ______ : at the end o
 
 ### RW-CB-03 · Words in Context · difficulty 1
 
-The repairs were expected to take about three months. Because the island's only bridge was closed for repairs, residents had to rely on a ______ ferry service that the city set up for the summer months.
+The island is home to about 2,000 people, many of whom commute to jobs on the mainland. The repairs were expected to take about three months. Because the island's only bridge was closed for repairs, residents had to rely on a ______ ferry service that the city set up for the summer months.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3390,7 +3390,7 @@ The repairs were expected to take about three months. Because the island's only 
 
 ### RW-CB-04 · Words in Context · difficulty 1
 
-The vote on the downtown parking plan was closely watched. The mayor's plan received ______ support from the city council: all nine members voted for it, including several who usually oppose her proposals.
+The plan would replace hundreds of free parking spaces downtown with metered spaces. The vote on the downtown parking plan was closely watched. The mayor's plan received ______ support from the city council: all nine members voted for it, including several who usually oppose her proposals.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3405,7 +3405,7 @@ The vote on the downtown parking plan was closely watched. The mayor's plan rece
 
 ### RW-CB-05 · Words in Context · difficulty 2
 
-The historian's account of the battle is notably ______ : rather than praising either army, she presents the strengths and failures of both sides with equal care.
+The battle, fought in 1781, has been the subject of dozens of books. The historian's account of the battle is notably ______ : rather than praising either army, she presents the strengths and failures of both sides with equal care.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3420,7 +3420,7 @@ The historian's account of the battle is notably ______ : rather than praising e
 
 ### RW-CB-06 · Words in Context · difficulty 2
 
-Early reports predicted that the new bridge would cost about $40 million, but engineers later found these estimates to be far too ______ ; by the time the bridge opened, its cost had passed $90 million.
+The bridge was designed to carry both cars and light rail trains across the harbor. Early reports predicted that the new bridge would cost about $40 million, but engineers later found these estimates to be far too ______ ; by the time the bridge opened, its cost had passed $90 million.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3435,7 +3435,7 @@ Early reports predicted that the new bridge would cost about $40 million, but en
 
 ### RW-CB-07 · Words in Context · difficulty 2
 
-The scientist was careful not to ______ her results. In interviews, she described the drug's effect as “modest but real” and declined to call it a breakthrough.
+The scientist led a two-year trial of a new drug for chronic migraines. The scientist was careful not to ______ her results. In interviews, she described the drug's effect as “modest but real” and declined to call it a breakthrough.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3450,7 +3450,7 @@ The scientist was careful not to ______ her results. In interviews, she describe
 
 ### RW-CB-08 · Words in Context · difficulty 2
 
-Unlike her earlier novels, which sprawl across hundreds of pages and dozens of characters, the author's latest book is strikingly ______ : it follows a single family over a single weekend in fewer than 200 pages.
+The author has published six novels over the past twenty years. Unlike her earlier novels, which sprawl across hundreds of pages and dozens of characters, the author's latest book is strikingly ______ : it follows a single family over a single weekend in fewer than 200 pages.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3465,7 +3465,7 @@ Unlike her earlier novels, which sprawl across hundreds of pages and dozens of c
 
 ### RW-CB-09 · Words in Context · difficulty 2
 
-The researchers had proposed that the effect appeared in all mammals. The new data did not overturn the researchers' theory, but they did ______ it, showing that the effect held only for animals living in cold climates.
+The researchers were studying how body fat helps mammals survive the winter. The researchers had proposed that the effect appeared in all mammals. The new data did not overturn the researchers' theory, but they did ______ it, showing that the effect held only for animals living in cold climates.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3480,7 +3480,7 @@ The researchers had proposed that the effect appeared in all mammals. The new da
 
 ### RW-CB-10 · Words in Context · difficulty 2
 
-Some critics found the painter's use of color ______ , but others argued that the clashing oranges and purples were exactly what gave the work its energy.
+The painter's newest series of large canvases was shown this spring at a downtown gallery. Some critics found the painter's use of color ______ , but others argued that the clashing oranges and purples were exactly what gave the work its energy.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3495,7 +3495,7 @@ Some critics found the painter's use of color ______ , but others argued that th
 
 ### RW-CB-11 · Words in Context · difficulty 3
 
-The report's authors acknowledge that their conclusions are ______ . Because data from several of the regions they studied were incomplete, they caution that later surveys may change the picture considerably.
+The report estimates how many species of birds live in each region of the country. The report's authors acknowledge that their conclusions are ______ . Because data from several of the regions they studied were incomplete, they caution that later surveys may change the picture considerably.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3540,7 +3540,7 @@ Economists had predicted that the city's new tax on sugary drinks would sharply 
 
 ### RW-CB-14 · Words in Context · difficulty 3
 
-In her memoir, the architect is unusually ______ about her failures, devoting an entire chapter to a library she designed whose roof leaked so badly that part of the building had to be rebuilt.
+The architect designed dozens of public buildings over a career that lasted more than forty years. In her memoir, the architect is unusually ______ about her failures, devoting an entire chapter to a library she designed whose roof leaked so badly that part of the building had to be rebuilt.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3570,7 +3570,7 @@ When researchers first described a deep-sea snail with a shell reinforced by iro
 
 ### RW-CB-16 · Words in Context · difficulty 3
 
-Though the senator's speech was ______ in tone, avoiding any direct criticism of her opponents, its proposals marked a sharp break from her party's long-standing positions.
+The senator delivered the speech to a joint session of the state legislature. Though the senator's speech was ______ in tone, avoiding any direct criticism of her opponents, its proposals marked a sharp break from her party's long-standing positions.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3585,7 +3585,7 @@ Though the senator's speech was ______ in tone, avoiding any direct criticism of
 
 ### RW-CB-17 · Words in Context · difficulty 3
 
-The fossil record of jellyfish is ______ . Because their bodies contain no bones or shells, jellyfish rarely leave traces in rock, and only a handful of fossil sites anywhere in the world preserve them.
+Jellyfish have lived in the oceans for at least 500 million years. The fossil record of jellyfish is ______ . Because their bodies contain no bones or shells, jellyfish rarely leave traces in rock, and only a handful of fossil sites anywhere in the world preserve them.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3600,7 +3600,7 @@ The fossil record of jellyfish is ______ . Because their bodies contain no bones
 
 ### RW-CB-18 · Words in Context · difficulty 2
 
-The composer's early works were largely ______ of the Romantic composers she admired, borrowing their harmonies and forms, but by her thirties she had developed a style unmistakably her own.
+The composer wrote more than a hundred works for piano, voice, and orchestra. The composer's early works were largely ______ of the Romantic composers she admired, borrowing their harmonies and forms, but by her thirties she had developed a style unmistakably her own.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3615,7 +3615,7 @@ The composer's early works were largely ______ of the Romantic composers she adm
 
 ### RW-CB-19 · Words in Context · difficulty 2
 
-The film follows a mountain rescue team through a dangerous winter storm. The documentary's narrator speaks in a calm, ______ voice, describing even the most dramatic moments of the rescue without raising her tone.
+Many documentaries about disasters rely on dramatic music and an urgent narrator to build suspense. The film follows a mountain rescue team through a dangerous winter storm. The documentary's narrator speaks in a calm, ______ voice, describing even the most dramatic moments of the rescue without raising her tone.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3630,7 +3630,7 @@ The film follows a mountain rescue team through a dangerous winter storm. The do
 
 ### RW-CB-20 · Words in Context · difficulty 2
 
-Reef-building corals depend on a ______ relationship: tiny algae living inside the coral's tissue supply it with food made through photosynthesis, while the coral provides the algae with shelter and nutrients.
+Coral reefs grow best in warm, clear, shallow water. Reef-building corals depend on a ______ relationship: tiny algae living inside the coral's tissue supply it with food made through photosynthesis, while the coral provides the algae with shelter and nutrients.
 
 *Which choice completes the text with the most logical and precise word or phrase?*
 
@@ -3645,7 +3645,7 @@ Reef-building corals depend on a ______ relationship: tiny algae living inside t
 
 ### RW-CB-21 · Words in Context · difficulty 2
 
-The town council meeting drew a large crowd, but the budget proposal itself attracted little debate. Most residents seemed to have come to hear the mayor address the rumors that the town's largest factory would soon close.
+Rumors had been spreading through the town for weeks. The town council meeting drew a large crowd, but the budget proposal itself attracted little debate. Most residents seemed to have come to hear the mayor address the rumors that the town's largest factory would soon close.
 
 *As used in the text, what does the word “address” most nearly mean?*
 
@@ -3660,7 +3660,7 @@ The town council meeting drew a large crowd, but the budget proposal itself attr
 
 ### RW-CB-22 · Words in Context · difficulty 2
 
-After four years of drought and two failed harvests, the farmers' patience was finally exhausted, and they petitioned the state government for emergency aid.
+The region's farms grow mostly wheat and depend on rainfall rather than irrigation. After four years of drought and two failed harvests, the farmers' patience was finally exhausted, and they petitioned the state government for emergency aid.
 
 *As used in the text, what does the word “exhausted” most nearly mean?*
 
@@ -3675,7 +3675,7 @@ After four years of drought and two failed harvests, the farmers' patience was f
 
 ### RW-CB-23 · Words in Context · difficulty 3
 
-The critic praised the novel's inventive plot but found its characters flat: none of them, she wrote, seemed capable of changing or of surprising the reader at any point in the story.
+The novel, the author's first, was published to wide attention last year. The critic praised the novel's inventive plot but found its characters flat: none of them, she wrote, seemed capable of changing or of surprising the reader at any point in the story.
 
 *As used in the text, what does the word “flat” most nearly mean?*
 
@@ -3690,7 +3690,7 @@ The critic praised the novel's inventive plot but found its characters flat: non
 
 ### RW-CB-24 · Words in Context · difficulty 2
 
-The new measurements do not settle the question of where Earth's water came from. They do, however, lend weight to the hypothesis that much of it was delivered by asteroids that formed in the outer solar system.
+Scientists have long debated whether most of Earth's water came from comets, from asteroids, or from the materials that formed the planet itself. The new measurements do not settle the question of where Earth's water came from. They do, however, lend weight to the hypothesis that much of it was delivered by asteroids that formed in the outer solar system.
 
 *As used in the text, what does the phrase “lend weight to” most nearly mean?*
 
@@ -3750,7 +3750,7 @@ The following text is from Henry David Thoreau's 1854 book Walden . I went to th
 
 ### RW-CB-28 · Words in Context · difficulty 3
 
-The mayor's announcement of the new parking fees met with a reception that could only be described as cool: few people in the audience applauded, and several council members left the room before she had finished speaking.
+The council had approved the fees the week before without holding a public hearing. The mayor's announcement of the new parking fees met with a reception that could only be described as cool: few people in the audience applauded, and several council members left the room before she had finished speaking.
 
 *As used in the text, what does the word “cool” most nearly mean?*
 
@@ -3765,7 +3765,7 @@ The mayor's announcement of the new parking fees met with a reception that could
 
 ### RW-CB-29 · Words in Context · difficulty 3
 
-The laboratory's new electron microscope can resolve structures only a few nanometers across, revealing details of the cell's machinery that earlier instruments blurred together.
+Electron microscopes use beams of electrons rather than light to form images. The laboratory's new electron microscope can resolve structures only a few nanometers across, revealing details of the cell's machinery that earlier instruments blurred together.
 
 *As used in the text, what does the word “resolve” most nearly mean?*
 
@@ -3780,7 +3780,7 @@ The laboratory's new electron microscope can resolve structures only a few nanom
 
 ### RW-CB-30 · Words in Context · difficulty 1
 
-The museum's collection of ancient coins is modest in size, but it includes several pieces so rare that scholars travel from around the world to study them.
+The museum, in a small college town, was founded with a gift from a local collector. The museum's collection of ancient coins is modest in size, but it includes several pieces so rare that scholars travel from around the world to study them.
 
 *As used in the text, what does the word “modest” most nearly mean?*
 
@@ -4581,7 +4581,7 @@ Text 1 Birds that fly in V formations are often said to do so mainly for social 
 
 ### RW-INF-02 · Command of Evidence · difficulty 1
 
-American crows live in family groups and often band together to harass predators that threaten them. Researchers hypothesized that American crows can recognize individual human faces and remember people who have threatened them.
+Crows are among the most intelligent birds, able to solve multistep puzzles and use simple tools. American crows live in family groups and often band together to harass predators that threaten them. Researchers hypothesized that American crows can recognize individual human faces and remember people who have threatened them.
 
 *Which finding, if true, would most directly support the researchers' hypothesis?*
 
@@ -4776,7 +4776,7 @@ Over the past several decades, populations of a mountain frog have crashed acros
 
 ### RW-IB-07 · Command of Evidence · difficulty 2
 
-After a city installed red-light cameras at twenty intersections, the number of accidents at those intersections fell by 15 percent the following year. City officials credited the cameras with the improvement.
+Red-light cameras photograph vehicles that enter an intersection after the light has turned red, and the owners receive tickets by mail. After a city installed red-light cameras at twenty intersections, the number of accidents at those intersections fell by 15 percent the following year. City officials credited the cameras with the improvement.
 
 *Which finding, if true, would most directly weaken the officials' conclusion?*
 
@@ -4791,7 +4791,7 @@ After a city installed red-light cameras at twenty intersections, the number of 
 
 ### RW-IB-08 · Command of Evidence · difficulty 3
 
-Psychologists have proposed that sleep does more than simply rest the brain: it actively strengthens memories formed during the preceding hours, so that what people learn shortly before sleeping is especially well preserved.
+Most people know that a poor night's sleep makes it harder to concentrate the next day. Psychologists have proposed that sleep does more than simply rest the brain: it actively strengthens memories formed during the preceding hours, so that what people learn shortly before sleeping is especially well preserved.
 
 *Which finding, if true, would most directly support the psychologists' proposal?*
 
@@ -4806,7 +4806,7 @@ Psychologists have proposed that sleep does more than simply rest the brain: it 
 
 ### RW-IB-09 · Command of Evidence · difficulty 2
 
-Ecologists studying a lake have proposed that a plant's sticky hairs protect it from crawling insects, such as ants, that steal nectar from its flowers without pollinating them.
+Many flowering plants depend on bees and other flying insects to carry pollen from one flower to another. Ecologists studying a lake have proposed that a plant's sticky hairs protect it from crawling insects, such as ants, that steal nectar from its flowers without pollinating them.
 
 *Which finding, if true, would most directly support the ecologists' proposal?*
 
@@ -4836,7 +4836,7 @@ Researchers studying how young children learn words have long counted how many w
 
 ### RW-IB-11 · Command of Evidence · difficulty 2
 
-Archaeologists studying a stone structure built more than 4,000 years ago have suggested that it was designed to mark the winter solstice, the shortest day of the year.
+Many ancient peoples tracked the Sun's yearly cycle, which signaled when to plant, harvest, and hold ceremonies. Archaeologists studying a stone structure built more than 4,000 years ago have suggested that it was designed to mark the winter solstice, the shortest day of the year.
 
 *Which finding, if true, would most directly support the archaeologists' suggestion?*
 
@@ -4851,7 +4851,7 @@ Archaeologists studying a stone structure built more than 4,000 years ago have s
 
 ### RW-IB-12 · Command of Evidence · difficulty 3
 
-When a town raised its minimum wage, employment at its restaurants fell by about 4 percent over the next year. Some economists concluded that the higher wage caused restaurants to cut jobs.
+Economists have long disagreed about how raising the minimum wage affects the number of jobs available. When a town raised its minimum wage, employment at its restaurants fell by about 4 percent over the next year. Some economists concluded that the higher wage caused restaurants to cut jobs.
 
 *Which finding, if true, would most directly weaken the economists' conclusion?*
 
@@ -4866,7 +4866,7 @@ When a town raised its minimum wage, employment at its restaurants fell by about
 
 ### RW-IB-13 · Command of Evidence · difficulty 2
 
-Starting in 2013, a disease called sea star wasting killed millions of sea stars along the Pacific coast of North America. Some ecologists have argued that unusually warm ocean water was the main cause.
+Sea stars are important predators in tide pools and kelp forests, where they eat mussels, snails, and sea urchins. Starting in 2013, a disease called sea star wasting killed millions of sea stars along the Pacific coast of North America. Some ecologists have argued that unusually warm ocean water was the main cause.
 
 *Which finding, if true, would most directly weaken the ecologists' argument?*
 
@@ -4896,7 +4896,7 @@ Starting in 2013, a disease called sea star wasting killed millions of sea stars
 
 ### RW-IB-15 · Command of Evidence · difficulty 2
 
-“Remember” is an 1862 sonnet by Christina Rossetti. In the poem, the speaker ultimately values the happiness of the person she is addressing more than being remembered after her death.
+Rossetti was one of the most admired English poets of the Victorian era. “Remember” is an 1862 sonnet by Christina Rossetti. In the poem, the speaker ultimately values the happiness of the person she is addressing more than being remembered after her death.
 
 *Which quotation from the poem most effectively illustrates the claim?*
 
@@ -4928,7 +4928,7 @@ Sonnet 18 is a poem by William Shakespeare, first published in 1609. In the poem
 
 ### RW-INF-03 · Command of Evidence · difficulty 2
 
-A student examining results from four community gardens in a city's pilot program claims that larger plots did not necessarily produce larger harvests. Garden Plot area (square meters) Harvest (kilograms) A 40 120 B 55 210 C 70 180 D 30 95
+The city's pilot program gave residents free garden plots of different sizes on unused public land, and gardeners recorded how much they harvested over one growing season. A student examining results from four community gardens in a city's pilot program claims that larger plots did not necessarily produce larger harvests. Garden Plot area (square meters) Harvest (kilograms) A 40 120 B 55 210 C 70 180 D 30 95
 
 *Which choice best describes data from the table that support the student's claim?*
 
@@ -4943,7 +4943,7 @@ A student examining results from four community gardens in a city's pilot progra
 
 ### RW-INF-04 · Command of Evidence · difficulty 2
 
-A city's transportation department surveyed residents in 2010 and 2020 about how they made their daily trips. An analyst claims that the increase in bicycling accounted for most of the decline in car trips. Mode 2010 (% of trips) 2020 (% of trips) Car 72 64 Bus 15 14 Bicycle 3 9 Walking 10 13
+Over the decade, the city added protected bike lanes, expanded bus service, and raised parking fees downtown, so several changes could have reduced car use. A city's transportation department surveyed residents in 2010 and 2020 about how they made their daily trips. An analyst claims that the increase in bicycling accounted for most of the decline in car trips. Mode 2010 (% of trips) 2020 (% of trips) Car 72 64 Bus 15 14 Bicycle 3 9 Walking 10 13
 
 *Which choice best describes data from the table that support the analyst's claim?*
 
@@ -4958,7 +4958,7 @@ A city's transportation department surveyed residents in 2010 and 2020 about how
 
 ### RW-INF-13 · Command of Evidence · difficulty 2
 
-A student researching a town's energy use claims that solar power overtook wind power as a source of the town's electricity during the period shown in the table. Year Solar (gigawatt-hours) Wind (gigawatt-hours) 2018 12 14 2019 15 13 2020 21 16
+Like many small towns, this one gets electricity from several sources and has been adding renewable energy over the past decade. A student researching a town's energy use claims that solar power overtook wind power as a source of the town's electricity during the period shown in the table. Year Solar (gigawatt-hours) Wind (gigawatt-hours) 2018 12 14 2019 15 13 2020 21 16
 
 *Which choice best describes data from the table that support the student's claim?*
 
@@ -4988,7 +4988,7 @@ Many students prepare for exams by rereading or highlighting their notes, but co
 
 ### RW-M-43 · Command of Evidence · difficulty 1
 
-A librarian at a branch library tracked how many print books and e-books were borrowed each year. She claims that the number of e-books borrowed increased every year from 2019 to 2022. Year Print books borrowed E-books borrowed 2019 4,200 1,100 2020 3,900 2,300 2021 3,700 2,900 2022 3,650 3,400
+Many public libraries have expanded their digital collections, letting patrons borrow e-books from home without visiting a branch. A librarian at a branch library tracked how many print books and e-books were borrowed each year. She claims that the number of e-books borrowed increased every year from 2019 to 2022. Year Print books borrowed E-books borrowed 2019 4,200 1,100 2020 3,900 2,300 2021 3,700 2,900 2022 3,650 3,400
 
 *Which choice most effectively uses data from the table to support the librarian's claim?*
 
@@ -5033,7 +5033,7 @@ A student grew bean plants in three types of soil, giving half the plants in eac
 
 ### RW-IB-17 · Command of Evidence · difficulty 1
 
-For a school newspaper article about study habits, a student surveyed 200 classmates about where they prefer to study. The student claims that the library was the most popular choice. Location Percent of students Library 42% Home 35% Café 15% Park 8%
+Students at the school can study in the library, at home, at a nearby café, or outdoors in a park across the street. For a school newspaper article about study habits, a student surveyed 200 classmates about where they prefer to study. The student claims that the library was the most popular choice. Location Percent of students Library 42% Home 35% Café 15% Park 8%
 
 *Which choice most effectively uses data from the table to support the student's claim?*
 
@@ -5093,7 +5093,7 @@ Like many museums, the city history museum closed for several months in 2020 and
 
 ### RW-IB-21 · Command of Evidence · difficulty 2
 
-Ecologists studying a river valley counted bird species at four sites with different amounts of tree cover. They claim that sites with more tree cover had more bird species. Site Tree cover Bird species A 20% 12 B 45% 19 C 70% 27 D 85% 31
+The river valley includes farmland, open meadows, and patches of forest of different sizes. Ecologists studying a river valley counted bird species at four sites with different amounts of tree cover. They claim that sites with more tree cover had more bird species. Site Tree cover Bird species A 20% 12 B 45% 19 C 70% 27 D 85% 31
 
 *Which choice most effectively uses data from the table to support the ecologists' claim?*
 
@@ -5123,7 +5123,7 @@ A student grew tomatoes in four plots that received different amounts of water. 
 
 ### RW-IB-23 · Command of Evidence · difficulty 3
 
-A transportation researcher compared commuting by bicycle in two cities. She claims that although City B has more bicycle commuters, a larger share of City A's commuters ride bicycles. City Total commuters Bicycle commuters Share who cycle A 80,000 9,600 12% B 400,000 20,000 5%
+Transportation researchers often compare cities to learn which policies encourage people to bicycle to work. A transportation researcher compared commuting by bicycle in two cities. She claims that although City B has more bicycle commuters, a larger share of City A's commuters ride bicycles. City Total commuters Bicycle commuters Share who cycle A 80,000 9,600 12% B 400,000 20,000 5%
 
 *Which choice most effectively uses data from the table to support the researcher's claim?*
 
@@ -5153,7 +5153,7 @@ In a sleep study, 120 adults kept a daily record for one month of when they exer
 
 ### RW-IB-25 · Command of Evidence · difficulty 3
 
-An agricultural researcher tested a new fertilizer on three crops, measuring yields in bushels per acre on matched test plots. She claims that the new fertilizer increased yields for corn but not for wheat. Crop Yield with old fertilizer Yield with new fertilizer Corn 150 172 Wheat 61 60 Soybeans 48 55
+Fertilizers can raise crop yields, but different crops respond differently to the same nutrients. An agricultural researcher tested a new fertilizer on three crops, measuring yields in bushels per acre on matched test plots. She claims that the new fertilizer increased yields for corn but not for wheat. Crop Yield with old fertilizer Yield with new fertilizer Corn 150 172 Wheat 61 60 Soybeans 48 55
 
 *Which choice most effectively uses data from the table to support the researcher's claim?*
 
@@ -5183,7 +5183,7 @@ Public libraries have been adding services beyond lending books. One library sur
 
 ### RW-IB-27 · Command of Evidence · difficulty 3
 
-Using old photographs and satellite images, scientists measured how far a mountain glacier's front edge retreated in each decade. They claim that the glacier's retreat has sped up over time. Decade Retreat (meters) 1980s 120 1990s 180 2000s 260 2010s 410
+Mountain glaciers around the world have been shrinking since at least the mid-1800s. Using old photographs and satellite images, scientists measured how far a mountain glacier's front edge retreated in each decade. They claim that the glacier's retreat has sped up over time. Decade Retreat (meters) 1980s 120 1990s 180 2000s 260 2010s 410
 
 *Which choice most effectively uses data from the table to support the scientists' claim?*
 
@@ -5198,7 +5198,7 @@ Using old photographs and satellite images, scientists measured how far a mounta
 
 ### RW-IB-28 · Command of Evidence · difficulty 2
 
-A grocery chain tested where on its shelves to place a new cereal. A marketing analyst claims that shoppers were most likely to buy the cereal when it was placed at eye level. Shelf position Percent of shoppers who bought the cereal Top shelf 4.2% Eye level 9.8% Waist level 6.1% Bottom shelf 2.3%
+Food companies often pay stores for the most visible shelf positions, so marketers study how shelf placement affects what shoppers buy. A grocery chain tested where on its shelves to place a new cereal. A marketing analyst claims that shoppers were most likely to buy the cereal when it was placed at eye level. Shelf position Percent of shoppers who bought the cereal Top shelf 4.2% Eye level 9.8% Waist level 6.1% Bottom shelf 2.3%
 
 *Which choice most effectively uses data from the table to support the analyst's claim?*
 
@@ -5213,7 +5213,7 @@ A grocery chain tested where on its shelves to place a new cereal. A marketing a
 
 ### RW-IB-29 · Command of Evidence · difficulty 3
 
-A university tracked graduates of its engineering program. An administrator claims that women made up a growing share of the program's graduates even though the total number of graduates declined. Year Total graduates Women graduates 2015 400 120 2019 360 144 2023 320 160
+Women have historically been underrepresented in engineering, and many universities have launched programs to change that. A university tracked graduates of its engineering program. An administrator claims that women made up a growing share of the program's graduates even though the total number of graduates declined. Year Total graduates Women graduates 2015 400 120 2019 360 144 2023 320 160
 
 *Which choice most effectively uses data from the table to support the administrator's claim?*
 
@@ -5243,7 +5243,7 @@ A conservation group restored a wetland next to a lake in 2019 and counted the b
 
 ### RW-IB-31 · Command of Evidence · difficulty 1
 
-A community center is deciding which day to close early for staff training. It counted its visitors each weekday for one week. The center's manager claims that Tuesday was the least busy day. Day Visitors Monday 310 Tuesday 185 Wednesday 240 Thursday 260 Friday 420
+The center offers after-school programs, fitness classes, and a computer lab that is open to the public. A community center is deciding which day to close early for staff training. It counted its visitors each weekday for one week. The center's manager claims that Tuesday was the least busy day. Day Visitors Monday 310 Tuesday 185 Wednesday 240 Thursday 260 Friday 420
 
 *Which choice most effectively uses data from the table to support the manager's claim?*
 
@@ -5258,7 +5258,7 @@ A community center is deciding which day to close early for staff training. It c
 
 ### RW-IB-32 · Command of Evidence · difficulty 3
 
-Researchers measured how well a vaccine prevented illness in three age groups. They claim that the vaccine's effectiveness was similar across all three groups. Age group Effectiveness 18–39 91% 40–64 89% 65 and older 87%
+Before a vaccine is approved, researchers test whether it works equally well for people of different ages. Researchers measured how well a vaccine prevented illness in three age groups. They claim that the vaccine's effectiveness was similar across all three groups. Age group Effectiveness 18–39 91% 40–64 89% 65 and older 87%
 
 *Which choice most effectively uses data from the table to support the researchers' claim?*
 
@@ -5365,7 +5365,7 @@ Many songbirds learn their songs by listening to adult birds during a sensitive 
 
 ### RW-INF-12 · Inferences · difficulty 2
 
-Coral reefs cover less than 1 percent of the ocean floor, yet they are home to roughly a quarter of all known marine species. Because so many species depend on such a small area, ______
+Coral reefs are built over thousands of years by tiny animals that produce hard skeletons of calcium carbonate. Coral reefs cover less than 1 percent of the ocean floor, yet they are home to roughly a quarter of all known marine species. Because so many species depend on such a small area, ______
 
 *Which choice most logically completes the text?*
 
@@ -5485,7 +5485,7 @@ Nearly all bananas sold in supermarkets belong to a single variety, the Cavendis
 
 ### RW-IB-36 · Inferences · difficulty 1
 
-Hummingbirds have a poor sense of smell, but their eyes are especially sensitive to red. Many of the flowers that hummingbirds pollinate are bright red and have little or no scent. This pattern suggests that ______
+Different pollinators are drawn to flowers by different signals. Hummingbirds have a poor sense of smell, but their eyes are especially sensitive to red. Many of the flowers that hummingbirds pollinate are bright red and have little or no scent. This pattern suggests that ______
 
 *Which choice most logically completes the text?*
 
@@ -5710,7 +5710,7 @@ Some concrete harbor walls built by the ancient Romans have stood in seawater fo
 
 ### RW-IB-51 · Inferences · difficulty 1
 
-Cacti have thick, waxy skin and sharp spines instead of broad, flat leaves. These features help the plants lose very little water. Plants with features like these would most likely be found ______
+Plants that live in different environments face different challenges. Cacti have thick, waxy skin and sharp spines instead of broad, flat leaves. These features help the plants lose very little water. Plants with features like these would most likely be found ______
 
 *Which choice most logically completes the text?*
 
