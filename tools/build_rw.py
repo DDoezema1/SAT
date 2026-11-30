@@ -31,6 +31,7 @@ import bank_rw.more  # noqa: E402,F401  (Medium tier and enough questions for a 
 import bank_rw.sec2  # noqa: E402,F401
 import bank_rw.expr2  # noqa: E402,F401
 import bank_rw.craft2  # noqa: E402,F401
+import bank_rw.info2  # noqa: E402,F401
 
 DOMAINS = {"CRAFT": "Craft and Structure", "INFO": "Information and Ideas",
            "SEC": "Standard English Conventions", "EXPR": "Expression of Ideas"}
