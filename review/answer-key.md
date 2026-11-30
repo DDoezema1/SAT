@@ -1640,6 +1640,305 @@ The function \(f\) is defined by \(f(x)=x^3-6x^2+9x+c\), where \(c\) is a negati
 
 **Explanation:** A cubic has exactly two \(x\)-intercepts only when one of its turning points sits on the \(x\)-axis. Here \(x^3-6x^2+9x=x(x-3)^2\), whose turning points are at \(x=1\) (value 4) and \(x=3\) (value 0). Adding \(c\) shifts the graph up or down. To put a turning point on the axis, either \(4+c=0\) or \(0+c=0\). Since \(c\) is negative, \(c=-4\). Then \(f(x)=(x-1)^2(x-4)\), with intercepts at 1 and 4. ✓
 
+### FD-011 · Nonlinear functions · Hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=2x^2-12x+23\). What is the minimum value of \(f(x)\)?
+
+**Answer:** 5
+
+**Explanation:** The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{b}{2a}=-\frac{-12}{2(2)}=3\). Then \(f(3)=5\). Because \(a=2\) is positive, the parabola opens up, so this is the minimum. The minimum  value  is the \(y\)-coordinate of the vertex, not the \(x\)-coordinate.
+
+### FD-012 · Nonlinear functions · Hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=-3x^2+18x-7\). What is the maximum value of \(f(x)\)?
+
+**Answer:** 20
+
+**Explanation:** The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{b}{2a}=-\frac{18}{2(-3)}=3\). Then \(f(3)=20\). Because \(a=-3\) is negative, the parabola opens down, so this is the maximum. The maximum  value  is the \(y\)-coordinate of the vertex, not the \(x\)-coordinate.
+
+### FD-013 · Nonlinear functions · Hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=x^2+7x+4\). What is the minimum value of \(f(x)\)?
+
+**Answer:** -33/4
+
+**Explanation:** The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{b}{2a}=-\frac{7}{2(1)}=-\frac{7}{2}\). Then \(f(-\frac{7}{2})=-\frac{33}{4}\). Because \(a=1\) is positive, the parabola opens up, so this is the minimum. The minimum  value  is the \(y\)-coordinate of the vertex, not the \(x\)-coordinate.
+
+### FD-014 · Nonlinear functions · Hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=4x^2-10x+1\). What is the minimum value of \(f(x)\)?
+
+**Answer:** -21/4
+
+**Explanation:** The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{b}{2a}=-\frac{-10}{2(4)}=\frac{5}{4}\). Then \(f(\frac{5}{4})=-\frac{21}{4}\). Because \(a=4\) is positive, the parabola opens up, so this is the minimum. The minimum  value  is the \(y\)-coordinate of the vertex, not the \(x\)-coordinate.
+
+### FD-021 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
+
+In the equation \(x^2-6x+k=0\), \(k\) is a constant. For what value of \(k\) does the equation have exactly one real solution?
+
+**Answer:** 9
+
+**Explanation:** A quadratic has exactly one real solution when its discriminant \(b^2-4ac\) is 0: \((-6)^2-4(1)(k)=0\), so \(36=4k\) and \(k=9\). (Then \(x^2-6x+9=(x-3)^2\), with the single solution \(x=3\).)
+
+### FD-022 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · Desmos · computed
+
+In the \(xy\)-plane, the graphs of \(y=x^2+3x+7\) and \(y=-x+k\), where \(k\) is a constant, intersect at exactly one point. What is the value of \(k\)?
+
+**Answer:** 3
+
+**Explanation:** Set the expressions equal: \(x^2+3x+7=-x+k\), so \(x^2+4x+(7-k)=0\). One intersection means one solution, so the discriminant is 0: \(4^2-4(1)(7-k)=0\). Then \(16=28-4k\) and \(k=3\). (The line touches the parabola at \((-2,5)\).)
+
+### FD-023 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · Desmos · computed
+
+In the equation \(2x^2+bx+18=0\), \(b\) is a positive constant. If the equation has exactly one real solution, what is the value of \(b\)?
+
+**Answer:** 12
+
+**Explanation:** Exactly one real solution means \(b^2-4(2)(18)=0\), so \(b^2=144\) and \(b=\pm12\). Since \(b\) is positive, \(b=12\). (Check: \(2x^2+12x+18=2(x+3)^2\).)
+
+### FD-024 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · Desmos · computed
+
+In the \(xy\)-plane, the graph of \(y=3x^2-4x+c\), where \(c\) is a constant, intersects the line \(y=2x-1\) at exactly one point. What is the value of \(c\)?
+
+**Answer:** 2
+
+**Explanation:** Set the expressions equal: \(3x^2-4x+c=2x-1\), so \(3x^2-6x+(c+1)=0\). Exactly one solution: \((-6)^2-4(3)(c+1)=0\), so \(36=12(c+1)\), \(c+1=3\), and \(c=2\).
+
+### FD-031 · Nonlinear equations in one variable and systems of equations in two variables · Hard · By hand · computed
+
+The equation \(3x^2-12x+c=0\), where \(c\) is a constant, has two real solutions. What is the sum of the two solutions?
+
+**Answer:** 4
+
+**Explanation:** For \(ax^2+bx+c=0\), the solutions add up to \(-\frac{b}{a}\): \(-\frac{-12}{3}=4\). The value of \(c\) changes the solutions but not their sum, which is why it isn't given.
+
+### FD-032 · Nonlinear equations in one variable and systems of equations in two variables · Hard · By hand · computed
+
+What is the product of the solutions to \(2x^2+7x-15=0\)?
+
+**Answer:** -15/2
+
+**Explanation:** Factor: \((2x-3)(x+5)=0\), so the solutions are \(\frac32\) and \(-5\), and their product is \(-\frac{15}{2}\). (Shortcut: the product of the solutions of \(ax^2+bx+c=0\) is \(\frac{c}{a}\).) Enter \(-15/2\) or \(-7.5\).
+
+### FD-033 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · By hand · computed
+
+If \(r\) and \(s\) are the two solutions to \(x^2-10x+7=0\), what is the value of \(r^2+s^2\)?
+
+**Answer:** 86
+
+**Explanation:** The solutions are messy (\(5\pm3\sqrt2\)), so use their sum and product: \(r+s=10\) and \(rs=7\). Since \((r+s)^2=r^2+2rs+s^2\), \(r^2+s^2=(r+s)^2-2rs=100-14=86\).
+
+### FD-041 · Nonlinear functions · Very hard · By hand · computed
+
+The function \(P(t)=3{,}200(1.21)^{t/2}\) gives the population of a town \(t\) years after 2020. By what percent does the population increase each year?
+
+- A) \(10\%\)
+- B) \(21\%\)
+- C) \(10.5\%\)
+- D) \(42\%\)
+
+**Answer:** A
+
+**Explanation:** Rewrite the base so the exponent is \(t\): \((1.21)^{t/2}=\left((1.21)^{1/2}\right)^t=1.1^t\), because \(1.1^2=1.21\). A growth factor of \(1.1\) per unit of time means the quantity grows by \(10\%\) each unit. The trap is reading the percent straight from \(1.21\), which is the change over 2 units of time, not one.
+
+### FD-042 · Nonlinear functions · Very hard · By hand · computed
+
+The value, in dollars, of a machine \(t\) years after it is bought is \(V(t)=48{,}000(0.64)^{t/2}\). By what percent does the value of the machine decrease each year?
+
+- A) \(20\%\)
+- B) \(36\%\)
+- C) \(18\%\)
+- D) \(32\%\)
+
+**Answer:** A
+
+**Explanation:** Rewrite the base so the exponent is \(t\): \((0.64)^{t/2}=\left((0.64)^{1/2}\right)^t=0.8^t\), because \(0.8^2=0.64\). A growth factor of \(0.8\) per unit of time means the quantity shrinks by \(20\%\) each unit. The trap is reading the percent straight from \(0.64\), which is the change over 2 units of time, not one.
+
+### FD-043 · Nonlinear functions · Very hard · By hand · computed
+
+The number of users of an app \(t\) months after launch is modeled by \(N(t)=1{,}500(1.728)^{t/3}\). By what percent does the number of users increase each month?
+
+- A) \(20\%\)
+- B) \(24\%\)
+- C) \(72.8\%\)
+- D) \(10\%\)
+
+**Answer:** A
+
+**Explanation:** Rewrite the base so the exponent is \(t\): \((1.728)^{t/3}=\left((1.728)^{1/3}\right)^t=1.2^t\), because \(1.2^3=1.728\). A growth factor of \(1.2\) per unit of time means the quantity grows by \(20\%\) each unit. The trap is reading the percent straight from \(1.728\), which is the change over 3 units of time, not one.
+
+### FD-044 · Nonlinear functions · Very hard · By hand · computed
+
+The amount of a medication in a patient's bloodstream \(t\) hours after a dose is \(M(t)=400(0.81)^{t/2}\) milligrams. By what percent does the amount decrease each hour?
+
+- A) \(19\%\)
+- B) \(10\%\)
+- C) \(9.5\%\)
+- D) \(9\%\)
+
+**Answer:** B
+
+**Explanation:** Rewrite the base so the exponent is \(t\): \((0.81)^{t/2}=\left((0.81)^{1/2}\right)^t=0.9^t\), because \(0.9^2=0.81\). A growth factor of \(0.9\) per unit of time means the quantity shrinks by \(10\%\) each unit. The trap is reading the percent straight from \(0.81\), which is the change over 2 units of time, not one.
+
+### FD-051 · Equivalent expressions · Hard · By hand · computed
+
+The polynomial \(p(x)=2x^3-5x^2+kx-6\), where \(k\) is a constant, has \(x-2\) as a factor. What is the value of \(k\)?
+
+**Answer:** 5
+
+**Explanation:** If \(x-2\) is a factor, then \(p(2)=0\): \(2(8)-5(4)+2k-6=0\), so \(16-20+2k-6=0\), \(2k=10\), and \(k=5\).
+
+### FD-052 · Equivalent expressions · Very hard · By hand · computed
+
+The polynomial \(p(x)=x^3+kx^2-4x+12\), where \(k\) is a constant, is divisible by \(x+3\). What is the value of \(k\)?
+
+**Answer:** 1/3
+
+**Explanation:** Divisible by \(x+3\) means \(p(-3)=0\) (the root is \(-3\), not 3): \(-27+9k+12+12=0\), so \(9k=3\) and \(k=\frac13\). Enter 1/3, .3333, or 0.333.
+
+### FD-053 · Equivalent expressions · Hard · By hand · computed
+
+What is the remainder when \(p(x)=x^4-3x^2+5x-2\) is divided by \(x-2\)?
+
+**Answer:** 12
+
+**Explanation:** By the remainder theorem, the remainder when \(p(x)\) is divided by \(x-2\) is \(p(2)=16-12+10-2=12\). No long division needed.
+
+### FD-061 · Nonlinear functions · Hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=(x-3)^2+1\). The function \(g\) is defined by \(g(x)=f(x+4)-6\). What is the minimum value of \(g(x)\)?
+
+**Answer:** -5
+
+**Explanation:** The minimum of \(f\) is 1. Replacing \(x\) with \(x+4\) only slides the graph left, which doesn't change the minimum; subtracting 6 lowers it by 6. So the minimum of \(g\) is \(1-6=-5\).
+
+### FD-062 · Nonlinear functions · Very hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=x^2-8x+10\). The graph of \(y=g(x)\) is the graph of \(y=f(x)\) shifted 5 units to the right and 2 units up. What is the \(x\)-coordinate of the vertex of the graph of \(y=g(x)\)?
+
+**Answer:** 9
+
+**Explanation:** The vertex of \(f\) is at \(x=-\frac{-8}{2}=4\). Shifting right 5 moves it to \(x=9\); shifting up doesn't change the \(x\)-coordinate. (In function notation, \(g(x)=f(x-5)+2\): the minus sign means right.)
+
+### FD-063 · Nonlinear functions · Very hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=-(x+2)^2+9\), and \(g(x)=3f(x)-4\). What is the maximum value of \(g(x)\)?
+
+**Answer:** 23
+
+**Explanation:** The maximum of \(f\) is 9, at \(x=-2\). Multiplying by 3 stretches it to 27, and subtracting 4 gives \(27-4=23\). (Doing the operations in the other order, \(3(9-4)=15\), is the trap.)
+
+### FD-064 · Nonlinear functions · Very hard · Desmos · computed
+
+The function \(f\) is defined by \(f(x)=2x^2+4x-1\). For what value of the constant \(k\) does the graph of \(y=f(x)+k\) have exactly one \(x\)-intercept?
+
+**Answer:** 3
+
+**Explanation:** Exactly one \(x\)-intercept means the vertex sits on the \(x\)-axis. The vertex of \(f\) is at \(x=-\frac{4}{2(2)}=-1\), where \(f(-1)=2-4-1=-3\). Adding \(k\) raises the graph by \(k\), so \(-3+k=0\) and \(k=3\).
+
+### FD-071 · Equivalent expressions · Hard · By hand · computed
+
+Which expression is equivalent to \(\sqrt{x^3}\cdot\sqrt[3]{x}\), where \(x\gt 0\)?
+
+- A) \(x^{\frac{11}{6}}\)
+- B) \(x^{\frac{1}{2}}\)
+- C) \(x^{\frac{3}{2}}\)
+- D) \(x^{\frac{4}{5}}\)
+
+**Answer:** A
+
+**Explanation:** \(\sqrt{x^3}=x^{3/2}\) and \(\sqrt[3]{x}=x^{1/3}\). Multiplying adds exponents: \(\frac32+\frac13=\frac{9}{6}+\frac{2}{6}=\frac{11}{6}\). Keep the rules straight: multiplying powers adds exponents, a power of a power multiplies them, and dividing subtracts them.
+
+### FD-072 · Equivalent expressions · Hard · By hand · computed
+
+Which expression is equivalent to \((8x^6)^{\frac{2}{3}}\), where \(x\gt 0\)?
+
+- A) \(4x^4\)
+- B) \(16x^4\)
+- C) \(\frac{16}{3}x^4\)
+- D) \(4x^9\)
+
+**Answer:** A
+
+**Explanation:** Raise each factor to the \(\frac23\) power: \(8^{2/3}=(\sqrt[3]{8})^2=4\) and \((x^6)^{2/3}=x^{4}\). So the result is \(4x^4\). Keep the rules straight: multiplying powers adds exponents, a power of a power multiplies them, and dividing subtracts them.
+
+### FD-073 · Equivalent expressions · Hard · By hand · computed
+
+Which expression is equivalent to \(\dfrac{x^{-2}\left(x^5\right)^{\frac{1}{3}}}{x^{\frac{1}{3}}}\), where \(x\gt 0\)?
+
+- A) \(\dfrac{1}{x^{\frac{2}{3}}}\)
+- B) \(x^{\frac{2}{3}}\)
+- C) \(\dfrac{1}{x}\)
+- D) \(x^{\frac{4}{3}}\)
+
+**Answer:** A
+
+**Explanation:** \((x^5)^{1/3}=x^{5/3}\). Combine: \(-2+\frac53-\frac13=-2+\frac43=-\frac23\), so the expression is \(x^{-2/3}=\frac{1}{x^{2/3}}\). Keep the rules straight: multiplying powers adds exponents, a power of a power multiplies them, and dividing subtracts them.
+
+### FD-081 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
+
+What is the solution to the equation \(\sqrt{x+7}=x-5\)?
+
+**Answer:** 9
+
+**Explanation:** Isolate the square root (\(\sqrt{x + 7}=x - 5\)) and square both sides: \(x + 7=x^{2} - 10 x + 25\). This gives \(x=9\) or \(x=2\). Check both in the original equation: \(x=2\) makes the square root equal \(3\) but the other side \(-3\), so it's extraneous. The only solution is \(9\). Squaring can create false solutions, so always check.
+
+### FD-082 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
+
+What is the solution to the equation \(\sqrt{2x+15}=x\)?
+
+**Answer:** 5
+
+**Explanation:** Isolate the square root (\(\sqrt{2 x + 15}=x\)) and square both sides: \(2 x + 15=x^{2}\). This gives \(x=5\) or \(x=-3\). Check both in the original equation: \(x=-3\) makes the square root equal \(3\) but the other side \(-3\), so it's extraneous. The only solution is \(5\). Squaring can create false solutions, so always check.
+
+### FD-083 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
+
+What is the solution to the equation \(x-\sqrt{x+1}=5\)?
+
+**Answer:** 8
+
+**Explanation:** Isolate the square root (\(\sqrt{x + 1}=x - 5\)) and square both sides: \(x + 1=x^{2} - 10 x + 25\). This gives \(x=8\) or \(x=3\). Check both in the original equation: \(x=3\) makes the square root equal \(2\) but the other side \(-2\), so it's extraneous. The only solution is \(8\). Squaring can create false solutions, so always check.
+
+### FD-084 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · Desmos · computed
+
+What is the solution to the equation \(\sqrt{3x+4}+2=x\)?
+
+**Answer:** 7
+
+**Explanation:** Isolate the square root (\(\sqrt{3 x + 4}=x - 2\)) and square both sides: \(3 x + 4=x^{2} - 4 x + 4\). This gives \(x=7\) or \(x=0\). Check both in the original equation: \(x=0\) makes the square root equal \(2\) but the other side \(-2\), so it's extraneous. The only solution is \(7\). Squaring can create false solutions, so always check.
+
+### FD-091 · Nonlinear equations in one variable and systems of equations in two variables · Hard · By hand · computed
+
+What value of \(x\) satisfies \(4^{x+1}=8^{x-2}\)?
+
+**Answer:** 8
+
+**Explanation:** Write both sides as powers of \(2\) (\(4=2^2\), \(8=2^3\)): the exponents must then be equal, so \(2 x + 2=3 x - 6\) and \(x=8\).
+
+### FD-092 · Nonlinear equations in one variable and systems of equations in two variables · Hard · By hand · computed
+
+What value of \(x\) satisfies \(9^{2x}=27^{x+3}\)?
+
+**Answer:** 9
+
+**Explanation:** Write both sides as powers of \(3\) (\(9=3^2\), \(27=3^3\)): the exponents must then be equal, so \(4 x=3 x + 9\) and \(x=9\).
+
+### FD-093 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · By hand · computed
+
+What value of \(x\) satisfies \(\left(\frac{1}{2}\right)^{x-4}=16^{x}\)?
+
+**Answer:** 4/5
+
+**Explanation:** Write both sides as powers of \(2\) (\(\frac12=2^{-1}\), \(16=2^4\)): the exponents must then be equal, so \(4 - x=4 x\) and \(x=\frac{4}{5}\).
+
+### FD-094 · Nonlinear equations in one variable and systems of equations in two variables · Hard · By hand · computed
+
+What value of \(x\) satisfies \(25^{x}\cdot5^{x+1}=125^{4}\)?
+
+**Answer:** 11/3
+
+**Explanation:** Write both sides as powers of \(5\) (\(25=5^2\), \(125=5^3\)): the exponents must then be equal, so \(3 x + 1=12\) and \(x=\frac{11}{3}\).
+
 ## Problem-Solving and Data Analysis
 
 ### PSD-01 · Percentages · Medium · By hand · computed

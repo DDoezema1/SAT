@@ -36,6 +36,7 @@ import bank.figures  # noqa: F401
 import bank.hard_math  # noqa: F401
 import bank.more_math  # noqa: F401
 import bank.fam_alg  # noqa: F401
+import bank.fam_adv  # noqa: F401
 import bank.desmos_alt  # noqa: F401
 
 DOMAIN_NAMES = {"ALG": "Algebra", "ADV": "Advanced Math",
