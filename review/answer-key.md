@@ -2566,6 +2566,416 @@ The mean of a list of \(10\) numbers is \(24\). When the largest number is remov
 
 **Explanation:** Use totals. The 10 numbers add up to 240 and the 9 without the largest add up to 189, so the largest is \(240-189=51\). The 8 that remain add up to \(8\times22.5=180\), so the smallest is \(189-180=9\). The range is \(51-9=42\).
 
+### FP-011 · Percentages · Hard · By hand · computed
+
+The price of a jacket was increased by \(25\%\). Later, the new price was decreased by \(20\%\). The final price is \(p\%\) of the original price. What is the value of \(p\)?
+
+**Answer:** 100
+
+**Explanation:** Start with 100. A \(25\%\) increase gives \(125\). A \(20\%\) decrease takes away \(20\%\) of \(125\), leaving \(125\times0.8=100\). So the final price is \(100\%\) of the original. Simply adding the percents (\(25-20\)) is the trap: the second change is a percent of the new price.
+
+### FP-012 · Percentages · Hard · By hand · computed
+
+The price of a concert ticket was increased by \(30\%\). Later, the new price was decreased by \(10\%\). The final price is \(p\%\) of the original price. What is the value of \(p\)?
+
+**Answer:** 117
+
+**Explanation:** Start with 100. A \(30\%\) increase gives \(130\). A \(10\%\) decrease takes away \(10\%\) of \(130\), leaving \(130\times0.9=117\). So the final price is \(117\%\) of the original. Simply adding the percents (\(30-10\)) is the trap: the second change is a percent of the new price.
+
+### FP-013 · Percentages · Hard · By hand · computed
+
+The price of a share of stock was increased by \(50\%\). Later, the new price was decreased by \(40\%\). The final price is \(p\%\) of the original price. What is the value of \(p\)?
+
+**Answer:** 90
+
+**Explanation:** Start with 100. A \(50\%\) increase gives \(150\). A \(40\%\) decrease takes away \(40\%\) of \(150\), leaving \(150\times0.6=90\). So the final price is \(90\%\) of the original. Simply adding the percents (\(50-40\)) is the trap: the second change is a percent of the new price.
+
+### FP-014 · Percentages · Hard · By hand · computed
+
+The price of a bicycle was increased by \(15\%\). Later, the new price was decreased by \(20\%\). The final price is \(p\%\) of the original price. What is the value of \(p\)?
+
+**Answer:** 92
+
+**Explanation:** Start with 100. A \(15\%\) increase gives \(115\). A \(20\%\) decrease takes away \(20\%\) of \(115\), leaving \(115\times0.8=92\). So the final price is \(92\%\) of the original. Simply adding the percents (\(15-20\)) is the trap: the second change is a percent of the new price.
+
+### FP-021 · Percentages · Very hard · By hand · computed
+
+The positive number \(m\) is \(20\%\) greater than the positive number \(n\), and \(n\) is \(25\%\) less than the positive number \(q\). The number \(m\) is \(p\%\) of \(q\). What is the value of \(p\)?
+
+**Answer:** 90
+
+**Explanation:** Write each relationship as a multiplier: \(n=0.75q\) and \(m=1.2n\). So \(m=1.2(0.75q)=0.9q\), which is \(90\%\) of \(q\). Enter 90.
+
+### FP-022 · Percentages · Very hard · By hand · computed
+
+The positive number \(m\) is \(60\%\) greater than the positive number \(n\), and \(n\) is \(25\%\) less than the positive number \(q\). The number \(m\) is \(p\%\) of \(q\). What is the value of \(p\)?
+
+**Answer:** 120
+
+**Explanation:** Write each relationship as a multiplier: \(n=0.75q\) and \(m=1.6n\). So \(m=1.6(0.75q)=1.2q\), which is \(120\%\) of \(q\). Enter 120.
+
+### FP-023 · Percentages · Very hard · By hand · computed
+
+The positive number \(m\) is \(25\%\) greater than the positive number \(n\), and \(n\) is \(30\%\) less than the positive number \(q\). The number \(m\) is \(p\%\) of \(q\). What is the value of \(p\)?
+
+**Answer:** 175/2
+
+**Explanation:** Write each relationship as a multiplier: \(n=0.7q\) and \(m=1.25n\). So \(m=1.25(0.7q)=0.875q\), which is \(87.5\%\) of \(q\). Enter 175/2 or 87.5.
+
+### FP-024 · Percentages · Very hard · By hand · computed
+
+The positive number \(m\) is \(10\%\) greater than the positive number \(n\), and \(n\) is \(10\%\) less than the positive number \(q\). The number \(m\) is \(p\%\) of \(q\). What is the value of \(p\)?
+
+**Answer:** 99
+
+**Explanation:** Write each relationship as a multiplier: \(n=0.9q\) and \(m=1.1n\). So \(m=1.1(0.9q)=0.99q\), which is \(99\%\) of \(q\). Enter 99.
+
+### FP-031 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+
+A rectangular room measures \(15\) feet by \(12\) feet. Carpet costs \(\$27\) per square yard. What is the cost, in dollars, of carpet to cover the entire floor of the room? \((1\text{ yard}=3\text{ feet})\)
+
+**Answer:** 540
+
+**Explanation:** The area is \(15\times12=180\) square feet. One square yard is \(3\times3=9\) square feet, so the area is \(\frac{180}{9}=20\) square yards, and the cost is \(20\times\$27=\$540\). Dividing by 3 instead of 9 (giving \(\$1{,}620\)) is the trap: square units convert with the square of the factor.
+
+### FP-032 · Ratios, rates, proportional relationships, and units · Hard · By hand · computed
+
+A train travels at a constant speed of \(90\) kilometers per hour. What is this speed in meters per second?
+
+**Answer:** 25
+
+**Explanation:** \(90\) kilometers is \(90{,}000\) meters, and 1 hour is \(3{,}600\) seconds: \(\frac{90{,}000}{3{,}600}=25\) meters per second.
+
+### FP-033 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+
+A leaky faucet drips at a constant rate of \(15\) milliliters per minute. How many liters of water drip from the faucet in one week? \((1\text{ liter}=1{,}000\text{ milliliters})\)
+
+**Answer:** 756/5
+
+**Explanation:** One week is \(7\times24\times60=10{,}080\) minutes. \(15\times10{,}080=151{,}200\) milliliters, which is \(151.2\) liters. Enter 151.2 or 756/5.
+
+### FP-034 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+
+A storage box is \(2\) feet long, \(3\) feet wide, and \(4\) feet high. What is the volume of the box in cubic inches? \((1\text{ foot}=12\text{ inches})\)
+
+**Answer:** 41472
+
+**Explanation:** Convert each dimension first: \(24\), \(36\), and \(48\) inches. The volume is \(24\times36\times48=41{,}472\) cubic inches. (Equivalently, \(24\) cubic feet \(\times12^3=24\times1{,}728\).) Multiplying \(24\) by 12 only once is the trap.
+
+### FP-041 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+The mean of a data set of \(8\) numbers is \(15\). Two more numbers, whose mean is \(20\), are added to the data set. What is the mean of the new data set of \(10\) numbers?
+
+**Answer:** 16
+
+**Explanation:** Use totals: the 8 numbers add up to \(120\) and the 2 new ones to \(40\), so the 10 numbers add up to \(160\), and the mean is \(16\). Averaging the two means (\(17.5\)) ignores that the groups have different sizes.
+
+### FP-042 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+A student's mean score on \(12\) quizzes was \(70\). After three more quizzes, with a mean score of \(85\), what was the student's mean score on all \(15\) quizzes?
+
+**Answer:** 73
+
+**Explanation:** Total for the first 12: \(840\). Total for the next 3: \(255\). Mean of all 15: \(\frac{840+255}{15}=\frac{1{,}095}{15}=73\).
+
+### FP-043 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+The mean of \(6\) numbers is \(24\). When one of the numbers, \(9\), is removed, what is the mean of the remaining \(5\) numbers?
+
+**Answer:** 27
+
+**Explanation:** The 6 numbers add up to \(144\). Without the 9, the total is \(135\), and \(\frac{135}{5}=27\). Removing a number below the mean raises the mean.
+
+### FP-044 · One-variable data: distributions and measures of center and spread · Very hard · By hand · computed
+
+The mean of a data set of \(10\) values was calculated as \(31\). Later it was found that one value had been recorded as \(85\) instead of the correct value, \(58\). What is the mean of the corrected data set?
+
+**Answer:** 283/10
+
+**Explanation:** The recorded total is \(10\times31=310\). Fixing the error lowers the total by \(85-58=27\), to \(283\). The corrected mean is \(\frac{283}{10}=28.3\).
+
+### FP-051 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+On the same test, the \(18\) students in Class A had a mean score of \(82\), and the \(24\) students in Class B had a mean score of \(75\). What was the mean score of all \(42\) people who took the test?
+
+**Answer:** 78
+
+**Explanation:** Total points: \(18\times82+24\times75=1{,}476+1{,}800=3{,}276\). Divide by \(42\): \(78\). The simple average of the two means, \(78.5\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
+
+### FP-052 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+On the same test, the \(12\) students in the morning section had a mean score of \(90\), and the \(28\) students in the afternoon section had a mean score of \(80\). What was the mean score of all \(40\) people who took the test?
+
+**Answer:** 83
+
+**Explanation:** Total points: \(12\times90+28\times80=1{,}080+2{,}240=3{,}320\). Divide by \(40\): \(83\). The simple average of the two means, \(85\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
+
+### FP-053 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+On the same test, the \(30\) adults in an evening class had a mean score of \(64\), and the \(20\) teenagers in a summer class had a mean score of \(74\). What was the mean score of all \(50\) people who took the test?
+
+**Answer:** 68
+
+**Explanation:** Total points: \(30\times64+20\times74=1{,}920+1{,}480=3{,}400\). Divide by \(50\): \(68\). The simple average of the two means, \(69\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
+
+### FP-054 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+On the same test, the \(15\) players on the varsity team had a mean score of \(92\), and the \(25\) players on the junior varsity team had a mean score of \(80\). What was the mean score of all \(40\) people who took the test?
+
+**Answer:** 169/2
+
+**Explanation:** Total points: \(15\times92+25\times80=1{,}380+2{,}000=3{,}380\). Divide by \(40\): \(84.5\). The simple average of the two means, \(86\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
+
+### FP-061 · Probability and conditional probability · Very hard · By hand · computed
+
+A survey asked 160 juniors and seniors which sport they prefer to watch.     Basketball  Soccer  Neither  Total    Juniors  28  22  30  80    Seniors  36  14  30  80    Total  64  36  60  160   If a student who prefers basketball is chosen at random, what is the probability that the student is a senior?
+
+- A) \(\frac{9}{16}\)
+- B) \(\frac{9}{40}\)
+- C) \(\frac{9}{20}\)
+- D) \(\frac{7}{16}\)
+
+**Answer:** A
+
+**Explanation:** &ldquo;Is chosen at random&rdquo; from a  specific group  means that group is the whole sample space. There are \(64\) students in that group, and \(36\) of them fit the question, so the probability is \(\frac{36}{64}=\frac{9}{16}\). Dividing by the grand total (\(160\)) or by the wrong row or column total are the two traps.
+
+### FP-062 · Probability and conditional probability · Hard · By hand · computed
+
+A clinic recorded whether 250 patients received a new treatment and whether their symptoms improved.     Improved  Did not improve  Total    Treatment  96  54  150    No treatment  52  48  100    Total  148  102  250   If one of the patients who received the treatment is chosen at random, what is the probability that the patient's symptoms improved?
+
+- A) \(\frac{16}{25}\)
+- B) \(\frac{48}{125}\)
+- C) \(\frac{24}{37}\)
+- D) \(\frac{9}{25}\)
+
+**Answer:** A
+
+**Explanation:** &ldquo;Is chosen at random&rdquo; from a  specific group  means that group is the whole sample space. There are \(150\) patients in that group, and \(96\) of them fit the question, so the probability is \(\frac{96}{150}=\frac{16}{25}\). Dividing by the grand total (\(250\)) or by the wrong row or column total are the two traps.
+
+### FP-063 · Probability and conditional probability · Very hard · By hand · computed
+
+A bakery tracked 300 orders by size and by whether they were picked up or delivered.     Pickup  Delivery  Total    Small  84  36  120    Medium  60  45  105    Large  21  54  75    Total  165  135  300   If one of the delivered orders is chosen at random, what is the probability that it is a large order?
+
+- A) \(\frac{2}{5}\)
+- B) \(\frac{9}{50}\)
+- C) \(\frac{18}{25}\)
+- D) \(\frac{3}{5}\)
+
+**Answer:** A
+
+**Explanation:** &ldquo;Is chosen at random&rdquo; from a  specific group  means that group is the whole sample space. There are \(135\) orders in that group, and \(54\) of them fit the question, so the probability is \(\frac{54}{135}=\frac{2}{5}\). Dividing by the grand total (\(300\)) or by the wrong row or column total are the two traps.
+
+### FP-064 · Probability and conditional probability · Very hard · By hand · computed
+
+A city surveyed 400 residents about whether they own a car and whether they use public transit at least once a week.     Uses transit weekly  Does not  Total    Owns a car  72  188  260    Does not own a car  98  42  140    Total  170  230  400   If a resident who uses transit weekly is chosen at random, what is the probability that the resident does not own a car?
+
+- A) \(\frac{49}{85}\)
+- B) \(\frac{49}{200}\)
+- C) \(\frac{7}{10}\)
+- D) \(\frac{36}{85}\)
+
+**Answer:** A
+
+**Explanation:** &ldquo;Is chosen at random&rdquo; from a  specific group  means that group is the whole sample space. There are \(170\) residents in that group, and \(98\) of them fit the question, so the probability is \(\frac{98}{170}=\frac{49}{85}\). Dividing by the grand total (\(400\)) or by the wrong row or column total are the two traps.
+
+### FP-071 · Two-variable data: models and scatterplots · Hard · By hand · computed
+
+A scatterplot shows the relationship between the hours studied and test score for a set of data. The line of best fit is \(y=2.4x+15\). One data point is \((10,41)\). What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?
+
+**Answer:** 2
+
+**Explanation:** Predicted: \(y=2.4(10)+15=39\). Residual: \(41-39=2\). A positive residual means the point lies above the line.
+
+### FP-072 · Two-variable data: models and scatterplots · Hard · By hand · computed
+
+A scatterplot shows the relationship between the age of a car, in years, and its resale value, in hundreds of dollars for a set of data. The line of best fit is \(y=-1.5x+80\). One data point is \((12,59)\). What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?
+
+**Answer:** -3
+
+**Explanation:** Predicted: \(y=-1.5(12)+80=62\). Residual: \(59-62=-3\). A negative residual means the point lies below the line.
+
+### FP-073 · Two-variable data: models and scatterplots · Hard · By hand · computed
+
+A scatterplot shows the relationship between the outdoor temperature and number of iced drinks sold per hour for a set of data. The line of best fit is \(y=0.8x+3.2\). One data point is \((25,21)\). What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?
+
+**Answer:** -11/5
+
+**Explanation:** Predicted: \(y=0.8(25)+3.2=23.2\). Residual: \(21-23.2=-2.2\). A negative residual means the point lies below the line.
+
+### FP-074 · Two-variable data: models and scatterplots · Hard · By hand · computed
+
+A scatterplot shows the relationship between the number of employees and weekly output for a set of data. The line of best fit is \(y=3.5x-4\). One data point is \((8,30)\). What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?
+
+**Answer:** 6
+
+**Explanation:** Predicted: \(y=3.5(8)-4=24\). Residual: \(30-24=6\). A positive residual means the point lies above the line.
+
+### FP-081 · Ratios, rates, proportional relationships, and units · Hard · By hand · computed
+
+A cleaning solution is mixed in the ratio of \(3\) parts concentrate to \(5\) parts water. How many liters of concentrate are needed to make \(24\) liters of the solution?
+
+**Answer:** 9
+
+**Explanation:** The ratio has \(3+5=8\) parts, and \(24\) liters divided into 8 parts is \(3\) liters per part. Concentrate is 3 parts: \(9\) liters. Using \(\frac35\) of 24 is the trap.
+
+### FP-082 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+
+A jar contains red and blue marbles in the ratio \(3:5\). After \(12\) red marbles are added, the ratio of red to blue marbles is \(1:1\). How many blue marbles are in the jar?
+
+**Answer:** 30
+
+**Explanation:** Let the jar start with \(3k\) red and \(5k\) blue. After adding 12 red: \(3k+12=5k\), so \(k=6\). There are \(5(6)=30\) blue marbles (and the number of blue marbles didn't change).
+
+### FP-083 · Ratios, rates, proportional relationships, and units · Hard · By hand · computed
+
+The ratio of boys to girls in a club is \(4:7\). There are \(18\) more girls than boys in the club. How many members does the club have?
+
+**Answer:** 66
+
+**Explanation:** With \(4k\) boys and \(7k\) girls, the difference is \(3k=18\), so \(k=6\). The club has \(4k+7k=11k=66\) members.
+
+### FP-084 · Ratios, rates, proportional relationships, and units · Hard · By hand · computed
+
+On a map, \(1\) centimeter represents \(2.5\) kilometers. Two towns are \(7.2\) centimeters apart on the map. What is the actual distance between the towns, in kilometers?
+
+**Answer:** 18
+
+**Explanation:** Each centimeter is \(2.5\) kilometers, so \(7.2\) centimeters is \(7.2\times2.5=18\) kilometers.
+
+### FP-091 · Inference from sample statistics and margin of error · Hard · By hand · computed
+
+A random sample of voters in a district found that \(38\%\) support a new library tax. The margin of error for this estimate is \(4\) percentage points. Which of the following is a plausible value for the percent of all voters in the district who support the tax?
+
+- A) \(31\%\)
+- B) \(35\%\)
+- C) \(43\%\)
+- D) \(45\%\)
+
+**Answer:** B
+
+**Explanation:** The plausible values run from \(38-4=34\) to \(38+4=42\). Only \(35\) falls in that interval. Values outside it aren't impossible, but they aren't supported by this sample.
+
+### FP-092 · Inference from sample statistics and margin of error · Hard · By hand · computed
+
+A random sample of adult women in a city was used to estimate their mean height as \(162\) centimeters, with a margin of error of \(3.5\) centimeters. Which of the following is a plausible value for the mean height, in centimeters, of all adult women in the city?
+
+- A) \(157\)
+- B) \(160\)
+- C) \(166\)
+- D) \(168\)
+
+**Answer:** B
+
+**Explanation:** The plausible values run from \(162-3.5=158.5\) to \(162+3.5=165.5\). Only \(160\) falls in that interval. Values outside it aren't impossible, but they aren't supported by this sample.
+
+### FP-093 · Inference from sample statistics and margin of error · Hard · By hand · computed
+
+Based on a random sample of students at a high school, the mean time spent on homework each night is estimated to be \(2.4\) hours, with a margin of error of \(0.3\) hours. Which of the following is a plausible value for the mean nightly homework time, in hours, of all students at the school?
+
+- A) \(2\)
+- B) \(2.2\)
+- C) \(2.8\)
+- D) \(3\)
+
+**Answer:** B
+
+**Explanation:** The plausible values run from \(2.4-0.3=2.1\) to \(2.4+0.3=2.7\). Only \(2.2\) falls in that interval. Values outside it aren't impossible, but they aren't supported by this sample.
+
+### FP-101 · One-variable data: distributions and measures of center and spread · Very hard · Desmos · computed
+
+List A: \(10, 20, 30, 40, 50\) List B: \(28, 29, 30, 31, 32\) Which statement correctly compares the standard deviations of the two lists?
+
+- A) The standard deviation of List A is greater.
+- B) The standard deviation of List B is greater.
+- C) The two lists have the same standard deviation.
+- D) The standard deviations can't be compared because the lists have different means.
+
+**Answer:** A
+
+**Explanation:** Standard deviation measures how far values typically are from the mean. List A's values are spread far from their mean, while List B's are bunched close to theirs. (The standard deviations are about \(14.14\) for List A and \(1.41\) for List B.) No calculation is needed on the test, just a look at the spread.
+
+### FP-102 · One-variable data: distributions and measures of center and spread · Very hard · Desmos · computed
+
+List A: \(5, 5, 5, 5, 9\) List B: \(1, 3, 5, 7, 9\) Which statement correctly compares the standard deviations of the two lists?
+
+- A) The standard deviation of List A is greater.
+- B) The standard deviation of List B is greater.
+- C) The two lists have the same standard deviation.
+- D) The standard deviations can't be compared because the lists have different means.
+
+**Answer:** B
+
+**Explanation:** Standard deviation measures how far values typically are from the mean. List B's values are spread out across its whole range, while most of List A's values are identical. (The standard deviations are about \(1.60\) for List A and \(2.83\) for List B.) No calculation is needed on the test, just a look at the spread.
+
+### FP-103 · One-variable data: distributions and measures of center and spread · Very hard · Desmos · computed
+
+List A: \(3, 7, 11, 15\) List B: \(103, 107, 111, 115\) Which statement correctly compares the standard deviations of the two lists?
+
+- A) The standard deviation of List A is greater.
+- B) The standard deviation of List B is greater.
+- C) The two lists have the same standard deviation.
+- D) The standard deviations can't be compared because the lists have different means.
+
+**Answer:** C
+
+**Explanation:** Standard deviation measures how far values typically are from the mean. List B is List A with 100 added to every value. Adding a constant shifts the data but doesn't change how spread out it is. (The standard deviations are about \(4.47\) for List A and \(4.47\) for List B.) No calculation is needed on the test, just a look at the spread.
+
+### FP-111 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
+
+A solid metal cube has edges of length \(4\) centimeters and a mass of \(691.2\) grams. What is the density of the metal, in grams per cubic centimeter?
+
+**Answer:** 54/5
+
+**Explanation:** The volume is \(4^3=64\) cubic centimeters. Density is mass divided by volume: \(\frac{691.2}{64}=10.8\) grams per cubic centimeter. Using \(4^2\) (the area of one face) is the trap.
+
+### FP-112 · Ratios, rates, proportional relationships, and units · Hard · By hand · computed
+
+A rectangular block of wood measures \(10\) centimeters by \(5\) centimeters by \(4\) centimeters. The wood has a density of \(0.6\) gram per cubic centimeter. What is the mass of the block, in grams?
+
+**Answer:** 120
+
+**Explanation:** The volume is \(10\times5\times4=200\) cubic centimeters, and mass is density times volume: \(0.6\times200=120\) grams.
+
+### FP-113 · Ratios, rates, proportional relationships, and units · Hard · By hand · computed
+
+A town has a population density of \(3{,}250\) people per square mile and an area of \(12\) square miles. What is the population of the town?
+
+**Answer:** 39000
+
+**Explanation:** Population is density times area: \(3{,}250\times12=39{,}000\) people.
+
+### FP-121 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+What is the median of the data set \(12, 7, 19, 4, 15, 7, 22, 10\)?
+
+**Answer:** 11
+
+**Explanation:** Put the values in order: \(4, 7, 7, 10, 12, 15, 19, 22\). With 8 values, the median is the mean of the 4th and 5th: \(\frac{10+12}{2}=11\). Taking the middle of the unsorted list is the trap.
+
+### FP-122 · One-variable data: distributions and measures of center and spread · Very hard · By hand · computed
+
+A data set consists of the values \(3, 8, 8, 9, 14, 15, 21\). If the value \(30\) is added to the data set, by how much does the median increase?
+
+**Answer:** 5/2
+
+**Explanation:** Before: 7 values, so the median is the 4th, \(9\). After: 8 values, so the median is the mean of the 4th and 5th, \(\frac{9+14}{2}=11.5\). The increase is \(2.5\). The size of the new value (30) doesn't matter, only that it's above the middle.
+
+### FP-123 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+What is the range of the data set \(31, 18, 45, 27, 9, 52, 40\)?
+
+**Answer:** 43
+
+**Explanation:** The range is the greatest value minus the least: \(52-9=43\).
+
+### FP-124 · One-variable data: distributions and measures of center and spread · Hard · By hand · computed
+
+For the data set \(2, 3, 3, 4, 13\), what is the mean minus the median?
+
+**Answer:** 2
+
+**Explanation:** The mean is \(\frac{25}{5}=5\) and the median (the middle value) is \(3\), so the difference is \(2\). The outlier 13 pulls the mean up but barely affects the median.
+
 ## Geometry and Trigonometry
 
 ### GEO-01 · Circles · Hard · By hand · computed
