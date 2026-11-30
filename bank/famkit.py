@@ -26,6 +26,12 @@ def T(v):
     return sp.latex(v)
 
 
+def N(v, fmt=None):
+    """A number to write after a minus sign or times sign: parenthesized only if negative."""
+    t = (fmt or T)(v)
+    return f"({t})" if sp.nsimplify(v) < 0 else t
+
+
 def D(v, places=None):
     """A terminating decimal in TeX (2.5, 0.75, 1{,}234.5)."""
     v = sp.nsimplify(v)

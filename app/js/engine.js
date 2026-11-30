@@ -14,7 +14,7 @@
   // take more than SLOW_FACTOR times this count as "slow" (only partly mastered).
   const TARGET_SEC = { 1: 60, 2: 90, 3: 120 };
   const SLOW_FACTOR = 1.3;
-  let DEFAULT_BASELINE = 740;     // most recent official SAT Math score (editable in the Parent area)
+  let DEFAULT_BASELINE = null;    // a new state has no official score; each student's own score is set when she's added
   let MODULE_SEC = 35 * 60;
   let MODULE_LEN = 22;
   // Per 22-question module. College Board: Algebra 13-15, Advanced Math 13-15, PSDA 5-7,
@@ -30,7 +30,7 @@
     m1: { 1: 6, 2: 10, 3: 6 },
     m2hard: { 1: 2, 2: 9, 3: 11 },
     m2std: { 1: 9, 2: 10, 3: 3 },
-    top: { 1: 0, 2: 8, 3: 14 },   // for students already scoring 700+: hard and very hard only
+    top: { 1: 0, 2: 8, 3: 14 },   // for students already near the top of the scale: hard and very hard only
     m1hard: { 1: 2, 2: 10, 3: 10 },   // "harder than the real test" full sections
   };
   // Share of each skill within its domain in College Board's Question Bank (all 2,095 math
@@ -48,6 +48,7 @@
   };
   // Focus sets: once a student has this many answers, practice can narrow to her weakest skills.
   const FOCUS_MIN_ANSWERS = 25;
+  const FOCUS_DOUBT = 1.2;      // see focusSkills
   // How far above the student's measured level practice aims (logits; 0.1 logit is about 10 points).
   const STRETCH = { level: 0, stretch: 0.2, max: 0.6 };
   let ROUTE_THRESHOLD = 14;       // correct answers in module 1 (of 22) to reach the harder module 2
@@ -127,7 +128,7 @@
       version: 1,
       name: "",
       settings: { calc: "always", pin: "", baseline: DEFAULT_BASELINE, challenge: "stretch" },
-      theta: scoreToTheta(DEFAULT_BASELINE),   // overall ability on the score scale
+      theta: scoreToTheta(DEFAULT_BASELINE ?? UNKNOWN_START),   // overall ability on the score scale
       skills: {},           // skill -> {theta, n, correct}
       items: {},            // question id -> {n, correct, last, lastCorrect, lastSlow, lastSecs, lastCalc}
       sessions: [],
@@ -273,8 +274,12 @@
     k = k || 3;
     if ((state.n || 0) < FOCUS_MIN_ANSWERS) return null;
     const inBank = new Set(questions.filter((q) => !state.disabled[q.id]).map((q) => q.skill));
+    // Rank by how weak each skill might be: a skill with only a few answers gets the benefit of
+    // the doubt toward "needs work", so a weak area that rarely comes up in regular sets is found
+    // early instead of after months. Once it has enough answers, its estimate speaks for itself.
     const cands = Object.entries(state.skills).filter(([sk, r]) => r.n >= 3 && inBank.has(sk))
-      .map(([sk]) => [sk, mastery(state, sk)]).sort((a, b) => a[1] - b[1]);
+      .map(([sk, r]) => [sk, mastery(state, sk), sigmoid(r.theta - B[2] - FOCUS_DOUBT / Math.sqrt(r.n))])
+      .sort((a, b) => a[2] - b[2]);
     return cands.length ? cands.slice(0, k).map(([sk, p]) => ({ skill: sk, mastery: p })) : null;
   }
 
@@ -519,7 +524,6 @@
     if (cfg.blueprint) { for (const k of Object.keys(BLUEPRINT)) delete BLUEPRINT[k]; Object.assign(BLUEPRINT, cfg.blueprint); }
     if (cfg.moduleLen) MODULE_LEN = cfg.moduleLen;
     if (cfg.moduleSec) MODULE_SEC = cfg.moduleSec;
-    if (cfg.baseline) DEFAULT_BASELINE = cfg.baseline;
     if ("sprShare" in cfg) SPR_SHARE = cfg.sprShare;
     if (cfg.order) ORDER = cfg.order;
     if (cfg.skillOrder) SKILL_ORDER = cfg.skillOrder;

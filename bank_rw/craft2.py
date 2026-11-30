@@ -40,13 +40,13 @@ WC(1, "Doctors had expected the new medication to work quickly, but its effects 
 WC(1, "The bakery's owner is known throughout the neighborhood as {B}: at the end of every day, she gives whatever bread is left to a shelter down the street.",
    ["generous", "cautious", "punctual", "secretive"],
    "&ldquo;generous&rdquo; matches the example after the colon, giving away her leftover bread every day.")
-WC(1, "Because the island's only bridge was closed for repairs expected to take about three months, residents had to rely on a {B} ferry service that the city set up for the summer months.",
+WC(1, "Because the island's only bridge was closed for repairs expected to take about three months, residents had to rely on a {B} ferry service that the local government set up for the summer months.",
    ["temporary", "historic", "luxurious", "private"],
    "&ldquo;temporary&rdquo; fits because the ferry was set up only for the summer, while the bridge was being repaired.")
 WC(1, "The vote on the downtown parking plan was closely watched. The mayor's plan received {B} support from the city council: all nine members voted for it, including several who usually oppose her proposals.",
    ["unanimous", "tentative", "partisan", "declining"],
    "&ldquo;unanimous&rdquo; is right because all nine members voted yes. &ldquo;Partisan&rdquo; would mean support from one side only, but even her usual opponents voted for it.")
-WC(2, "The historian's account of the battle is notably {B}: rather than praising either army, she presents the strengths and failures of both sides with equal care.",
+WC(2, "One historian's account of the battle is notably {B}: rather than praising either army, she presents the strengths and failures of both sides with equal care.",
    ["evenhanded", "sentimental", "fragmentary", "exaggerated"],
    "&ldquo;evenhanded&rdquo; matches the explanation after the colon: she treats both sides with equal care rather than favoring one.")
 WC(2, "Early reports predicted that the new bridge would cost about $40 million, but engineers later found these estimates to be far too {B}; by the time the bridge opened, its cost had passed $90 million.",
@@ -58,7 +58,7 @@ WC(2, "The scientist was careful not to {B} her results. In interviews, she desc
 WC(2, "Unlike her earlier novels, which sprawl across hundreds of pages and dozens of characters, the author's latest book is strikingly {B}: it follows a single family over a single weekend in fewer than 200 pages.",
    ["compact", "ambitious", "chaotic", "conventional"],
    "&ldquo;compact&rdquo; matches the contrast with the earlier novels that &ldquo;sprawl&rdquo; and the details after the colon: one family, one weekend, under 200 pages.")
-WC(2, "The biologists had proposed that this effect appears in all mammals. New data from more than a hundred species did not overturn the biologists' theory, but the data did {B} it, showing that the effect held only for animals living in cold climates.",
+WC(2, "New data from more than a hundred species did not overturn the team's theory, but the data did {B} it, showing that the effect held only for animals living in cold climates.",
    ["qualify", "confirm", "abandon", "popularize"],
    "&ldquo;qualify&rdquo; means to limit a claim, which is what the data did: the theory still stands, but only for cold-climate animals. &ldquo;Confirm&rdquo; misses the limit, and &ldquo;abandon&rdquo; contradicts &ldquo;did not overturn.&rdquo;")
 WC(2, "Some critics found the painter's use of color {B}, but others argued that the clashing oranges and purples were exactly what gave the work its energy.",
@@ -119,7 +119,7 @@ WN(2, "<p>The following text is from Henry David Thoreau's 1854 book <i>Walden</
    "Thoreau wanted to live thoughtfully, facing &ldquo;only the essential facts of life,&rdquo; so &ldquo;deliberately&rdquo; means &ldquo;with careful purpose&rdquo;. Nothing suggests he meant slowly or with intent to harm.")
 WN(3, "<p>The mayor's announcement of the new parking fees met with a reception that could only be described as cool: few people in the audience applauded, and several council members left the room before she had finished speaking.</p>",
    "cool", ["unenthusiastic", "breezy", "fashionable", "calm"],
-   "Little applause and people walking out show a lack of enthusiasm, so &ldquo;cool&rdquo; means &ldquo;unenthusiastic&rdquo;. &ldquo;Breezy&rdquo; means lighthearted, &ldquo;calm&rdquo; describes a mood rather than a reaction, and &ldquo;fashionable&rdquo; is slang.")
+   "Little applause and people walking out show a lack of enthusiasm, so &ldquo;cool&rdquo; means &ldquo;unenthusiastic&rdquo;. &ldquo;Breezy&rdquo; means lighthearted, &ldquo;calm&rdquo; (merely quiet or composed) misses the disapproval shown by people walking out, and &ldquo;fashionable&rdquo; is slang.")
 WN(3, "<p>The laboratory's new electron microscope can resolve structures only a few nanometers across, revealing details of the cell's machinery that earlier instruments blurred together.</p>",
    "resolve", ["distinguish", "settle", "decide", "dissolve"],
    "The microscope shows separate details that older instruments &ldquo;blurred together,&rdquo; so &ldquo;resolve&rdquo; means &ldquo;distinguish.&rdquo; &ldquo;Settle&rdquo; and &ldquo;decide&rdquo; are meanings used for problems or disputes.")
@@ -197,8 +197,8 @@ ST(3, "<p>The earliest known writing, which appeared in Mesopotamia more than 5,
     "To argue that the earliest writing was mainly used for poetry and religion",
     "To explain how archaeologists date ancient clay tablets",
     "To compare writing in Mesopotamia with writing in other early civilizations"],
-   "The text presents Schmandt-Besserat's theory that writing grew out of clay accounting tokens. The first sentence explicitly says early writing recorded goods, not poems or prayers.")
-ST(1, "<p>Last spring, the city built protected bicycle lanes along four of its busiest streets. In the six months that followed, the number of people cycling on those streets nearly doubled, and the number of crashes involving cyclists fell by about a third. City officials now plan to add protected lanes to ten more streets next year.</p>",
+   "The text presents Schmandt-Besserat's theory that writing grew out of clay accounting tokens. The text opens by saying that early writing recorded goods, not poems or prayers.")
+ST(1, "<p>Last spring, one city built protected bicycle lanes along four of its busiest streets. In the six months that followed, the number of people cycling on those streets nearly doubled, and the number of crashes involving cyclists fell by about a third. City officials now plan to add protected lanes to ten more streets next year.</p>",
    PURPOSE,
    ["To report the results of a city program and the city's plans to expand it",
     "To argue that cycling is safer than driving",
@@ -319,7 +319,7 @@ XT(2, "Some educators argue that because students now take notes on laptops, the
     "By agreeing that handwriting has no remaining purpose",
     "By arguing that laptops should be banned from all schools",
     "By claiming that typed notes are always more complete"],
-   "Text 2's study suggests handwriting helps students understand lectures, a reason to keep teaching it. It doesn't call for banning laptops, and it found typed notes were more word-for-word, not less complete, so it gives no reason to say typed notes are &ldquo;always more complete.&rdquo;")
+   "Text 2's study suggests handwriting helps students understand lectures, a reason to keep teaching it. It doesn't call for banning laptops, and Text 2 says nothing about which notes were more complete; its point favors handwriting, so it wouldn't respond by praising typed notes.")
 XT(3, "For most of the twentieth century, doctors believed that stomach ulcers were caused mainly by stress and excess stomach acid, and patients were treated with bland diets and antacids.",
    "In the early 1980s, Australian researchers Barry Marshall and Robin Warren reported that most ulcers were caused by a bacterium, <i>Helicobacter pylori</i>. To convince skeptical colleagues, Marshall drank a culture of the bacteria and developed stomach inflammation. Ulcers are now commonly cured with antibiotics, and the two researchers received the 2005 Nobel Prize in Physiology or Medicine.",
    X2.format("belief described"),

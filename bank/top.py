@@ -161,9 +161,9 @@ def _t17():
 
 Q(id="TOP-17", domain="ADV", skill=NF, diff=2, desmos=True,
   stem=r"An investment earns 4.5% interest, compounded annually. What is the least whole number of years after which the value of the investment will be at least double its initial value?",
-  choices=[r"\(14\)", r"\(15\)", r"\(16\)", r"\(22\)"], vals=[14, 15, 16, 22], answer="C", verify=_t17,
+  choices=[r"\(14\)", r"\(15\)", r"\(16\)", r"\(23\)"], vals=[14, 15, 16, 23], answer="C", verify=_t17,
   explain=r"Solve \(1.045^n\ge2\). \(1.045^{15}\approx1.935\), which is not yet double, and \(1.045^{16}\approx2.022\). So 16 years. "
-          r"(22 is the trap from \(100\div4.5\approx22.2\) rounded down, which ignores compounding.)",
+          r"(23 is the simple-interest answer: \(4.5\%\times23=103.5\%\). It ignores compounding.)",
   tip=r"Graph \(y=1.045^x\) and \(y=2\). They intersect at \(x\approx15.75\), so the first whole year is 16.")
 
 Q(id="TOP-21", domain="ADV", skill=NF, diff=2, desmos=False,

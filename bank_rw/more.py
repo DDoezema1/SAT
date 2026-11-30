@@ -23,7 +23,7 @@ Q(id="RW-M-01", domain="EXPR", skill="Transitions", diff=1, rule="transitions",
   explain="The tobacco plant is a specific case of the general claim that plants defend themselves with chemicals, so the relationship is example: &ldquo;For example,&rdquo;.")
 
 Q(id="RW-M-02", domain="EXPR", skill="Transitions", diff=1, rule="transitions",
-  passage=f"<p>An inspection found that the steel cables supporting the old river bridge had corroded far more quickly than engineers had predicted. {B} the city closed the bridge to heavy trucks until the cables could be replaced.</p>",
+  passage=f"<p>An inspection found that the steel cables supporting one city's old river bridge had corroded far more quickly than engineers had predicted. {B} the city closed the bridge to heavy trucks until the cables could be replaced.</p>",
   stem=TRANS, choices=["As a result,", "For instance,", "Nevertheless,", "Similarly,"], answer="A",
   explain="The corroded cables are the reason the bridge was closed to trucks. Cause, then effect: &ldquo;As a result,&rdquo;. &ldquo;Nevertheless&rdquo; would mean the city closed the bridge in spite of the corrosion.")
 
@@ -203,7 +203,7 @@ Q(id="RW-M-23", domain="SEC", skill="Boundaries", diff=3, rule="nonessential",
 
 # ====================================================================== Form, Structure, and Sense
 Q(id="RW-M-24", domain="SEC", skill="Form, Structure, and Sense", diff=1, rule="pronoun",
-  passage=f"<p>The city's symphony orchestra announced on Monday that {B} next season will include three new works by living composers, along with free concerts in neighborhood parks.</p>",
+  passage=f"<p>One city's symphony orchestra announced on Monday that {B} next season will include three new works by living composers, along with free concerts in neighborhood parks.</p>",
   stem=CONV, choices=["its", "their", "it's", "they're"], answer="A",
   explain="&ldquo;Orchestra&rdquo; is a single group, so the possessive pronoun is &ldquo;its&rdquo;. &ldquo;It's&rdquo; means &ldquo;it is,&rdquo; and &ldquo;their&rdquo; is plural.")
 

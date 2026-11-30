@@ -176,7 +176,7 @@ QT(2, "A city transit agency is replacing its diesel buses with electric ones. A
     "In 2023, the agency had 240 diesel buses and 85 electric buses.",
     "In both years, the agency had more diesel buses than electric buses."],
    "The claim has two parts: electric buses more than doubled (40 to 85) <i>and</i> diesel buses fell (310 to 240). Only the choice “Electric buses increased from 40 to 85,…” supports both.")
-QT(2, "Like many museums, the city history museum closed for several months in 2020 and then reopened gradually. It tracked its annual attendance. The museum's director claims that the largest one-year increase in attendance came between 2021 and 2022.",
+QT(2, "Like many museums, one city's history museum closed for several months in 2020 and then reopened gradually. It tracked its annual attendance. The museum's director claims that the largest one-year increase in attendance came between 2021 and 2022.",
    ["Year", "Attendance"], [["2019", "12,400"], ["2020", "3,100"], ["2021", "7,900"], ["2022", "13,200"], ["2023", "14,000"]], "director's claim",
    ["Attendance rose by 5,300 from 2021 to 2022, more than it rose from 2020 to 2021 (4,800) or from 2022 to 2023 (800).",
     "Attendance in 2022 was higher than in any earlier year.",

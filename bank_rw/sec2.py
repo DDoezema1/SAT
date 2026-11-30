@@ -34,7 +34,7 @@ S("clauses", BND, 3, "Some languages, such as Hawaiian, use only about a dozen d
   "The sentence <i>reports</i> what the studies asked; it isn't itself a question, so it ends with a period: &ldquo;it. The&rdquo;. A question mark is only for a direct question. The comma version is a splice, and no punctuation is a run-on.")
 
 # ------------------------------------------------------------------ however, therefore & lists
-S("however", BND, 2, "The renovation was the museum's largest in fifty years. The museum had planned to reopen its renovated west wing in ",
+S("however", BND, 2, "One museum had planned to reopen its renovated west wing, the result of its largest renovation in fifty years, in ",
   " delays in shipping the new display cases pushed the opening back to September.",
   ["May; however,", "May, however,", "May however", "May, however"],
   "&ldquo;May; however,&rdquo; is right: &ldquo;however&rdquo; can't join two complete sentences with commas alone, so a semicolon goes before it and a comma after. The comma versions are comma splices.")
@@ -121,7 +121,7 @@ S("possessive", BND, 2, "Halley's Comet passes close enough to the Sun to be see
   " expected to return in 2061.",
   ["it's", "its", "its'", "they're"],
   "&ldquo;it's&rdquo; (it is) is right: &ldquo;it is expected to return.&rdquo; &ldquo;Its&rdquo; is possessive, &ldquo;its'&rdquo; is never correct, and &ldquo;they're&rdquo; is plural.")
-S("possessive", BND, 2, "Agricultural researchers had waited years for a clear answer about the product. The two ",
+S("possessive", BND, 2, "Agricultural researchers had waited years for a clear answer about the product, and two independent studies finally tested it. The two ",
   " findings, published within a week of each other, reached opposite conclusions about whether the new fertilizer increased crop yields.",
   ["studies'", "study's", "studies", "studys'"],
   "&ldquo;studies'&rdquo; is the plural possessive: the findings belong to two studies. &ldquo;study's&rdquo; is singular, &ldquo;studies&rdquo; isn't possessive, and &ldquo;studys'&rdquo; misspells the plural.")
@@ -131,7 +131,7 @@ S("possessive", BND, 2, "Arctic terns migrate farther than any other animal, as 
   "&ldquo;tern's&rdquo; is the singular possessive: &ldquo;A single&rdquo; and &ldquo;its&rdquo; show there is one tern. &ldquo;terns'&rdquo; is plural, and &ldquo;terns&rdquo; isn't possessive.")
 
 # ------------------------------------------------------------------ subject-verb agreement
-S("agreement", FSS, 2, "The number of electric vehicles registered in the state ",
+S("agreement", FSS, 2, "The number of electric vehicles registered in one state ",
   " more than tripled since 2019, prompting officials to plan hundreds of new charging stations.",
   ["has", "have", "are", "were"],
   "&ldquo;has&rdquo; agrees with the subject, &ldquo;The number,&rdquo; which is singular. (&ldquo;Of electric vehicles&rdquo; is a prepositional phrase.) Note the difference: <i>the</i> number is singular, but &ldquo;<i>a</i> number of vehicles&rdquo; would be plural.")
@@ -139,7 +139,7 @@ S("agreement", FSS, 3, "The laboratory freezer had been working normally all wee
   " able to explain why the samples had changed color overnight.",
   ["were", "was", "has been", "is"],
   "&ldquo;were&rdquo; is right. With &ldquo;neither &hellip; nor,&rdquo; the verb agrees with the nearer subject, &ldquo;her two assistants,&rdquo; which is plural.")
-S("agreement", FSS, 3, "The collection of more than 4,000 handwritten recipes, many of them annotated by the cooks who used them over several generations, ",
+S("agreement", FSS, 3, "One library's collection of more than 4,000 handwritten recipes, many of them annotated by the cooks who used them over several generations, ",
   " now available to researchers through the library's digital archive.",
   ["is", "are", "were", "have been"],
   "&ldquo;is&rdquo; agrees with the subject, &ldquo;The collection,&rdquo; which is singular. &ldquo;Of &hellip; recipes&rdquo; and the long description between the commas don't change the subject. The plural nouns right before the blank are the trap.")
@@ -157,10 +157,10 @@ S("pronoun", FSS, 2, "After three years of fieldwork in the rainforest canopy, t
   " findings on the region's tree frogs in a leading biology journal.",
   ["its", "their", "it's", "they're"],
   "&ldquo;its&rdquo; is right: a team is a single group, so the possessive pronoun is singular. &ldquo;It's&rdquo; means &ldquo;it is,&rdquo; and &ldquo;their&rdquo; and &ldquo;they're&rdquo; are plural.")
-S("pronoun", FSS, 3, "After the architect met with the engineer to review the final drawings of the pedestrian bridge, ",
+S("pronoun", FSS, 3, "After the project's architect met with its structural engineer to review the final drawings of the pedestrian bridge, ",
   " recommended adding a second support tower near the riverbank.",
   ["the engineer", "she", "they", "it"],
-  "&ldquo;the engineer&rdquo; is the only clear choice. &ldquo;She&rdquo; could refer to either the architect or the engineer, &ldquo;they&rdquo; suggests both, and &ldquo;it&rdquo; would mean the bridge or the drawings.")
+  "&ldquo;the engineer&rdquo; is the only clear choice. &ldquo;She&rdquo; could refer to either the architect or the engineer, &ldquo;they&rdquo; has no plural antecedent (the two are named separately), so it's unclear who made the recommendation, and &ldquo;it&rdquo; would mean the bridge or the drawings.")
 S("pronoun", FSS, 2, "Honeybees regulate the temperature of the comb where their young develop. On hot days, worker bees cool the comb by fanning ",
   " wings, and on cold days they warm it by shivering their flight muscles.",
   ["their", "its", "it's", "there"],
@@ -171,7 +171,7 @@ S("tense", FSS, 2, "Since it was first protected under federal law in 1967, the 
   " recovered so dramatically that more than a million now live in Florida alone.",
   ["has", "had", "will have", "is"],
   "&ldquo;has&rdquo; fits &ldquo;Since&rdquo;: the recovery began in the past and continues to the present, so the present perfect, &ldquo;has recovered,&rdquo; is right; &ldquo;now live&rdquo; confirms that the result reaches the present. &ldquo;Had&rdquo; would place the whole recovery before some earlier past moment, &ldquo;will have&rdquo; is future, and &ldquo;is recovered&rdquo; changes the meaning.")
-S("tense", FSS, 2, "The miners survived on emergency supplies and food sent down a narrow borehole. In October 2010, rescuers in Chile finally pulled 33 miners to the surface. By then, the men ",
+S("tense", FSS, 2, "The miners survived on emergency supplies and food sent down a narrow borehole. In October 2010, rescuers finally pulled all 33 miners to the surface. By then, the men ",
   " trapped underground for 69 days.",
   ["had been", "have been", "are", "will be"],
   "&ldquo;had been&rdquo; is right: &ldquo;By then&rdquo; points to a moment in the past (the rescue), and the men's time underground came before it. An action completed before another past event takes the past perfect.")
@@ -189,7 +189,7 @@ S("modifier", FSS, 2, "Discovered in 1922 by the archaeologist Howard Carter and
   " more than 5,000 objects, including furniture, jewelry, and a solid gold coffin.",
   ["the tomb of Tutankhamun contained", "Howard Carter found that the tomb of Tutankhamun contained", "there were, in the tomb of Tutankhamun,", "the excavation team catalogued"],
   "&ldquo;the tomb of Tutankhamun contained&rdquo; is right. What was discovered in 1922? The tomb, so it must come right after the comma. Putting Carter or the excavation team there says <i>they</i> were discovered in 1922, and &ldquo;there were&rdquo; leaves the opening phrase with nothing to describe.")
-S("modifier", FSS, 2, "Having studied the monarch butterflies that spend the winter in central Mexico for decades, ",
+S("modifier", FSS, 2, "Having studied these overwintering monarchs for decades, ",
   " that logging in their mountain forests threatened the species.",
   ["biologist Lincoln Brower warned", "the threat that logging posed was clear to biologist Lincoln Brower,", "it was biologist Lincoln Brower's warning", "the forests, according to biologist Lincoln Brower, showed"],
   "&ldquo;biologist Lincoln Brower warned&rdquo; is right because Brower is the one who studied the butterflies, so his name must come right after the opening phrase. The other choices make the threat, a warning, or the forests the ones that studied the butterflies.")
@@ -208,7 +208,7 @@ S("verbform", FSS, 2, "The race was held on a cool, windless morning. The winner
   " the course in just over two hours.",
   ["finished", "finishing", "having finished", "to finish"],
   "&ldquo;finished&rdquo; gives the subject, &ldquo;The winner,&rdquo; a main verb. Without it the sentence is a fragment: &ldquo;finishing,&rdquo; &ldquo;having finished,&rdquo; and &ldquo;to finish&rdquo; can't be main verbs.")
-S("verbform", FSS, 3, "The city's new transportation plan aims to reduce traffic in the downtown core, to improve air quality near schools, and ",
+S("verbform", FSS, 1, "The city's new transportation plan aims to reduce traffic in the downtown core, to improve air quality near schools, and ",
   " more residents to walk or ride bicycles for short trips.",
   ["to encourage", "encouraging", "encourages", "it will encourage"],
   "&ldquo;to encourage&rdquo; keeps the list parallel: &ldquo;to reduce &hellip;, to improve &hellip;, and to encourage.&rdquo; Every item in a list must have the same form.")

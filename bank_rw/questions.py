@@ -230,7 +230,7 @@ Q(id="RW-EXP-02", domain="EXPR", skill="Transitions", diff=2, rule="transitions"
   explain="The study's finding contradicts the long-held assumption, so the relationship is contrast: &ldquo;However,&rdquo;.")
 
 Q(id="RW-EXP-03", domain="EXPR", skill="Transitions", diff=3, rule="transitions",
-  passage=f"<p>The city's new subway line opened two years late and cost nearly twice its original budget. {B} ridership in its first year exceeded projections by 40 percent, and city officials now describe the project as a success.</p>",
+  passage=f"<p>One city's new subway line opened two years late and cost nearly twice its original budget. {B} ridership in its first year exceeded projections by 40 percent, and city officials now describe the project as a success.</p>",
   stem=TRANS, choices=["Still,", "Consequently,", "For instance,", "Likewise,"], answer="A",
   explain="The sentence with the blank acknowledges the problems but presents a positive outcome despite them. That's a concession: &ldquo;Still,&rdquo;. The delays didn't <i>cause</i> high ridership, so &ldquo;Consequently&rdquo; is wrong.")
 
@@ -423,7 +423,7 @@ Q(id="RW-INF-02", domain="INFO", skill="Command of Evidence", diff=2, rule="evid
   explain="Only the mask finding shows crows telling apart particular faces <i>and</i> remembering a threat: they react to one face but not another, years later. The other findings are true facts about crows but don't involve recognizing humans.")
 
 Q(id="RW-INF-03", domain="INFO", skill="Command of Evidence", diff=3, rule="quant",
-  passage="<p>A student examining results from four community gardens in a city's pilot program claims that larger plots did not necessarily produce larger harvests.</p>"
+  passage="<p>A student examining results from four of the gardens in the city's pilot program claims that larger plots did not necessarily produce larger harvests.</p>"
           "<table class='data'><tr><th>Garden</th><th>Plot area (square meters)</th><th>Harvest (kilograms)</th></tr>"
           "<tr><td>A</td><td>40</td><td>120</td></tr><tr><td>B</td><td>55</td><td>210</td></tr>"
           "<tr><td>C</td><td>70</td><td>180</td></tr><tr><td>D</td><td>30</td><td>95</td></tr></table>",
@@ -506,7 +506,7 @@ Q(id="RW-INF-10", domain="INFO", skill="Central Ideas and Details", diff=2, rule
            "Pendulum clocks were the most accurate timekeeping devices of the eighteenth century.",
            "Harrison completed his fourth sea clock design in 1759."],
   answer="A",
-  explain="The text sets up a problem (longitude) and presents its solution (Harrison's accurate sea clocks). The choice “John Harrison's marine chronometers solved the long-standing…” covers both. The choices “Sailors in earlier centuries relied mainly on…” and “Harrison completed his fourth sea clock design…” are details, and the choice “Pendulum clocks were the most accurate timekeeping…” contradicts the text, since pendulum clocks failed at sea.")
+  explain="The text sets up a problem (longitude) and presents its solution (Harrison's accurate sea clocks). The choice “John Harrison's marine chronometers solved the long-standing…” covers both. The choices “Sailors in earlier centuries relied mainly on…” and “Harrison completed his fourth sea clock design…” are details, and the choice “Pendulum clocks were the most accurate timekeeping…” isn't supported: the text mentions pendulum clocks only to say they failed on rolling ships.")
 
 
 # ====================================================================== Calibration additions
@@ -515,7 +515,7 @@ Q(id="RW-INF-10", domain="INFO", skill="Central Ideas and Details", diff=2, rule
 # (purpose, inference, data) and verb tense/form items.
 
 Q(id="RW-CRF-09", domain="CRAFT", skill="Words in Context", diff=2, rule="wordsincontext",
-  passage=f"<p>Although the new documentary covers the composer's entire career, it devotes the most attention to her early years in Havana, a period that earlier biographers had largely {B} in favor of her later international fame.</p>",
+  passage=f"<p>Although a new documentary covers the composer's entire career, it devotes the most attention to her early years in Havana, a period that earlier biographers had largely {B} in favor of her later international fame.</p>",
   stem=WORD, choices=["emphasized", "overlooked", "celebrated", "fabricated"], answer="B",
   explain="&ldquo;In favor of her later international fame&rdquo; tells you earlier biographers focused elsewhere, so they paid little attention to the early years: &ldquo;overlooked&rdquo;. &ldquo;Emphasized&rdquo; and &ldquo;celebrated&rdquo; reverse the logic, and nothing suggests anyone made anything up.")
 

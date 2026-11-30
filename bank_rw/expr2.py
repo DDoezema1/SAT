@@ -34,7 +34,7 @@ TR(1, "To make sourdough bread, a baker first mixes flour and water with a spoon
 TR(2, "The new library branch offers free evening classes in computer skills for adults.", "it lends laptops and wireless hotspots to residents who don't have internet access at home.",
    ["In addition,", "In contrast,", "Consequently,", "For example,"],
    "&ldquo;In addition,&rdquo; fits because lending laptops is a second, separate service, not an example of the classes or a result of them.")
-TR(2, "The documentary runs nearly three hours, and its slow opening scenes test the viewer's patience.", "critics agree that its final hour, which follows the climbers' last push to the summit, is among the most gripping footage ever filmed on a mountain.",
+TR(2, "A new documentary about a mountaineering expedition runs nearly three hours, and its slow opening scenes test the viewer's patience.", "critics agree that its final hour, which follows the climbers' last push to the summit, is among the most gripping footage ever filmed on a mountain.",
    ["Still,", "Therefore,", "Similarly,", "For instance,"],
    "&ldquo;Still,&rdquo; fits because the sentence with the blank praises the film despite the drawbacks just mentioned: concession. The drawbacks don't cause the praise, so &ldquo;Therefore&rdquo; is wrong.")
 TR(2, "The poet's later work is marked by extreme economy.", "her poems from that period rarely run longer than ten lines, and many contain only a few words per line.",
@@ -69,7 +69,7 @@ TR(2, "Many scholars long assumed that the medieval Norse settlers of Greenland 
    "&ldquo;However,&rdquo; fits because the new evidence challenges the old assumption: contrast. It doesn't add to the assumption or follow from it.")
 TR(3, "An evaluation found that the new reading program helped some students much more than others.", "students who began the year reading below grade level improved twice as much as students who began at or above grade level.",
    ["Specifically,", "Nevertheless,", "In contrast,", "Meanwhile,"],
-   "&ldquo;Specifically,&rdquo; fits because the sentence with the blank gives the details of the general finding (which students gained more). &ldquo;In contrast&rdquo; is tempting because two groups are compared, but the sentence as a whole elaborates on the first one rather than opposing it.")
+   "&ldquo;Specifically,&rdquo; fits because the sentence with the blank gives the details of the general finding (which students gained more). &ldquo;In contrast&rdquo; is tempting because two groups are compared, but the sentence as a whole elaborates on the sentence before it rather than opposing it.")
 TR(3, "The first smallpox vaccinations, given in the late 1790s, were crude by modern standards and occasionally caused serious infections.", "they saved so many lives that vaccination spread across Europe within a few years.",
    ["Even so,", "Therefore,", "In other words,", "For example,"],
    "&ldquo;Even so,&rdquo; fits because vaccination spread despite its problems: concession. The problems didn't cause the spread, so &ldquo;Therefore&rdquo; is wrong.")
@@ -112,7 +112,7 @@ TR(3, "Unlike most metals, gold does not react with oxygen, so it does not tarni
 TR(2, "Cycling to work saves commuters money on gas and parking.", "regular cycling lowers a person's risk of heart disease.",
    ["Moreover,", "Instead,", "Thus,", "However,"],
    "&ldquo;Moreover,&rdquo; fits because the sentence with the blank adds another benefit of cycling: addition.")
-TR(3, "The engineers tested more than a dozen designs for the solar car's body, adjusting its shape after each round of wind tunnel tests.", "they chose a teardrop-shaped design that produced the least air resistance.",
+TR(1, "The engineers tested more than a dozen designs for the solar car's body, adjusting its shape after each round of wind tunnel tests.", "they chose a teardrop-shaped design that produced the least air resistance.",
    ["Ultimately,", "For example,", "Similarly,", "In contrast,"],
    "&ldquo;Ultimately,&rdquo; fits because the sentence with the blank gives the final outcome of a long process.")
 TR(2, "The museum's new wing is undeniably beautiful, with soaring ceilings and walls of glass.", "visitors have complained that the new galleries are hard to find from the main entrance.",

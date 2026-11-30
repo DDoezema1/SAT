@@ -47,8 +47,8 @@ const MATH = "satMathPractice.v1";
   await page.goto(url);
   await page.waitForSelector(".welcome");
   await page.fill("#nsName", "Student A");
-  await page.fill("#nsMath", "740");
-  await page.fill("#nsRW", "700");
+  await page.fill("#nsMath", "750");
+  await page.fill("#nsRW", "690");
   await page.click("#nsAdd");
   await page.waitForSelector("#fullBtn");
 

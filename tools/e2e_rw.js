@@ -48,8 +48,8 @@ const server = http.createServer((req, res) => {
   await page.waitForSelector(".welcome");
   assert.strictEqual(await page.locator("#profSel").count(), 0);
   await page.fill("#nsName", "Test Student");
-  await page.fill("#nsMath", "740");
-  await page.fill("#nsRW", "700");
+  await page.fill("#nsMath", "750");
+  await page.fill("#nsRW", "690");
   await page.click("#nsAdd");
   await page.waitForSelector("#profSel");
   assert.strictEqual(await page.locator(".subjtabs a").count(), 2);

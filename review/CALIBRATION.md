@@ -15,7 +15,7 @@ This compares the app with College Board's published specifications for the digi
 | Module 2 still mixes easy, medium, and hard questions, with average difficulty set by Module 1 performance | Same design | ✅ matches. Harder vs. standard Module 2 average difficulty differs by 0.57 on the app's 1–3 scale (minimum 0.55 over 200 draws) |
 | Desmos graphing calculator available on every math question; College Board notes that some questions are better done without a calculator | Same; questions tagged "Desmos" or "By hand" | ✅ matches |
 | Some (not all) math questions are set in real-world contexts | Mix of context and pure-math items | ✅ matches |
-| Official difficulty labels: Easy / Medium / Hard | Medium / Hard / Very hard | ⚠️ Intentional: the app's scale is shifted up for a 700+ student. Its "Medium" ≈ official Medium; its "Hard" and "Very hard" split the official Hard band |
+| Official difficulty labels: Easy / Medium / Hard | Medium / Hard / Very hard | ⚠️ Intentional: the app's scale is shifted up for a student aiming at the top score band. Its "Medium" ≈ official Medium; its "Hard" and "Very hard" split the official Hard band |
 
 ## Reading & Writing
 
@@ -68,7 +68,7 @@ Every new math question passes the computer check (a planted wrong key was caugh
 
 ## A second student and full Reading & Writing sections
 
-The original bank was tuned for a 740 math / 700 Reading & Writing student. Two gaps showed up for a student who is just starting:
+The original bank was tuned for a student already scoring near the top of the scale. Two gaps showed up for a student who is just starting:
 
 | Gap | Before | Now |
 |---|---|---|
@@ -77,7 +77,7 @@ The original bank was tuned for a 740 math / 700 Reading & Writing student. Two 
 | R&W Medium grammar | 1 question | 7 |
 | Full R&W section | Not offered | Two 27-question modules with the official 7 / 7 / 7 / 6 domain blueprint, tested across 20 builds without repeats |
 
-The Placement Check uses the same question difficulty scale as everything else. In simulation (200 students at each of five levels from 550 to 740), 80% of estimates land within 90 points of the true level. The average is on target up to 650 and runs 15–20 points low at 700–740, where a 12-question check runs out of harder questions to tell students apart.
+The Placement Check uses the same question difficulty scale as everything else. In simulation (200 students at each of five levels from 550 to 750), 80% of estimates land within 90 points of the true level. The average is on target up to 650 and runs 15–20 points low at 700–740, where a 12-question check runs out of harder questions to tell students apart.
 
 ## Several full-length tests
 

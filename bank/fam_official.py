@@ -8,7 +8,7 @@ choosing a model type from a description. Every answer is re-derived independent
 import sympy as sp
 from sympy import Rational as R, Eq, solve, Line, Point
 
-from .famkit import F, T, A, D, lin, quad, pick, letter_of, x, y as y_
+from .famkit import F, T, A, D, N, lin, quad, pick, letter_of, x, y as y_
 
 SKLF = "Linear functions"
 SKLE = "Linear equations in two variables"
@@ -33,10 +33,12 @@ for (a, b, xs, ask, diff) in [(R(5, 2), -7, [-2, 4, 10], "a+b", 2), (-3, 22, [1,
       stem=r"For the linear function \(f\), the table shows three values of \(x\) and their corresponding values of \(f(x)\)." + table(xs, ys) + q,
       answer=A(ans),
       verify=(lambda xs=xs, ys=ys, ask=ask: (lambda ln: (lambda m, c: m + c if ask == "a+b" else m * 20 + c)(ln.slope, ln.intersection(Line(Point(0, 0), Point(0, 1)))[0].y))(Line(Point(xs[0], ys[0]), Point(xs[2], ys[2])))),
-      explain=rf"The slope is \(a=\frac{{{T(ys[1])}-({T(ys[0])})}}{{{xs[1]}-({xs[0]})}}={T(a)}\). Substitute a point: \({T(ys[0])}={T(a)}({xs[0]})+b\), so \(b={T(b)}\). "
-              + (rf"Then \(a+b={T(a)}+({T(b)})={T(ans)}\)." if ask == "a+b" else rf"Then \(f(20)={T(a)}(20)+({T(b)})={T(ans)}\).")
+      explain=rf"Write \(f(x)=ax+b\). The slope is \(a=\frac{{{T(ys[1])}-{N(ys[0])}}}{{{xs[1]}-{N(xs[0])}}}={T(a)}\). Substitute a point: \({T(ys[0])}={T(a)}({xs[0]})+b\), so \(b={T(b)}\). "
+              + (rf"Then \(a+b={T(a)}+{N(b)}={T(ans)}\)." if ask == "a+b" else rf"Then \(f(20)={T(a)}(20)+{N(b)}={T(ans)}\).")
               + r" Check the third row to make sure the equation fits every point.",
-      tip=r"Enter the table in Desmos and type <code>y_1 ~ a x_1 + b</code>; Desmos reports \(a\) and \(b\) (a fraction such as \(-\frac43\) appears as a decimal, \(-1.33333\)).")
+      tip=(r"Enter the table in Desmos and type <code>y_1 ~ a x_1 + b</code>; Desmos reports \(a\) and \(b\)"
+           + (r" (a fraction such as \(-\frac43\) appears as a decimal, \(-1.33333\))" if sp.nsimplify(a).q != 1 else "")
+           + (r". Then type <code>a+b</code>." if ask == "a+b" else r". Then type <code>20a+b</code>.")))
 
 # ---------------------------------------------------------------- Linear functions: linear model between two years, rounded
 for (thing, unit, y1, v1, y2, v2, y3, diff) in [("the population of a city", "thousand", 1995, 64, 2015, 231, 2020, 2),
@@ -73,7 +75,7 @@ for (p1, p2) in [((0, -3), (6, 21)), ((5, 17), (8, 26)), ((-3, 11), (5, -5))]:
       stem=rf"In the \(xy\)-plane, the graph of the linear function \(f\) contains the points \(({p1[0]},{p1[1]})\) and \(({p2[0]},{p2[1]})\). Which equation defines \(f\)?",
       choices=[rf"\(f(x)={lin(a, b)}\)" for a, b in opts], vals=vals, answer="A",
       verify=(lambda p1=p1, p2=p2: (lambda ln: ln.slope * x + ln.intersection(Line(Point(0, 0), Point(0, 1)))[0].y)(Line(Point(*p1), Point(*p2)))),
-      explain=rf"The slope is \(\frac{{{p2[1]}-({p1[1]})}}{{{p2[0]}-({p1[0]})}}={T(m)}\), and substituting \(({p1[0]},{p1[1]})\) gives \(b={T(c)}\): \(f(x)={lin(m, c)}\). Check: \(f({p2[0]})={T(m * p2[0] + c)}\) ✓.",
+      explain=rf"The slope is \(\frac{{{p2[1]}-{N(p1[1])}}}{{{p2[0]}-{N(p1[0])}}}={T(m)}\), and substituting \(({p1[0]},{p1[1]})\) gives \(b={T(c)}\): \(f(x)={lin(m, c)}\). Check: \(f({p2[0]})={T(m * p2[0] + c)}\) ✓.",
       tip=r"Plot the two points and each choice; only the right line passes through both.")
 
 # ---------------------------------------------------------------- Linear functions: translated table

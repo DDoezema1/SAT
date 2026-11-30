@@ -614,7 +614,7 @@ A hiker descends a mountain trail at a constant rate. She is at an elevation of 
 
 **Answer:** D
 
-**Explanation:** The rate of change is \(\frac{1{,}900-2{,}250}{40-15}=-14\) per minute. From \(15\) to \(0\) is \(-15\) minutes, so the value changes by \(-15\times(-14)=210\): \(2{,}250+(210)=2{,}460\).
+**Explanation:** The rate of change is \(\frac{1{,}900-2{,}250}{40-15}=-14\) per minute. From \(15\) to \(0\) is \(-15\) minutes, so the value changes by \(-15\times(-14)=210\): \(2{,}250+210=2{,}460\).
 
 ### FA-034 · Linear functions · Hard · Desmos · computed
 
@@ -627,7 +627,7 @@ The balance in a savings account increases by the same amount each month. The ba
 
 **Answer:** C
 
-**Explanation:** The rate of change is \(\frac{1{,}640-1{,}310}{10-4}=55\) per month. From \(4\) to \(18\) is \(14\) months, so the value changes by \(14\times(55)=770\): \(1{,}310+(770)=2{,}080\).
+**Explanation:** The rate of change is \(\frac{1{,}640-1{,}310}{10-4}=55\) per month. From \(4\) to \(18\) is \(14\) months, so the value changes by \(14\times55=770\): \(1{,}310+770=2{,}080\).
 
 ### FA-041 · Linear functions · Hard · Desmos · computed
 
@@ -679,7 +679,7 @@ In the \(xy\)-plane, a line passes through the points \((-2,7)\) and \((4,-2)\).
 
 **Answer:** C
 
-**Explanation:** The slope is \(\frac{-2-(7)}{4-(-2)}=-\frac{3}{2}\), so the line is \(y-(7)=-\frac{3}{2}(x-(-2))\). Set \(y=0\) and solve: \(x=\frac{8}{3}\).
+**Explanation:** The slope is \(\frac{-2-7}{4-(-2)}=-\frac{3}{2}\), so the line is \(y-7=-\frac{3}{2}(x+2)\). Set \(y=0\): \(-7=-\frac{3}{2}(x+2)\), so \(x+2=\frac{14}{3}\) and \(x=\frac{8}{3}\).
 
 ### FA-052 · Linear equations in two variables · Hard · Desmos · computed
 
@@ -692,7 +692,7 @@ In the \(xy\)-plane, a line passes through the points \((1,-3)\) and \((6,7)\). 
 
 **Answer:** D
 
-**Explanation:** The slope is \(\frac{7-(-3)}{6-(1)}=2\), so the line is \(y-(-3)=2(x-(1))\). Set \(y=0\) and solve: \(x=\frac{5}{2}\).
+**Explanation:** The slope is \(\frac{7-(-3)}{6-1}=2\), so the line is \(y+3=2(x-1)\). Set \(y=0\): \(3=2(x-1)\), so \(x-1=\frac{3}{2}\) and \(x=\frac{5}{2}\).
 
 ### FA-053 · Linear equations in two variables · Hard · Desmos · computed
 
@@ -705,7 +705,7 @@ In the \(xy\)-plane, a line passes through the points \((-5,-4)\) and \((3,2)\).
 
 **Answer:** C
 
-**Explanation:** The slope is \(\frac{2-(-4)}{3-(-5)}=\frac{3}{4}\), so the line is \(y-(-4)=\frac{3}{4}(x-(-5))\). Set \(y=0\) and solve: \(x=\frac{1}{3}\).
+**Explanation:** The slope is \(\frac{2-(-4)}{3-(-5)}=\frac{3}{4}\), so the line is \(y+4=\frac{3}{4}(x+5)\). Set \(y=0\): \(4=\frac{3}{4}(x+5)\), so \(x+5=\frac{16}{3}\) and \(x=\frac{1}{3}\).
 
 ### FA-054 · Linear equations in two variables · Hard · Desmos · computed
 
@@ -718,7 +718,7 @@ In the \(xy\)-plane, a line passes through the points \((2,9)\) and \((8,5)\). W
 
 **Answer:** D
 
-**Explanation:** The slope is \(\frac{5-(9)}{8-(2)}=-\frac{2}{3}\), so the line is \(y-(9)=-\frac{2}{3}(x-(2))\). Set \(y=0\) and solve: \(x=\frac{31}{2}\).
+**Explanation:** The slope is \(\frac{5-9}{8-2}=-\frac{2}{3}\), so the line is \(y-9=-\frac{2}{3}(x-2)\). Set \(y=0\): \(-9=-\frac{2}{3}(x-2)\), so \(x-2=\frac{27}{2}\) and \(x=\frac{31}{2}\).
 
 ### FA-061 · Linear equations in two variables · Very hard · By hand · computed
 
@@ -731,7 +731,7 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(3x-4y=7\) a
 
 **Answer:** D
 
-**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{3}{4}x-\frac{7}{4}\), so its slope is \(\frac{3}{4}\). A perpendicular line has the negative reciprocal slope, \(-\frac{4}{3}\). Through \((6,-1)\): \(y-(-1)=-\frac{4}{3}(x-(6))\), and at \(x=0\), \(y=-1-(-\frac{4}{3})(6)=7\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{3}{4}x-\frac{7}{4}\), so its slope is \(\frac{3}{4}\). A perpendicular line has the negative reciprocal slope, \(-\frac{4}{3}\). Through \((6,-1)\): \(y+1=-\frac{4}{3}(x-6)\), and at \(x=0\), \(y=-1-(-\frac{4}{3})\cdot6=7\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
 ### FA-062 · Linear equations in two variables · Very hard · By hand · computed
 
@@ -744,7 +744,7 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(2x+5y=10\) 
 
 **Answer:** D
 
-**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{2}{5}x+2\), so its slope is \(-\frac{2}{5}\). A perpendicular line has the negative reciprocal slope, \(\frac{5}{2}\). Through \((-4,3)\): \(y-(3)=\frac{5}{2}(x-(-4))\), and at \(x=0\), \(y=3-(\frac{5}{2})(-4)=13\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{2}{5}x+2\), so its slope is \(-\frac{2}{5}\). A perpendicular line has the negative reciprocal slope, \(\frac{5}{2}\). Through \((-4,3)\): \(y-3=\frac{5}{2}(x+4)\), and at \(x=0\), \(y=3-\frac{5}{2}\cdot(-4)=13\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
 ### FA-063 · Linear equations in two variables · Very hard · By hand · computed
 
@@ -757,7 +757,7 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(5x+2y=-8\) 
 
 **Answer:** B
 
-**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{5}{2}x-4\), so its slope is \(-\frac{5}{2}\). A perpendicular line has the negative reciprocal slope, \(\frac{2}{5}\). Through \((10,1)\): \(y-(1)=\frac{2}{5}(x-(10))\), and at \(x=0\), \(y=1-(\frac{2}{5})(10)=-3\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{5}{2}x-4\), so its slope is \(-\frac{5}{2}\). A perpendicular line has the negative reciprocal slope, \(\frac{2}{5}\). Through \((10,1)\): \(y-1=\frac{2}{5}(x-10)\), and at \(x=0\), \(y=1-\frac{2}{5}\cdot10=-3\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
 ### FA-064 · Linear equations in two variables · Very hard · By hand · computed
 
@@ -770,7 +770,7 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(x-3y=6\) an
 
 **Answer:** D
 
-**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{1}{3}x-2\), so its slope is \(\frac{1}{3}\). A perpendicular line has the negative reciprocal slope, \(-3\). Through \((2,-5)\): \(y-(-5)=-3(x-(2))\), and at \(x=0\), \(y=-5-(-3)(2)=1\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
+**Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{1}{3}x-2\), so its slope is \(\frac{1}{3}\). A perpendicular line has the negative reciprocal slope, \(-3\). Through \((2,-5)\): \(y+5=-3(x-2)\), and at \(x=0\), \(y=-5-(-3)\cdot2=1\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
 ### FA-071 · Systems of two linear equations in two variables · Hard · Desmos · computed
 
@@ -1108,7 +1108,7 @@ For the linear function \(f\), the table shows three values of \(x\) and their c
 
 **Answer:** -9/2
 
-**Explanation:** The slope is \(a=\frac{3-(-12)}{4-(-2)}=\frac{5}{2}\). Substitute a point: \(-12=\frac{5}{2}(-2)+b\), so \(b=-7\). Then \(a+b=\frac{5}{2}+(-7)=-\frac{9}{2}\). Check the third row to make sure the equation fits every point.
+**Explanation:** Write \(f(x)=ax+b\). The slope is \(a=\frac{3-(-12)}{4-(-2)}=\frac{5}{2}\). Substitute a point: \(-12=\frac{5}{2}(-2)+b\), so \(b=-7\). Then \(a+b=\frac{5}{2}+(-7)=-\frac{9}{2}\). Check the third row to make sure the equation fits every point.
 
 ### FA-152 · Linear functions · Hard · Desmos · computed
 
@@ -1116,7 +1116,7 @@ For the linear function \(f\), the table shows three values of \(x\) and their c
 
 **Answer:** -38
 
-**Explanation:** The slope is \(a=\frac{7-(19)}{5-(1)}=-3\). Substitute a point: \(19=-3(1)+b\), so \(b=22\). Then \(f(20)=-3(20)+(22)=-38\). Check the third row to make sure the equation fits every point.
+**Explanation:** Write \(f(x)=ax+b\). The slope is \(a=\frac{7-19}{5-1}=-3\). Substitute a point: \(19=-3(1)+b\), so \(b=22\). Then \(f(20)=-3(20)+22=-38\). Check the third row to make sure the equation fits every point.
 
 ### FA-153 · Linear functions · Hard · Desmos · computed
 
@@ -1124,7 +1124,7 @@ For the linear function \(f\), the table shows three values of \(x\) and their c
 
 **Answer:** 23/3
 
-**Explanation:** The slope is \(a=\frac{5-(17)}{3-(-6)}=-\frac{4}{3}\). Substitute a point: \(17=-\frac{4}{3}(-6)+b\), so \(b=9\). Then \(a+b=-\frac{4}{3}+(9)=\frac{23}{3}\). Check the third row to make sure the equation fits every point.
+**Explanation:** Write \(f(x)=ax+b\). The slope is \(a=\frac{5-17}{3-(-6)}=-\frac{4}{3}\). Substitute a point: \(17=-\frac{4}{3}(-6)+b\), so \(b=9\). Then \(a+b=-\frac{4}{3}+9=\frac{23}{3}\). Check the third row to make sure the equation fits every point.
 
 ### FA-154 · Linear functions · Hard · Desmos · computed
 
@@ -1132,7 +1132,7 @@ For the linear function \(f\), the table shows three values of \(x\) and their c
 
 **Answer:** 109
 
-**Explanation:** The slope is \(a=\frac{11-(-10)}{6-(3)}=7\). Substitute a point: \(-10=7(3)+b\), so \(b=-31\). Then \(f(20)=7(20)+(-31)=109\). Check the third row to make sure the equation fits every point.
+**Explanation:** Write \(f(x)=ax+b\). The slope is \(a=\frac{11-(-10)}{6-3}=7\). Substitute a point: \(-10=7(3)+b\), so \(b=-31\). Then \(f(20)=7(20)+(-31)=109\). Check the third row to make sure the equation fits every point.
 
 ### FA-161 · Linear functions · Hard · Desmos · computed
 
@@ -1208,7 +1208,7 @@ In the \(xy\)-plane, the graph of the linear function \(f\) contains the points 
 
 **Answer:** A
 
-**Explanation:** The slope is \(\frac{21-(-3)}{6-(0)}=4\), and substituting \((0,-3)\) gives \(b=-3\): \(f(x)=4x-3\). Check: \(f(6)=21\) ✓.
+**Explanation:** The slope is \(\frac{21-(-3)}{6-0}=4\), and substituting \((0,-3)\) gives \(b=-3\): \(f(x)=4x-3\). Check: \(f(6)=21\) ✓.
 
 ### FA-182 · Linear functions · Medium · Desmos · computed
 
@@ -1221,7 +1221,7 @@ In the \(xy\)-plane, the graph of the linear function \(f\) contains the points 
 
 **Answer:** A
 
-**Explanation:** The slope is \(\frac{26-(17)}{8-(5)}=3\), and substituting \((5,17)\) gives \(b=2\): \(f(x)=3x+2\). Check: \(f(8)=26\) ✓.
+**Explanation:** The slope is \(\frac{26-17}{8-5}=3\), and substituting \((5,17)\) gives \(b=2\): \(f(x)=3x+2\). Check: \(f(8)=26\) ✓.
 
 ### FA-183 · Linear functions · Medium · Desmos · computed
 
@@ -1234,7 +1234,7 @@ In the \(xy\)-plane, the graph of the linear function \(f\) contains the points 
 
 **Answer:** A
 
-**Explanation:** The slope is \(\frac{-5-(11)}{5-(-3)}=-2\), and substituting \((-3,11)\) gives \(b=5\): \(f(x)=-2x+5\). Check: \(f(5)=-5\) ✓.
+**Explanation:** The slope is \(\frac{-5-11}{5-(-3)}=-2\), and substituting \((-3,11)\) gives \(b=5\): \(f(x)=-2x+5\). Check: \(f(5)=-5\) ✓.
 
 ### FA-191 · Linear functions · Very hard · Desmos · computed
 
@@ -1844,11 +1844,11 @@ An investment earns 4.5% interest, compounded annually. What is the least whole 
 - A) \(14\)
 - B) \(15\)
 - C) \(16\)
-- D) \(22\)
+- D) \(23\)
 
 **Answer:** C
 
-**Explanation:** Solve \(1.045^n\ge2\). \(1.045^{15}\approx1.935\), which is not yet double, and \(1.045^{16}\approx2.022\). So 16 years. (22 is the trap from \(100\div4.5\approx22.2\) rounded down, which ignores compounding.)
+**Explanation:** Solve \(1.045^n\ge2\). \(1.045^{15}\approx1.935\), which is not yet double, and \(1.045^{16}\approx2.022\). So 16 years. (23 is the simple-interest answer: \(4.5\%\times23=103.5\%\). It ignores compounding.)
 
 ### TOP-21 · Nonlinear functions · Hard · By hand · computed
 
@@ -4494,7 +4494,7 @@ A right circular cone has a volume of \(96\pi\) cubic centimeters and a height o
 
 **Answer:** B
 
-**Explanation:** \(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). Leaving out the \(\frac13\) gives \(r=\sqrt{12}\).
+**Explanation:** \(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). \(36\) is \(r^2\) (forgetting the square root), and \(12\) comes from leaving out the \(\frac13\) and also forgetting the square root.
 
 ### FG-071 · Lines, angles, and triangles · Medium · By hand · computed
 

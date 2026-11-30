@@ -31,7 +31,7 @@ Rename or remove students in the Parent area. Progress that was in the browser b
 - As she improves, the focus areas move on to whatever is weakest next.
 
 **How difficulty adapts to each student.** The app keeps a running estimate of each student's level in every skill, updated after every answer, with recent answers counting most.
-- **Timed sets:** each domain's difficulty follows her level in that domain. A strong Algebra student gets harder Algebra questions even while her Geometry questions stay a step easier, and a 740 student gets almost only Hard and Very hard questions.
+- **Timed sets:** each domain's difficulty follows her level in that domain. A strong Algebra student gets harder Algebra questions even while her Geometry questions stay a step easier, and a student near the top of the scale gets almost only Hard and Very hard questions.
 - **Adaptive Practice:** picks one question at a time from her weakest skills, at a difficulty just above her level in that skill.
 - **The Challenge setting** in the Parent area sets how far above her level both aim: at her level, a little above (the default), or well above. Pace is either SAT pace (1:35 per question) or **speed training** (1:20 per question, which builds a time buffer for test day). It can focus on one domain or on Desmos questions only.
 
@@ -91,7 +91,7 @@ The test moves between the two pages on its own. It ends with a total score, the
 - **Desmos use:** how often she opened Desmos on Desmos questions; accuracy and time with vs. without it; "missed Desmos opportunities"
 - a worked solution and Desmos strategy for every question
 
-**Starting level.** The first student starts at **740** (her latest official SAT Math score). A new student starts at her official score, or with a Placement Check if she doesn't have one. The score can be changed in the Parent area. After about 20 answers, the app's own estimate takes over.
+**Starting level.** Each student starts at her latest official score, entered when she's added, or with a Placement Check if she doesn't have one. The score can be changed in the Parent area. After about 20 answers, the app's own estimate takes over.
 
 **Test-like interface.** Timer with Hide, Calculator (Desmos) panel, Reference sheet, Directions, Mark for Review, answer cross-out, grid-in answer preview, question navigator, and a Check Your Work page.
 
@@ -123,7 +123,7 @@ There are 433 original questions, at least 100 in every domain, weighted toward 
   - Multiple-choice distractors come from specific mistakes, such as a dropped minus sign, a unit converted with the wrong factor, or the extraneous root.
 - **About 62% are multiple choice**, so full sections can keep the real test's mix of about 75% multiple choice and 25% grid-in across several tests.
 - **38 were added for a newer student** (`MM-xx`): 16 Medium questions, which the bank had few of, plus Hard and Very hard ones in every domain.
-- A top-band set of 26 questions targets what separates 740 from 790: tangency and number-of-solutions conditions with parameters, regressions, cubic behavior, messy systems, and statistics from lists.
+- A top-band set of 26 questions targets what separates a high score from a near-perfect one: tangency and number-of-solutions conditions with parameters, regressions, cubic behavior, messy systems, and statistics from lists.
 - All 19 official SAT math skills are covered.
 
 Every answer key went through several review rounds before it could reach the app. See [review/REVIEW.md](review/REVIEW.md) for the details and [review/answer-key.md](review/answer-key.md) for a readable answer key.
@@ -152,7 +152,7 @@ Its questions are weighted toward the question types that are pure rules: gramma
 - **Rule Drill:** shows the rule, then questions that test only that rule, with the rule and its trap repeated after every answer. The home page preselects her weakest rule.
 - **Timed Set:** 9, 13, or 27 questions at SAT pace (1:11 per question) or speed training (1:00 per question). One focus option is "Grammar, transitions & notes", the fast-points block. Results show **which rules cost points** and recommend what to drill next.
 - **Full Reading & Writing Section:** both modules, 2 × 27 questions at 32 minutes each, in the official domain order. Seventeen or more right on Module 1 leads to the harder Module 2. You get an estimated score at the end.
-- **Trouble Spots**, **Adaptive Practice**, and the pacing coach work as they do in Math, with **700** as the first student's starting level.
+- **Trouble Spots**, **Adaptive Practice**, and the pacing coach work as they do in Math, starting from the student's own Reading &amp; Writing score.
 - Math and Reading & Writing keep **separate progress**.
 
 The bank has enough questions for about seven full Reading & Writing sections before any question repeats. After that, repeats favor the ones she missed.

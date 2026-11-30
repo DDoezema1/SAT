@@ -4,7 +4,7 @@ import re
 import sympy as sp
 from sympy import Rational as R, Eq, solve, floor, ceiling, Line, Point
 
-from .famkit import F, T, A, D, lin, coef, const, money, letter_of, pick, x, y, k
+from .famkit import F, T, A, D, N, lin, coef, const, money, letter_of, pick, x, y, k
 
 P = "FA"
 SK1 = "Linear equations in one variable"
@@ -31,7 +31,8 @@ for (a, b, c, d, e, f, g, diff) in [(3, 5, 4, 1, -2, 6, 2, 2), (2, -3, 5, 1, 4, 
               rf"\({L_ // c}({lin(a, b)})-{L_ // f}({lin(d, e)})={T(g * L_)}\). "
               rf"Distribute carefully, including the minus sign in front of the second group: \({sp.latex(lhs)}={T(g * L_)}\), so \(x={T(sol)}\). "
               rf"Forgetting to distribute the minus sign to the \({T(abs(e))}\) is the most common error.",
-      tip=r"Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click where it crosses the \(x\)-axis to read the solution as a decimal, then type the fraction choices into Desmos to see which one matches.")
+      tip=r"Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click where it crosses the \(x\)-axis to read the solution as a decimal, then type the fraction choices into Desmos to see which one matches." if not sp.nsimplify(sol).is_Integer else
+          rf"Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click where it crosses the \(x\)-axis: \(({T(sol)},0)\).")
 
 # ---------------------------------------------------------------- 2. infinitely many / no solution
 for (a, b, c, d, kind, diff) in [(4, 3, -2, -5, "inf", 2), (3, 2, 5, 4, "inf", 2), (5, -2, 3, 7, "none", 3), (6, 1, -4, -2, "none", 3)]:
@@ -78,8 +79,8 @@ for (s1, s2, x1, y1, x2, y2, x3) in CTX3:
       mc=pick(val, [y1 - m * (x3 - x1), y1 + m * x3, y2]), answer=A(val),
       verify=(lambda x1=x1, y1=y1, x2=x2, y2=y2, x3=x3: Line(Point(x1, y1), Point(x2, y2)).intersection(Line(Point(x3, 0), Point(x3, 1)))[0].y),
       explain=rf"The rate of change is \(\frac{{{D(y2)}-{D(y1)}}}{{{x2}-{x1}}}={D(m)}\) per {unit}. "
-              rf"From \({x1}\) to \({x3}\) is \({x3 - x1}\) {unit}s, so the value changes by \({x3 - x1}\times({D(m)})={D(m * (x3 - x1))}\): "
-              rf"\({D(y1)}+({D(m * (x3 - x1))})={D(val)}\).",
+              rf"From \({x1}\) to \({x3}\) is \({x3 - x1}\) {unit}s, so the value changes by \({x3 - x1}\times{N(m, D)}={D(m * (x3 - x1))}\): "
+              rf"\({D(y1)}+{N(m * (x3 - x1), D)}={D(val)}\).",
       tip=rf"Make a table with the two points and type <code>y_1 ~ m x_1 + b</code>, then type <code>m*{x3}+b</code> to evaluate the model at \({x3}\) {unit}s.")
 
 # ---------------------------------------------------------------- 4. shifted linear function
@@ -103,9 +104,9 @@ for (p1, p2, diff) in [((-2, 7), (4, -2), 2), ((1, -3), (6, 7), 2), ((-5, -4), (
       stem=rf"In the \(xy\)-plane, a line passes through the points \(({p1[0]},{p1[1]})\) and \(({p2[0]},{p2[1]})\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?",
       mc=pick(xi, [ln.intersection(Line(Point(0, 0), Point(0, 1)))[0].y, -xi, m]), answer=A(xi),
       verify=(lambda p1=p1, p2=p2: solve(Eq(y, 0).subs(y, sp.Rational(p2[1] - p1[1], p2[0] - p1[0]) * (x - p1[0]) + p1[1]), x)[0]),
-      explain=rf"The slope is \(\frac{{{p2[1]}-({p1[1]})}}{{{p2[0]}-({p1[0]})}}={T(m)}\), so the line is \(y-({p1[1]})={T(m)}(x-({p1[0]}))\). "
-              rf"Set \(y=0\) and solve: \(x={T(xi)}\).",
-      tip=r"Type the two points as a table, then <code>y_1 ~ m x_1 + b</code>; or just type the two points and the line through them, and click where it crosses the \(x\)-axis.")
+      explain=rf"The slope is \(\frac{{{p2[1]}-{N(p1[1])}}}{{{p2[0]}-{N(p1[0])}}}={T(m)}\), so the line is \(y{const(-p1[1])}={T(m)}(x{const(-p1[0])})\). "
+              rf"Set \(y=0\): \({T(-p1[1])}={T(m)}(x{const(-p1[0])})\), so \(x{const(-p1[0])}={T(xi - p1[0])}\) and \(x={T(xi)}\).",
+      tip=rf"Type <code>y=({m.p}/{m.q})(x-({p1[0]}))+({p1[1]})</code>, the line through both points, and click where it crosses the \(x\)-axis.")
 
 # ---------------------------------------------------------------- 6. perpendicular line
 for (a, b, c, p, q) in [(3, -4, 7, 6, -1), (2, 5, 10, -4, 3), (5, 2, -8, 10, 1), (1, -3, 6, 2, -5)]:
@@ -117,7 +118,7 @@ for (a, b, c, p, q) in [(3, -4, 7, 6, -1), (2, 5, 10, -4, 3), (5, 2, -8, 10, 1),
       mc=pick(yint, [q - ms * p, q - (1 / ms) * p, q + ms * p]), answer=A(yint),
       verify=(lambda a=a, b=b, c=c, p=p, q=q: Line(Point(0, R(c, b)), Point(1, R(c - a, b))).perpendicular_line(Point(p, q)).intersection(Line(Point(0, 0), Point(0, 1)))[0].y),
       explain=rf"Solve the given equation for \(y\) to find its slope: \(y={T(ms)}x{const(R(c, b))}\), so its slope is \({T(ms)}\). "
-              rf"A perpendicular line has the negative reciprocal slope, \({T(mp)}\). Through \(({p},{q})\): \(y-({q})={T(mp)}(x-({p}))\), and at \(x=0\), \(y={T(q)}-({T(mp)})({p})={T(yint)}\). "
+              rf"A perpendicular line has the negative reciprocal slope, \({T(mp)}\). Through \(({p},{q})\): \(y{const(-q)}={T(mp)}(x{const(-p)})\), and at \(x=0\), \(y={T(q)}-{N(mp)}\cdot{N(p)}={T(yint)}\). "
               rf"Using the reciprocal without changing the sign (or just changing the sign) is the trap.")
 
 # ---------------------------------------------------------------- 7. system word problems

@@ -141,7 +141,7 @@ F(P, 6, domain="GEO", skill=SKA, diff=2, desmos=False,
 F(P, 6, domain="GEO", skill=SKA, diff=1, desmos=False,
   stem=r"A right circular cone has a volume of \(96\pi\) cubic centimeters and a height of \(8\) centimeters. What is the radius of the base of the cone, in centimeters?",
   mc=[36, 12, 3], answer="6", verify=lambda: [v for v in solve(Eq(R(1, 3) * pi * x**2 * 8, 96 * pi), x) if v > 0][0],
-  explain=r"\(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). Leaving out the \(\frac13\) gives \(r=\sqrt{12}\).")
+  explain=r"\(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). \(36\) is \(r^2\) (forgetting the square root), and \(12\) comes from leaving out the \(\frac13\) and also forgetting the square root.")
 
 # ---------------------------------------------------------------- 7. angles
 F(P, 7, domain="GEO", skill=SKL, diff=1, desmos=False,
