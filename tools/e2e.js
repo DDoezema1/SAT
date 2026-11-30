@@ -46,7 +46,16 @@ const server = http.createServer((req, res) => {
   const step = (s) => console.log("  - " + s);
 
   await page.goto(url);
+  // a first visit (including anyone the site is shared with) starts at the welcome screen, not someone else's scores
+  await page.waitForSelector(".welcome");
+  assert.strictEqual(await page.locator("#profSel").count(), 0);
+  await page.fill("#nsName", "Test Student");
+  await page.fill("#nsMath", "740");
+  await page.fill("#nsRW", "700");
+  await page.click("#nsAdd");
+  await page.waitForSelector("#profSel");
   assert.strictEqual(await page.locator("#profSel option").count(), 2, "one student plus 'Add a student'");
+  assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem("satMathPractice.v1")).settings.baseline), 740);
   await shot("01-home");
 
   // Answer the current question. correct=true picks the key; false picks a wrong answer.
@@ -217,7 +226,7 @@ const server = http.createServer((req, res) => {
   assert.match(await page.textContent("#pace"), /on pace/);
   assert.match(await page.textContent("#watch"), /⏱ 0:0\d \/ 1:20/);
   const setDiffs = await page.evaluate(() => JSON.parse(localStorage.getItem("satMathPractice.v1")).active.items.map((i) => window.SAT_QUESTIONS.find((q) => q.id === i.id).diff));
-  assert(!setDiffs.includes(1), "a 740 student gets no medium questions in a timed set");
+  assert(setDiffs.filter((d) => d === 1).length <= 1, "a 740 student gets almost no medium questions in a timed set: " + setDiffs);
   await shot("13-timed-set-coach");
   for (let i = 0; i < 11; i++) {
     await answer(i !== 4);
@@ -295,9 +304,15 @@ const server = http.createServer((req, res) => {
   assert.match(overall, /Skills, weakest first/);
   assert.match(overall, /Trouble spots/);
   assert.match(overall, new RegExp(`Sessions in this summary: ${nSess}\\.`));
-  for (let k = 1; k <= nSess; k++) assert.match(overall, new RegExp(`Math session ${k}: `));
+  for (let k = 1; k <= nSess; k++) assert.match(overall, new RegExp(`Math session ${k}( \\(most recent\\))?: `));
   assert.match(overall, /=+ READING & WRITING =+\nNo Reading & Writing practice yet\./);
   assert.match(overall, /Math and Reading & Writing coach/);
+  assert.match(overall, /Focus first on my most recent sessions/);
+  assert.match(overall, /Progress log \(all practice ever, by week, oldest first\):\n- Week of /);
+  assert.match(overall, /level at week's end \d{3}/);
+  assert.match(overall, /Full sections \(all, oldest first\):\n- .*: \d{3} \(range/);
+  assert.match(overall, new RegExp(`Math session ${nSess} \\(most recent\\): `), "newest session first");
+  assert(overall.indexOf(`Math session ${nSess} (most recent)`) < overall.indexOf("Math session 1:"), "newest first");
   assert(await page.evaluate(() => !window.SAT_QUESTIONS[0].id.startsWith("RW") && !!window.SAT_BANKS.rw), "R&W bank loaded without replacing the math bank");
   if (process.env.COACH_OUT_ALL) require("fs").writeFileSync(process.env.COACH_OUT_ALL, overall);
   await page.click("#copyCoach");
@@ -358,6 +373,7 @@ const server = http.createServer((req, res) => {
   assert.strictEqual(await page.evaluate(() => window.SATApp.state().settings.baseline), 700);
   await page.click("#parentBtn");
   assert.match(await page.textContent(".cards"), /Students[\s\S]*Remove a student[\s\S]*Second Student/);
+  assert.match(await page.textContent("body"), /Progress log \(Math, by week\)/);
 
   // mobile layout sanity
   await page.setViewportSize({ width: 390, height: 844 });

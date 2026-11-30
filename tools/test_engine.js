@@ -271,6 +271,54 @@ test("modules are about 25% student-produced response, like the real test", () =
   }
 });
 
+test("adaptive timed sets: difficulty follows the student's level in each domain", () => {
+  const avg = (qs) => qs.reduce((a, q) => a + q.diff, 0) / qs.length;
+  // A 740 student: no Medium questions, mostly Very hard.
+  const top = E.defaultState();
+  for (const n of [11, 22]) {
+    const set = E.buildModule(top, Q, "adaptive", new Set(), rng(n), null, n, { adaptive: true });
+    assert.strictEqual(set.length, n);
+    assert(!set.some((q) => q.diff === 1), "no Medium for a 740 student");
+    assert(set.filter((q) => q.diff === 3).length >= n / 2, "mostly Very hard");
+  }
+  // Strong in Algebra, weak in Geometry: Algebra questions come out harder than Geometry ones.
+  const st = E.defaultState();
+  E.setBaseline(st, 650);
+  for (const sk of window.SAT_SKILLS.ALG) st.skills[sk] = { theta: 2.8, n: 10, correct: 9 };
+  for (const sk of window.SAT_SKILLS.GEO) st.skills[sk] = { theta: 0.8, n: 10, correct: 4 };
+  assert(E.domainTheta(st, Q, "ALG") > E.domainTheta(st, Q, "GEO") + 1.2);
+  let algD = 0, geoD = 0;
+  for (let seed = 1; seed <= 10; seed++) {
+    algD += avg(E.buildModule(st, Q, "adaptive", new Set(), rng(seed), null, 11, { adaptive: true, domain: "ALG" }));
+    geoD += avg(E.buildModule(st, Q, "adaptive", new Set(), rng(seed), null, 11, { adaptive: true, domain: "GEO" }));
+  }
+  assert(algD / 10 > geoD / 10 + 0.5, `Algebra ${algD / 10} vs Geometry ${geoD / 10}`);
+  // The challenge setting raises difficulty.
+  const lvl = E.defaultState(); E.setBaseline(lvl, 620); lvl.settings.challenge = "level";
+  const max = E.defaultState(); E.setBaseline(max, 620); max.settings.challenge = "max";
+  let a = 0, b = 0;
+  for (let seed = 1; seed <= 10; seed++) {
+    a += avg(E.buildModule(lvl, Q, "adaptive", new Set(), rng(seed), null, 22, { adaptive: true }));
+    b += avg(E.buildModule(max, Q, "adaptive", new Set(), rng(seed), null, 22, { adaptive: true }));
+  }
+  assert(b > a + 0.2, `maximum challenge ${b / 10} vs at-level ${a / 10}`);
+});
+
+test("harder full sections: harder Module 1, and Module 2 routes one level up", () => {
+  const st = E.defaultState();
+  const avg = (qs) => qs.reduce((x, q) => x + q.diff, 0) / qs.length;
+  let std = 0, hard = 0;
+  for (let seed = 1; seed <= 10; seed++) {
+    std += avg(E.buildModule(st, Q, "m1", new Set(), rng(seed)));
+    hard += avg(E.buildModule(st, Q, "m1hard", new Set(), rng(seed)));
+  }
+  assert(hard > std + 0.25, `harder Module 1 ${hard / 10} vs ${std / 10}`);
+  const mk = (n) => Array.from({ length: 22 }, (_, i) => ({ correct: i < n }));
+  assert.strictEqual(E.route(mk(14), true), "top");
+  assert.strictEqual(E.route(mk(13), true), "m2hard");
+  assert.strictEqual(E.route(mk(14)), "m2hard");
+});
+
 // Simulate a student whose true ability is `theta` answering placement questions (Rasch model).
 function runPlacement(theta, seed, n, questions, Eng) {
   const r = rng(seed);

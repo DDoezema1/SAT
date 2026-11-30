@@ -11,15 +11,15 @@
   const SUBJ = RW ? "rw" : "math";
   // Per-subject facts that the combined coaching summary needs for both subjects.
   const SUBJECTS = {
-    math: { store: "satMathPractice.v1", name: "Math", pace: 95, target: { 1: 60, 2: 90, 3: 120 }, bank: "js/questions.js", placementLen: 12 },
-    rw: { store: "satRWPractice.v1", name: "Reading & Writing", pace: 71, target: { 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
+    math: { store: "satMathPractice.v1", page: "index.html", name: "Math", pace: 95, target: { 1: 60, 2: 90, 3: 120 }, bank: "js/questions.js", placementLen: 12 },
+    rw: { store: "satRWPractice.v1", page: "english.html", name: "Reading & Writing", pace: 71, target: { 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
   };
   // Students. Each has separate progress in each subject. The first student keeps the
   // original storage keys, so progress saved before profiles existed carries over.
   const PROFILES = "satProfiles.v1";
   const storeKey = (pid, subj) => SUBJECTS[subj].store + (pid === "p1" ? "" : "." + pid);
   let profiles = loadProfiles();
-  let STORE = storeKey(profiles.current, SUBJ);
+  let STORE = profiles.current ? storeKey(profiles.current, SUBJ) : null;
   const RULES = Object.fromEntries((window.SAT_RULES || []).map((r) => [r.id, r]));
   if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 },
     blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, moduleLen: 27, moduleSec: 32 * 60, baseline: 700,
@@ -29,6 +29,7 @@
   // Desmos's public demo API key. To use your own, replace it here (see README).
   const DESMOS_URL = "https://www.desmos.com/api/v1.9/calculator.js?apiKey=dcb31709b452b1cf9dc26972add0fda6";
   const DRILL_LEN = 8;
+  const MAX_SESSIONS = 150;     // sessions kept question by question; older ones are kept as stats
 
   const app = document.getElementById("app");
   let state = load();
@@ -42,8 +43,12 @@
   function loadProfiles() {
     let p = readJSON(PROFILES);
     if (!p || !Array.isArray(p.list) || !p.list.length) {
-      // First run with profiles: progress already in this browser becomes the first student.
-      const old = [readJSON(SUBJECTS.math.store), readJSON(SUBJECTS.rw.store)].find((st) => st && st.name);
+      const olds = [readJSON(SUBJECTS.math.store), readJSON(SUBJECTS.rw.store)].filter((st) => st && st.version === 1);
+      // A brand-new visitor (for example, someone this site was shared with) has no students
+      // yet: the welcome screen asks who's practicing, so no one starts from another student's scores.
+      if (!olds.length) return { list: [], current: null };
+      // Progress saved before students existed becomes the first student.
+      const old = olds.find((st) => st.name);
       p = { list: [{ id: "p1", name: (old && old.name) || "Student 1" }], current: "p1" };
       writeJSON(PROFILES, p);
     }
@@ -60,13 +65,23 @@
     return st;
   }
   function load() {
+    if (!profiles.current) return Engine.defaultState();
     const st = readState(profiles.current, SUBJ) || Engine.defaultState();
     st.name = profile().name;
     return st;
   }
   function save() {
+    if (!STORE) return;
     state.active = S;
     writeJSON(STORE, state);
+  }
+  /** Re-read the students record (the other subject's page may have changed it), apply fn, save. */
+  function updateProfiles(fn) {
+    const cur = profiles.current;
+    profiles = readJSON(PROFILES) || profiles;
+    profiles.current = cur;
+    fn(profiles);
+    writeJSON(PROFILES, profiles);
   }
   function switchStudent(id) {
     if (S) save();
@@ -79,7 +94,8 @@
   }
   /** Add a student. Scores are the latest official SAT scores, or null if not taken yet. */
   function addStudent(name, scores) {
-    const id = "p" + Date.now().toString(36);
+    // The first student on a device uses the original storage keys.
+    const id = profiles.list.length ? "p" + Date.now().toString(36) : "p1";
     profiles.list.push({ id, name });
     for (const subj of ["math", "rw"]) {
       const st = Engine.defaultState();
@@ -101,19 +117,27 @@
       if (v !== profiles.current) switchStudent(v);
     };
   }
-  function showAddStudent() {
-    const ov = overlay(`<div class="pop"><button class="close" aria-label="Close">&times;</button><h3>Add a student</h3>
-      <div class="modal-body">
-        <p>Each student gets separate progress in Math and in Reading &amp; Writing.</p>
-        <div class="form">
+  const studentForm = (btn) => `<div class="form">
           <label for="nsName">Name</label><input id="nsName" maxlength="30" placeholder="First name">
           <label for="nsMath">Latest SAT Math</label><input id="nsMath" type="number" min="200" max="800" step="10" placeholder="not taken yet">
           <label for="nsRW">Latest SAT R&amp;W</label><input id="nsRW" type="number" min="200" max="800" step="10" placeholder="not taken yet">
         </div>
-        <p class="small muted">Leave the scores blank if she hasn't taken the SAT or an official practice test. The app will start with a short Placement Check in each subject to find her level.</p>
-        <p><button class="btn primary" id="nsAdd">Add student</button> <span class="small warnmsg" id="nsMsg"></span></p>
-      </div></div>`);
-    $("#nsName", ov).focus();
+        <p class="small muted">Leave a score blank if the student hasn't taken the SAT or an official practice test. That subject then starts with a short Placement Check to find the right level.</p>
+        <p><button class="btn primary" id="nsAdd">${btn}</button> <span class="small warnmsg" id="nsMsg"></span></p>`;
+  /** First visit on this device: ask who's practicing. */
+  function welcome() {
+    view(`<div class="page">${subjectTabs()}
+      <div class="hero"><div><h1>SAT Practice</h1><p>Math and Reading &amp; Writing practice that adapts to each student</p></div></div>
+      <div class="cards"><div class="card feature welcome">
+        <h2>Who's practicing?</h2>
+        <p>Enter the student's name and latest official SAT scores.</p>
+        ${studentForm("Start practicing")}
+        <p class="small muted">Progress is saved only in this browser, on this device. Nothing is uploaded. If you share this site's link, everyone who opens it starts fresh with their own progress, and no one sees anyone else's results. To keep more than one student on this device, add them later from the Student menu.</p>
+      </div></div></div>`);
+    bindStudentForm(app);
+    $("#nsName").focus();
+  }
+  function bindStudentForm(ov) {
     $("#nsAdd", ov).onclick = () => {
       const name = $("#nsName", ov).value.trim();
       const score = (el) => { const v = el.value.trim(); if (!v) return null; const n = Math.round(+v / 10) * 10; return n >= 200 && n <= 800 ? n : NaN; };
@@ -124,6 +148,15 @@
       closeOverlay();
       addStudent(name, { math: m, rw: r });
     };
+  }
+  function showAddStudent() {
+    const ov = overlay(`<div class="pop"><button class="close" aria-label="Close">&times;</button><h3>Add a student</h3>
+      <div class="modal-body">
+        <p>Each student gets separate progress in Math and in Reading &amp; Writing.</p>
+        ${studentForm("Add student")}
+      </div></div>`);
+    $("#nsName", ov).focus();
+    bindStudentForm(ov);
   }
 
   // ------------------------------------------------------------------ helpers
@@ -146,6 +179,7 @@
     math(app);
     window.scrollTo(0, 0);
   }
+  const fmtDateTime = (ts) => new Date(ts).toLocaleString([], { weekday: "short", year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
   const fmtTime = (s) => { s = Math.max(0, Math.round(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
   const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
   const shuffle = (arr) => { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; };
@@ -191,12 +225,61 @@
           <div><button class="btn primary" id="placeBtn" ${dis}>Start placement check</button></div>
         </div>`;
   }
+  const levelSelect = (id) => `<label for="${id}">Difficulty</label><select id="${id}"><option value="std">Like the real test</option><option value="hard">Harder than the real test</option></select>`;
   function fullCard(dis) {
     return `<div class="card">
           <h2>Full ${RW ? "Reading &amp; Writing" : "Math"} Section</h2>
-          <p class="grow">Both modules: 2 &times; ${Engine.MODULE_LEN} questions, ${Engine.MODULE_SEC / 60} minutes each, like test day. Module 2 is harder or standard depending on Module 1. You get an estimated score at the end. You can save and exit between modules.</p>
+          <p>Both modules: 2 &times; ${Engine.MODULE_LEN} questions, ${Engine.MODULE_SEC / 60} minutes each, like test day. Module 2 is harder or standard depending on Module 1. You get an estimated score at the end. You can save and exit between modules.</p>
+          <div class="form grow">${levelSelect("fullLevel")}</div>
           <div><button class="btn primary" id="fullBtn" ${dis}>Start full section</button></div>
         </div>`;
+  }
+  // ------------------------------------------------------------------ full-length tests (both sections)
+  const tests = () => (profile() && profile().tests) || [];
+  const activeTest = () => tests().find((t) => t.stage !== "done" && !t.quit);
+  function testCard(dis) {
+    const t = activeTest();
+    const next = t && (t.stage === "rw" ? "Reading &amp; Writing" : "Math");
+    return `<div class="card feature">
+          <h2>Full-Length Practice Test</h2>
+          <p>The whole SAT in one sitting, like test day: Reading &amp; Writing (2 modules, 64 minutes), a 10-minute break, then Math (2 modules, 70 minutes). Every test draws questions you haven't seen yet, and ends with a total score.</p>
+          ${t ? `<p class="grow"><b>Test in progress</b> (started ${fmtDateTime(t.started)}${t.harder ? ", harder version" : ""}). Next: the ${next} section.</p>
+            <div><button class="btn primary" id="ftBtn" ${dis}>Continue the test</button> <button class="linkbtn" id="ftQuit">Abandon this test</button></div>`
+          : `<div class="form grow">${levelSelect("ftLevel")}</div>
+            <div><button class="btn primary" id="ftBtn" ${dis}>Start full-length test</button></div>`}
+        </div>`;
+  }
+  function startTest() {
+    let t = activeTest();
+    if (!t) {
+      t = { id: "t" + Date.now(), started: Date.now(), harder: $("#ftLevel") && $("#ftLevel").value === "hard", stage: "rw" };
+      updateProfiles((ps) => { const pr = ps.list.find((x) => x.id === ps.current); (pr.tests = pr.tests || []).push(t); });
+    }
+    continueTest(t);
+  }
+  /** Go to the section the test needs next, switching pages if it's the other subject. */
+  function continueTest(t) {
+    if (t.stage !== SUBJ) { location.href = SUBJECTS[t.stage].page + "#test=" + t.id; return; }
+    startFull({ harder: t.harder, testId: t.id });
+  }
+  function quitTest() {
+    const t = activeTest();
+    if (!t || !confirm("Abandon this full-length test? Sections already finished stay in the history.")) return;
+    updateProfiles((ps) => { const x = ps.list.find((p) => p.id === ps.current).tests.find((y) => y.id === t.id); x.quit = true; });
+    home();
+  }
+  /** Record a finished section of a full-length test; returns the test. */
+  function recordTestSection(testId, rec) {
+    let out = null;
+    updateProfiles((ps) => {
+      const t = (ps.list.find((p) => p.id === ps.current).tests || []).find((y) => y.id === testId);
+      if (!t) return;
+      t[SUBJ] = { session: rec.id, date: rec.date, score: rec.score.score, low: rec.score.low, high: rec.score.high, route: rec.route };
+      t.stage = SUBJ === "rw" ? "math" : "done";
+      if (t.rw && t.math) { t.stage = "done"; t.total = t.rw.score + t.math.score; t.low = t.rw.low + t.math.low; t.high = t.rw.high + t.math.high; }
+      out = t;
+    });
+    return out;
   }
   function coachCard() {
     const other = SUBJ === "math" ? "rw" : "math";
@@ -213,11 +296,14 @@
   function bindCommonHome() {
     bindStudentPicker();
     if ($("#placeBtn")) $("#placeBtn").onclick = startPlacement;
-    $("#fullBtn").onclick = startFull;
+    $("#fullBtn").onclick = () => startFull({ harder: $("#fullLevel").value === "hard" });
+    $("#ftBtn").onclick = startTest;
+    if ($("#ftQuit")) $("#ftQuit").onclick = quitTest;
     $("#coachAll").onclick = () => buildCombined($("#cRange").value, $("#cSubj").value);
   }
 
   function home() {
+    if (!profiles.list.length) return welcome();
     S = state.active;
     if (RW) return rwHome();
     const answered = Object.values(state.items).reduce((a, it) => a + it.n, 0);
@@ -242,7 +328,7 @@
         ${placementCard(dis)}
         <div class="card ${needsPlacement() ? "" : "feature"}">
           <h2>Timed Set</h2>
-          <p>A short, test-like block built from the questions you most need, at your level. You can move freely between questions, and results come at the end.</p>
+          <p>A short, test-like block built from the questions you most need. Difficulty follows your level in each area, set a little above it so you're always stretching. You can move freely between questions, and results come at the end.</p>
           <div class="form grow">
             <label for="sLen">Length</label><select id="sLen"><option value="11">11 questions (half module)</option><option value="22">22 questions (one module)</option></select>
             <label for="sPace">Pace</label><select id="sPace"><option value="sat">SAT pace (1:35 each)</option><option value="speed">Speed training (1:20 each)</option></select>
@@ -274,6 +360,7 @@
           <div><button class="btn primary" id="practiceBtn" ${dis}>Start practice</button></div>
         </div>
         ${fullCard(dis)}
+        ${testCard(dis)}
         <div class="card">
           <h2>Desmos Playbook</h2>
           <p class="grow">The Desmos moves that matter most on the SAT: sliders, regressions, counting solutions, lists for statistics, and when <em>not</em> to use Desmos.</p>
@@ -350,7 +437,7 @@
         </div>
         <div class="card">
           <h2>Timed Set</h2>
-          <p>A short, test-like block at your level. Results show which rules cost you points and where your time went.</p>
+          <p>A short, test-like block. Difficulty follows your level in each area, set a little above it. Results show which rules cost you points and where your time went.</p>
           <div class="form grow">
             <label for="sLen">Length</label><select id="sLen"><option value="9">9 questions</option><option value="13" selected>13 questions (half module)</option><option value="27">27 questions (one module)</option></select>
             <label for="sPace">Pace</label><select id="sPace"><option value="sat">SAT pace (1:11 each)</option><option value="speed">Speed training (1:00 each)</option></select>
@@ -376,6 +463,7 @@
           <div><button class="btn primary" id="practiceBtn" ${dis}>Start practice</button></div>
         </div>
         ${fullCard(dis)}
+        ${testCard(dis)}
         ${coachCard()}
       </div>
       ${S ? `<p class="small muted">Finish or discard the session in progress to start a new one.</p>` : ""}
@@ -494,10 +582,13 @@
       coach: false, pace: Engine.PACE_SEC, drill: false }, o);
   }
 
-  function startFull() {
+  function startFull(o) {
+    o = o || {};
     const used = new Set();
-    const qs = Engine.buildModule(state, QUESTIONS, "m1", used);
-    S = newSession({ kind: "full", title: RW ? "Full Reading & Writing Section" : "Full Math Section", timed: true, timeLeft: Engine.MODULE_SEC, feedback: false, items: qs.map(makeItem), used: [...used] });
+    const qs = Engine.buildModule(state, QUESTIONS, o.harder ? "m1hard" : "m1", used);
+    const name = RW ? "Reading & Writing" : "Math";
+    const title = (o.testId ? `Full-Length Test: ${name} Section` : `Full ${name} Section`) + (o.harder ? " (harder)" : "");
+    S = newSession({ kind: "full", title, harder: !!o.harder, testId: o.testId || null, timed: true, timeLeft: Engine.MODULE_SEC, feedback: false, items: qs.map(makeItem), used: [...used] });
     save();
     renderTest();
   }
@@ -507,7 +598,7 @@
     const pace = o.pace === "speed" ? Engine.SPEED_PACE_SEC : Engine.PACE_SEC;
     const opts = o.focus === "DESMOS" ? { filter: (q) => q.desmos }
       : o.focus === "QUICK" ? { filter: (q) => q.domain === "SEC" || q.domain === "EXPR" } : { domain: o.focus };
-    const qs = Engine.buildModule(state, QUESTIONS, Engine.levelMix(state), used, null, null, o.len, opts);
+    const qs = Engine.buildModule(state, QUESTIONS, "adaptive", used, null, null, o.len, Object.assign(opts, { adaptive: true }));
     if (!qs.length) { alert("No questions match those settings."); return; }
     const focus = o.focus === "ALL" ? "" : o.focus === "DESMOS" ? " · Desmos" : o.focus === "QUICK" ? " · Grammar & Expression" : ` · ${DOMAINS[o.focus]}`;
     S = newSession({ kind: "set", title: `Timed Set (${qs.length} questions${focus})`, timed: true, timeLeft: qs.length * pace, pace, coach: o.coach,
@@ -992,7 +1083,7 @@
       allowed: S.kind === "full" ? Engine.MODULE_SEC : S.items.length * S.pace });
     if (S.kind === "full" && S.moduleNo === 1) {
       const used = new Set(S.used);
-      S.route = Engine.route(S.items);
+      S.route = Engine.route(S.items, S.harder);
       const qs = Engine.buildModule(state, QUESTIONS, S.route, used);
       S.used = [...used];
       S.moduleNo = 2;
@@ -1051,15 +1142,46 @@
     }
     if (S.kind === "full") {
       rec.score = Engine.estimateScore(rec.modules.flatMap((m) => m.items.map((i) => ({ diff: byId[i.id].diff, correct: i.correct }))));
+      if (S.harder) rec.harder = true;
     }
+    rec.started = S.started;
+    rec.stats = statsOf(subjectCtx(SUBJ), rec);
+    rec.stats.level = level(state.theta);
+    if (S.testId) { rec.testId = S.testId; recordTestSection(S.testId, rec); }
     state.sessions.push(rec);
-    if (state.sessions.length > 60) state.sessions.shift();
+    // Keep the most recent sessions in full; older ones keep their stats for the progress log.
+    while (state.sessions.length > MAX_SESSIONS) {
+      const old = state.sessions.shift();
+      (state.history = state.history || []).push({ date: old.date, title: old.title, kind: old.kind, score: old.score, harder: old.harder,
+        stats: old.stats || statsOf(subjectCtx(SUBJ), old) });
+    }
     S = null;
     save();
     results(rec);
   }
 
   // ================================================================== RESULTS
+  const routeName = (r) => (r === "top" ? "hardest" : r === "m2hard" ? "harder" : "standard");
+  /** After a section of a full-length test: the break and next section, or the total. */
+  function testBanner(rec) {
+    const t = rec.testId && tests().find((x) => x.id === rec.testId);
+    if (!t) return "";
+    if (t.stage === "done" && t.total) return `<div class="scorecard testtotal"><div><div class="muted small">Full-length test total</div><div class="bigscore">${t.total}</div>
+        <div class="muted small">likely range ${t.low}&ndash;${t.high}</div></div>
+        <div style="line-height:1.7">Reading &amp; Writing: <b>${t.rw.score}</b><br>Math: <b>${t.math.score}</b><br><span class="small muted">${t.harder ? "Harder-than-real-test version. " : ""}Taken ${fmtDateTime(t.started)}.</span></div></div>`;
+    if (t.stage === "math" && !t.quit) return `<div class="note testnext"><b>Section 1 of 2 done.</b> On test day you'd now get a 10-minute break: stand up, drink some water, and rest your eyes.
+        <span class="breakclock" id="breakClock">10:00</span><br><button class="btn primary" id="toMath">Start the Math section</button></div>`;
+    return "";
+  }
+  function bindTestBanner(rec) {
+    const b = $("#toMath");
+    if (!b) return;
+    b.onclick = () => { const t = activeTest(); if (t) continueTest(t); };
+    const end = Date.now() + 600000;
+    const tickBreak = () => { const el = $("#breakClock"); if (!el) return; el.textContent = fmtTime((end - Date.now()) / 1000); if (Date.now() < end) setTimeout(tickBreak, 1000); else el.textContent = "Break's over"; };
+    tickBreak();
+  }
+
   function results(rec) {
     if (!rec) return home();
     const all = rec.modules.flatMap((m) => m.items).filter((i) => byId[i.id]);
@@ -1096,10 +1218,11 @@
         <div><div class="muted small">Estimated ${RW ? "Reading &amp; Writing" : "math"} score</div><div class="bigscore">${rec.score.score}</div><div class="muted small">likely range ${rec.score.low}&ndash;${rec.score.high}</div></div>
         <div class="grow" style="flex:1;min-width:240px;line-height:1.7">
           Module 1: <b>${c1}/${m1.items.length}</b><br>
-          Module 2 (${rec.route === "m2hard" ? "<b>harder</b> version" : "standard version"}): <b>${c2}/${m2 ? m2.items.length : Engine.MODULE_LEN}</b><br>
-          <span class="small muted">${rec.route === "m2hard" ? "You did well enough on Module 1 to get the harder Module 2, which you need for the top score range." : `You needed ${Engine.ROUTE_THRESHOLD} correct on Module 1 for the harder Module 2. The standard Module 2 caps the score range, so Module 1 accuracy matters a lot.`}</span>
+          Module 2 (<b>${routeName(rec.route)}</b> version): <b>${c2}/${m2 ? m2.items.length : Engine.MODULE_LEN}</b><br>
+          <span class="small muted">${rec.route !== "m2std" ? `You did well enough on Module 1 to get the ${routeName(rec.route)} Module 2, which you need for the top score range.` : `You needed ${Engine.ROUTE_THRESHOLD} correct on Module 1 for the harder Module 2. The standard Module 2 caps the score range, so Module 1 accuracy matters a lot.`}</span>
         </div></div>
-        <p class="small muted">The estimate uses a statistical model of question difficulty. It's a rough guide, not an official College Board conversion.</p>`;
+        <p class="small muted">The estimate uses a statistical model of question difficulty. It's a rough guide, not an official College Board conversion.</p>
+        ${testBanner(rec)}`;
     } else if (rec.placement) {
       header = `<div class="scorecard"><div><div class="muted small">Placement Check</div><div class="bigscore">${correct}/${all.length}</div></div>
         <div style="flex:1;min-width:240px;line-height:1.7">Your starting level is set, so practice now starts at the right difficulty.<br>
@@ -1144,6 +1267,7 @@
     $("#homeBtn").onclick = home;
     $("#coachBtn").onclick = () => showCoach(sessionSummary(rec), "this session");
     bindReviewList(app);
+    bindTestBanner(rec);
   }
 
   /**
@@ -1164,7 +1288,7 @@
         <span class="sp" style="flex:1"></span><button class="linkbtn" data-expand="1">Expand all</button>&nbsp;&middot;&nbsp;<button class="linkbtn" data-expand="0">Collapse all</button>
       </div>
       <p class="small muted" id="reviewHint">${missed ? "Showing the questions you missed, with the correct answer and explanation open. Use the buttons above to see the rest." : "No missed questions. Click any question to see its full solution."} Times in red were over target.</p>
-      ${modules.map((m) => `${modules.length > 1 ? `<h4 class="modhead">${esc(m.label)}${m.route ? (m.route === "m2hard" ? " (harder)" : " (standard)") : ""}</h4>` : ""}
+      ${modules.map((m) => `${modules.length > 1 ? `<h4 class="modhead">${esc(m.label)}${m.route ? ` (${routeName(m.route)})` : ""}</h4>` : ""}
         <div class="qlist">${m.items.map((i) => reviewItem(i, all.indexOf(i))).join("")}</div>`).join("")}`;
   }
 
@@ -1270,8 +1394,8 @@
     const time = all.reduce((a, i) => a + i.secs, 0);
     const allowed = rec.modules.reduce((a, m) => a + (m.allowed || 0), 0);
     const out = [];
-    out.push(`${label}: ${rec.title}, ${new Date(rec.date).toLocaleDateString()}. Correct: ${correct}/${all.length}.` +
-      (rec.score ? ` Estimated score ${rec.score.score} (range ${rec.score.low}-${rec.score.high}), Module 2 ${rec.route === "m2hard" ? "harder" : "standard"} version.` : "") +
+    out.push(`${label}: ${rec.title}, finished ${fmtDateTime(rec.date)}. Correct: ${correct}/${all.length}.` +
+      (rec.score ? ` Estimated score ${rec.score.score} (range ${rec.score.low}-${rec.score.high}), Module 2 ${routeName(rec.route)} version${rec.harder ? ", harder-than-real-test section" : ""}.` : "") +
       (rec.placement ? ` Placement estimate ${rangeText(rec.placement)}.` : ""));
     out.push(`Time: ${fmtTime(time)} used${allowed ? ` of ${fmtTime(allowed)} allowed` : ""}; average ${fmtTime(all.length ? time / all.length : 0)} per question (SAT pace ${fmtTime(c.cfg.pace)}).`);
     const byDom = {};
@@ -1335,59 +1459,130 @@
     return out;
   }
 
+  /**
+   * Compact stats for one session, kept with it (and kept after the question-by-question
+   * record is trimmed) so the progress log can show the whole history.
+   */
+  function statsOf(c, rec) {
+    if (rec.stats) return rec.stats;
+    const all = rec.modules.flatMap((m) => m.items).filter((i) => c.byId[i.id]);
+    const st = { n: all.length, correct: 0, hardN: 0, hardC: 0, secs: 0, tsecs: 0, slow: 0 };
+    for (const i of all) {
+      const q = c.byId[i.id];
+      st.secs += i.secs || 0; st.tsecs += c.cfg.target[q.diff];
+      if (i.correct) st.correct++;
+      if (q.diff >= 2) { st.hardN++; if (i.correct) st.hardC++; }
+      if (i.correct && slowIn(c, q, i.secs)) st.slow++;
+    }
+    return st;
+  }
+
+  /** Every session ever (trimmed history plus kept sessions), oldest first, with stats. */
+  function allSessions(c) {
+    return [...(c.state.history || []), ...c.state.sessions].map((r) => Object.assign({}, r, { stats: statsOf(c, r) })).sort((a, b) => a.date - b.date);
+  }
+
+  /** The progress log: one line per week, so the arc of improvement is visible over months. */
+  function weeklyLog(c) {
+    const weeks = new Map();
+    for (const r of allSessions(c)) {
+      const d = new Date(r.date); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - ((d.getDay() + 6) % 7));   // Monday
+      const w = weeks.get(+d) || { start: +d, sessions: 0, n: 0, correct: 0, hardN: 0, hardC: 0, secs: 0, tsecs: 0, slow: 0, level: null, full: [] };
+      const st = r.stats;
+      w.sessions++; for (const k of ["n", "correct", "hardN", "hardC", "secs", "tsecs", "slow"]) w[k] += st[k] || 0;
+      if (st.level != null) w.level = st.level;
+      if (r.score) w.full.push(r.score.score + (r.harder ? " (harder)" : ""));
+      weeks.set(+d, w);
+    }
+    return [...weeks.values()].sort((a, b) => a.start - b.start);
+  }
+  const weekLine = (w) => `- Week of ${new Date(w.start).toLocaleDateString()}: ${w.sessions} session${w.sessions === 1 ? "" : "s"}, ${w.n} questions, ` +
+    `${pct(w.correct, w.n)}% correct (Hard/Very hard: ${w.hardN ? `${pct(w.hardC, w.hardN)}% of ${w.hardN}` : "none"}), ` +
+    `time ${w.tsecs ? pct(w.secs, w.tsecs) : 0}% of target, ${w.slow} correct but slow` +
+    (w.level != null ? `, level at week's end ${w.level}` : "") + (w.full.length ? `; full section ${w.full.join(", ")}` : "") + ".";
+
+  /** Lines for every full section ever taken in one subject. */
+  function fullLines(c) {
+    const full = allSessions(c).filter((r) => r.score);
+    return full.length ? ["Full sections (all, oldest first):", ...full.map((r) => `- ${fmtDateTime(r.date)}: ${r.score.score} (range ${r.score.low}-${r.score.high})` +
+      `${r.route ? `, Module 2 ${routeName(r.route)} version` : ""}${r.harder ? ", harder-than-real-test version" : ""}${r.testId ? ", part of a full-length test" : ""}`)] : ["Full sections: none yet."];
+  }
+  function testLines() {
+    const done = tests().filter((t) => t.stage === "done" && t.total);
+    return done.length ? ["Full-length practice tests (both sections, oldest first):", ...done.map((t) =>
+      `- ${fmtDateTime(t.started)}: total ${t.total} (range ${t.low}-${t.high}) = Reading & Writing ${t.rw.score} + Math ${t.math.score}${t.harder ? ", harder version" : ""}`)]
+      : ["Full-length practice tests: none yet."];
+  }
+
   function coachRequest(subjs, multi) {
     const both = subjs.length > 1, m = subjs.includes("math"), r = subjs.includes("rw");
     const asks = [
       `${both ? "For each subject, the" : "The"} 2-3 patterns behind my mistakes and slow answers (concepts, traps, or habits), citing ${multi ? "the session and question number or the question ID" : "question numbers"}.`,
+      "What has improved over time, what keeps recurring, and what is new, based on the weekly progress log and the full sections.",
       m ? "Math: where Desmos would have been faster, and one Desmos habit to build." : "",
       r ? "Reading & Writing: which rules to drill next, and the one trap I keep falling for." : "",
       "A pacing fix, if timing cost me points.",
       both ? "A plan for my next few practice sessions in the app: which mode, length, and focus, and how to split time between Math and Reading & Writing."
         : "Exactly what to practice next in the app (which mode, length, and focus).",
     ].filter(Boolean);
-    return `Please act as my SAT ${both ? "Math and Reading & Writing" : SUBJECTS[subjs[0]].name} coach. Based on these results, give me focused pointers:\n` +
+    return `Please act as my SAT ${both ? "Math and Reading & Writing" : SUBJECTS[subjs[0]].name} coach. ` +
+      `Focus first on my most recent sessions (listed newest first), but use my whole history (the weekly progress log, all full sections, and my overall skill levels) ` +
+      `to judge which problems are current and which I've already fixed. Give me focused pointers:\n` +
       asks.map((a, k) => `${k + 1}. ${a}`).join("\n") + "\nKeep it short and specific.";
   }
 
-  /** Summary of one session (the button on a results page). */
+  /** The history every summary carries: overall levels, the weekly log, and full sections. */
+  function historyLines(c) {
+    const out = ["Overall, across all practice:", ...progressLines(c), "", "Progress log (all practice ever, by week, oldest first):"];
+    const log = weeklyLog(c);
+    out.push(...(log.length ? log.map(weekLine) : ["- No sessions yet."]), "", ...fullLines(c));
+    return out;
+  }
+
+  /** Summary of one session (the button on a results page), with the history for context. */
   function sessionSummary(rec) {
     const c = subjectCtx(SUBJ);
-    const out = [`SAT ${c.cfg.name} practice results for ${profile().name} (from the SAT practice app)`, levelLine(c), ""];
-    out.push(...sessionLines(c, rec, "Session"));
+    const out = [`SAT ${c.cfg.name} practice results for ${profile().name} (from the SAT practice app), made ${fmtDateTime(Date.now())}.`, levelLine(c), ""];
+    out.push(...sessionLines(c, rec, "Most recent session"));
+    out.push("", ...historyLines(c));
     out.push("", coachRequest([SUBJ], false));
     return out.join("\n");
   }
 
   const RANGE_TEXT = { new: "sessions since the last summary", 7: "the last 7 days", 30: "the last 30 days", all: "all saved sessions" };
   /**
-   * One summary of every session in the chosen period, for one or both subjects, so a
-   * week of short sets goes to Claude in a single paste.
+   * One summary for one or both subjects: the chosen sessions in detail (newest first), plus
+   * the whole history (weekly progress log, every full section and full-length test), so
+   * Claude can weigh recent work most but see the long-term arc.
    */
   async function buildCombined(range, which) {
     const subjs = which === "both" ? ["math", "rw"] : [which];
     await Promise.all(subjs.map(loadBank));
     const now = Date.now();
     const since = (c) => range === "new" ? (c.state.coachMark || 0) : range === "all" ? 0 : now - (+range) * 86400000;
-    const out = [`SAT practice summary for ${profile().name} (from the SAT practice app), made ${new Date(now).toLocaleDateString()}.`,
-      `Covers ${RANGE_TEXT[range]}, ${subjs.map((x) => SUBJECTS[x].name).join(" and ")}.`];
+    const out = [`SAT practice summary for ${profile().name} (from the SAT practice app), made ${fmtDateTime(now)}.`,
+      `Sessions in detail: ${RANGE_TEXT[range]}, newest first. History: everything, for ${subjs.map((x) => SUBJECTS[x].name).join(" and ")}.`];
+    if (subjs.length > 1) out.push("", ...testLines());
     const used = [];
     let nSessions = 0;
     const MAX_DETAIL = 25;
     for (const subj of subjs) {
       const c = subjectCtx(subj);
-      out.push("", `==================== ${SUBJECTS[subj].name.toUpperCase()} ====================`);
-      if (!c) { out.push(`No ${SUBJECTS[subj].name} practice yet.`); continue; }
+      const NAME = SUBJECTS[subj].name;
+      out.push("", `==================== ${NAME.toUpperCase()} ====================`);
+      if (!c || (!c.state.sessions.length && !(c.state.history || []).length)) { out.push(`No ${NAME} practice yet.`); continue; }
       used.push(c);
-      out.push(...progressLines(c));
-      const recs = c.state.sessions.filter((r) => r.date > since(c));
+      const recs = c.state.sessions.filter((r) => r.date > since(c)).reverse();     // newest first
       nSessions += recs.length;
-      out.push("", `Sessions in this summary: ${recs.length}.`);
-      const older = recs.slice(0, Math.max(0, recs.length - MAX_DETAIL));
-      for (const r of older) {
-        const all = r.modules.flatMap((m) => m.items);
-        out.push(`- ${new Date(r.date).toLocaleDateString()} ${r.title}: ${all.filter((i) => i.correct).length}/${all.length} (details omitted; only the latest ${MAX_DETAIL} are listed in full)`);
+      const base = (c.state.history || []).length;
+      const num = (r) => base + c.state.sessions.indexOf(r) + 1;
+      out.push(`Sessions in this summary: ${recs.length}.`);
+      recs.slice(0, MAX_DETAIL).forEach((r, k) => { out.push(""); out.push(...sessionLines(c, r, `${NAME} session ${num(r)}${k === 0 ? " (most recent)" : ""}`)); });
+      if (recs.length > MAX_DETAIL) {
+        out.push("", `Earlier sessions in this period (results only; the latest ${MAX_DETAIL} are above in full):`);
+        for (const r of recs.slice(MAX_DETAIL)) { const st = statsOf(c, r); out.push(`- ${NAME} session ${num(r)}, ${fmtDateTime(r.date)}, ${r.title}: ${st.correct}/${st.n}`); }
       }
-      recs.slice(older.length).forEach((r, k) => { out.push(""); out.push(...sessionLines(c, r, `${SUBJECTS[subj].name} session ${older.length + k + 1}`)); });
+      out.push("", ...historyLines(c));
     }
     out.push("", coachRequest(subjs, true));
     const mark = () => {
@@ -1396,7 +1591,7 @@
         else { c.state.coachMark = now; writeJSON(storeKey(profiles.current, c.subj), c.state); }
       }
     };
-    showCoach(out.join("\n"), `${nSessions} session${nSessions === 1 ? "" : "s"} (${RANGE_TEXT[range]})`, mark);
+    showCoach(out.join("\n"), `${nSessions} session${nSessions === 1 ? "" : "s"} (${RANGE_TEXT[range]}) plus the full history`, mark);
   }
 
   function showCoach(text, what, onTaken) {
@@ -1404,7 +1599,7 @@
     const taken = () => { if (onTaken) onTaken(); };
     const ov = overlay(`<div class="pop wide"><button class="close" aria-label="Close">&times;</button><h3>Get pointers from Claude</h3>
       <div class="modal-body">
-        <p>Copy this summary of ${esc(what)} and paste it into a chat with Claude (claude.ai or the Claude app). It lists every question with your answer, the correct answer, and your time, and asks for focused pointers.</p>
+        <p>Copy this summary of ${esc(what)} and paste it into a chat with Claude (claude.ai or the Claude app). It lists every question with your answer, the correct answer, and your time, plus a dated week-by-week progress log, and asks for focused pointers.</p>
         <textarea id="coachText" readonly rows="14" class="coachtext">${esc(text)}</textarea>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
           <button class="btn primary" id="copyCoach">Copy summary</button>
@@ -1424,7 +1619,8 @@
     $("#dlCoach", ov).onclick = () => {
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
-      a.download = `sat-pointers-${fileSlug(profile().name)}-${new Date().toISOString().slice(0, 10)}.txt`;
+      const d = new Date(), z = (v) => String(v).padStart(2, "0");
+      a.download = `sat-pointers-${fileSlug(profile().name)}-${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}.txt`;
       a.click();
       $("#copyMsg", ov).textContent = "Downloaded. Attach or paste the file into a chat with Claude.";
       taken();
@@ -1489,6 +1685,17 @@
   }
 
   // ================================================================== PARENT AREA
+  function progressLogHTML() {
+    const log = weeklyLog(subjectCtx(SUBJ));
+    if (!log.length) return "";
+    const rows = log.slice().reverse().map((w) => `<tr><td>${new Date(w.start).toLocaleDateString()}</td><td>${w.sessions}</td><td>${w.n}</td>
+      <td>${pct(w.correct, w.n)}%</td><td>${w.hardN ? pct(w.hardC, w.hardN) + "%" : "&mdash;"}</td><td>${w.tsecs ? pct(w.secs, w.tsecs) : 0}%</td>
+      <td>${w.level ?? "&mdash;"}</td><td>${w.full.join(", ") || ""}</td></tr>`).join("");
+    return `<h3 class="section-title">Progress log (${RW ? "Reading &amp; Writing" : "Math"}, by week)</h3>
+      <p class="small muted">The same log goes into every &ldquo;Get pointers from Claude&rdquo; summary. Time is the share of the target time used: under 100% is faster than target.</p>
+      <div class="tablewrap"><table class="skills"><thead><tr><th>Week of</th><th>Sessions</th><th>Questions</th><th>Correct</th><th>Hard &amp; Very hard correct</th><th>Time</th><th>Level</th><th>Full sections</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  }
+
   function parentGate() {
     if (state.settings.pin) {
       const p = prompt("Enter the parent PIN:");
@@ -1522,16 +1729,22 @@
             <label for="calcSet" class="${RW ? "hidden" : ""}">Calculator</label><select id="calcSet" class="${RW ? "hidden" : ""}">
               <option value="always" ${state.settings.calc === "always" ? "selected" : ""}>Available on every question (like the real SAT)</option>
               <option value="desmos-only" ${state.settings.calc === "desmos-only" ? "selected" : ""}>Only on Desmos questions (builds by-hand skills)</option></select>
+            <label for="chalSet">Challenge</label><select id="chalSet">
+              <option value="level" ${state.settings.challenge === "level" ? "selected" : ""}>At her level</option>
+              <option value="stretch" ${(state.settings.challenge || "stretch") === "stretch" ? "selected" : ""}>A little above her level (recommended)</option>
+              <option value="max" ${state.settings.challenge === "max" ? "selected" : ""}>Well above her level (maximum challenge)</option></select>
             <label for="pinSet">Parent PIN</label><input id="pinSet" placeholder="optional" value="${esc(state.settings.pin)}" maxlength="12">
           </div>
-          <p class="small">The latest official score sets the starting difficulty; leave it blank if she hasn't taken the SAT yet, and the app offers a Placement Check instead. After about 20 answers, the app's own estimate takes over. The PIN keeps the answer key one click away from casual browsing; it is not real security.</p>
+          <p class="small">Challenge sets how far above her measured level timed sets and practice aim, in each skill area. The latest official score sets the starting difficulty; leave it blank if she hasn't taken the SAT yet, and the app offers a Placement Check instead. After about 20 answers, the app's own estimate takes over. The PIN keeps the answer key one click away from casual browsing; it is not real security.</p>
           <div><button class="btn small" id="saveSet">Save settings</button></div></div>
         <div class="card"><h2>Scores</h2>
           <p>Latest official score: <b>${state.settings.baseline ?? "not taken yet"}</b><br>
             ${state.settings.placement ? `Placement Check (${new Date(state.settings.placement.date).toLocaleDateString()}): <b>${rangeText(state.settings.placement)}</b><br>` : ""}
             App's current estimate: <b>${level(state.theta)}</b></p>
           ${(() => { const full = state.sessions.filter((r) => r.score).slice(-5).reverse();
-            return full.length ? `<p class="small"><b>Recent full-section estimates:</b><br>${full.map((r) => `${new Date(r.date).toLocaleDateString()}: ${r.score.score} (${r.score.low}&ndash;${r.score.high})`).join("<br>")}</p>` : `<p class="small muted">No full sections yet.</p>`; })()}
+            return full.length ? `<p class="small"><b>Recent full-section estimates:</b><br>${full.map((r) => `${new Date(r.date).toLocaleDateString()}: ${r.score.score} (${r.score.low}&ndash;${r.score.high})${r.harder ? ", harder version" : ""}`).join("<br>")}</p>` : `<p class="small muted">No full sections yet.</p>`; })()}
+          ${(() => { const done = tests().filter((t) => t.stage === "done" && t.total).slice(-5).reverse();
+            return done.length ? `<p class="small"><b>Full-length tests:</b><br>${done.map((t) => `${new Date(t.started).toLocaleDateString()}: <b>${t.total}</b> (R&amp;W ${t.rw.score} + Math ${t.math.score})${t.harder ? ", harder version" : ""}`).join("<br>")}</p>` : ""; })()}
           <p class="small muted">Scores are kept here, off the student's home screen, so practice stays focused on skills rather than the number. A score still appears on the results page right after a full section.</p></div>
         <div class="card"><h2>Students</h2>
           <p>This is <b>${esc(profile().name)}</b>'s progress. Each student has separate progress in Math and in Reading &amp; Writing; switch with the Student menu at the top of the home page.</p>
@@ -1544,6 +1757,7 @@
             <label class="btn small">Import<input type="file" id="impIn" accept="application/json" class="hidden"></label>
             <button class="btn small warn" id="resetBtn">Reset all progress</button></div></div>
       </div>
+      ${progressLogHTML()}
       <h3 class="section-title">Question bank (${QUESTIONS.length} questions${nDis ? `, ${nDis} removed` : ""})</h3>
       <p class="small muted">Every answer here passed an automated check that re-solved the problem independently. If you find a question you don't like, check &ldquo;Remove from practice&rdquo; and it will never be served.</p>
       <div class="toolbar">${["ALL", ...Object.keys(DOMAINS), ...(RW ? [] : ["TOP"]), "OFF"].map((k) => `<button class="btn small ${k === filter ? "primary" : ""}" data-f="${k}">${k === "ALL" ? "All" : k === "OFF" ? "Removed" : k === "TOP" ? "Top-band set" : DOMAINS[k]}</button>`).join("")}</div>
@@ -1557,7 +1771,7 @@
       const b = raw === "" ? null : Math.round(+raw / 10) * 10;
       if (b != null && !(b >= 200 && b <= 800)) { alert("Enter a score between 200 and 800, or leave it blank."); return; }
       if (b !== state.settings.baseline) Engine.setBaseline(state, b);
-      state.settings.calc = $("#calcSet").value; state.settings.pin = $("#pinSet").value.trim(); save(); alert("Settings saved.");
+      state.settings.calc = $("#calcSet").value; state.settings.pin = $("#pinSet").value.trim(); state.settings.challenge = $("#chalSet").value; save(); alert("Settings saved.");
     };
     $("#expBtn").onclick = () => {
       const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
@@ -1595,5 +1809,9 @@
   window.addEventListener("beforeunload", () => { if (S) save(); });
   window.addEventListener("resize", () => { if (desmosCalc) desmosCalc.resize(); });
   window.SATApp = { home, state: () => state, session: () => S, plain };
-  home();
+  const testHash = /^#test=(\w+)$/.exec(location.hash);
+  if (testHash) history.replaceState(null, "", location.pathname + location.search);
+  const t0 = testHash && profiles.current && activeTest();
+  if (t0 && t0.id === testHash[1] && t0.stage === SUBJ && !state.active) { S = null; startFull({ harder: t0.harder, testId: t0.id }); }
+  else home();
 })();

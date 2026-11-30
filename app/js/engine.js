@@ -31,7 +31,10 @@
     m2hard: { 1: 2, 2: 9, 3: 11 },
     m2std: { 1: 9, 2: 10, 3: 3 },
     top: { 1: 0, 2: 8, 3: 14 },   // for students already scoring 700+: hard and very hard only
+    m1hard: { 1: 2, 2: 10, 3: 10 },   // "harder than the real test" full sections
   };
+  // How far above the student's measured level practice aims (logits; 0.1 logit is about 10 points).
+  const STRETCH = { level: 0, stretch: 0.2, max: 0.6 };
   let ROUTE_THRESHOLD = 14;       // correct answers in module 1 (of 22) to reach the harder module 2
   // Starting level for a student with no official score yet. The model learns quickly over
   // the first answers (and a Placement Check sets it directly), so this is only a first guess.
@@ -108,11 +111,12 @@
     return {
       version: 1,
       name: "",
-      settings: { calc: "always", pin: "", baseline: DEFAULT_BASELINE },
+      settings: { calc: "always", pin: "", baseline: DEFAULT_BASELINE, challenge: "stretch" },
       theta: scoreToTheta(DEFAULT_BASELINE),   // overall ability on the score scale
       skills: {},           // skill -> {theta, n, correct}
       items: {},            // question id -> {n, correct, last, lastCorrect, lastSlow, lastSecs, lastCalc}
       sessions: [],
+      history: [],          // compact stats for sessions too old to keep in full
       disabled: {},         // question id -> true (parent removed it)
       active: null,         // in-progress session snapshot
     };
@@ -166,6 +170,30 @@
   function troubleIds(state, questions) {
     return questions.filter((q) => !state.disabled[q.id] && isTrouble(state.items[q.id])).map((q) => q.id);
   }
+
+  /** Ability in one domain: the student's skill estimates there, weighted by how much each was practiced. */
+  function domainTheta(state, questions, dom) {
+    const skills = [...new Set(questions.filter((q) => q.domain === dom).map((q) => q.skill))];
+    let w = 0, sum = 0;
+    for (const sk of skills) {
+      const r = state.skills[sk];
+      if (r && r.n) { const k = Math.min(r.n, 10); w += k; sum += k * r.theta; }
+    }
+    // With little data in the domain, lean on the overall level.
+    const prior = 3;
+    return (sum + prior * state.theta) / (w + prior);
+  }
+
+  /**
+   * Difficulty mix aimed at a target ability: most questions near the difficulty the student
+   * gets right a bit more than half the time, with some on either side.
+   */
+  function adaptiveMix(target) {
+    const out = {};
+    for (const d of [1, 2, 3]) out[d] = Math.exp(-((B[d] - target) ** 2) / (2 * 0.7 * 0.7));
+    return out;
+  }
+  const stretchOf = (state) => STRETCH[(state.settings && state.settings.challenge) || "stretch"] ?? STRETCH.stretch;
 
   /** Difficulty mix for a timed set, based on the current level. */
   function levelMix(state) {
@@ -239,6 +267,9 @@
     n = n || MODULE_LEN;
     opts = opts || {};
     const mix = DIFF_MIX[mixKey];
+    // Adaptive sets: each domain's difficulty follows the student's level in that domain,
+    // plus the challenge setting, so strong areas get harder questions than weak ones.
+    const mixFor = (dom) => (opts.adaptive ? adaptiveMix(domainTheta(state, questions, dom) + stretchOf(state)) : mix);
     const base = opts.filter ? questions.filter(opts.filter) : questions;
     const domains = opts.domain && opts.domain !== "ALL" ? [opts.domain] : null;
     const picked = [];
@@ -254,7 +285,7 @@
       return rand(rng) < sprLeft / slotsLeft ? ["spr", "mc"] : ["mc", "spr"];
     };
     for (const [dom, count] of Object.entries(scaleBlueprint(n, domains))) {
-      const want = allocate(count, mix);
+      const want = allocate(count, mixFor(dom));
       for (const d of [3, 2, 1]) {
         for (let i = 0; i < want[d]; i++) {
           const pool = available(state, base, used).filter((q) => q.domain === dom);
@@ -297,9 +328,11 @@
     }).map((p) => p[2]);
   }
 
-  function route(module1Responses) {
-    const correct = module1Responses.filter((r) => r.correct).length;
-    return correct >= ROUTE_THRESHOLD ? "m2hard" : "m2std";
+  /** Module 2 version. The harder full section steps every route up one level. */
+  function route(module1Responses, harder) {
+    const pass = module1Responses.filter((r) => r.correct).length >= ROUTE_THRESHOLD;
+    if (harder) return pass ? "top" : "m2hard";
+    return pass ? "m2hard" : "m2std";
   }
 
   /**
@@ -324,7 +357,7 @@
     let best = null, bestP = -Infinity;
     for (const q of pool) {
       const sk = state.skills[q.skill];
-      const target = (sk ? sk.theta : state.theta) + 0.4;
+      const target = (sk ? sk.theta : state.theta) + 0.2 + stretchOf(state);
       let p = priority(state, q, now, rng) - 1.5 * Math.abs(B[q.diff] - target);
       if (last && last.skill === q.skill) p -= 0.8;
       if (p > bestP) { bestP = p; best = q; }
@@ -425,7 +458,7 @@
     configure,
     B, DIFF_NAME, PACE_SEC, SPEED_PACE_SEC, TARGET_SEC, SLOW_FACTOR, MODULE_SEC, MODULE_LEN, BLUEPRINT, ROUTE_THRESHOLD, DEFAULT_BASELINE,
     parseRational, sprInputAllowed, gradeSPR, isCorrect, isSlow, isTrouble, troubleIds,
-    defaultState, setBaseline, scoreToTheta, thetaToScore, recordAnswer, mastery, levelMix, scaleBlueprint,
+    defaultState, setBaseline, scoreToTheta, thetaToScore, recordAnswer, mastery, levelMix, scaleBlueprint, domainTheta, adaptiveMix, STRETCH,
     buildModule, orderModule, route, nextPractice, estimateScore, applyPlacement, UNKNOWN_START,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

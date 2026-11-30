@@ -4,7 +4,9 @@ A practice app for the digital SAT. The **Math** page (`app/index.html`) and the
 
 The math section is tuned for a student who already scores in the 700s, so the goal is the last 50–60 points. In practice that means three things: more accuracy on the hardest questions, faster pacing, and reaching for Desmos whenever it's the fastest route.
 
-## Students
+## Students and sharing
+
+The first time anyone opens the site on a device, it asks **who's practicing**: a name and their latest official SAT scores (or blank). Progress is saved only in that browser and is never uploaded. If you share the link, everyone who opens it starts fresh with their own progress, and no one sees anyone else's results.
 
 The app keeps **separate progress for each student**, in each subject. Pick the student from the **Student** menu at the top of either home page, or choose **+ Add a student…** to add one. Enter her latest official SAT scores, or leave them blank if she hasn't taken the SAT yet.
 
@@ -20,7 +22,12 @@ Rename or remove students in the Parent area. Progress that was in the browser b
 
 ## Math: what's in it
 
-**Timed Set (the everyday mode).** A short, test-like block: 11 questions (half a module, 17:25) or 22 (one module, 35:00). It's built at her level, so a 740 student gets only Hard and Very hard questions. The questions are drawn from her trouble spots and weak skills. Pace is either SAT pace (1:35 per question) or **speed training** (1:20 per question, which builds a time buffer for test day). It can focus on one domain or on Desmos questions only.
+**Timed Set (the everyday mode).** A short, test-like block: 11 questions (half a module, 17:25) or 22 (one module, 35:00). The questions are drawn from her trouble spots, weak skills, and questions she hasn't seen.
+
+**How difficulty adapts to each student.** The app keeps a running estimate of each student's level in every skill, updated after every answer, with recent answers counting most.
+- **Timed sets:** each domain's difficulty follows her level in that domain. A strong Algebra student gets harder Algebra questions even while her Geometry questions stay a step easier, and a 740 student gets almost only Hard and Very hard questions.
+- **Adaptive Practice:** picks one question at a time from her weakest skills, at a difficulty just above her level in that skill.
+- **The Challenge setting** in the Parent area sets how far above her level both aim: at her level, a little above (the default), or well above. Pace is either SAT pace (1:35 per question) or **speed training** (1:20 per question, which builds a time buffer for test day). It can focus on one domain or on Desmos questions only.
 
 **Pacing coach** (optional, in any timed mode):
 
@@ -33,9 +40,16 @@ Rename or remove students in the Parent area. Progress that was in the browser b
 
 **Adaptive Practice.** Questions are chosen one at a time based on accuracy *and speed*, with feedback after each question or only at the end.
 
-**Full Math Section.** Both modules, 2 × 22 questions at 35 minutes each. A student who gets 14 or more right on Module 1 is routed to the harder Module 2. You can save and exit between modules. At the end you get an estimated score.
+**Full Math Section.** Both modules, 2 × 22 questions at 35 minutes each. Choose **Like the real test** or **Harder than the real test**. The harder version puts more Hard and Very hard questions in Module 1 and routes Module 2 one level up. A student who gets 14 or more right on Module 1 is routed to the harder Module 2. You can save and exit between modules. At the end you get an estimated score.
 
 **Desmos Playbook.** One page of the Desmos techniques that matter on the SAT: sliders for unknown constants, counting solutions, max/min, regression from a table, lists for statistics, equivalent expressions, degree mode, and when *not* to use Desmos. It's also reachable from inside the calculator panel.
+
+**Full-Length Practice Test.** The whole SAT in one sitting, like test day:
+- Reading & Writing (2 modules, 64 minutes)
+- a 10-minute break, with a clock
+- Math (2 modules, 70 minutes)
+
+The test moves between the two pages on its own. It ends with a total score, the Reading & Writing and Math scores, and every question for review. Each test draws questions the student hasn't seen yet, in the real-test or harder version. A test in progress can be continued later from either home page.
 
 **Scores stay in the background.** The home screens don't show the student's official score or the app's estimate. An estimated score appears on the results page right after a full section. The Parent area has a **Scores** card with the latest official score, the current estimate, and recent full-section estimates.
 
@@ -49,7 +63,14 @@ Rename or remove students in the Parent area. Progress that was in the browser b
 **Getting pointers from Claude.**
 - The **Get pointers from Claude** card on either home page builds **one summary of many sessions in both subjects**. Choose the sessions (new since the last summary, the last 7 or 30 days, or everything) and the subjects (both, or one).
 - "New since the last summary" picks up where the last copied, shared, or downloaded summary left off, so a week of short sets goes to Claude in one paste.
-- Every results page also has a button for that one session.
+- **Every summary carries the whole history**, whatever period you pick:
+  - a dated **week-by-week progress log** (questions, accuracy, accuracy on Hard and Very hard questions, time against target, and her level at the end of each week)
+  - every full section and full-length test
+  - overall skill levels
+
+  Sessions in the chosen period come first, newest first, so Claude focuses on recent work but can see what has improved and what keeps coming back.
+- Every results page also has a button for that one session, with the same history attached.
+- Downloaded files are named with the date and time, for example `sat-pointers-ava-2026-12-01-1635.txt`. The **Progress log** table in the Parent area shows the same week-by-week numbers.
 - The summary is plain text:
   - each subject's skills (weakest first), rules for Reading & Writing, and trouble spots
   - every question in every session, with its ID, result, time against target, and Desmos use
@@ -72,7 +93,8 @@ Rename or remove students in the Parent area. Progress that was in the browser b
 
 - answer key with explanations
 - "Remove from practice" switch for each question
-- baseline score (blank if she hasn't taken the SAT) and calculator setting
+- baseline score (blank if she hasn't taken the SAT), Challenge level, and calculator setting
+- the week-by-week progress log
 - add, rename, or remove students
 - export, import, and reset of progress (per student and subject)
 

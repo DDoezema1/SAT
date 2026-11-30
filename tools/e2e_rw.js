@@ -34,12 +34,24 @@ const server = http.createServer((req, res) => {
   async function answer(correct) {
     const s = await active();
     const q = await page.evaluate((id) => window.SAT_QUESTIONS.find((q) => q.id === id), s.items[s.idx].id);
-    await page.click(`.choice[data-o="${correct ? q.answer : "ABCD".replace(q.answer, "")[0]}"]`);
+    if (q.type === "spr") {
+      let v = q.answer;
+      if (v.length > (v.startsWith("-") ? 6 : 5)) v = String(eval(v)).slice(0, v.startsWith("-") ? 6 : 5);
+      await page.fill("#sprIn", correct ? v : "99999");
+    } else await page.click(`.choice[data-o="${correct ? q.answer : "ABCD".replace(q.answer, "")[0]}"]`);
     return q;
   }
 
   // math page links to R&W
   await page.goto(base);
+  // a first visit (including anyone the site is shared with) starts at the welcome screen, not someone else's scores
+  await page.waitForSelector(".welcome");
+  assert.strictEqual(await page.locator("#profSel").count(), 0);
+  await page.fill("#nsName", "Test Student");
+  await page.fill("#nsMath", "740");
+  await page.fill("#nsRW", "700");
+  await page.click("#nsAdd");
+  await page.waitForSelector("#profSel");
   assert.strictEqual(await page.locator(".subjtabs a").count(), 2);
   await page.click(".subjtabs a[href='english.html']");
   await page.waitForSelector("#playbookBtn");
@@ -152,7 +164,8 @@ const server = http.createServer((req, res) => {
   assert.match(all, /=+ MATH =+\nNo Math practice yet\./);
   assert.match(all, /=+ READING & WRITING =+/);
   assert.match(all, /Rules, weakest first/);
-  assert.match(all, /Reading & Writing session 3: Full Reading & Writing Section/);
+  assert.match(all, /Reading & Writing session 3 \(most recent\): Full Reading & Writing Section, finished /);
+  assert(all.indexOf("Reading & Writing session 3 (most recent)") < all.indexOf("Reading & Writing session 1:"), "newest first");
   assert(await page.evaluate(() => window.SAT_QUESTIONS[0].id.startsWith("RW") && window.SAT_RULES.length > 0 && !!window.SAT_BANKS.math), "math bank loaded without replacing the R&W bank");
   await page.click("#overlay .close");
 
@@ -174,6 +187,46 @@ const server = http.createServer((req, res) => {
   await page.selectOption("#profSel", "p1");
   await page.waitForSelector("#playbookBtn");
   assert.strictEqual(await page.evaluate(() => window.SATApp.state().sessions.length), 3, "first student's sessions intact");
+
+  // ------------------------------------------------ full-length test across both pages
+  step("full-length test (harder version): R&W section, break, then Math on the other page, with a total");
+  await page.selectOption("#ftLevel", "hard");
+  await page.click("#ftBtn");
+  await page.waitForSelector("#secTitle");
+  assert.strictEqual(await page.textContent("#secTitle"), "Section 1, Module 1: Reading and Writing");
+  assert.match((await active()).title, /Full-Length Test: Reading & Writing Section \(harder\)/);
+  async function module(n, right) { for (let i = 0; i < n; i++) { await answer(right(i)); await page.click("#nextBtn"); } await page.click("#nextBtn"); }
+  await module(27, () => true);
+  await page.waitForSelector("#beginM2");
+  assert.strictEqual((await active()).route, "top", "harder version: a strong Module 1 leads to the hardest Module 2");
+  await page.click("#beginM2");
+  await module(27, (i) => i % 2 === 0);
+  await page.waitForSelector(".testnext");
+  assert.match(await page.textContent(".testnext"), /Section 1 of 2 done[\s\S]*10-minute break/);
+  await shot("rw-09-test-break");
+  await page.click("#toMath");
+  await page.waitForURL(/index\.html/);
+  await page.waitForSelector("#secTitle");
+  assert.strictEqual(await page.textContent("#secTitle"), "Section 1, Module 1: Math");
+  assert(!/#test=/.test(page.url()), "the hand-off link is cleared");
+  await module(22, (i) => i < 16);
+  await page.waitForSelector("#beginM2");
+  await page.click("#beginM2");
+  await module(22, (i) => i % 2 === 0);
+  await page.waitForSelector(".testtotal");
+  const tot = await page.textContent(".testtotal");
+  const m = tot.match(/Full-length test total(\d{3,4})[\s\S]*Reading & Writing: (\d{3})[\s\S]*Math: (\d{3})/);
+  assert(m && +m[1] === +m[2] + +m[3], "total = R&W + Math: " + tot);
+  await shot("rw-10-test-total");
+  await page.click("#homeBtn");
+  assert.match(await page.textContent("body"), /Start full-length test/, "the finished test is no longer in progress");
+  await page.selectOption("#cSubj", "both");
+  await page.click("#coachAll");
+  await page.waitForSelector("#coachText");
+  assert.match(await page.inputValue("#coachText"), /Full-length practice tests \(both sections, oldest first\):\n- .*: total \d{3,4} .* = Reading & Writing \d{3} \+ Math \d{3}, harder version/);
+  await page.click("#overlay .close");
+  await page.goto(base + "english.html");
+  await page.waitForSelector("#playbookBtn");
 
   // ------------------------------------------------ parent area
   step("parent area renders every R&W question");
