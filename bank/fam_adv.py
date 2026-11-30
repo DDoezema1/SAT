@@ -2,7 +2,7 @@
 import sympy as sp
 from sympy import Rational as R, Eq, solve, sqrt
 
-from .famkit import F, T, A, D, lin, quad, coef, const, letter_of, x, k
+from .famkit import F, T, A, D, lin, quad, coef, const, letter_of, pick, x, k
 
 P = "FD"
 SKE = "Equivalent expressions"
@@ -23,7 +23,7 @@ for (a, b, c) in [(2, -12, 23), (-3, 18, -7), (1, 7, 4), (4, -10, 1)]:
     word = "minimum" if a > 0 else "maximum"
     F(P, 1, domain="ADV", skill=SKF, diff=2, desmos=True,
       stem=rf"The function \(f\) is defined by \(f(x)={quad(a, b, c)}\). What is the {word} value of \(f(x)\)?",
-      answer=A(yv),
+      mc=pick(yv, [xv, c, -yv]), answer=A(yv),
       verify=(lambda f=f: (lambda xs: f.subs(x, xs[0]))(solve(sp.diff(f, x), x))),
       explain=rf"The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{{b}}{{2a}}=-\frac{{{b}}}{{2({a})}}={T(xv)}\). "
               rf"Then \(f({T(xv)})={T(yv)}\). Because \(a={a}\) is {'positive, the parabola opens up' if a > 0 else 'negative, the parabola opens down'}, so this is the {word}. "
@@ -108,24 +108,24 @@ F(P, 5, domain="ADV", skill=SKE, diff=2, desmos=False,
 # ---------------------------------------------------------------- 6. transformed functions
 F(P, 6, domain="ADV", skill=SKF, diff=2, desmos=True,
   stem=r"The function \(f\) is defined by \(f(x)=(x-3)^2+1\). The function \(g\) is defined by \(g(x)=f(x+4)-6\). What is the minimum value of \(g(x)\)?",
-  answer="-5", verify=lambda: (lambda g: g.subs(x, solve(sp.diff(g, x), x)[0]))(((x - 3)**2 + 1).subs(x, x + 4) - 6),
+  mc=[1, -6, -9], answer="-5", verify=lambda: (lambda g: g.subs(x, solve(sp.diff(g, x), x)[0]))(((x - 3)**2 + 1).subs(x, x + 4) - 6),
   explain=r"The minimum of \(f\) is 1. Replacing \(x\) with \(x+4\) only slides the graph left, which doesn't change the minimum; subtracting 6 lowers it by 6. So the minimum of \(g\) is \(1-6=-5\).",
   tip=r"Define <code>f(x)=(x-3)^2+1</code>, graph <code>g(x)=f(x+4)-6</code>, and click its vertex: \((-1,-5)\).")
 F(P, 6, domain="ADV", skill=SKF, diff=3, desmos=True,
   stem=r"The function \(f\) is defined by \(f(x)=x^2-8x+10\). The graph of \(y=g(x)\) is the graph of \(y=f(x)\) shifted 5 units to the right and 2 units up. What is the \(x\)-coordinate of the vertex of the graph of \(y=g(x)\)?",
-  answer="9", verify=lambda: solve(sp.diff((x**2 - 8 * x + 10).subs(x, x - 5) + 2, x), x)[0],
+  mc=[-1, 4, 5], answer="9", verify=lambda: solve(sp.diff((x**2 - 8 * x + 10).subs(x, x - 5) + 2, x), x)[0],
   explain=r"The vertex of \(f\) is at \(x=-\frac{-8}{2}=4\). Shifting right 5 moves it to \(x=9\); shifting up doesn't change the \(x\)-coordinate. "
           r"(In function notation, \(g(x)=f(x-5)+2\): the minus sign means right.)",
   tip=r"Define <code>f(x)=x^2-8x+10</code>, graph <code>f(x-5)+2</code>, and click the vertex: \((9,-4)\).")
 F(P, 6, domain="ADV", skill=SKF, diff=3, desmos=True,
   stem=r"The function \(f\) is defined by \(f(x)=-(x+2)^2+9\), and \(g(x)=3f(x)-4\). What is the maximum value of \(g(x)\)?",
-  answer="23", verify=lambda: (lambda g: g.subs(x, solve(sp.diff(g, x), x)[0]))(3 * (-(x + 2)**2 + 9) - 4),
+  mc=[15, 27, 5], answer="23", verify=lambda: (lambda g: g.subs(x, solve(sp.diff(g, x), x)[0]))(3 * (-(x + 2)**2 + 9) - 4),
   explain=r"The maximum of \(f\) is 9, at \(x=-2\). Multiplying by 3 stretches it to 27, and subtracting 4 gives \(27-4=23\). "
           r"(Doing the operations in the other order, \(3(9-4)=15\), is the trap.)",
   tip=r"Define \(f\), graph <code>g(x)=3f(x)-4</code>, and click the top of the parabola: \((-2,23)\).")
 F(P, 6, domain="ADV", skill=SKF, diff=3, desmos=True,
   stem=r"The function \(f\) is defined by \(f(x)=2x^2+4x-1\). For what value of the constant \(k\) does the graph of \(y=f(x)+k\) have exactly one \(x\)-intercept?",
-  answer="3", verify=lambda: solve(sp.discriminant(2 * x**2 + 4 * x - 1 + k, x), k)[0],
+  mc=[-3, 1, -1], answer="3", verify=lambda: solve(sp.discriminant(2 * x**2 + 4 * x - 1 + k, x), k)[0],
   explain=r"Exactly one \(x\)-intercept means the vertex sits on the \(x\)-axis. The vertex of \(f\) is at \(x=-\frac{4}{2(2)}=-1\), where \(f(-1)=2-4-1=-3\). "
           r"Adding \(k\) raises the graph by \(k\), so \(-3+k=0\) and \(k=3\).",
   tip=r"Graph <code>y=2x^2+4x-1+k</code> with a slider for \(k\) and drag until the vertex touches the \(x\)-axis.")
@@ -160,9 +160,9 @@ for (eq_tex, rad, rhs, diff) in RAD8:
     assert len(good) == 1 and len(bad) == 1, (eq_tex, cands)
     g, bd = good[0], bad[0]
     F(P, 8, domain="ADV", skill=SKN, diff=diff, desmos=True,
-      stem=rf"What is the solution to the equation \({eq_tex}\)?",
-      answer=A(g),
-      verify=(lambda rad=rad, rhs=rhs: [v for v in sp.solveset(Eq(rad, rhs), x, domain=sp.S.Reals)][0]),
+      stem=rf"Which of the following describes all solutions to the equation \({eq_tex}\)?",
+      choices=[rf"\({T(g)}\) only", rf"\({T(bd)}\) only", rf"\({T(min(g, bd))}\) and \({T(max(g, bd))}\)", "There is no solution."], answer="A",
+      verify=(lambda rad=rad, rhs=rhs, g=g: "A" if set(sp.solveset(Eq(rad, rhs), x, domain=sp.S.Reals)) == {g} else "?"),
       explain=rf"Isolate the square root (\({sp.latex(rad)}={sp.latex(rhs)}\)) and square both sides: \({sp.latex(sp.expand(rad**2))}={sp.latex(sp.expand(rhs**2))}\). "
               rf"This gives \(x={T(g)}\) or \(x={T(bd)}\). Check both in the original equation: \(x={T(bd)}\) makes the square root equal \({T(rad.subs(x, bd))}\) but the other side \({T(rhs.subs(x, bd))}\), so it's extraneous. "
               rf"The only solution is \({T(g)}\). Squaring can create false solutions, so always check.",

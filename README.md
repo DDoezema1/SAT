@@ -100,17 +100,22 @@ The test moves between the two pages on its own. It ends with a total score, the
 
 ## Math question bank
 
-There are 220 original questions, 17 of them with a figure, graph, or table:
+There are 401 original questions, at least 100 in every domain, weighted toward Hard and Very hard. 21 of them have a figure, graph, or table:
 
 | Domain | Count | Medium / Hard / Very hard |
 |---|---|---|
-| Algebra | 48 | 12 / 23 / 13 |
-| Advanced Math | 67 | 9 / 25 / 33 |
-| Problem-Solving & Data Analysis | 55 | 13 / 26 / 16 |
-| Geometry & Trigonometry | 50 | 8 / 22 / 20 |
+| Algebra | 101 | 16 / 51 / 34 |
+| Advanced Math | 100 | 9 / 44 / 47 |
+| Problem-Solving & Data Analysis | 100 | 13 / 54 / 33 |
+| Geometry & Trigonometry | 100 | 11 / 49 / 40 |
 
-- **84 are Desmos-route questions** (graphing is the intended fast route).
-- **23 by-hand questions also show a "Desmos alternative"**, so 107 questions teach a Desmos method.
+- **136 are Desmos-route questions** (graphing is the intended fast route).
+- **23 by-hand questions also show a "Desmos alternative"**, so 159 questions teach a Desmos method.
+- **181 are question families** (`FA`, `FD`, `FP`, `FG` ids): 49 common SAT patterns, each with several sets of numbers.
+  - Each family's code writes the question and explanation.
+  - A separate computer check re-solves every version from its raw numbers.
+  - Multiple-choice distractors come from specific mistakes, such as a dropped minus sign, a unit converted with the wrong factor, or the extraneous root.
+- **About 64% are multiple choice**, so full sections can keep the real test's mix of about 75% multiple choice and 25% grid-in across several tests.
 - **38 were added for a newer student** (`MM-xx`): 16 Medium questions, which the bank had few of, plus Hard and Very hard ones in every domain.
 - A top-band set of 26 questions targets what separates 740 from 790: tangency and number-of-solutions conditions with parameters, regressions, cubic behavior, messy systems, and statistics from lists.
 - All 19 official SAT math skills are covered.
@@ -119,10 +124,16 @@ Every answer key went through several review rounds before it could reach the ap
 
 ## Reading & Writing
 
-This page is built around **must-know rules**. Each of its 155 questions is tied to one of 21 high-impact rules. They include:
+This page is built around **must-know rules**. Each of its 402 questions is tied to one of 21 high-impact rules, with at least 100 in each domain: Standard English Conventions 102, Expression of Ideas 100, Craft and Structure 100, and Information and Ideas 100. They include:
 
 - 18 dense, official-style hard questions (100–150-word research passages and long-sentence grammar), calibrated against College Board's Question Bank
 - 51 added for a newer student and for full sections (`RW-M-xx`): Medium grammar and transitions, notes questions, two-text and literary questions, and the two grammar topics that were missing (a statement that reports a question, and an essential clause that takes no commas)
+- 248 more (`RW-SB`, `RW-EB`, `RW-CB`, `RW-IB`), mostly Hard and Very hard:
+  - about four more per grammar rule, with the blank buried in long sentences
+  - 40 transitions and 31 notes questions
+  - 30 words-in-context questions, some from public-domain literature (Shelley, Dickens, Thoreau, Austen)
+  - purpose, structure, and two-text questions on real research
+  - evidence, data-table, inference, and central-idea questions
 
 Its questions are weighted toward the question types that are pure rules: grammar/punctuation, transitions, and student-notes questions. Those make up about half of each module and can be answered in 20–40 seconds once the rules are automatic.
 
@@ -138,7 +149,7 @@ Its questions are weighted toward the question types that are pure rules: gramma
 - **Trouble Spots**, **Adaptive Practice**, and the pacing coach work as they do in Math, with **700** as the first student's starting level.
 - Math and Reading & Writing keep **separate progress**.
 
-The bank covers every rule several times and has enough questions for full sections, but it's smaller than the math bank. After one or two full sections, expect to see some questions again; repeats favor the ones she missed.
+The bank has enough questions for about seven full Reading & Writing sections before any question repeats. After that, repeats favor the ones she missed.
 
 ## Running it
 
@@ -175,5 +186,5 @@ Math goes inside `\( ... \)` or `\[ ... \]`. A plain `$` is just a dollar sign.
 - The score estimate comes from a statistical model of question difficulty (a Rasch model). It's a useful guide, not an official College Board conversion.
 - Target times per question: 1:00 for Medium, 1:30 for Hard, 2:00 for Very hard. A correct answer more than 30% over its target is counted as "slow".
 - Most geometry questions describe their figures in words; 13 math questions (FIG-01 to FIG-13) include a drawn graph, chart, or diagram.
-- At the top difficulty mix, there are enough unseen Hard and Very hard math questions for roughly 7–8 one-module sets. After that, the app re-serves trouble spots first.
+- The bank has enough questions for about seven or eight full-length tests (both sections) without repeating a question, plus many short timed sets. Once a student has seen everything at her level, the app re-serves trouble spots first.
 - This is an independent practice tool and isn't affiliated with or endorsed by College Board. SAT is a trademark of College Board.

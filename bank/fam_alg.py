@@ -2,7 +2,7 @@
 import sympy as sp
 from sympy import Rational as R, Eq, solve, floor, ceiling, Line, Point
 
-from .famkit import F, T, A, D, lin, coef, const, money, letter_of, x, y, k
+from .famkit import F, T, A, D, lin, coef, const, money, letter_of, pick, x, y, k
 
 P = "FA"
 SK1 = "Linear equations in one variable"
@@ -23,7 +23,7 @@ for (a, b, c, d, e, f, g, diff) in [(3, 5, 4, 1, -2, 6, 2, 2), (2, -3, 5, 1, 4, 
     sol = solve(Eq(lhs, g * L_), x)[0]
     F(P, 1, domain="ALG", skill=SK1, diff=diff, desmos=True,
       stem=rf"\[{frac(lin(a, b), c)}-{frac(lin(d, e), f)}={T(g)}\]What value of \(x\) is the solution to the equation above?",
-      answer=A(sol),
+      mc=pick(sol, [solve(Eq(L_ // c * (a * x + b) - L_ // f * (d * x - e), g * L_), x)[0], solve(Eq(L_ // c * (a * x + b) - L_ // f * (d * x + e), g), x)[0], solve(Eq(L_ // c * (a * x + b) - (d * x + e), g * L_), x)[0]]), answer=A(sol),
       verify=(lambda a=a, b=b, c=c, d=d, e=e, f=f, g=g: solve(Eq((a * x + b) / c - (d * x + e) / f, g), x)[0]),
       explain=rf"Multiply both sides by \({L_}\), the least common multiple of \({c}\) and \({f}\), to clear the fractions: "
               rf"\({L_ // c}({lin(a, b)})-{L_ // f}({lin(d, e)})={T(g * L_)}\). "
@@ -72,7 +72,7 @@ for (s1, s2, x1, y1, x2, y2, x3) in CTX3:
     val = y1 + m * (x3 - x1)
     F(P, 3, domain="ALG", skill=SKF, diff=2, desmos=True,
       stem=s1.format(x1=x1, y1=D(y1).replace("{,}", ","), x2=x2, y2=D(y2).replace("{,}", ",")) + " " + s2.format(x3=x3),
-      answer=A(val),
+      mc=pick(val, [y1 - m * (x3 - x1), y1 + m * x3, y2]), answer=A(val),
       verify=(lambda x1=x1, y1=y1, x2=x2, y2=y2, x3=x3: Line(Point(x1, y1), Point(x2, y2)).intersection(Line(Point(x3, 0), Point(x3, 1)))[0].y),
       explain=rf"The rate of change is \(\frac{{{D(y2)}-{D(y1)}}}{{{x2}-{x1}}}={D(m)}\) per unit of time. "
               rf"From \({x1}\) to \({x3}\) is \({x3 - x1}\) units, so the value changes by \({x3 - x1}\times({D(m)})={D(m * (x3 - x1))}\): "
@@ -85,7 +85,7 @@ for (m, b, h, kk) in [(2, -5, 3, 4), (-3, 7, -2, -1), (R(1, 2), 4, 6, -3)]:
     xi = solve(Eq(g, 0), x)[0]
     F(P, 4, domain="ALG", skill=SKF, diff=3, desmos=True,
       stem=rf"The function \(f\) is defined by \(f(x)={lin(m, b)}\). The function \(g\) is defined by \(g(x)=f({lin(1, -h)}){const(kk)}\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?",
-      answer=A(xi),
+      mc=pick(xi, [solve(Eq(m * (x + h) + b + kk, 0), x)[0], solve(Eq(m * (x - h) + b, 0), x)[0], solve(Eq(m * x + b, 0), x)[0]]), answer=A(xi),
       verify=(lambda m=m, b=b, h=h, kk=kk: solve(Eq((m * x + b).subs(x, x - h) + kk, 0), x)[0]),
       explain=rf"Substitute \({lin(1, -h)}\) for \(x\) in \(f\), then add \({T(kk)}\): \(g(x)={T(m)}({lin(1, -h)}){const(b)}{const(kk)}={lin(sp.expand(g).coeff(x), sp.expand(g).subs(x, 0))}\). "
               rf"Set \(g(x)=0\): \(x={T(xi)}\). A common slip is shifting the graph the wrong way: \(f(x{const(-h)})\) moves the graph {'right' if h > 0 else 'left'} by \({abs(h)}\).",
@@ -98,7 +98,7 @@ for (p1, p2, diff) in [((-2, 7), (4, -2), 2), ((1, -3), (6, 7), 2), ((-5, -4), (
     m = R(p2[1] - p1[1], p2[0] - p1[0])
     F(P, 5, domain="ALG", skill=SK2, diff=diff, desmos=True,
       stem=rf"In the \(xy\)-plane, a line passes through the points \(({p1[0]},{p1[1]})\) and \(({p2[0]},{p2[1]})\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?",
-      answer=A(xi),
+      mc=pick(xi, [ln.intersection(Line(Point(0, 0), Point(0, 1)))[0].y, -xi, m]), answer=A(xi),
       verify=(lambda p1=p1, p2=p2: solve(Eq(y, 0).subs(y, sp.Rational(p2[1] - p1[1], p2[0] - p1[0]) * (x - p1[0]) + p1[1]), x)[0]),
       explain=rf"The slope is \(\frac{{{p2[1]}-({p1[1]})}}{{{p2[0]}-({p1[0]})}}={T(m)}\), so the line is \(y-({p1[1]})={T(m)}(x-({p1[0]}))\). "
               rf"Set \(y=0\) and solve: \(x={T(xi)}\).",
@@ -111,7 +111,7 @@ for (a, b, c, p, q) in [(3, -4, 7, 6, -1), (2, 5, 10, -4, 3), (5, 2, -8, 10, 1),
     yint = q - mp * p
     F(P, 6, domain="ALG", skill=SK2, diff=3, desmos=False,
       stem=rf"Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \({lin(a, 0)}{coef(b, 'y')}={T(c)}\) and passes through the point \(({p},{q})\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?",
-      answer=A(yint),
+      mc=pick(yint, [q - ms * p, q - (1 / ms) * p, q + ms * p]), answer=A(yint),
       verify=(lambda a=a, b=b, c=c, p=p, q=q: Line(Point(0, R(c, b)), Point(1, R(c - a, b))).perpendicular_line(Point(p, q)).intersection(Line(Point(0, 0), Point(0, 1)))[0].y),
       explain=rf"Solve the given equation for \(y\) to find its slope: \(y={T(ms)}x{const(R(c, b))}\), so its slope is \({T(ms)}\). "
               rf"A perpendicular line has the negative reciprocal slope, \({T(mp)}\). Through \(({p},{q})\): \(y-({q})={T(mp)}(x-({p}))\), and at \(x=0\), \(y={T(q)}-({T(mp)})({p})={T(yint)}\). "
@@ -214,7 +214,8 @@ for (s, cap, fixed, per, kind) in CTX10:
         ex = (rf"After \(m\) months the first gym costs \({T(fee)}+{m1}m\) and the second costs \({m2}m\). The second is greater when \({m2}m\gt{T(fee)}+{m1}m\), "
               rf"so \({m2 - m1}m\gt{T(fee)}\) and \(m\gt{D(R(fee, m2 - m1), 2)}\). The first whole month that works is \({T(ans)}\). "
               rf"(At \({T(ans - 1)}\) months the costs are \({T(fee + m1 * (ans - 1))}\) and \({T(m2 * (ans - 1))}\); at \({T(ans)}\) they are \({T(fee + m1 * ans)}\) and \({T(m2 * ans)}\).)")
-    F(P, 10, domain="ALG", skill=SKI, diff=2 if kind != "cross" else 3, desmos=False, stem=st, answer=A(ans), verify=vf, explain=ex)
+    F(P, 10, domain="ALG", skill=SKI, diff=2 if kind != "cross" else 3, desmos=False, stem=st, mc=pick(ans, {"max": [ans + 1, ans - 1, floor(R(cap, per))], "min_pct": [ceiling(R(cap) / R(per, 100)), ceiling(R(cap + fixed) / R(per, 100)), ans / 10],
+                 "max_lb": [ans + 1, ans - 1, floor(R(cap, per))], "cross": [ans - 1, ans + 1, floor(R(cap, fixed))]}[kind]), answer=A(ans), verify=vf, explain=ex)
 
 # ---------------------------------------------------------------- 11. which point satisfies a system of inequalities
 SYS11 = [
@@ -243,7 +244,7 @@ for (a, b, c, dx, diff) in [(4, 3, 60, 6, 2), (5, 2, 40, 8, 2), (3, 7, 84, 14, 3
     dy = R(-a * dx, b)
     F(P, 12, domain="ALG", skill=SK2, diff=diff, desmos=False,
       stem=rf"The equation \({a}x+{b}y={c}\) relates two quantities \(x\) and \(y\). If \(x\) increases by \({dx}\), by how much does \(y\) decrease?",
-      answer=A(-dy),
+      mc=pick(-dy, [R(dx * b, a), dx * a, R(c, b)]), answer=A(-dy),
       verify=(lambda a=a, b=b, c=c, dx=dx: solve(Eq(a * x + b * y, c), y)[0].subs(x, 0) - solve(Eq(a * x + b * y, c), y)[0].subs(x, dx)),
       explain=rf"Solve for \(y\): \(y=-\frac{{{a}}}{{{b}}}x+{T(R(c, b))}\). The slope is \(-\frac{{{a}}}{{{b}}}\), so each 1-unit increase in \(x\) lowers \(y\) by \(\frac{{{a}}}{{{b}}}\). "
               rf"An increase of \({dx}\) lowers \(y\) by \({dx}\times\frac{{{a}}}{{{b}}}={T(-dy)}\). The constant \({c}\) doesn't matter.")
@@ -257,7 +258,7 @@ for (lo, a, b, hi, strict_lo, strict_hi) in [(-7, 3, -4, 14, True, False), (-9, 
     bnd = sorted([R(lo - b, a), R(hi - b, a)])
     F(P, 13, domain="ALG", skill=SKI, diff=2 if a > 0 else 3, desmos=False,
       stem=rf"How many integers \(x\) satisfy \({T(lo)}{s1}{lin(a, b)}{s2}{T(hi)}\)?",
-      answer=str(len(sols)),
+      mc=pick(len(sols), [len(sols) + 1, len(sols) - 1, len(sols) + 2]), answer=str(len(sols)),
       verify=(lambda lo=lo, a=a, b=b, hi=hi, sl=strict_lo, sh=strict_hi: len([n for n in range(-1000, 1001)
               if (lo < a * n + b if sl else lo <= a * n + b) and (a * n + b < hi if sh else a * n + b <= hi)])),
       explain=rf"{'Add' if b < 0 else 'Subtract'} \({T(abs(b))}\) {'to' if b < 0 else 'from'} all three parts and divide by \({a}\){' (dividing by a negative number reverses both inequality signs)' if a < 0 else ''}: "
@@ -273,6 +274,6 @@ CTX14 = [
 ]
 for (s, fixed, rate, total) in CTX14:
     ans = (total - fixed) / rate
-    F(P, 14, domain="ALG", skill=SK1, diff=1, desmos=False, stem=s, answer=A(ans),
+    F(P, 14, domain="ALG", skill=SK1, diff=1, desmos=False, stem=s, mc=pick(ans, [R(total) / rate, R(total + fixed) / rate, ans + 10]), answer=A(ans),
       verify=(lambda fixed=fixed, rate=rate, total=total: solve(Eq(fixed + rate * x, total), x)[0]),
       explain=rf"Write the equation \({D(fixed)}+{D(rate)}x={D(total)}\). Subtract \({D(fixed)}\): \({D(rate)}x={D(total - fixed)}\). Divide: \(x={D(ans)}\).")

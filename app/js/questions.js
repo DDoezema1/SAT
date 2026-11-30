@@ -3822,13 +3822,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in one variable",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "\\[\\dfrac{3x+5}{4}-\\dfrac{x-2}{6}=2\\]What value of \\(x\\) is the solution to the equation above?",
-  "answer": "5/7",
+  "answer": "B",
   "explain": "Multiply both sides by \\(12\\), the least common multiple of \\(4\\) and \\(6\\), to clear the fractions: \\(3(3x+5)-2(x-2)=24\\). Distribute carefully, including the minus sign in front of the second group: \\(7 x + 19=24\\), so \\(x=\\frac{5}{7}\\). Forgetting to distribute the minus sign to the \\(2\\) is the most common error.",
   "tip": "Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click it, or type <code>x</code> into a table to see the exact value.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{17}{7}\\)",
+   "\\(\\frac{5}{7}\\)",
+   "\\(\\frac{7}{8}\\)",
+   "\\(\\frac{13}{7}\\)"
+  ]
  },
  {
   "id": "FA-012",
@@ -3836,13 +3842,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in one variable",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "\\[\\dfrac{2x-3}{5}-\\dfrac{x+4}{3}=-1\\]What value of \\(x\\) is the solution to the equation above?",
-  "answer": "14",
+  "answer": "C",
   "explain": "Multiply both sides by \\(15\\), the least common multiple of \\(5\\) and \\(3\\), to clear the fractions: \\(3(2x-3)-5(x+4)=-15\\). Distribute carefully, including the minus sign in front of the second group: \\(x - 29=-15\\), so \\(x=14\\). Forgetting to distribute the minus sign to the \\(4\\) is the most common error.",
   "tip": "Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click it, or type <code>x</code> into a table to see the exact value.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-26\\)",
+   "\\(-\\frac{2}{5}\\)",
+   "\\(14\\)",
+   "\\(28\\)"
+  ]
  },
  {
   "id": "FA-013",
@@ -3850,13 +3862,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in one variable",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "\\[\\dfrac{5x+1}{6}-\\dfrac{2x-3}{4}=3\\]What value of \\(x\\) is the solution to the equation above?",
-  "answer": "25/4",
+  "answer": "C",
   "explain": "Multiply both sides by \\(12\\), the least common multiple of \\(6\\) and \\(4\\), to clear the fractions: \\(2(5x+1)-3(2x-3)=36\\). Distribute carefully, including the minus sign in front of the second group: \\(4 x + 11=36\\), so \\(x=\\frac{25}{4}\\). Forgetting to distribute the minus sign to the \\(3\\) is the most common error.",
   "tip": "Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click it, or type <code>x</code> into a table to see the exact value.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-2\\)",
+   "\\(\\frac{31}{8}\\)",
+   "\\(\\frac{25}{4}\\)",
+   "\\(\\frac{43}{4}\\)"
+  ]
  },
  {
   "id": "FA-014",
@@ -3864,13 +3882,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in one variable",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "\\[\\dfrac{4x-7}{3}-\\dfrac{3x+1}{5}=1\\]What value of \\(x\\) is the solution to the equation above?",
-  "answer": "53/11",
+  "answer": "D",
   "explain": "Multiply both sides by \\(15\\), the least common multiple of \\(3\\) and \\(5\\), to clear the fractions: \\(5(4x-7)-3(3x+1)=15\\). Distribute carefully, including the minus sign in front of the second group: \\(11 x - 38=15\\), so \\(x=\\frac{53}{11}\\). Forgetting to distribute the minus sign to the \\(1\\) is the most common error.",
   "tip": "Type the whole equation into Desmos as written (use <code>/</code> for the fractions). The vertical line it draws is at the solution; click it, or type <code>x</code> into a table to see the exact value.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3\\)",
+   "\\(\\frac{39}{11}\\)",
+   "\\(\\frac{47}{11}\\)",
+   "\\(\\frac{53}{11}\\)"
+  ]
  },
  {
   "id": "FA-021",
@@ -3934,13 +3958,19 @@ var BANK = {"subject": "math",
   "skill": "Linear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "A candle burns at a constant rate. Its height is 22 centimeters 2 hours after it is lit and 14.5 centimeters 7 hours after it is lit. What is the height of the candle, in centimeters, 9 hours after it is lit?",
-  "answer": "23/2",
+  "answer": "B",
   "explain": "The rate of change is \\(\\frac{14.5-22}{7-2}=-1.5\\) per unit of time. From \\(2\\) to \\(9\\) is \\(7\\) units, so the value changes by \\(7\\times(-1.5)=-10.5\\): \\(22+(-10.5)=11.5\\).",
   "tip": "Make a table with the two points and type <code>y_1 ~ m x_1 + b</code>, then evaluate <code>m*X+b</code> at the requested time.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{17}{2}\\)",
+   "\\(\\frac{23}{2}\\)",
+   "\\(\\frac{29}{2}\\)",
+   "\\(\\frac{65}{2}\\)"
+  ]
  },
  {
   "id": "FA-032",
@@ -3948,13 +3978,19 @@ var BANK = {"subject": "math",
   "skill": "Linear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The temperature in a laboratory freezer decreased at a constant rate after it was switched on. The temperature was 38&deg;F 10 minutes after it was switched on and 8&deg;F 25 minutes after it was switched on. What was the temperature, in degrees Fahrenheit, 40 minutes after the freezer was switched on?",
-  "answer": "-22",
+  "answer": "B",
   "explain": "The rate of change is \\(\\frac{8-38}{25-10}=-2\\) per unit of time. From \\(10\\) to \\(40\\) is \\(30\\) units, so the value changes by \\(30\\times(-2)=-60\\): \\(38+(-60)=-22\\).",
   "tip": "Make a table with the two points and type <code>y_1 ~ m x_1 + b</code>, then evaluate <code>m*X+b</code> at the requested time.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-42\\)",
+   "\\(-22\\)",
+   "\\(8\\)",
+   "\\(98\\)"
+  ]
  },
  {
   "id": "FA-033",
@@ -3962,13 +3998,19 @@ var BANK = {"subject": "math",
   "skill": "Linear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "A hiker descends a mountain trail at a constant rate. She is at an elevation of 2,250 meters 15 minutes after starting and at 1,900 meters 40 minutes after starting. At what elevation, in meters, did she start her descent?",
-  "answer": "2460",
+  "answer": "D",
   "explain": "The rate of change is \\(\\frac{1{,}900-2{,}250}{40-15}=-14\\) per unit of time. From \\(15\\) to \\(0\\) is \\(-15\\) units, so the value changes by \\(-15\\times(-14)=210\\): \\(2{,}250+(210)=2{,}460\\).",
   "tip": "Make a table with the two points and type <code>y_1 ~ m x_1 + b</code>, then evaluate <code>m*X+b</code> at the requested time.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(1{,}900\\)",
+   "\\(2{,}040\\)",
+   "\\(2{,}250\\)",
+   "\\(2{,}460\\)"
+  ]
  },
  {
   "id": "FA-034",
@@ -3976,13 +4018,19 @@ var BANK = {"subject": "math",
   "skill": "Linear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The balance in a savings account increases by the same amount each month. The balance is 1,310 dollars after 4 months and 1,640 dollars after 10 months. What will the balance be, in dollars, after 18 months?",
-  "answer": "2080",
+  "answer": "C",
   "explain": "The rate of change is \\(\\frac{1{,}640-1{,}310}{10-4}=55\\) per unit of time. From \\(4\\) to \\(18\\) is \\(14\\) units, so the value changes by \\(14\\times(55)=770\\): \\(1{,}310+(770)=2{,}080\\).",
   "tip": "Make a table with the two points and type <code>y_1 ~ m x_1 + b</code>, then evaluate <code>m*X+b</code> at the requested time.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(540\\)",
+   "\\(1{,}640\\)",
+   "\\(2{,}080\\)",
+   "\\(2{,}300\\)"
+  ]
  },
  {
   "id": "FA-041",
@@ -3990,13 +4038,19 @@ var BANK = {"subject": "math",
   "skill": "Linear functions",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=2x-5\\). The function \\(g\\) is defined by \\(g(x)=f(x-3)+4\\). What is the \\(x\\)-coordinate of the \\(x\\)-intercept of the graph of \\(y=g(x)\\) in the \\(xy\\)-plane?",
-  "answer": "7/2",
+  "answer": "C",
   "explain": "Substitute \\(x-3\\) for \\(x\\) in \\(f\\), then add \\(4\\): \\(g(x)=2(x-3)-5+4=2x-7\\). Set \\(g(x)=0\\): \\(x=\\frac{7}{2}\\). A common slip is shifting the graph the wrong way: \\(f(x-3)\\) moves the graph right by \\(3\\).",
   "tip": "Define <code>f(x)=...</code> in Desmos, then graph <code>g(x)=f(x-h)+k</code> with the given numbers and click the \\(x\\)-intercept.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{5}{2}\\)",
+   "\\(\\frac{5}{2}\\)",
+   "\\(\\frac{7}{2}\\)",
+   "\\(\\frac{11}{2}\\)"
+  ]
  },
  {
   "id": "FA-042",
@@ -4004,13 +4058,19 @@ var BANK = {"subject": "math",
   "skill": "Linear functions",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=-3x+7\\). The function \\(g\\) is defined by \\(g(x)=f(x+2)-1\\). What is the \\(x\\)-coordinate of the \\(x\\)-intercept of the graph of \\(y=g(x)\\) in the \\(xy\\)-plane?",
-  "answer": "0",
+  "answer": "A",
   "explain": "Substitute \\(x+2\\) for \\(x\\) in \\(f\\), then add \\(-1\\): \\(g(x)=-3(x+2)+7-1=-3x\\). Set \\(g(x)=0\\): \\(x=0\\). A common slip is shifting the graph the wrong way: \\(f(x+2)\\) moves the graph left by \\(2\\).",
   "tip": "Define <code>f(x)=...</code> in Desmos, then graph <code>g(x)=f(x-h)+k</code> with the given numbers and click the \\(x\\)-intercept.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(0\\)",
+   "\\(\\frac{1}{3}\\)",
+   "\\(\\frac{7}{3}\\)",
+   "\\(4\\)"
+  ]
  },
  {
   "id": "FA-043",
@@ -4018,13 +4078,19 @@ var BANK = {"subject": "math",
   "skill": "Linear functions",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=\\frac{1}{2}x+4\\). The function \\(g\\) is defined by \\(g(x)=f(x-6)-3\\). What is the \\(x\\)-coordinate of the \\(x\\)-intercept of the graph of \\(y=g(x)\\) in the \\(xy\\)-plane?",
-  "answer": "4",
+  "answer": "C",
   "explain": "Substitute \\(x-6\\) for \\(x\\) in \\(f\\), then add \\(-3\\): \\(g(x)=\\frac{1}{2}(x-6)+4-3=\\frac{1}{2}x-2\\). Set \\(g(x)=0\\): \\(x=4\\). A common slip is shifting the graph the wrong way: \\(f(x-6)\\) moves the graph right by \\(6\\).",
   "tip": "Define <code>f(x)=...</code> in Desmos, then graph <code>g(x)=f(x-h)+k</code> with the given numbers and click the \\(x\\)-intercept.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-8\\)",
+   "\\(-2\\)",
+   "\\(4\\)",
+   "\\(5\\)"
+  ]
  },
  {
   "id": "FA-051",
@@ -4032,13 +4098,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "In the \\(xy\\)-plane, a line passes through the points \\((-2,7)\\) and \\((4,-2)\\). What is the \\(x\\)-coordinate of the point where the line crosses the \\(x\\)-axis?",
-  "answer": "8/3",
+  "answer": "C",
   "explain": "The slope is \\(\\frac{-2-(7)}{4-(-2)}=-\\frac{3}{2}\\), so the line is \\(y-(7)=-\\frac{3}{2}(x-(-2))\\). Set \\(y=0\\) and solve: \\(x=\\frac{8}{3}\\).",
   "tip": "Type the two points as a table, then <code>y_1 ~ m x_1 + b</code>; or just type the two points and the line through them, and click where it crosses the \\(x\\)-axis.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{8}{3}\\)",
+   "\\(-\\frac{3}{2}\\)",
+   "\\(\\frac{8}{3}\\)",
+   "\\(4\\)"
+  ]
  },
  {
   "id": "FA-052",
@@ -4046,13 +4118,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "In the \\(xy\\)-plane, a line passes through the points \\((1,-3)\\) and \\((6,7)\\). What is the \\(x\\)-coordinate of the point where the line crosses the \\(x\\)-axis?",
-  "answer": "5/2",
+  "answer": "D",
   "explain": "The slope is \\(\\frac{7-(-3)}{6-(1)}=2\\), so the line is \\(y-(-3)=2(x-(1))\\). Set \\(y=0\\) and solve: \\(x=\\frac{5}{2}\\).",
   "tip": "Type the two points as a table, then <code>y_1 ~ m x_1 + b</code>; or just type the two points and the line through them, and click where it crosses the \\(x\\)-axis.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-5\\)",
+   "\\(-\\frac{5}{2}\\)",
+   "\\(2\\)",
+   "\\(\\frac{5}{2}\\)"
+  ]
  },
  {
   "id": "FA-053",
@@ -4060,13 +4138,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "In the \\(xy\\)-plane, a line passes through the points \\((-5,-4)\\) and \\((3,2)\\). What is the \\(x\\)-coordinate of the point where the line crosses the \\(x\\)-axis?",
-  "answer": "1/3",
+  "answer": "C",
   "explain": "The slope is \\(\\frac{2-(-4)}{3-(-5)}=\\frac{3}{4}\\), so the line is \\(y-(-4)=\\frac{3}{4}(x-(-5))\\). Set \\(y=0\\) and solve: \\(x=\\frac{1}{3}\\).",
   "tip": "Type the two points as a table, then <code>y_1 ~ m x_1 + b</code>; or just type the two points and the line through them, and click where it crosses the \\(x\\)-axis.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{1}{3}\\)",
+   "\\(-\\frac{1}{4}\\)",
+   "\\(\\frac{1}{3}\\)",
+   "\\(\\frac{3}{4}\\)"
+  ]
  },
  {
   "id": "FA-054",
@@ -4074,13 +4158,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "In the \\(xy\\)-plane, a line passes through the points \\((2,9)\\) and \\((8,5)\\). What is the \\(x\\)-coordinate of the point where the line crosses the \\(x\\)-axis?",
-  "answer": "31/2",
+  "answer": "D",
   "explain": "The slope is \\(\\frac{5-(9)}{8-(2)}=-\\frac{2}{3}\\), so the line is \\(y-(9)=-\\frac{2}{3}(x-(2))\\). Set \\(y=0\\) and solve: \\(x=\\frac{31}{2}\\).",
   "tip": "Type the two points as a table, then <code>y_1 ~ m x_1 + b</code>; or just type the two points and the line through them, and click where it crosses the \\(x\\)-axis.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{31}{2}\\)",
+   "\\(-\\frac{2}{3}\\)",
+   "\\(\\frac{31}{3}\\)",
+   "\\(\\frac{31}{2}\\)"
+  ]
  },
  {
   "id": "FA-061",
@@ -4088,13 +4178,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Line \\(\\ell\\) in the \\(xy\\)-plane is perpendicular to the graph of \\(3x-4y=7\\) and passes through the point \\((6,-1)\\). What is the \\(y\\)-coordinate of the \\(y\\)-intercept of line \\(\\ell\\)?",
-  "answer": "7",
+  "answer": "D",
   "explain": "Solve the given equation for \\(y\\) to find its slope: \\(y=\\frac{3}{4}x-\\frac{7}{4}\\), so its slope is \\(\\frac{3}{4}\\). A perpendicular line has the negative reciprocal slope, \\(-\\frac{4}{3}\\). Through \\((6,-1)\\): \\(y-(-1)=-\\frac{4}{3}(x-(6))\\), and at \\(x=0\\), \\(y=-1-(-\\frac{4}{3})(6)=7\\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-9\\)",
+   "\\(-\\frac{11}{2}\\)",
+   "\\(\\frac{7}{2}\\)",
+   "\\(7\\)"
+  ]
  },
  {
   "id": "FA-062",
@@ -4102,13 +4198,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Line \\(\\ell\\) in the \\(xy\\)-plane is perpendicular to the graph of \\(2x+5y=10\\) and passes through the point \\((-4,3)\\). What is the \\(y\\)-coordinate of the \\(y\\)-intercept of line \\(\\ell\\)?",
-  "answer": "13",
+  "answer": "D",
   "explain": "Solve the given equation for \\(y\\) to find its slope: \\(y=-\\frac{2}{5}x+2\\), so its slope is \\(-\\frac{2}{5}\\). A perpendicular line has the negative reciprocal slope, \\(\\frac{5}{2}\\). Through \\((-4,3)\\): \\(y-(3)=\\frac{5}{2}(x-(-4))\\), and at \\(x=0\\), \\(y=3-(\\frac{5}{2})(-4)=13\\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-7\\)",
+   "\\(\\frac{7}{5}\\)",
+   "\\(\\frac{23}{5}\\)",
+   "\\(13\\)"
+  ]
  },
  {
   "id": "FA-063",
@@ -4116,13 +4218,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Line \\(\\ell\\) in the \\(xy\\)-plane is perpendicular to the graph of \\(5x+2y=-8\\) and passes through the point \\((10,1)\\). What is the \\(y\\)-coordinate of the \\(y\\)-intercept of line \\(\\ell\\)?",
-  "answer": "-3",
+  "answer": "B",
   "explain": "Solve the given equation for \\(y\\) to find its slope: \\(y=-\\frac{5}{2}x-4\\), so its slope is \\(-\\frac{5}{2}\\). A perpendicular line has the negative reciprocal slope, \\(\\frac{2}{5}\\). Through \\((10,1)\\): \\(y-(1)=\\frac{2}{5}(x-(10))\\), and at \\(x=0\\), \\(y=1-(\\frac{2}{5})(10)=-3\\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-24\\)",
+   "\\(-3\\)",
+   "\\(5\\)",
+   "\\(26\\)"
+  ]
  },
  {
   "id": "FA-064",
@@ -4130,13 +4238,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Line \\(\\ell\\) in the \\(xy\\)-plane is perpendicular to the graph of \\(x-3y=6\\) and passes through the point \\((2,-5)\\). What is the \\(y\\)-coordinate of the \\(y\\)-intercept of line \\(\\ell\\)?",
-  "answer": "1",
+  "answer": "D",
   "explain": "Solve the given equation for \\(y\\) to find its slope: \\(y=\\frac{1}{3}x-2\\), so its slope is \\(\\frac{1}{3}\\). A perpendicular line has the negative reciprocal slope, \\(-3\\). Through \\((2,-5)\\): \\(y-(-5)=-3(x-(2))\\), and at \\(x=0\\), \\(y=-5-(-3)(2)=1\\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-11\\)",
+   "\\(-\\frac{17}{3}\\)",
+   "\\(-\\frac{13}{3}\\)",
+   "\\(1\\)"
+  ]
  },
  {
   "id": "FA-071",
@@ -4312,13 +4426,19 @@ var BANK = {"subject": "math",
   "skill": "Linear inequalities in one or two variables",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A school has \\(\\$2{,}400\\) to spend on a field trip. The bus costs \\(\\$650\\), and admission is \\(\\$28.50\\) per student. What is the greatest number of students who can go on the trip?",
-  "answer": "61",
+  "answer": "B",
   "explain": "\\(\\$650+\\$28.50n\\le\\$2{,}400\\), so \\(28.5n\\le1{,}750\\) and \\(n\\le61.4\\ldots\\) The number of students must be a whole number, so round <i>down</i>: \\(61\\). Rounding up would go over budget.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(60\\)",
+   "\\(61\\)",
+   "\\(62\\)",
+   "\\(84\\)"
+  ]
  },
  {
   "id": "FA-102",
@@ -4326,13 +4446,19 @@ var BANK = {"subject": "math",
   "skill": "Linear inequalities in one or two variables",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A salesperson earns a monthly base salary of \\(\\$1{,}400\\) plus a commission of 6% of her sales. What is the least amount of sales, in dollars, she needs in a month to earn at least \\(\\$3{,}200\\)?",
-  "answer": "30000",
+  "answer": "B",
   "explain": "Earnings are \\(1{,}400+0.06s\\). Set \\(1{,}400+0.06s\\ge3{,}200\\): \\(0.06s\\ge1{,}800\\), so \\(s\\ge\\frac{1{,}800}{0.06}=30{,}000\\). The least amount of sales is \\(\\$30{,}000\\). Using the whole \\(\\$3{,}200\\) instead of subtracting the base salary first is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3{,}000\\)",
+   "\\(30{,}000\\)",
+   "\\(53{,}334\\)",
+   "\\(76{,}667\\)"
+  ]
  },
  {
   "id": "FA-103",
@@ -4340,13 +4466,19 @@ var BANK = {"subject": "math",
   "skill": "Linear inequalities in one or two variables",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "An elevator can safely carry at most 2,000 pounds. A worker who weighs 205 pounds is moving boxes that each weigh 65 pounds. What is the greatest number of boxes the worker can take in the elevator in one trip?",
-  "answer": "27",
+  "answer": "B",
   "explain": "\\(205+65b\\le2{,}000\\), so \\(65b\\le1{,}795\\) and \\(b\\le27.62\\ldots\\) Round down to a whole number of boxes: \\(27\\). Check: \\(27\\) boxes bring the total to \\(1{,}960\\) pounds; one more would make \\(2{,}025\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(26\\)",
+   "\\(27\\)",
+   "\\(28\\)",
+   "\\(30\\)"
+  ]
  },
  {
   "id": "FA-104",
@@ -4354,13 +4486,19 @@ var BANK = {"subject": "math",
   "skill": "Linear inequalities in one or two variables",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A gym charges a \\(\\$120\\) sign-up fee plus \\(\\$29\\) per month. A second gym charges no sign-up fee and \\(\\$45\\) per month. After how many months will the total cost at the second gym first be greater than at the first gym?",
-  "answer": "8",
+  "answer": "C",
   "explain": "After \\(m\\) months the first gym costs \\(120+29m\\) and the second costs \\(45m\\). The second is greater when \\(45m\\gt120+29m\\), so \\(16m\\gt120\\) and \\(m\\gt7.5\\). The first whole month that works is \\(8\\). (At \\(7\\) months the costs are \\(323\\) and \\(315\\); at \\(8\\) they are \\(352\\) and \\(360\\).)",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(4\\)",
+   "\\(7\\)",
+   "\\(8\\)",
+   "\\(9\\)"
+  ]
  },
  {
   "id": "FA-111",
@@ -4448,13 +4586,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The equation \\(4x+3y=60\\) relates two quantities \\(x\\) and \\(y\\). If \\(x\\) increases by \\(6\\), by how much does \\(y\\) decrease?",
-  "answer": "8",
+  "answer": "B",
   "explain": "Solve for \\(y\\): \\(y=-\\frac{4}{3}x+20\\). The slope is \\(-\\frac{4}{3}\\), so each 1-unit increase in \\(x\\) lowers \\(y\\) by \\(\\frac{4}{3}\\). An increase of \\(6\\) lowers \\(y\\) by \\(6\\times\\frac{4}{3}=8\\). The constant \\(60\\) doesn't matter.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{9}{2}\\)",
+   "\\(8\\)",
+   "\\(20\\)",
+   "\\(24\\)"
+  ]
  },
  {
   "id": "FA-122",
@@ -4462,13 +4606,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The equation \\(5x+2y=40\\) relates two quantities \\(x\\) and \\(y\\). If \\(x\\) increases by \\(8\\), by how much does \\(y\\) decrease?",
-  "answer": "20",
+  "answer": "B",
   "explain": "Solve for \\(y\\): \\(y=-\\frac{5}{2}x+20\\). The slope is \\(-\\frac{5}{2}\\), so each 1-unit increase in \\(x\\) lowers \\(y\\) by \\(\\frac{5}{2}\\). An increase of \\(8\\) lowers \\(y\\) by \\(8\\times\\frac{5}{2}=20\\). The constant \\(40\\) doesn't matter.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{16}{5}\\)",
+   "\\(20\\)",
+   "\\(21\\)",
+   "\\(40\\)"
+  ]
  },
  {
   "id": "FA-123",
@@ -4476,13 +4626,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in two variables",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The equation \\(3x+7y=84\\) relates two quantities \\(x\\) and \\(y\\). If \\(x\\) increases by \\(14\\), by how much does \\(y\\) decrease?",
-  "answer": "6",
+  "answer": "A",
   "explain": "Solve for \\(y\\): \\(y=-\\frac{3}{7}x+12\\). The slope is \\(-\\frac{3}{7}\\), so each 1-unit increase in \\(x\\) lowers \\(y\\) by \\(\\frac{3}{7}\\). An increase of \\(14\\) lowers \\(y\\) by \\(14\\times\\frac{3}{7}=6\\). The constant \\(84\\) doesn't matter.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(6\\)",
+   "\\(12\\)",
+   "\\(\\frac{98}{3}\\)",
+   "\\(42\\)"
+  ]
  },
  {
   "id": "FA-131",
@@ -4490,13 +4646,19 @@ var BANK = {"subject": "math",
   "skill": "Linear inequalities in one or two variables",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "How many integers \\(x\\) satisfy \\(-7\\lt 3x-4\\le 14\\)?",
-  "answer": "7",
+  "answer": "B",
   "explain": "Add \\(4\\) to all three parts and divide by \\(3\\): \\(x\\) lies between \\(-1\\) and \\(6\\), with the endpoints included or not as the original signs say. The integers that work are \\(0\\) through \\(6\\): \\(7\\) integers. Check each endpoint against the original inequality before counting it.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(6\\)",
+   "\\(7\\)",
+   "\\(8\\)",
+   "\\(9\\)"
+  ]
  },
  {
   "id": "FA-132",
@@ -4504,13 +4666,19 @@ var BANK = {"subject": "math",
   "skill": "Linear inequalities in one or two variables",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "How many integers \\(x\\) satisfy \\(-9\\le 2x+5\\lt 17\\)?",
-  "answer": "13",
+  "answer": "B",
   "explain": "Subtract \\(5\\) from all three parts and divide by \\(2\\): \\(x\\) lies between \\(-7\\) and \\(6\\), with the endpoints included or not as the original signs say. The integers that work are \\(-7\\) through \\(5\\): \\(13\\) integers. Check each endpoint against the original inequality before counting it.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(12\\)",
+   "\\(13\\)",
+   "\\(14\\)",
+   "\\(15\\)"
+  ]
  },
  {
   "id": "FA-133",
@@ -4518,13 +4686,19 @@ var BANK = {"subject": "math",
   "skill": "Linear inequalities in one or two variables",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "How many integers \\(x\\) satisfy \\(1\\lt -4x+9\\lt 25\\)?",
-  "answer": "5",
+  "answer": "B",
   "explain": "Subtract \\(9\\) from all three parts and divide by \\(-4\\) (dividing by a negative number reverses both inequality signs): \\(x\\) lies between \\(-4\\) and \\(2\\), with the endpoints included or not as the original signs say. The integers that work are \\(-3\\) through \\(1\\): \\(5\\) integers. Check each endpoint against the original inequality before counting it.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(6\\)",
+   "\\(7\\)"
+  ]
  },
  {
   "id": "FA-141",
@@ -4532,13 +4706,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in one variable",
   "diff": 1,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A phone plan charges \\(\\$35\\) per month plus \\(\\$0.10\\) for each text message. One month's bill was \\(\\$47.40\\). How many text messages were sent that month?",
-  "answer": "124",
+  "answer": "A",
   "explain": "Write the equation \\(35+0.1x=47.4\\). Subtract \\(35\\): \\(0.1x=12.4\\). Divide: \\(x=124\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(124\\)",
+   "\\(134\\)",
+   "\\(474\\)",
+   "\\(824\\)"
+  ]
  },
  {
   "id": "FA-142",
@@ -4546,13 +4726,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in one variable",
   "diff": 1,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A plumber charges a \\(\\$75\\) visit fee plus \\(\\$60\\) per hour. A repair cost \\(\\$255\\) in all. How many hours did the repair take?",
-  "answer": "3",
+  "answer": "A",
   "explain": "Write the equation \\(75+60x=255\\). Subtract \\(75\\): \\(60x=180\\). Divide: \\(x=3\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3\\)",
+   "\\(\\frac{17}{4}\\)",
+   "\\(\\frac{11}{2}\\)",
+   "\\(13\\)"
+  ]
  },
  {
   "id": "FA-143",
@@ -4560,13 +4746,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in one variable",
   "diff": 1,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A taxi ride costs \\(\\$3.50\\) plus \\(\\$2.25\\) per mile. A ride cost \\(\\$24.20\\). How many miles long was the ride?",
-  "answer": "46/5",
+  "answer": "A",
   "explain": "Write the equation \\(3.5+2.25x=24.2\\). Subtract \\(3.5\\): \\(2.25x=20.7\\). Divide: \\(x=9.2\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{46}{5}\\)",
+   "\\(\\frac{484}{45}\\)",
+   "\\(\\frac{554}{45}\\)",
+   "\\(\\frac{96}{5}\\)"
+  ]
  },
  {
   "id": "FA-144",
@@ -4574,13 +4766,19 @@ var BANK = {"subject": "math",
   "skill": "Linear equations in one variable",
   "diff": 1,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A pool holds \\(1{,}200\\) gallons of water when a hose begins filling it at a rate of \\(15\\) gallons per minute. After how many minutes will the pool hold \\(3{,}000\\) gallons?",
-  "answer": "120",
+  "answer": "A",
   "explain": "Write the equation \\(1{,}200+15x=3{,}000\\). Subtract \\(1{,}200\\): \\(15x=1{,}800\\). Divide: \\(x=120\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(120\\)",
+   "\\(130\\)",
+   "\\(200\\)",
+   "\\(280\\)"
+  ]
  },
  {
   "id": "FD-011",
@@ -4588,13 +4786,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=2x^2-12x+23\\). What is the minimum value of \\(f(x)\\)?",
-  "answer": "5",
+  "answer": "C",
   "explain": "The vertex of \\(y=ax^2+bx+c\\) is at \\(x=-\\frac{b}{2a}=-\\frac{-12}{2(2)}=3\\). Then \\(f(3)=5\\). Because \\(a=2\\) is positive, the parabola opens up, so this is the minimum. The minimum <i>value</i> is the \\(y\\)-coordinate of the vertex, not the \\(x\\)-coordinate.",
   "tip": "Graph <code>y=2x^2-12x+23</code> and click the vertex; the minimum value is its \\(y\\)-coordinate.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-5\\)",
+   "\\(3\\)",
+   "\\(5\\)",
+   "\\(23\\)"
+  ]
  },
  {
   "id": "FD-012",
@@ -4602,13 +4806,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=-3x^2+18x-7\\). What is the maximum value of \\(f(x)\\)?",
-  "answer": "20",
+  "answer": "D",
   "explain": "The vertex of \\(y=ax^2+bx+c\\) is at \\(x=-\\frac{b}{2a}=-\\frac{18}{2(-3)}=3\\). Then \\(f(3)=20\\). Because \\(a=-3\\) is negative, the parabola opens down, so this is the maximum. The maximum <i>value</i> is the \\(y\\)-coordinate of the vertex, not the \\(x\\)-coordinate.",
   "tip": "Graph <code>y=-3x^2+18x-7</code> and click the vertex; the maximum value is its \\(y\\)-coordinate.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-20\\)",
+   "\\(-7\\)",
+   "\\(3\\)",
+   "\\(20\\)"
+  ]
  },
  {
   "id": "FD-013",
@@ -4616,13 +4826,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=x^2+7x+4\\). What is the minimum value of \\(f(x)\\)?",
-  "answer": "-33/4",
+  "answer": "A",
   "explain": "The vertex of \\(y=ax^2+bx+c\\) is at \\(x=-\\frac{b}{2a}=-\\frac{7}{2(1)}=-\\frac{7}{2}\\). Then \\(f(-\\frac{7}{2})=-\\frac{33}{4}\\). Because \\(a=1\\) is positive, the parabola opens up, so this is the minimum. The minimum <i>value</i> is the \\(y\\)-coordinate of the vertex, not the \\(x\\)-coordinate.",
   "tip": "Graph <code>y=x^2+7x+4</code> and click the vertex; the minimum value is its \\(y\\)-coordinate.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{33}{4}\\)",
+   "\\(-\\frac{7}{2}\\)",
+   "\\(4\\)",
+   "\\(\\frac{33}{4}\\)"
+  ]
  },
  {
   "id": "FD-014",
@@ -4630,13 +4846,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=4x^2-10x+1\\). What is the minimum value of \\(f(x)\\)?",
-  "answer": "-21/4",
+  "answer": "A",
   "explain": "The vertex of \\(y=ax^2+bx+c\\) is at \\(x=-\\frac{b}{2a}=-\\frac{-10}{2(4)}=\\frac{5}{4}\\). Then \\(f(\\frac{5}{4})=-\\frac{21}{4}\\). Because \\(a=4\\) is positive, the parabola opens up, so this is the minimum. The minimum <i>value</i> is the \\(y\\)-coordinate of the vertex, not the \\(x\\)-coordinate.",
   "tip": "Graph <code>y=4x^2-10x+1</code> and click the vertex; the minimum value is its \\(y\\)-coordinate.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{21}{4}\\)",
+   "\\(1\\)",
+   "\\(\\frac{5}{4}\\)",
+   "\\(\\frac{21}{4}\\)"
+  ]
  },
  {
   "id": "FD-021",
@@ -4864,13 +5086,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear functions",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=(x-3)^2+1\\). The function \\(g\\) is defined by \\(g(x)=f(x+4)-6\\). What is the minimum value of \\(g(x)\\)?",
-  "answer": "-5",
+  "answer": "C",
   "explain": "The minimum of \\(f\\) is 1. Replacing \\(x\\) with \\(x+4\\) only slides the graph left, which doesn't change the minimum; subtracting 6 lowers it by 6. So the minimum of \\(g\\) is \\(1-6=-5\\).",
   "tip": "Define <code>f(x)=(x-3)^2+1</code>, graph <code>g(x)=f(x+4)-6</code>, and click its vertex: \\((-1,-5)\\).",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-9\\)",
+   "\\(-6\\)",
+   "\\(-5\\)",
+   "\\(1\\)"
+  ]
  },
  {
   "id": "FD-062",
@@ -4878,13 +5106,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear functions",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=x^2-8x+10\\). The graph of \\(y=g(x)\\) is the graph of \\(y=f(x)\\) shifted 5 units to the right and 2 units up. What is the \\(x\\)-coordinate of the vertex of the graph of \\(y=g(x)\\)?",
-  "answer": "9",
+  "answer": "D",
   "explain": "The vertex of \\(f\\) is at \\(x=-\\frac{-8}{2}=4\\). Shifting right 5 moves it to \\(x=9\\); shifting up doesn't change the \\(x\\)-coordinate. (In function notation, \\(g(x)=f(x-5)+2\\): the minus sign means right.)",
   "tip": "Define <code>f(x)=x^2-8x+10</code>, graph <code>f(x-5)+2</code>, and click the vertex: \\((9,-4)\\).",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-1\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(9\\)"
+  ]
  },
  {
   "id": "FD-063",
@@ -4892,13 +5126,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear functions",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=-(x+2)^2+9\\), and \\(g(x)=3f(x)-4\\). What is the maximum value of \\(g(x)\\)?",
-  "answer": "23",
+  "answer": "C",
   "explain": "The maximum of \\(f\\) is 9, at \\(x=-2\\). Multiplying by 3 stretches it to 27, and subtracting 4 gives \\(27-4=23\\). (Doing the operations in the other order, \\(3(9-4)=15\\), is the trap.)",
   "tip": "Define \\(f\\), graph <code>g(x)=3f(x)-4</code>, and click the top of the parabola: \\((-2,23)\\).",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(5\\)",
+   "\\(15\\)",
+   "\\(23\\)",
+   "\\(27\\)"
+  ]
  },
  {
   "id": "FD-064",
@@ -4906,13 +5146,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear functions",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The function \\(f\\) is defined by \\(f(x)=2x^2+4x-1\\). For what value of the constant \\(k\\) does the graph of \\(y=f(x)+k\\) have exactly one \\(x\\)-intercept?",
-  "answer": "3",
+  "answer": "D",
   "explain": "Exactly one \\(x\\)-intercept means the vertex sits on the \\(x\\)-axis. The vertex of \\(f\\) is at \\(x=-\\frac{4}{2(2)}=-1\\), where \\(f(-1)=2-4-1=-3\\). Adding \\(k\\) raises the graph by \\(k\\), so \\(-3+k=0\\) and \\(k=3\\).",
   "tip": "Graph <code>y=2x^2+4x-1+k</code> with a slider for \\(k\\) and drag until the vertex touches the \\(x\\)-axis.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-3\\)",
+   "\\(-1\\)",
+   "\\(1\\)",
+   "\\(3\\)"
+  ]
  },
  {
   "id": "FD-071",
@@ -4980,13 +5226,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
-  "stem": "What is the solution to the equation \\(\\sqrt{x+7}=x-5\\)?",
-  "answer": "9",
+  "type": "mc",
+  "stem": "Which of the following describes all solutions to the equation \\(\\sqrt{x+7}=x-5\\)?",
+  "answer": "A",
   "explain": "Isolate the square root (\\(\\sqrt{x + 7}=x - 5\\)) and square both sides: \\(x + 7=x^{2} - 10 x + 25\\). This gives \\(x=9\\) or \\(x=2\\). Check both in the original equation: \\(x=2\\) makes the square root equal \\(3\\) but the other side \\(-3\\), so it's extraneous. The only solution is \\(9\\). Squaring can create false solutions, so always check.",
   "tip": "Graph each side of the original equation as <code>y=</code> and click the single intersection. Desmos never shows the extraneous solution.",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "choices": [
+   "\\(9\\) only",
+   "\\(2\\) only",
+   "\\(2\\) and \\(9\\)",
+   "There is no solution."
+  ]
  },
  {
   "id": "FD-082",
@@ -4994,13 +5246,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
-  "stem": "What is the solution to the equation \\(\\sqrt{2x+15}=x\\)?",
-  "answer": "5",
+  "type": "mc",
+  "stem": "Which of the following describes all solutions to the equation \\(\\sqrt{2x+15}=x\\)?",
+  "answer": "A",
   "explain": "Isolate the square root (\\(\\sqrt{2 x + 15}=x\\)) and square both sides: \\(2 x + 15=x^{2}\\). This gives \\(x=5\\) or \\(x=-3\\). Check both in the original equation: \\(x=-3\\) makes the square root equal \\(3\\) but the other side \\(-3\\), so it's extraneous. The only solution is \\(5\\). Squaring can create false solutions, so always check.",
   "tip": "Graph each side of the original equation as <code>y=</code> and click the single intersection. Desmos never shows the extraneous solution.",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "choices": [
+   "\\(5\\) only",
+   "\\(-3\\) only",
+   "\\(-3\\) and \\(5\\)",
+   "There is no solution."
+  ]
  },
  {
   "id": "FD-083",
@@ -5008,13 +5266,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
-  "stem": "What is the solution to the equation \\(x-\\sqrt{x+1}=5\\)?",
-  "answer": "8",
+  "type": "mc",
+  "stem": "Which of the following describes all solutions to the equation \\(x-\\sqrt{x+1}=5\\)?",
+  "answer": "A",
   "explain": "Isolate the square root (\\(\\sqrt{x + 1}=x - 5\\)) and square both sides: \\(x + 1=x^{2} - 10 x + 25\\). This gives \\(x=8\\) or \\(x=3\\). Check both in the original equation: \\(x=3\\) makes the square root equal \\(2\\) but the other side \\(-2\\), so it's extraneous. The only solution is \\(8\\). Squaring can create false solutions, so always check.",
   "tip": "Graph each side of the original equation as <code>y=</code> and click the single intersection. Desmos never shows the extraneous solution.",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "choices": [
+   "\\(8\\) only",
+   "\\(3\\) only",
+   "\\(3\\) and \\(8\\)",
+   "There is no solution."
+  ]
  },
  {
   "id": "FD-084",
@@ -5022,13 +5286,19 @@ var BANK = {"subject": "math",
   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
-  "stem": "What is the solution to the equation \\(\\sqrt{3x+4}+2=x\\)?",
-  "answer": "7",
+  "type": "mc",
+  "stem": "Which of the following describes all solutions to the equation \\(\\sqrt{3x+4}+2=x\\)?",
+  "answer": "A",
   "explain": "Isolate the square root (\\(\\sqrt{3 x + 4}=x - 2\\)) and square both sides: \\(3 x + 4=x^{2} - 4 x + 4\\). This gives \\(x=7\\) or \\(x=0\\). Check both in the original equation: \\(x=0\\) makes the square root equal \\(2\\) but the other side \\(-2\\), so it's extraneous. The only solution is \\(7\\). Squaring can create false solutions, so always check.",
   "tip": "Graph each side of the original equation as <code>y=</code> and click the single intersection. Desmos never shows the extraneous solution.",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "choices": [
+   "\\(7\\) only",
+   "\\(0\\) only",
+   "\\(0\\) and \\(7\\)",
+   "There is no solution."
+  ]
  },
  {
   "id": "FD-091",
@@ -5204,13 +5474,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A rectangular room measures \\(15\\) feet by \\(12\\) feet. Carpet costs \\(\\$27\\) per square yard. What is the cost, in dollars, of carpet to cover the entire floor of the room? \\((1\\text{ yard}=3\\text{ feet})\\)",
-  "answer": "540",
+  "answer": "C",
   "explain": "The area is \\(15\\times12=180\\) square feet. One square yard is \\(3\\times3=9\\) square feet, so the area is \\(\\frac{180}{9}=20\\) square yards, and the cost is \\(20\\times\\$27=\\$540\\). Dividing by 3 instead of 9 (giving \\(\\$1{,}620\\)) is the trap: square units convert with the square of the factor.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(60\\)",
+   "\\(180\\)",
+   "\\(540\\)",
+   "\\(1{,}620\\)"
+  ]
  },
  {
   "id": "FP-032",
@@ -5218,13 +5494,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A train travels at a constant speed of \\(90\\) kilometers per hour. What is this speed in meters per second?",
-  "answer": "25",
+  "answer": "A",
   "explain": "\\(90\\) kilometers is \\(90{,}000\\) meters, and 1 hour is \\(3{,}600\\) seconds: \\(\\frac{90{,}000}{3{,}600}=25\\) meters per second.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(25\\)",
+   "\\(150\\)",
+   "\\(324\\)",
+   "\\(1{,}500\\)"
+  ]
  },
  {
   "id": "FP-033",
@@ -5232,13 +5514,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A leaky faucet drips at a constant rate of \\(15\\) milliliters per minute. How many liters of water drip from the faucet in one week? \\((1\\text{ liter}=1{,}000\\text{ milliliters})\\)",
-  "answer": "756/5",
-  "explain": "One week is \\(7\\times24\\times60=10{,}080\\) minutes. \\(15\\times10{,}080=151{,}200\\) milliliters, which is \\(151.2\\) liters. Enter 151.2 or 756/5.",
+  "answer": "C",
+  "explain": "One week is \\(7\\times24\\times60=10{,}080\\) minutes. \\(15\\times10{,}080=151{,}200\\) milliliters, which is \\(151.2\\) liters.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(15.12\\)",
+   "\\(21.6\\)",
+   "\\(151.2\\)",
+   "\\(1{,}512\\)"
+  ]
  },
  {
   "id": "FP-034",
@@ -5246,13 +5534,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A storage box is \\(2\\) feet long, \\(3\\) feet wide, and \\(4\\) feet high. What is the volume of the box in cubic inches? \\((1\\text{ foot}=12\\text{ inches})\\)",
-  "answer": "41472",
+  "answer": "D",
   "explain": "Convert each dimension first: \\(24\\), \\(36\\), and \\(48\\) inches. The volume is \\(24\\times36\\times48=41{,}472\\) cubic inches. (Equivalently, \\(24\\) cubic feet \\(\\times12^3=24\\times1{,}728\\).) Multiplying \\(24\\) by 12 only once is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(24\\)",
+   "\\(288\\)",
+   "\\(3{,}456\\)",
+   "\\(41{,}472\\)"
+  ]
  },
  {
   "id": "FP-041",
@@ -5260,13 +5554,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The mean of a data set of \\(8\\) numbers is \\(15\\). Two more numbers, whose mean is \\(20\\), are added to the data set. What is the mean of the new data set of \\(10\\) numbers?",
-  "answer": "16",
+  "answer": "B",
   "explain": "Use totals: the 8 numbers add up to \\(120\\) and the 2 new ones to \\(40\\), so the 10 numbers add up to \\(160\\), and the mean is \\(16\\). Averaging the two means (\\(17.5\\)) ignores that the groups have different sizes.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(15\\)",
+   "\\(16\\)",
+   "\\(17.5\\)",
+   "\\(20\\)"
+  ]
  },
  {
   "id": "FP-042",
@@ -5274,13 +5574,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A student's mean score on \\(12\\) quizzes was \\(70\\). After three more quizzes, with a mean score of \\(85\\), what was the student's mean score on all \\(15\\) quizzes?",
-  "answer": "73",
+  "answer": "B",
   "explain": "Total for the first 12: \\(840\\). Total for the next 3: \\(255\\). Mean of all 15: \\(\\frac{840+255}{15}=\\frac{1{,}095}{15}=73\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(70\\)",
+   "\\(73\\)",
+   "\\(77.5\\)",
+   "\\(85\\)"
+  ]
  },
  {
   "id": "FP-043",
@@ -5288,13 +5594,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The mean of \\(6\\) numbers is \\(24\\). When one of the numbers, \\(9\\), is removed, what is the mean of the remaining \\(5\\) numbers?",
-  "answer": "27",
+  "answer": "C",
   "explain": "The 6 numbers add up to \\(144\\). Without the 9, the total is \\(135\\), and \\(\\frac{135}{5}=27\\). Removing a number below the mean raises the mean.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(15\\)",
+   "\\(24\\)",
+   "\\(27\\)",
+   "\\(28.8\\)"
+  ]
  },
  {
   "id": "FP-044",
@@ -5302,13 +5614,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The mean of a data set of \\(10\\) values was calculated as \\(31\\). Later it was found that one value had been recorded as \\(85\\) instead of the correct value, \\(58\\). What is the mean of the corrected data set?",
-  "answer": "283/10",
+  "answer": "A",
   "explain": "The recorded total is \\(10\\times31=310\\). Fixing the error lowers the total by \\(85-58=27\\), to \\(283\\). The corrected mean is \\(\\frac{283}{10}=28.3\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(28.3\\)",
+   "\\(29\\)",
+   "\\(31\\)",
+   "\\(33.7\\)"
+  ]
  },
  {
   "id": "FP-051",
@@ -5316,13 +5634,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "On the same test, the \\(18\\) students in Class A had a mean score of \\(82\\), and the \\(24\\) students in Class B had a mean score of \\(75\\). What was the mean score of all \\(42\\) people who took the test?",
-  "answer": "78",
+  "answer": "A",
   "explain": "Total points: \\(18\\times82+24\\times75=1{,}476+1{,}800=3{,}276\\). Divide by \\(42\\): \\(78\\). The simple average of the two means, \\(78.5\\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(78\\)",
+   "\\(78.5\\)",
+   "\\(79\\)",
+   "\\(82\\)"
+  ]
  },
  {
   "id": "FP-052",
@@ -5330,13 +5654,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "On the same test, the \\(12\\) students in the morning section had a mean score of \\(90\\), and the \\(28\\) students in the afternoon section had a mean score of \\(80\\). What was the mean score of all \\(40\\) people who took the test?",
-  "answer": "83",
+  "answer": "A",
   "explain": "Total points: \\(12\\times90+28\\times80=1{,}080+2{,}240=3{,}320\\). Divide by \\(40\\): \\(83\\). The simple average of the two means, \\(85\\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(83\\)",
+   "\\(85\\)",
+   "\\(87\\)",
+   "\\(90\\)"
+  ]
  },
  {
   "id": "FP-053",
@@ -5344,13 +5674,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "On the same test, the \\(30\\) adults in an evening class had a mean score of \\(64\\), and the \\(20\\) teenagers in a summer class had a mean score of \\(74\\). What was the mean score of all \\(50\\) people who took the test?",
-  "answer": "68",
+  "answer": "A",
   "explain": "Total points: \\(30\\times64+20\\times74=1{,}920+1{,}480=3{,}400\\). Divide by \\(50\\): \\(68\\). The simple average of the two means, \\(69\\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(68\\)",
+   "\\(69\\)",
+   "\\(70\\)",
+   "\\(74\\)"
+  ]
  },
  {
   "id": "FP-054",
@@ -5358,13 +5694,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "On the same test, the \\(15\\) players on the varsity team had a mean score of \\(92\\), and the \\(25\\) players on the junior varsity team had a mean score of \\(80\\). What was the mean score of all \\(40\\) people who took the test?",
-  "answer": "169/2",
+  "answer": "A",
   "explain": "Total points: \\(15\\times92+25\\times80=1{,}380+2{,}000=3{,}380\\). Divide by \\(40\\): \\(84.5\\). The simple average of the two means, \\(86\\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(84.5\\)",
+   "\\(86\\)",
+   "\\(87.5\\)",
+   "\\(92\\)"
+  ]
  },
  {
   "id": "FP-061",
@@ -5452,13 +5794,19 @@ var BANK = {"subject": "math",
   "skill": "Two-variable data: models and scatterplots",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A scatterplot shows the relationship between the hours studied and test score for a set of data. The line of best fit is \\(y=2.4x+15\\). One data point is \\((10,41)\\). What is the residual for this data point (actual \\(y\\)-value minus the \\(y\\)-value predicted by the line)?",
-  "answer": "2",
+  "answer": "B",
   "explain": "Predicted: \\(y=2.4(10)+15=39\\). Residual: \\(41-39=2\\). A positive residual means the point lies above the line.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-2\\)",
+   "\\(2\\)",
+   "\\(17\\)",
+   "\\(39\\)"
+  ]
  },
  {
   "id": "FP-072",
@@ -5466,13 +5814,19 @@ var BANK = {"subject": "math",
   "skill": "Two-variable data: models and scatterplots",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A scatterplot shows the relationship between the age of a car, in years, and its resale value, in hundreds of dollars for a set of data. The line of best fit is \\(y=-1.5x+80\\). One data point is \\((12,59)\\). What is the residual for this data point (actual \\(y\\)-value minus the \\(y\\)-value predicted by the line)?",
-  "answer": "-3",
+  "answer": "A",
   "explain": "Predicted: \\(y=-1.5(12)+80=62\\). Residual: \\(59-62=-3\\). A negative residual means the point lies below the line.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-3\\)",
+   "\\(3\\)",
+   "\\(62\\)",
+   "\\(77\\)"
+  ]
  },
  {
   "id": "FP-073",
@@ -5480,13 +5834,19 @@ var BANK = {"subject": "math",
   "skill": "Two-variable data: models and scatterplots",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A scatterplot shows the relationship between the outdoor temperature and number of iced drinks sold per hour for a set of data. The line of best fit is \\(y=0.8x+3.2\\). One data point is \\((25,21)\\). What is the residual for this data point (actual \\(y\\)-value minus the \\(y\\)-value predicted by the line)?",
-  "answer": "-11/5",
+  "answer": "A",
   "explain": "Predicted: \\(y=0.8(25)+3.2=23.2\\). Residual: \\(21-23.2=-2.2\\). A negative residual means the point lies below the line.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-2.2\\)",
+   "\\(1\\)",
+   "\\(2.2\\)",
+   "\\(23.2\\)"
+  ]
  },
  {
   "id": "FP-074",
@@ -5494,13 +5854,19 @@ var BANK = {"subject": "math",
   "skill": "Two-variable data: models and scatterplots",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A scatterplot shows the relationship between the number of employees and weekly output for a set of data. The line of best fit is \\(y=3.5x-4\\). One data point is \\((8,30)\\). What is the residual for this data point (actual \\(y\\)-value minus the \\(y\\)-value predicted by the line)?",
-  "answer": "6",
+  "answer": "C",
   "explain": "Predicted: \\(y=3.5(8)-4=24\\). Residual: \\(30-24=6\\). A positive residual means the point lies above the line.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-6\\)",
+   "\\(2\\)",
+   "\\(6\\)",
+   "\\(24\\)"
+  ]
  },
  {
   "id": "FP-081",
@@ -5508,13 +5874,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A cleaning solution is mixed in the ratio of \\(3\\) parts concentrate to \\(5\\) parts water. How many liters of concentrate are needed to make \\(24\\) liters of the solution?",
-  "answer": "9",
+  "answer": "B",
   "explain": "The ratio has \\(3+5=8\\) parts, and \\(24\\) liters divided into 8 parts is \\(3\\) liters per part. Concentrate is 3 parts: \\(9\\) liters. Using \\(\\frac35\\) of 24 is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3\\)",
+   "\\(9\\)",
+   "\\(14.4\\)",
+   "\\(15\\)"
+  ]
  },
  {
   "id": "FP-082",
@@ -5522,13 +5894,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A jar contains red and blue marbles in the ratio \\(3:5\\). After \\(12\\) red marbles are added, the ratio of red to blue marbles is \\(1:1\\). How many blue marbles are in the jar?",
-  "answer": "30",
+  "answer": "D",
   "explain": "Let the jar start with \\(3k\\) red and \\(5k\\) blue. After adding 12 red: \\(3k+12=5k\\), so \\(k=6\\). There are \\(5(6)=30\\) blue marbles (and the number of blue marbles didn't change).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(12\\)",
+   "\\(18\\)",
+   "\\(20\\)",
+   "\\(30\\)"
+  ]
  },
  {
   "id": "FP-083",
@@ -5536,13 +5914,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The ratio of boys to girls in a club is \\(4:7\\). There are \\(18\\) more girls than boys in the club. How many members does the club have?",
-  "answer": "66",
+  "answer": "D",
   "explain": "With \\(4k\\) boys and \\(7k\\) girls, the difference is \\(3k=18\\), so \\(k=6\\). The club has \\(4k+7k=11k=66\\) members.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(24\\)",
+   "\\(42\\)",
+   "\\(44\\)",
+   "\\(66\\)"
+  ]
  },
  {
   "id": "FP-084",
@@ -5550,13 +5934,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "On a map, \\(1\\) centimeter represents \\(2.5\\) kilometers. Two towns are \\(7.2\\) centimeters apart on the map. What is the actual distance between the towns, in kilometers?",
-  "answer": "18",
+  "answer": "C",
   "explain": "Each centimeter is \\(2.5\\) kilometers, so \\(7.2\\) centimeters is \\(7.2\\times2.5=18\\) kilometers.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(2.88\\)",
+   "\\(9.7\\)",
+   "\\(18\\)",
+   "\\(25\\)"
+  ]
  },
  {
   "id": "FP-091",
@@ -5684,13 +6074,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A solid metal cube has edges of length \\(4\\) centimeters and a mass of \\(691.2\\) grams. What is the density of the metal, in grams per cubic centimeter?",
-  "answer": "54/5",
+  "answer": "A",
   "explain": "The volume is \\(4^3=64\\) cubic centimeters. Density is mass divided by volume: \\(\\frac{691.2}{64}=10.8\\) grams per cubic centimeter. Using \\(4^2\\) (the area of one face) is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(10.8\\)",
+   "\\(43.2\\)",
+   "\\(57.6\\)",
+   "\\(64\\)"
+  ]
  },
  {
   "id": "FP-112",
@@ -5698,13 +6094,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A rectangular block of wood measures \\(10\\) centimeters by \\(5\\) centimeters by \\(4\\) centimeters. The wood has a density of \\(0.6\\) gram per cubic centimeter. What is the mass of the block, in grams?",
-  "answer": "120",
+  "answer": "C",
   "explain": "The volume is \\(10\\times5\\times4=200\\) cubic centimeters, and mass is density times volume: \\(0.6\\times200=120\\) grams.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(12\\)",
+   "\\(80\\)",
+   "\\(120\\)",
+   "\\(200\\)"
+  ]
  },
  {
   "id": "FP-113",
@@ -5712,13 +6114,19 @@ var BANK = {"subject": "math",
   "skill": "Ratios, rates, proportional relationships, and units",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A town has a population density of \\(3{,}250\\) people per square mile and an area of \\(12\\) square miles. What is the population of the town?",
-  "answer": "39000",
+  "answer": "D",
   "explain": "Population is density times area: \\(3{,}250\\times12=39{,}000\\) people.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3{,}262\\)",
+   "\\(6{,}500\\)",
+   "\\(36{,}000\\)",
+   "\\(39{,}000\\)"
+  ]
  },
  {
   "id": "FP-121",
@@ -5726,13 +6134,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "What is the median of the data set \\(12, 7, 19, 4, 15, 7, 22, 10\\)?",
-  "answer": "11",
+  "answer": "C",
   "explain": "Put the values in order: \\(4, 7, 7, 10, 12, 15, 19, 22\\). With 8 values, the median is the mean of the 4th and 5th: \\(\\frac{10+12}{2}=11\\). Taking the middle of the unsorted list is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(9.5\\)",
+   "\\(10\\)",
+   "\\(11\\)",
+   "\\(12\\)"
+  ]
  },
  {
   "id": "FP-122",
@@ -5740,13 +6154,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A data set consists of the values \\(3, 8, 8, 9, 14, 15, 21\\). If the value \\(30\\) is added to the data set, by how much does the median increase?",
-  "answer": "5/2",
+  "answer": "B",
   "explain": "Before: 7 values, so the median is the 4th, \\(9\\). After: 8 values, so the median is the mean of the 4th and 5th, \\(\\frac{9+14}{2}=11.5\\). The increase is \\(2.5\\). The size of the new value (30) doesn't matter, only that it's above the middle.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(1\\)",
+   "\\(2.5\\)",
+   "\\(5\\)",
+   "\\(11.5\\)"
+  ]
  },
  {
   "id": "FP-123",
@@ -5754,13 +6174,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "What is the range of the data set \\(31, 18, 45, 27, 9, 52, 40\\)?",
-  "answer": "43",
+  "answer": "C",
   "explain": "The range is the greatest value minus the least: \\(52-9=43\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(34\\)",
+   "\\(40\\)",
+   "\\(43\\)",
+   "\\(52\\)"
+  ]
  },
  {
   "id": "FP-124",
@@ -5768,13 +6194,19 @@ var BANK = {"subject": "math",
   "skill": "One-variable data: distributions and measures of center and spread",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "For the data set \\(2, 3, 3, 4, 13\\), what is the mean minus the median?",
-  "answer": "2",
+  "answer": "B",
   "explain": "The mean is \\(\\frac{25}{5}=5\\) and the median (the middle value) is \\(3\\), so the difference is \\(2\\). The outlier 13 pulls the mean up but barely affects the median.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(0\\)",
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(5\\)"
+  ]
  },
  {
   "id": "FG-011",
@@ -5782,13 +6214,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "A circle in the \\(xy\\)-plane has the equation \\(x^2+y^2+6x-8y=11\\). What is the radius of the circle?",
-  "answer": "6",
+  "answer": "B",
   "explain": "Complete the square in \\(x\\) and in \\(y\\): \\((x+3)^2+(y-4)^2=36\\). So the center is \\((-3,4)\\) and the radius is \\(\\sqrt{36}=6\\). Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.",
   "tip": "Type the equation exactly as given. Click the leftmost and rightmost points to read the diameter and the center's \\(x\\)-coordinate, and the top and bottom points for the \\(y\\)-coordinate.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3\\)",
+   "\\(6\\)",
+   "\\(12\\)",
+   "\\(36\\)"
+  ]
  },
  {
   "id": "FG-012",
@@ -5796,13 +6234,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "A circle in the \\(xy\\)-plane has the equation \\(x^2+y^2-14x+2y+34=0\\). What is the radius of the circle?",
-  "answer": "4",
+  "answer": "B",
   "explain": "Complete the square in \\(x\\) and in \\(y\\): \\((x-7)^2+(y+1)^2=16\\). So the center is \\((7,-1)\\) and the radius is \\(\\sqrt{16}=4\\). Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.",
   "tip": "Type the equation exactly as given. Click the leftmost and rightmost points to read the diameter and the center's \\(x\\)-coordinate, and the top and bottom points for the \\(y\\)-coordinate.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(2\\)",
+   "\\(4\\)",
+   "\\(8\\)",
+   "\\(16\\)"
+  ]
  },
  {
   "id": "FG-013",
@@ -5810,13 +6254,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "A circle in the \\(xy\\)-plane has the equation \\(2x^2+2y^2-8x+12y=6\\). The center of the circle is \\((h,k)\\). What is the value of \\(h+k\\)?",
-  "answer": "-1",
+  "answer": "B",
   "explain": "Divide every term by 2 first so the squared terms have coefficient 1. Complete the square in \\(x\\) and in \\(y\\): \\((x-2)^2+(y+3)^2=16\\). So the center is \\((2,-3)\\) and the radius is \\(\\sqrt{16}=4\\). So \\(h+k=2+(-3)=-1\\). Watch the signs: \\((x-2)^2\\) means \\(h=2\\).",
   "tip": "Type the equation exactly as given. Click the leftmost and rightmost points to read the diameter and the center's \\(x\\)-coordinate, and the top and bottom points for the \\(y\\)-coordinate.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-5\\)",
+   "\\(-1\\)",
+   "\\(1\\)",
+   "\\(5\\)"
+  ]
  },
  {
   "id": "FG-014",
@@ -5824,13 +6274,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "A circle in the \\(xy\\)-plane has the equation \\(x^2+10x+y^2-4y=-20\\). The area of the circle is \\(m\\pi\\). What is the value of \\(m\\)?",
-  "answer": "9",
+  "answer": "C",
   "explain": "Complete the square in \\(x\\) and in \\(y\\): \\((x+5)^2+(y-2)^2=9\\). So the center is \\((-5,2)\\) and the radius is \\(\\sqrt{9}=3\\). The area is \\(\\pi r^2=9\\pi\\), so \\(m=9\\).",
   "tip": "Type the equation exactly as given. Click the leftmost and rightmost points to read the diameter and the center's \\(x\\)-coordinate, and the top and bottom points for the \\(y\\)-coordinate.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3\\)",
+   "\\(6\\)",
+   "\\(9\\)",
+   "\\(81\\)"
+  ]
  },
  {
   "id": "FG-021",
@@ -5838,13 +6294,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A circle has a radius of \\(9\\) inches. An arc of the circle has a central angle of \\(80^\\circ\\). The length of the arc is \\(k\\pi\\) inches. What is the value of \\(k\\)?",
-  "answer": "4",
+  "answer": "B",
   "explain": "An \\(80^\\circ\\) arc is \\(\\frac{80}{360}=\\frac29\\) of the circle. The circumference is \\(2\\pi(9)=18\\pi\\), so the arc length is \\(\\frac29(18\\pi)=4\\pi\\), and \\(k=4\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(2\\)",
+   "\\(4\\)",
+   "\\(8\\)",
+   "\\(18\\)"
+  ]
  },
  {
   "id": "FG-022",
@@ -5852,13 +6314,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A sector of a circle with radius \\(12\\) centimeters has a central angle of \\(150^\\circ\\). The area of the sector is \\(k\\pi\\) square centimeters. What is the value of \\(k\\)?",
-  "answer": "60",
+  "answer": "B",
   "explain": "The sector is \\(\\frac{150}{360}=\\frac{5}{12}\\) of the circle, whose area is \\(144\\pi\\). So the sector's area is \\(\\frac{5}{12}(144\\pi)=60\\pi\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(30\\)",
+   "\\(60\\)",
+   "\\(120\\)",
+   "\\(144\\)"
+  ]
  },
  {
   "id": "FG-023",
@@ -5866,13 +6334,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In a circle with radius \\(10\\), an arc has length \\(5\\pi\\). What is the measure, in degrees, of the arc's central angle?",
-  "answer": "90",
+  "answer": "C",
   "explain": "The circumference is \\(20\\pi\\), and \\(\\frac{5\\pi}{20\\pi}=\\frac14\\) of it. A quarter of the circle has a central angle of \\(\\frac14(360^\\circ)=90^\\circ\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(25\\)",
+   "\\(45\\)",
+   "\\(90\\)",
+   "\\(180\\)"
+  ]
  },
  {
   "id": "FG-024",
@@ -5880,13 +6354,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A sector of a circle with radius \\(6\\) has an area of \\(15\\pi\\). What is the measure, in degrees, of the sector's central angle?",
-  "answer": "150",
+  "answer": "C",
   "explain": "The whole circle has area \\(36\\pi\\), and the sector is \\(\\frac{15\\pi}{36\\pi}=\\frac{5}{12}\\) of it. So the central angle is \\(\\frac{5}{12}(360^\\circ)=150^\\circ\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(15\\)",
+   "\\(75\\)",
+   "\\(150\\)",
+   "\\(300\\)"
+  ]
  },
  {
   "id": "FG-031",
@@ -5894,13 +6374,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "At the same time of day, a \\(6\\)-foot-tall person casts a shadow \\(4\\) feet long and a flagpole casts a shadow \\(18\\) feet long. Assuming the person and the flagpole stand vertically on level ground, what is the height of the flagpole, in feet?",
-  "answer": "27",
+  "answer": "C",
   "explain": "The sun's rays make similar right triangles, so height is proportional to shadow length: \\(\\frac{6}{4}=\\frac{h}{18}\\), and \\(h=27\\) feet.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(12\\)",
+   "\\(24\\)",
+   "\\(27\\)",
+   "\\(28\\)"
+  ]
  },
  {
   "id": "FG-032",
@@ -5908,13 +6394,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Triangle \\(ABC\\) is similar to triangle \\(DEF\\), where \\(A\\), \\(B\\), and \\(C\\) correspond to \\(D\\), \\(E\\), and \\(F\\), respectively. The perimeter of triangle \\(ABC\\) is \\(36\\), \\(AB=9\\), and \\(DE=12\\). What is the perimeter of triangle \\(DEF\\)?",
-  "answer": "48",
+  "answer": "D",
   "explain": "The scale factor from \\(ABC\\) to \\(DEF\\) is \\(\\frac{12}{9}=\\frac43\\). Perimeters scale by the same factor as sides: \\(36\\times\\frac43=48\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(27\\)",
+   "\\(39\\)",
+   "\\(45\\)",
+   "\\(48\\)"
+  ]
  },
  {
   "id": "FG-033",
@@ -5922,13 +6414,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In triangle \\(ABC\\), point \\(D\\) lies on \\(\\overline{AB}\\) and point \\(E\\) lies on \\(\\overline{AC}\\) so that \\(\\overline{DE}\\) is parallel to \\(\\overline{BC}\\). If \\(AD=4\\), \\(AB=10\\), and \\(AE=6\\), what is the length of \\(\\overline{EC}\\)?",
-  "answer": "9",
+  "answer": "C",
   "explain": "Triangle \\(ADE\\) is similar to triangle \\(ABC\\), so \\(\\frac{AD}{AB}=\\frac{AE}{AC}\\): \\(\\frac{4}{10}=\\frac{6}{AC}\\), so \\(AC=15\\). The question asks for \\(EC=AC-AE=15-6=9\\). Stopping at \\(AC=15\\) is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(4\\)",
+   "\\(6\\)",
+   "\\(9\\)",
+   "\\(15\\)"
+  ]
  },
  {
   "id": "FG-034",
@@ -5936,13 +6434,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Two similar triangles have areas of \\(50\\) square centimeters and \\(72\\) square centimeters. The shortest side of the smaller triangle is \\(10\\) centimeters long. How long, in centimeters, is the shortest side of the larger triangle?",
-  "answer": "12",
+  "answer": "C",
   "explain": "Areas scale by the square of the length scale factor. The area ratio is \\(\\frac{72}{50}=\\frac{36}{25}\\), so the length ratio is \\(\\sqrt{\\frac{36}{25}}=\\frac65\\). The side is \\(10\\times\\frac65=12\\). Using \\(\\frac{72}{50}\\) directly gives \\(14.4\\), the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{36}{5}\\)",
+   "\\(10\\)",
+   "\\(12\\)",
+   "\\(\\frac{72}{5}\\)"
+  ]
  },
  {
   "id": "FG-041",
@@ -5950,13 +6454,19 @@ var BANK = {"subject": "math",
   "skill": "Right triangles and trigonometry",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In a right triangle, one angle measures \\(30^\\circ\\) and the hypotenuse has length \\(14\\). The length of the longer leg is \\(k\\sqrt{3}\\). What is the value of \\(k\\)?",
-  "answer": "7",
+  "answer": "B",
   "explain": "In a \\(30^\\circ\\)-\\(60^\\circ\\)-\\(90^\\circ\\) triangle, the sides are in the ratio \\(1:\\sqrt3:2\\). The hypotenuse is \\(14\\), so the short leg is \\(7\\) and the longer leg is \\(7\\sqrt3\\): \\(k=7\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{7}{2}\\)",
+   "\\(7\\)",
+   "\\(14\\)",
+   "\\(21\\)"
+  ]
  },
  {
   "id": "FG-042",
@@ -5964,13 +6474,19 @@ var BANK = {"subject": "math",
   "skill": "Right triangles and trigonometry",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The diagonal of a square has length \\(10\\sqrt{2}\\). What is the area of the square?",
-  "answer": "100",
+  "answer": "C",
   "explain": "A diagonal splits the square into two \\(45^\\circ\\)-\\(45^\\circ\\)-\\(90^\\circ\\) triangles, where the hypotenuse is \\(\\sqrt2\\) times a leg. So the side is \\(10\\) and the area is \\(100\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(10\\)",
+   "\\(50\\)",
+   "\\(100\\)",
+   "\\(200\\)"
+  ]
  },
  {
   "id": "FG-043",
@@ -5978,13 +6494,19 @@ var BANK = {"subject": "math",
   "skill": "Right triangles and trigonometry",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "An equilateral triangle has sides of length \\(12\\). Its height is \\(k\\sqrt{3}\\). What is the value of \\(k\\)?",
-  "answer": "6",
+  "answer": "C",
   "explain": "The height splits the triangle into two \\(30^\\circ\\)-\\(60^\\circ\\)-\\(90^\\circ\\) triangles with hypotenuse \\(12\\) and short leg \\(6\\). The height is the longer leg: \\(6\\sqrt3\\), so \\(k=6\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(6\\)",
+   "\\(12\\)"
+  ]
  },
  {
   "id": "FG-044",
@@ -5992,13 +6514,19 @@ var BANK = {"subject": "math",
   "skill": "Right triangles and trigonometry",
   "diff": 1,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In a right triangle, the side opposite a \\(30^\\circ\\) angle has length \\(8\\). What is the length of the hypotenuse?",
-  "answer": "16",
+  "answer": "D",
   "explain": "In a \\(30^\\circ\\)-\\(60^\\circ\\)-\\(90^\\circ\\) triangle, the hypotenuse is twice the side opposite the \\(30^\\circ\\) angle: \\(16\\). (Equivalently, \\(\\sin30^\\circ=\\frac{8}{c}=\\frac12\\).)",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(4\\)",
+   "\\(8\\)",
+   "\\(12\\)",
+   "\\(16\\)"
+  ]
  },
  {
   "id": "FG-051",
@@ -6066,13 +6594,19 @@ var BANK = {"subject": "math",
   "skill": "Right triangles and trigonometry",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In a right triangle with a hypotenuse of length \\(25\\), the sine of acute angle \\(x\\) is \\(\\dfrac{7}{25}\\). What is the length of the leg adjacent to angle \\(x\\)?",
-  "answer": "24",
+  "answer": "C",
   "explain": "\\(\\sin x=\\frac{7}{25}\\) with hypotenuse 25 means the opposite leg is 7. The adjacent leg is \\(\\sqrt{25^2-7^2}=\\sqrt{576}=24\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(7\\)",
+   "\\(18\\)",
+   "\\(24\\)",
+   "\\(32\\)"
+  ]
  },
  {
   "id": "FG-061",
@@ -6080,13 +6614,19 @@ var BANK = {"subject": "math",
   "skill": "Area and volume",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A solid is made of a right circular cylinder with a right circular cone on top. The cylinder and the cone each have radius \\(3\\). The cylinder's height is \\(10\\) and the cone's height is \\(4\\). The volume of the solid is \\(k\\pi\\). What is the value of \\(k\\)?",
-  "answer": "102",
+  "answer": "B",
   "explain": "Cylinder: \\(\\pi(3^2)(10)=90\\pi\\). Cone: \\(\\frac13\\pi(3^2)(4)=12\\pi\\). Total: \\(102\\pi\\). Forgetting the \\(\\frac13\\) for the cone gives \\(126\\pi\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(90\\)",
+   "\\(102\\)",
+   "\\(126\\)",
+   "\\(138\\)"
+  ]
  },
  {
   "id": "FG-062",
@@ -6094,13 +6634,19 @@ var BANK = {"subject": "math",
   "skill": "Area and volume",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A sphere has a diameter of \\(12\\) centimeters. Its volume is \\(k\\pi\\) cubic centimeters. What is the value of \\(k\\)?",
-  "answer": "288",
+  "answer": "C",
   "explain": "The radius is \\(6\\). The volume is \\(\\frac43\\pi(6^3)=\\frac43\\pi(216)=288\\pi\\). Using the diameter in the formula is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(144\\)",
+   "\\(216\\)",
+   "\\(288\\)",
+   "\\(2{,}304\\)"
+  ]
  },
  {
   "id": "FG-063",
@@ -6108,13 +6654,19 @@ var BANK = {"subject": "math",
   "skill": "Area and volume",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A right circular cylinder has a volume of \\(72\\pi\\) cubic inches and a radius of \\(3\\) inches. What is the height of the cylinder, in inches?",
-  "answer": "8",
+  "answer": "C",
   "explain": "\\(V=\\pi r^2h\\): \\(72\\pi=\\pi(9)h\\), so \\(h=8\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{8}{3}\\)",
+   "\\(4\\)",
+   "\\(8\\)",
+   "\\(24\\)"
+  ]
  },
  {
   "id": "FG-064",
@@ -6122,13 +6674,19 @@ var BANK = {"subject": "math",
   "skill": "Area and volume",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A right circular cone has a volume of \\(96\\pi\\) cubic centimeters and a height of \\(8\\) centimeters. What is the radius of the base of the cone, in centimeters?",
-  "answer": "6",
+  "answer": "B",
   "explain": "\\(V=\\frac13\\pi r^2h\\): \\(96\\pi=\\frac13\\pi r^2(8)\\), so \\(r^2=\\frac{96\\times3}{8}=36\\) and \\(r=6\\). Leaving out the \\(\\frac13\\) gives \\(r=\\sqrt{12}\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3\\)",
+   "\\(6\\)",
+   "\\(12\\)",
+   "\\(36\\)"
+  ]
  },
  {
   "id": "FG-071",
@@ -6136,13 +6694,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 1,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Two parallel lines are cut by a transversal. Two alternate interior angles formed by the lines measure \\((5x+10)^\\circ\\) and \\((3x+30)^\\circ\\). What is the value of \\(x\\)?",
-  "answer": "10",
+  "answer": "A",
   "explain": "Alternate interior angles formed by parallel lines are equal: \\(5x+10=3x+30\\), so \\(2x=20\\) and \\(x=10\\). (Each angle measures \\(60^\\circ\\).)",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(10\\)",
+   "\\(20\\)",
+   "\\(30\\)",
+   "\\(60\\)"
+  ]
  },
  {
   "id": "FG-072",
@@ -6150,13 +6714,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Two parallel lines are cut by a transversal. Two same-side interior angles formed by the lines measure \\((2x+15)^\\circ\\) and \\((4x-3)^\\circ\\). What is the value of \\(x\\)?",
-  "answer": "28",
+  "answer": "C",
   "explain": "Same-side interior angles are supplementary: \\((2x+15)+(4x-3)=180\\), so \\(6x+12=180\\) and \\(x=28\\). Setting them equal (as for alternate angles) is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(9\\)",
+   "\\(18\\)",
+   "\\(28\\)",
+   "\\(32\\)"
+  ]
  },
  {
   "id": "FG-073",
@@ -6164,13 +6734,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "An exterior angle of a triangle measures \\(120^\\circ\\). The two interior angles of the triangle that are not adjacent to it measure \\((x+20)^\\circ\\) and \\((2x+10)^\\circ\\). What is the value of \\(x\\)?",
-  "answer": "30",
+  "answer": "B",
   "explain": "An exterior angle equals the sum of the two remote interior angles: \\((x+20)+(2x+10)=120\\), so \\(3x=90\\) and \\(x=30\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(10\\)",
+   "\\(30\\)",
+   "\\(40\\)",
+   "\\(60\\)"
+  ]
  },
  {
   "id": "FG-074",
@@ -6178,13 +6754,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 1,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In an isosceles triangle, the angle between the two equal sides measures \\(40^\\circ\\). What is the measure, in degrees, of each of the other two angles?",
-  "answer": "70",
+  "answer": "C",
   "explain": "The two base angles are equal and the three angles add up to \\(180^\\circ\\): \\(40+2x=180\\), so \\(x=70\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(40\\)",
+   "\\(50\\)",
+   "\\(70\\)",
+   "\\(140\\)"
+  ]
  },
  {
   "id": "FG-081",
@@ -6192,13 +6774,19 @@ var BANK = {"subject": "math",
   "skill": "Area and volume",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A triangle has an area of \\(14\\) square units. Each side length of the triangle is multiplied by \\(3\\) to form a new triangle. What is the area of the new triangle, in square units?",
-  "answer": "126",
+  "answer": "B",
   "explain": "When lengths are multiplied by 3, area is multiplied by \\(3^2=9\\): \\(14\\times9=126\\). Multiplying the area by 3 is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(42\\)",
+   "\\(126\\)",
+   "\\(252\\)",
+   "\\(378\\)"
+  ]
  },
  {
   "id": "FG-082",
@@ -6206,13 +6794,19 @@ var BANK = {"subject": "math",
   "skill": "Area and volume",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The radius of a circle is increased by \\(50\\%\\). By what percent does the area of the circle increase?",
-  "answer": "125",
+  "answer": "B",
   "explain": "The new radius is \\(1.5r\\), so the new area is \\(\\pi(1.5r)^2=2.25\\pi r^2\\), which is \\(225\\%\\) of the original area: an increase of \\(125\\%\\). Answering 50 or 225 are the traps.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(50\\)",
+   "\\(125\\)",
+   "\\(150\\)",
+   "\\(225\\)"
+  ]
  },
  {
   "id": "FG-083",
@@ -6220,13 +6814,19 @@ var BANK = {"subject": "math",
   "skill": "Area and volume",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Each side of a square is decreased by \\(20\\%\\). The area of the new square is \\(p\\%\\) of the area of the original square. What is the value of \\(p\\)?",
-  "answer": "64",
+  "answer": "C",
   "explain": "The new side is \\(0.8s\\), so the new area is \\((0.8s)^2=0.64s^2\\), which is \\(64\\%\\) of the original. Subtracting 20% from the area (80) is the trap.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(36\\)",
+   "\\(60\\)",
+   "\\(64\\)",
+   "\\(80\\)"
+  ]
  },
  {
   "id": "FG-091",
@@ -6234,13 +6834,19 @@ var BANK = {"subject": "math",
   "skill": "Right triangles and trigonometry",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "What is the distance between the points \\((-3,5)\\) and \\((9,0)\\) in the \\(xy\\)-plane?",
-  "answer": "13",
+  "answer": "B",
   "explain": "The horizontal change is \\(12\\) and the vertical change is \\(5\\). By the Pythagorean theorem, the distance is \\(\\sqrt{12^2+5^2}=\\sqrt{169}=13\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(12\\)",
+   "\\(13\\)",
+   "\\(17\\)",
+   "\\(169\\)"
+  ]
  },
  {
   "id": "FG-092",
@@ -6248,13 +6854,19 @@ var BANK = {"subject": "math",
   "skill": "Right triangles and trigonometry",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "What is the distance between the points \\((2,-1)\\) and \\((10,14)\\) in the \\(xy\\)-plane?",
-  "answer": "17",
+  "answer": "B",
   "explain": "The changes are \\(8\\) and \\(15\\), so the distance is \\(\\sqrt{8^2+15^2}=\\sqrt{289}=17\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(15\\)",
+   "\\(17\\)",
+   "\\(23\\)",
+   "\\(289\\)"
+  ]
  },
  {
   "id": "FG-093",
@@ -6262,13 +6874,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "The midpoint of the segment with endpoints \\((-4,7)\\) and \\((10,-3)\\) is \\((a,b)\\). What is the value of \\(a+b\\)?",
-  "answer": "5",
+  "answer": "B",
   "explain": "The midpoint averages the coordinates: \\(a=\\frac{-4+10}{2}=3\\) and \\(b=\\frac{7+(-3)}{2}=2\\), so \\(a+b=5\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3\\)",
+   "\\(5\\)",
+   "\\(7\\)",
+   "\\(10\\)"
+  ]
  },
  {
   "id": "FG-101",
@@ -6276,13 +6894,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In a circle, an inscribed angle measures \\(34^\\circ\\). What is the measure, in degrees, of the central angle that intercepts the same arc?",
-  "answer": "68",
+  "answer": "C",
   "explain": "A central angle is twice any inscribed angle that intercepts the same arc: \\(2\\times34^\\circ=68^\\circ\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(17\\)",
+   "\\(34\\)",
+   "\\(68\\)",
+   "\\(112\\)"
+  ]
  },
  {
   "id": "FG-102",
@@ -6290,13 +6914,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In a circle, a central angle measures \\(110^\\circ\\). What is the measure, in degrees, of an inscribed angle that intercepts the same arc?",
-  "answer": "55",
+  "answer": "A",
   "explain": "An inscribed angle is half the central angle that intercepts the same arc: \\(\\frac{110^\\circ}{2}=55^\\circ\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(55\\)",
+   "\\(70\\)",
+   "\\(110\\)",
+   "\\(220\\)"
+  ]
  },
  {
   "id": "FG-103",
@@ -6304,13 +6934,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Triangle \\(ABC\\) is inscribed in a circle, and side \\(\\overline{AB}\\) is a diameter of the circle. If angle \\(A\\) measures \\(35^\\circ\\), what is the measure, in degrees, of angle \\(B\\)?",
-  "answer": "55",
+  "answer": "B",
   "explain": "An angle inscribed in a semicircle is a right angle, so angle \\(C=90^\\circ\\). Then \\(B=180-90-35=55^\\circ\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(35\\)",
+   "\\(55\\)",
+   "\\(90\\)",
+   "\\(145\\)"
+  ]
  },
  {
   "id": "FG-104",
@@ -6318,13 +6954,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "In a circle with radius \\(9\\), an arc has a measure of \\(100^\\circ\\). The length of the arc is \\(k\\pi\\). What is the value of \\(k\\)?",
-  "answer": "5",
+  "answer": "B",
   "explain": "The arc is \\(\\frac{100}{360}=\\frac{5}{18}\\) of the circumference \\(18\\pi\\): \\(\\frac{5}{18}(18\\pi)=5\\pi\\), so \\(k=5\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{5}{2}\\)",
+   "\\(5\\)",
+   "\\(10\\)",
+   "\\(25\\)"
+  ]
  },
  {
   "id": "FG-111",
@@ -6374,13 +7016,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Each interior angle of a regular polygon measures \\(156^\\circ\\). How many sides does the polygon have?",
-  "answer": "15",
+  "answer": "C",
   "explain": "Each exterior angle is \\(180^\\circ-156^\\circ=24^\\circ\\), and the exterior angles of any polygon add up to \\(360^\\circ\\), so there are \\(\\frac{360}{24}=15\\) sides.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(10\\)",
+   "\\(12\\)",
+   "\\(15\\)",
+   "\\(24\\)"
+  ]
  },
  {
   "id": "FG-122",
@@ -6388,13 +7036,19 @@ var BANK = {"subject": "math",
   "skill": "Lines, angles, and triangles",
   "diff": 2,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "What is the sum of the measures, in degrees, of the interior angles of an octagon?",
-  "answer": "1080",
+  "answer": "B",
   "explain": "A polygon with \\(n\\) sides can be cut into \\(n-2\\) triangles, so the angle sum is \\(180(n-2)\\). For an octagon: \\(180\\times6=1{,}080^\\circ\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(900\\)",
+   "\\(1{,}080\\)",
+   "\\(1{,}260\\)",
+   "\\(1{,}440\\)"
+  ]
  },
  {
   "id": "FG-123",
@@ -6402,13 +7056,19 @@ var BANK = {"subject": "math",
   "skill": "Area and volume",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "A regular hexagon has sides of length \\(4\\). Its area is \\(k\\sqrt{3}\\). What is the value of \\(k\\)?",
-  "answer": "24",
+  "answer": "C",
   "explain": "A regular hexagon is six equilateral triangles with side 4. Each has area \\(\\frac{\\sqrt3}{4}(4^2)=4\\sqrt3\\), so the hexagon's area is \\(24\\sqrt3\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(12\\)",
+   "\\(16\\)",
+   "\\(24\\)",
+   "\\(48\\)"
+  ]
  },
  {
   "id": "FG-131",
@@ -6416,13 +7076,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Point \\(P\\) lies outside a circle with radius \\(9\\). A segment from \\(P\\) is tangent to the circle at point \\(T\\), and \\(PT=12\\). What is the distance from \\(P\\) to the center of the circle?",
-  "answer": "15",
+  "answer": "B",
   "explain": "A radius drawn to a point of tangency is perpendicular to the tangent, so the radius (9), the tangent segment (12), and the segment from \\(P\\) to the center form a right triangle with the last one as hypotenuse: \\(\\sqrt{81+144}=15\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(3\\)",
+   "\\(15\\)",
+   "\\(21\\)",
+   "\\(225\\)"
+  ]
  },
  {
   "id": "FG-132",
@@ -6430,13 +7096,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": false,
-  "type": "spr",
+  "type": "mc",
   "stem": "Point \\(P\\) is \\(26\\) units from the center of a circle with radius \\(10\\). A line through \\(P\\) is tangent to the circle at point \\(T\\). What is the length of \\(\\overline{PT}\\)?",
-  "answer": "24",
+  "answer": "B",
   "explain": "The radius to \\(T\\) is perpendicular to the tangent, so \\(PT^2+10^2=26^2\\): \\(PT=\\sqrt{676-100}=\\sqrt{576}=24\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(16\\)",
+   "\\(24\\)",
+   "\\(28\\)",
+   "\\(36\\)"
+  ]
  },
  {
   "id": "FG-133",
@@ -6444,13 +7116,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "The circle \\(x^2+y^2=25\\) and a line that is tangent to it at the point \\((3,4)\\) are graphed in the \\(xy\\)-plane. What is the \\(y\\)-coordinate of the \\(y\\)-intercept of the tangent line?",
-  "answer": "25/4",
-  "explain": "The radius to \\((3,4)\\) has slope \\(\\frac43\\). The tangent is perpendicular to it, so its slope is \\(-\\frac34\\): \\(y-4=-\\frac34(x-3)\\). At \\(x=0\\), \\(y=4+\\frac94=\\frac{25}{4}\\). Enter 25/4 or 6.25.",
+  "answer": "D",
+  "explain": "The radius to \\((3,4)\\) has slope \\(\\frac43\\). The tangent is perpendicular to it, so its slope is \\(-\\frac34\\): \\(y-4=-\\frac34(x-3)\\). At \\(x=0\\), \\(y=4+\\frac94=\\frac{25}{4}\\).",
   "tip": "Graph the circle and the line <code>y-4=m(x-3)</code> with a slider for \\(m\\); the line touches the circle at one point when \\(m=-0.75\\). Then read the \\(y\\)-intercept.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{25}{4}\\)",
+   "\\(\\frac{7}{4}\\)",
+   "\\(4\\)",
+   "\\(\\frac{25}{4}\\)"
+  ]
  },
  {
   "id": "FG-151",
@@ -6458,13 +7136,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "In the \\(xy\\)-plane, the points \\((1,2)\\) and \\((7,10)\\) are the endpoints of a diameter of a circle. The area of the circle is \\(k\\pi\\). What is the value of \\(k\\)?",
-  "answer": "25",
+  "answer": "B",
   "explain": "The diameter is \\(\\sqrt{6^2+8^2}=10\\), so the radius is 5 and the area is \\(25\\pi\\). Using the diameter as the radius (giving 100) is the trap.",
   "tip": "Plot the two points; the distance formula <code>distance((1,2),(7,10))</code> gives the diameter directly.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(5\\)",
+   "\\(25\\)",
+   "\\(50\\)",
+   "\\(100\\)"
+  ]
  },
  {
   "id": "FG-152",
@@ -6472,13 +7156,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 2,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "In the \\(xy\\)-plane, the points \\((-3,4)\\) and \\((5,-2)\\) are the endpoints of a diameter of a circle. The circumference of the circle is \\(k\\pi\\). What is the value of \\(k\\)?",
-  "answer": "10",
+  "answer": "B",
   "explain": "The diameter is \\(\\sqrt{8^2+6^2}=10\\), and the circumference is \\(\\pi d=10\\pi\\).",
   "tip": "Type <code>distance((-3,4),(5,-2))</code> to get the diameter.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(5\\)",
+   "\\(10\\)",
+   "\\(20\\)",
+   "\\(100\\)"
+  ]
  },
  {
   "id": "FG-153",
@@ -6486,13 +7176,19 @@ var BANK = {"subject": "math",
   "skill": "Circles",
   "diff": 3,
   "desmos": true,
-  "type": "spr",
+  "type": "mc",
   "stem": "In the \\(xy\\)-plane, the points \\((2,-1)\\) and \\((8,7)\\) are the endpoints of a diameter of a circle. An equation of the circle is \\((x-h)^2+(y-k)^2=r^2\\). What is the value of \\(h+k+r^2\\)?",
-  "answer": "33",
+  "answer": "C",
   "explain": "The center is the midpoint: \\((5,3)\\). The radius is half the diameter \\(\\sqrt{6^2+8^2}=10\\), so \\(r=5\\) and \\(r^2=25\\). Then \\(h+k+r^2=5+3+25=33\\).",
   "tip": "Plot the points; the midpoint <code>((2+8)/2,(-1+7)/2)</code> is the center, and <code>distance</code> gives the diameter.",
   "verified": "computed",
-  "ordered": false
+  "ordered": true,
+  "choices": [
+   "\\(13\\)",
+   "\\(17\\)",
+   "\\(33\\)",
+   "\\(108\\)"
+  ]
  }
 ]};
 window.SAT_BANKS = window.SAT_BANKS || {};

@@ -497,7 +497,12 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 \[\dfrac{3x+5}{4}-\dfrac{x-2}{6}=2\]What value of \(x\) is the solution to the equation above?
 
-**Answer:** 5/7
+- A) \(-\frac{17}{7}\)
+- B) \(\frac{5}{7}\)
+- C) \(\frac{7}{8}\)
+- D) \(\frac{13}{7}\)
+
+**Answer:** B
 
 **Explanation:** Multiply both sides by \(12\), the least common multiple of \(4\) and \(6\), to clear the fractions: \(3(3x+5)-2(x-2)=24\). Distribute carefully, including the minus sign in front of the second group: \(7 x + 19=24\), so \(x=\frac{5}{7}\). Forgetting to distribute the minus sign to the \(2\) is the most common error.
 
@@ -505,7 +510,12 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 \[\dfrac{2x-3}{5}-\dfrac{x+4}{3}=-1\]What value of \(x\) is the solution to the equation above?
 
-**Answer:** 14
+- A) \(-26\)
+- B) \(-\frac{2}{5}\)
+- C) \(14\)
+- D) \(28\)
+
+**Answer:** C
 
 **Explanation:** Multiply both sides by \(15\), the least common multiple of \(5\) and \(3\), to clear the fractions: \(3(2x-3)-5(x+4)=-15\). Distribute carefully, including the minus sign in front of the second group: \(x - 29=-15\), so \(x=14\). Forgetting to distribute the minus sign to the \(4\) is the most common error.
 
@@ -513,7 +523,12 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 \[\dfrac{5x+1}{6}-\dfrac{2x-3}{4}=3\]What value of \(x\) is the solution to the equation above?
 
-**Answer:** 25/4
+- A) \(-2\)
+- B) \(\frac{31}{8}\)
+- C) \(\frac{25}{4}\)
+- D) \(\frac{43}{4}\)
+
+**Answer:** C
 
 **Explanation:** Multiply both sides by \(12\), the least common multiple of \(6\) and \(4\), to clear the fractions: \(2(5x+1)-3(2x-3)=36\). Distribute carefully, including the minus sign in front of the second group: \(4 x + 11=36\), so \(x=\frac{25}{4}\). Forgetting to distribute the minus sign to the \(3\) is the most common error.
 
@@ -521,7 +536,12 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 \[\dfrac{4x-7}{3}-\dfrac{3x+1}{5}=1\]What value of \(x\) is the solution to the equation above?
 
-**Answer:** 53/11
+- A) \(3\)
+- B) \(\frac{39}{11}\)
+- C) \(\frac{47}{11}\)
+- D) \(\frac{53}{11}\)
+
+**Answer:** D
 
 **Explanation:** Multiply both sides by \(15\), the least common multiple of \(3\) and \(5\), to clear the fractions: \(5(4x-7)-3(3x+1)=15\). Distribute carefully, including the minus sign in front of the second group: \(11 x - 38=15\), so \(x=\frac{53}{11}\). Forgetting to distribute the minus sign to the \(1\) is the most common error.
 
@@ -561,7 +581,12 @@ Notebooks cost \(\$3.00\) each and pens cost \(\$1.25\) each. Maya wants to buy 
 
 A candle burns at a constant rate. Its height is 22 centimeters 2 hours after it is lit and 14.5 centimeters 7 hours after it is lit. What is the height of the candle, in centimeters, 9 hours after it is lit?
 
-**Answer:** 23/2
+- A) \(\frac{17}{2}\)
+- B) \(\frac{23}{2}\)
+- C) \(\frac{29}{2}\)
+- D) \(\frac{65}{2}\)
+
+**Answer:** B
 
 **Explanation:** The rate of change is \(\frac{14.5-22}{7-2}=-1.5\) per unit of time. From \(2\) to \(9\) is \(7\) units, so the value changes by \(7\times(-1.5)=-10.5\): \(22+(-10.5)=11.5\).
 
@@ -569,7 +594,12 @@ A candle burns at a constant rate. Its height is 22 centimeters 2 hours after it
 
 The temperature in a laboratory freezer decreased at a constant rate after it was switched on. The temperature was 38&deg;F 10 minutes after it was switched on and 8&deg;F 25 minutes after it was switched on. What was the temperature, in degrees Fahrenheit, 40 minutes after the freezer was switched on?
 
-**Answer:** -22
+- A) \(-42\)
+- B) \(-22\)
+- C) \(8\)
+- D) \(98\)
+
+**Answer:** B
 
 **Explanation:** The rate of change is \(\frac{8-38}{25-10}=-2\) per unit of time. From \(10\) to \(40\) is \(30\) units, so the value changes by \(30\times(-2)=-60\): \(38+(-60)=-22\).
 
@@ -577,7 +607,12 @@ The temperature in a laboratory freezer decreased at a constant rate after it wa
 
 A hiker descends a mountain trail at a constant rate. She is at an elevation of 2,250 meters 15 minutes after starting and at 1,900 meters 40 minutes after starting. At what elevation, in meters, did she start her descent?
 
-**Answer:** 2460
+- A) \(1{,}900\)
+- B) \(2{,}040\)
+- C) \(2{,}250\)
+- D) \(2{,}460\)
+
+**Answer:** D
 
 **Explanation:** The rate of change is \(\frac{1{,}900-2{,}250}{40-15}=-14\) per unit of time. From \(15\) to \(0\) is \(-15\) units, so the value changes by \(-15\times(-14)=210\): \(2{,}250+(210)=2{,}460\).
 
@@ -585,7 +620,12 @@ A hiker descends a mountain trail at a constant rate. She is at an elevation of 
 
 The balance in a savings account increases by the same amount each month. The balance is 1,310 dollars after 4 months and 1,640 dollars after 10 months. What will the balance be, in dollars, after 18 months?
 
-**Answer:** 2080
+- A) \(540\)
+- B) \(1{,}640\)
+- C) \(2{,}080\)
+- D) \(2{,}300\)
+
+**Answer:** C
 
 **Explanation:** The rate of change is \(\frac{1{,}640-1{,}310}{10-4}=55\) per unit of time. From \(4\) to \(18\) is \(14\) units, so the value changes by \(14\times(55)=770\): \(1{,}310+(770)=2{,}080\).
 
@@ -593,7 +633,12 @@ The balance in a savings account increases by the same amount each month. The ba
 
 The function \(f\) is defined by \(f(x)=2x-5\). The function \(g\) is defined by \(g(x)=f(x-3)+4\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
 
-**Answer:** 7/2
+- A) \(-\frac{5}{2}\)
+- B) \(\frac{5}{2}\)
+- C) \(\frac{7}{2}\)
+- D) \(\frac{11}{2}\)
+
+**Answer:** C
 
 **Explanation:** Substitute \(x-3\) for \(x\) in \(f\), then add \(4\): \(g(x)=2(x-3)-5+4=2x-7\). Set \(g(x)=0\): \(x=\frac{7}{2}\). A common slip is shifting the graph the wrong way: \(f(x-3)\) moves the graph right by \(3\).
 
@@ -601,7 +646,12 @@ The function \(f\) is defined by \(f(x)=2x-5\). The function \(g\) is defined by
 
 The function \(f\) is defined by \(f(x)=-3x+7\). The function \(g\) is defined by \(g(x)=f(x+2)-1\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
 
-**Answer:** 0
+- A) \(0\)
+- B) \(\frac{1}{3}\)
+- C) \(\frac{7}{3}\)
+- D) \(4\)
+
+**Answer:** A
 
 **Explanation:** Substitute \(x+2\) for \(x\) in \(f\), then add \(-1\): \(g(x)=-3(x+2)+7-1=-3x\). Set \(g(x)=0\): \(x=0\). A common slip is shifting the graph the wrong way: \(f(x+2)\) moves the graph left by \(2\).
 
@@ -609,7 +659,12 @@ The function \(f\) is defined by \(f(x)=-3x+7\). The function \(g\) is defined b
 
 The function \(f\) is defined by \(f(x)=\frac{1}{2}x+4\). The function \(g\) is defined by \(g(x)=f(x-6)-3\). What is the \(x\)-coordinate of the \(x\)-intercept of the graph of \(y=g(x)\) in the \(xy\)-plane?
 
-**Answer:** 4
+- A) \(-8\)
+- B) \(-2\)
+- C) \(4\)
+- D) \(5\)
+
+**Answer:** C
 
 **Explanation:** Substitute \(x-6\) for \(x\) in \(f\), then add \(-3\): \(g(x)=\frac{1}{2}(x-6)+4-3=\frac{1}{2}x-2\). Set \(g(x)=0\): \(x=4\). A common slip is shifting the graph the wrong way: \(f(x-6)\) moves the graph right by \(6\).
 
@@ -617,7 +672,12 @@ The function \(f\) is defined by \(f(x)=\frac{1}{2}x+4\). The function \(g\) is 
 
 In the \(xy\)-plane, a line passes through the points \((-2,7)\) and \((4,-2)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
 
-**Answer:** 8/3
+- A) \(-\frac{8}{3}\)
+- B) \(-\frac{3}{2}\)
+- C) \(\frac{8}{3}\)
+- D) \(4\)
+
+**Answer:** C
 
 **Explanation:** The slope is \(\frac{-2-(7)}{4-(-2)}=-\frac{3}{2}\), so the line is \(y-(7)=-\frac{3}{2}(x-(-2))\). Set \(y=0\) and solve: \(x=\frac{8}{3}\).
 
@@ -625,7 +685,12 @@ In the \(xy\)-plane, a line passes through the points \((-2,7)\) and \((4,-2)\).
 
 In the \(xy\)-plane, a line passes through the points \((1,-3)\) and \((6,7)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
 
-**Answer:** 5/2
+- A) \(-5\)
+- B) \(-\frac{5}{2}\)
+- C) \(2\)
+- D) \(\frac{5}{2}\)
+
+**Answer:** D
 
 **Explanation:** The slope is \(\frac{7-(-3)}{6-(1)}=2\), so the line is \(y-(-3)=2(x-(1))\). Set \(y=0\) and solve: \(x=\frac{5}{2}\).
 
@@ -633,7 +698,12 @@ In the \(xy\)-plane, a line passes through the points \((1,-3)\) and \((6,7)\). 
 
 In the \(xy\)-plane, a line passes through the points \((-5,-4)\) and \((3,2)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
 
-**Answer:** 1/3
+- A) \(-\frac{1}{3}\)
+- B) \(-\frac{1}{4}\)
+- C) \(\frac{1}{3}\)
+- D) \(\frac{3}{4}\)
+
+**Answer:** C
 
 **Explanation:** The slope is \(\frac{2-(-4)}{3-(-5)}=\frac{3}{4}\), so the line is \(y-(-4)=\frac{3}{4}(x-(-5))\). Set \(y=0\) and solve: \(x=\frac{1}{3}\).
 
@@ -641,7 +711,12 @@ In the \(xy\)-plane, a line passes through the points \((-5,-4)\) and \((3,2)\).
 
 In the \(xy\)-plane, a line passes through the points \((2,9)\) and \((8,5)\). What is the \(x\)-coordinate of the point where the line crosses the \(x\)-axis?
 
-**Answer:** 31/2
+- A) \(-\frac{31}{2}\)
+- B) \(-\frac{2}{3}\)
+- C) \(\frac{31}{3}\)
+- D) \(\frac{31}{2}\)
+
+**Answer:** D
 
 **Explanation:** The slope is \(\frac{5-(9)}{8-(2)}=-\frac{2}{3}\), so the line is \(y-(9)=-\frac{2}{3}(x-(2))\). Set \(y=0\) and solve: \(x=\frac{31}{2}\).
 
@@ -649,7 +724,12 @@ In the \(xy\)-plane, a line passes through the points \((2,9)\) and \((8,5)\). W
 
 Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(3x-4y=7\) and passes through the point \((6,-1)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?
 
-**Answer:** 7
+- A) \(-9\)
+- B) \(-\frac{11}{2}\)
+- C) \(\frac{7}{2}\)
+- D) \(7\)
+
+**Answer:** D
 
 **Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{3}{4}x-\frac{7}{4}\), so its slope is \(\frac{3}{4}\). A perpendicular line has the negative reciprocal slope, \(-\frac{4}{3}\). Through \((6,-1)\): \(y-(-1)=-\frac{4}{3}(x-(6))\), and at \(x=0\), \(y=-1-(-\frac{4}{3})(6)=7\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
@@ -657,7 +737,12 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(3x-4y=7\) a
 
 Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(2x+5y=10\) and passes through the point \((-4,3)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?
 
-**Answer:** 13
+- A) \(-7\)
+- B) \(\frac{7}{5}\)
+- C) \(\frac{23}{5}\)
+- D) \(13\)
+
+**Answer:** D
 
 **Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{2}{5}x+2\), so its slope is \(-\frac{2}{5}\). A perpendicular line has the negative reciprocal slope, \(\frac{5}{2}\). Through \((-4,3)\): \(y-(3)=\frac{5}{2}(x-(-4))\), and at \(x=0\), \(y=3-(\frac{5}{2})(-4)=13\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
@@ -665,7 +750,12 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(2x+5y=10\) 
 
 Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(5x+2y=-8\) and passes through the point \((10,1)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?
 
-**Answer:** -3
+- A) \(-24\)
+- B) \(-3\)
+- C) \(5\)
+- D) \(26\)
+
+**Answer:** B
 
 **Explanation:** Solve the given equation for \(y\) to find its slope: \(y=-\frac{5}{2}x-4\), so its slope is \(-\frac{5}{2}\). A perpendicular line has the negative reciprocal slope, \(\frac{2}{5}\). Through \((10,1)\): \(y-(1)=\frac{2}{5}(x-(10))\), and at \(x=0\), \(y=1-(\frac{2}{5})(10)=-3\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
@@ -673,7 +763,12 @@ Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(5x+2y=-8\) 
 
 Line \(\ell\) in the \(xy\)-plane is perpendicular to the graph of \(x-3y=6\) and passes through the point \((2,-5)\). What is the \(y\)-coordinate of the \(y\)-intercept of line \(\ell\)?
 
-**Answer:** 1
+- A) \(-11\)
+- B) \(-\frac{17}{3}\)
+- C) \(-\frac{13}{3}\)
+- D) \(1\)
+
+**Answer:** D
 
 **Explanation:** Solve the given equation for \(y\) to find its slope: \(y=\frac{1}{3}x-2\), so its slope is \(\frac{1}{3}\). A perpendicular line has the negative reciprocal slope, \(-3\). Through \((2,-5)\): \(y-(-5)=-3(x-(2))\), and at \(x=0\), \(y=-5-(-3)(2)=1\). Using the reciprocal without changing the sign (or just changing the sign) is the trap.
 
@@ -777,7 +872,12 @@ A theater sold 220 tickets for one performance. Adult tickets cost \(\$14.50\) a
 
 A school has \(\$2{,}400\) to spend on a field trip. The bus costs \(\$650\), and admission is \(\$28.50\) per student. What is the greatest number of students who can go on the trip?
 
-**Answer:** 61
+- A) \(60\)
+- B) \(61\)
+- C) \(62\)
+- D) \(84\)
+
+**Answer:** B
 
 **Explanation:** \(\$650+\$28.50n\le\$2{,}400\), so \(28.5n\le1{,}750\) and \(n\le61.4\ldots\) The number of students must be a whole number, so round  down : \(61\). Rounding up would go over budget.
 
@@ -785,7 +885,12 @@ A school has \(\$2{,}400\) to spend on a field trip. The bus costs \(\$650\), an
 
 A salesperson earns a monthly base salary of \(\$1{,}400\) plus a commission of 6% of her sales. What is the least amount of sales, in dollars, she needs in a month to earn at least \(\$3{,}200\)?
 
-**Answer:** 30000
+- A) \(3{,}000\)
+- B) \(30{,}000\)
+- C) \(53{,}334\)
+- D) \(76{,}667\)
+
+**Answer:** B
 
 **Explanation:** Earnings are \(1{,}400+0.06s\). Set \(1{,}400+0.06s\ge3{,}200\): \(0.06s\ge1{,}800\), so \(s\ge\frac{1{,}800}{0.06}=30{,}000\). The least amount of sales is \(\$30{,}000\). Using the whole \(\$3{,}200\) instead of subtracting the base salary first is the trap.
 
@@ -793,7 +898,12 @@ A salesperson earns a monthly base salary of \(\$1{,}400\) plus a commission of 
 
 An elevator can safely carry at most 2,000 pounds. A worker who weighs 205 pounds is moving boxes that each weigh 65 pounds. What is the greatest number of boxes the worker can take in the elevator in one trip?
 
-**Answer:** 27
+- A) \(26\)
+- B) \(27\)
+- C) \(28\)
+- D) \(30\)
+
+**Answer:** B
 
 **Explanation:** \(205+65b\le2{,}000\), so \(65b\le1{,}795\) and \(b\le27.62\ldots\) Round down to a whole number of boxes: \(27\). Check: \(27\) boxes bring the total to \(1{,}960\) pounds; one more would make \(2{,}025\).
 
@@ -801,7 +911,12 @@ An elevator can safely carry at most 2,000 pounds. A worker who weighs 205 pound
 
 A gym charges a \(\$120\) sign-up fee plus \(\$29\) per month. A second gym charges no sign-up fee and \(\$45\) per month. After how many months will the total cost at the second gym first be greater than at the first gym?
 
-**Answer:** 8
+- A) \(4\)
+- B) \(7\)
+- C) \(8\)
+- D) \(9\)
+
+**Answer:** C
 
 **Explanation:** After \(m\) months the first gym costs \(120+29m\) and the second costs \(45m\). The second is greater when \(45m\gt120+29m\), so \(16m\gt120\) and \(m\gt7.5\). The first whole month that works is \(8\). (At \(7\) months the costs are \(323\) and \(315\); at \(8\) they are \(352\) and \(360\).)
 
@@ -861,7 +976,12 @@ A gym charges a \(\$120\) sign-up fee plus \(\$29\) per month. A second gym char
 
 The equation \(4x+3y=60\) relates two quantities \(x\) and \(y\). If \(x\) increases by \(6\), by how much does \(y\) decrease?
 
-**Answer:** 8
+- A) \(\frac{9}{2}\)
+- B) \(8\)
+- C) \(20\)
+- D) \(24\)
+
+**Answer:** B
 
 **Explanation:** Solve for \(y\): \(y=-\frac{4}{3}x+20\). The slope is \(-\frac{4}{3}\), so each 1-unit increase in \(x\) lowers \(y\) by \(\frac{4}{3}\). An increase of \(6\) lowers \(y\) by \(6\times\frac{4}{3}=8\). The constant \(60\) doesn't matter.
 
@@ -869,7 +989,12 @@ The equation \(4x+3y=60\) relates two quantities \(x\) and \(y\). If \(x\) incre
 
 The equation \(5x+2y=40\) relates two quantities \(x\) and \(y\). If \(x\) increases by \(8\), by how much does \(y\) decrease?
 
-**Answer:** 20
+- A) \(\frac{16}{5}\)
+- B) \(20\)
+- C) \(21\)
+- D) \(40\)
+
+**Answer:** B
 
 **Explanation:** Solve for \(y\): \(y=-\frac{5}{2}x+20\). The slope is \(-\frac{5}{2}\), so each 1-unit increase in \(x\) lowers \(y\) by \(\frac{5}{2}\). An increase of \(8\) lowers \(y\) by \(8\times\frac{5}{2}=20\). The constant \(40\) doesn't matter.
 
@@ -877,7 +1002,12 @@ The equation \(5x+2y=40\) relates two quantities \(x\) and \(y\). If \(x\) incre
 
 The equation \(3x+7y=84\) relates two quantities \(x\) and \(y\). If \(x\) increases by \(14\), by how much does \(y\) decrease?
 
-**Answer:** 6
+- A) \(6\)
+- B) \(12\)
+- C) \(\frac{98}{3}\)
+- D) \(42\)
+
+**Answer:** A
 
 **Explanation:** Solve for \(y\): \(y=-\frac{3}{7}x+12\). The slope is \(-\frac{3}{7}\), so each 1-unit increase in \(x\) lowers \(y\) by \(\frac{3}{7}\). An increase of \(14\) lowers \(y\) by \(14\times\frac{3}{7}=6\). The constant \(84\) doesn't matter.
 
@@ -885,7 +1015,12 @@ The equation \(3x+7y=84\) relates two quantities \(x\) and \(y\). If \(x\) incre
 
 How many integers \(x\) satisfy \(-7\lt 3x-4\le 14\)?
 
-**Answer:** 7
+- A) \(6\)
+- B) \(7\)
+- C) \(8\)
+- D) \(9\)
+
+**Answer:** B
 
 **Explanation:** Add \(4\) to all three parts and divide by \(3\): \(x\) lies between \(-1\) and \(6\), with the endpoints included or not as the original signs say. The integers that work are \(0\) through \(6\): \(7\) integers. Check each endpoint against the original inequality before counting it.
 
@@ -893,7 +1028,12 @@ How many integers \(x\) satisfy \(-7\lt 3x-4\le 14\)?
 
 How many integers \(x\) satisfy \(-9\le 2x+5\lt 17\)?
 
-**Answer:** 13
+- A) \(12\)
+- B) \(13\)
+- C) \(14\)
+- D) \(15\)
+
+**Answer:** B
 
 **Explanation:** Subtract \(5\) from all three parts and divide by \(2\): \(x\) lies between \(-7\) and \(6\), with the endpoints included or not as the original signs say. The integers that work are \(-7\) through \(5\): \(13\) integers. Check each endpoint against the original inequality before counting it.
 
@@ -901,7 +1041,12 @@ How many integers \(x\) satisfy \(-9\le 2x+5\lt 17\)?
 
 How many integers \(x\) satisfy \(1\lt -4x+9\lt 25\)?
 
-**Answer:** 5
+- A) \(4\)
+- B) \(5\)
+- C) \(6\)
+- D) \(7\)
+
+**Answer:** B
 
 **Explanation:** Subtract \(9\) from all three parts and divide by \(-4\) (dividing by a negative number reverses both inequality signs): \(x\) lies between \(-4\) and \(2\), with the endpoints included or not as the original signs say. The integers that work are \(-3\) through \(1\): \(5\) integers. Check each endpoint against the original inequality before counting it.
 
@@ -909,7 +1054,12 @@ How many integers \(x\) satisfy \(1\lt -4x+9\lt 25\)?
 
 A phone plan charges \(\$35\) per month plus \(\$0.10\) for each text message. One month's bill was \(\$47.40\). How many text messages were sent that month?
 
-**Answer:** 124
+- A) \(124\)
+- B) \(134\)
+- C) \(474\)
+- D) \(824\)
+
+**Answer:** A
 
 **Explanation:** Write the equation \(35+0.1x=47.4\). Subtract \(35\): \(0.1x=12.4\). Divide: \(x=124\).
 
@@ -917,7 +1067,12 @@ A phone plan charges \(\$35\) per month plus \(\$0.10\) for each text message. O
 
 A plumber charges a \(\$75\) visit fee plus \(\$60\) per hour. A repair cost \(\$255\) in all. How many hours did the repair take?
 
-**Answer:** 3
+- A) \(3\)
+- B) \(\frac{17}{4}\)
+- C) \(\frac{11}{2}\)
+- D) \(13\)
+
+**Answer:** A
 
 **Explanation:** Write the equation \(75+60x=255\). Subtract \(75\): \(60x=180\). Divide: \(x=3\).
 
@@ -925,7 +1080,12 @@ A plumber charges a \(\$75\) visit fee plus \(\$60\) per hour. A repair cost \(\
 
 A taxi ride costs \(\$3.50\) plus \(\$2.25\) per mile. A ride cost \(\$24.20\). How many miles long was the ride?
 
-**Answer:** 46/5
+- A) \(\frac{46}{5}\)
+- B) \(\frac{484}{45}\)
+- C) \(\frac{554}{45}\)
+- D) \(\frac{96}{5}\)
+
+**Answer:** A
 
 **Explanation:** Write the equation \(3.5+2.25x=24.2\). Subtract \(3.5\): \(2.25x=20.7\). Divide: \(x=9.2\).
 
@@ -933,7 +1093,12 @@ A taxi ride costs \(\$3.50\) plus \(\$2.25\) per mile. A ride cost \(\$24.20\). 
 
 A pool holds \(1{,}200\) gallons of water when a hose begins filling it at a rate of \(15\) gallons per minute. After how many minutes will the pool hold \(3{,}000\) gallons?
 
-**Answer:** 120
+- A) \(120\)
+- B) \(130\)
+- C) \(200\)
+- D) \(280\)
+
+**Answer:** A
 
 **Explanation:** Write the equation \(1{,}200+15x=3{,}000\). Subtract \(1{,}200\): \(15x=1{,}800\). Divide: \(x=120\).
 
@@ -1644,7 +1809,12 @@ The function \(f\) is defined by \(f(x)=x^3-6x^2+9x+c\), where \(c\) is a negati
 
 The function \(f\) is defined by \(f(x)=2x^2-12x+23\). What is the minimum value of \(f(x)\)?
 
-**Answer:** 5
+- A) \(-5\)
+- B) \(3\)
+- C) \(5\)
+- D) \(23\)
+
+**Answer:** C
 
 **Explanation:** The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{b}{2a}=-\frac{-12}{2(2)}=3\). Then \(f(3)=5\). Because \(a=2\) is positive, the parabola opens up, so this is the minimum. The minimum  value  is the \(y\)-coordinate of the vertex, not the \(x\)-coordinate.
 
@@ -1652,7 +1822,12 @@ The function \(f\) is defined by \(f(x)=2x^2-12x+23\). What is the minimum value
 
 The function \(f\) is defined by \(f(x)=-3x^2+18x-7\). What is the maximum value of \(f(x)\)?
 
-**Answer:** 20
+- A) \(-20\)
+- B) \(-7\)
+- C) \(3\)
+- D) \(20\)
+
+**Answer:** D
 
 **Explanation:** The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{b}{2a}=-\frac{18}{2(-3)}=3\). Then \(f(3)=20\). Because \(a=-3\) is negative, the parabola opens down, so this is the maximum. The maximum  value  is the \(y\)-coordinate of the vertex, not the \(x\)-coordinate.
 
@@ -1660,7 +1835,12 @@ The function \(f\) is defined by \(f(x)=-3x^2+18x-7\). What is the maximum value
 
 The function \(f\) is defined by \(f(x)=x^2+7x+4\). What is the minimum value of \(f(x)\)?
 
-**Answer:** -33/4
+- A) \(-\frac{33}{4}\)
+- B) \(-\frac{7}{2}\)
+- C) \(4\)
+- D) \(\frac{33}{4}\)
+
+**Answer:** A
 
 **Explanation:** The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{b}{2a}=-\frac{7}{2(1)}=-\frac{7}{2}\). Then \(f(-\frac{7}{2})=-\frac{33}{4}\). Because \(a=1\) is positive, the parabola opens up, so this is the minimum. The minimum  value  is the \(y\)-coordinate of the vertex, not the \(x\)-coordinate.
 
@@ -1668,7 +1848,12 @@ The function \(f\) is defined by \(f(x)=x^2+7x+4\). What is the minimum value of
 
 The function \(f\) is defined by \(f(x)=4x^2-10x+1\). What is the minimum value of \(f(x)\)?
 
-**Answer:** -21/4
+- A) \(-\frac{21}{4}\)
+- B) \(1\)
+- C) \(\frac{5}{4}\)
+- D) \(\frac{21}{4}\)
+
+**Answer:** A
 
 **Explanation:** The vertex of \(y=ax^2+bx+c\) is at \(x=-\frac{b}{2a}=-\frac{-10}{2(4)}=\frac{5}{4}\). Then \(f(\frac{5}{4})=-\frac{21}{4}\). Because \(a=4\) is positive, the parabola opens up, so this is the minimum. The minimum  value  is the \(y\)-coordinate of the vertex, not the \(x\)-coordinate.
 
@@ -1808,7 +1993,12 @@ What is the remainder when \(p(x)=x^4-3x^2+5x-2\) is divided by \(x-2\)?
 
 The function \(f\) is defined by \(f(x)=(x-3)^2+1\). The function \(g\) is defined by \(g(x)=f(x+4)-6\). What is the minimum value of \(g(x)\)?
 
-**Answer:** -5
+- A) \(-9\)
+- B) \(-6\)
+- C) \(-5\)
+- D) \(1\)
+
+**Answer:** C
 
 **Explanation:** The minimum of \(f\) is 1. Replacing \(x\) with \(x+4\) only slides the graph left, which doesn't change the minimum; subtracting 6 lowers it by 6. So the minimum of \(g\) is \(1-6=-5\).
 
@@ -1816,7 +2006,12 @@ The function \(f\) is defined by \(f(x)=(x-3)^2+1\). The function \(g\) is defin
 
 The function \(f\) is defined by \(f(x)=x^2-8x+10\). The graph of \(y=g(x)\) is the graph of \(y=f(x)\) shifted 5 units to the right and 2 units up. What is the \(x\)-coordinate of the vertex of the graph of \(y=g(x)\)?
 
-**Answer:** 9
+- A) \(-1\)
+- B) \(4\)
+- C) \(5\)
+- D) \(9\)
+
+**Answer:** D
 
 **Explanation:** The vertex of \(f\) is at \(x=-\frac{-8}{2}=4\). Shifting right 5 moves it to \(x=9\); shifting up doesn't change the \(x\)-coordinate. (In function notation, \(g(x)=f(x-5)+2\): the minus sign means right.)
 
@@ -1824,7 +2019,12 @@ The function \(f\) is defined by \(f(x)=x^2-8x+10\). The graph of \(y=g(x)\) is 
 
 The function \(f\) is defined by \(f(x)=-(x+2)^2+9\), and \(g(x)=3f(x)-4\). What is the maximum value of \(g(x)\)?
 
-**Answer:** 23
+- A) \(5\)
+- B) \(15\)
+- C) \(23\)
+- D) \(27\)
+
+**Answer:** C
 
 **Explanation:** The maximum of \(f\) is 9, at \(x=-2\). Multiplying by 3 stretches it to 27, and subtracting 4 gives \(27-4=23\). (Doing the operations in the other order, \(3(9-4)=15\), is the trap.)
 
@@ -1832,7 +2032,12 @@ The function \(f\) is defined by \(f(x)=-(x+2)^2+9\), and \(g(x)=3f(x)-4\). What
 
 The function \(f\) is defined by \(f(x)=2x^2+4x-1\). For what value of the constant \(k\) does the graph of \(y=f(x)+k\) have exactly one \(x\)-intercept?
 
-**Answer:** 3
+- A) \(-3\)
+- B) \(-1\)
+- C) \(1\)
+- D) \(3\)
+
+**Answer:** D
 
 **Explanation:** Exactly one \(x\)-intercept means the vertex sits on the \(x\)-axis. The vertex of \(f\) is at \(x=-\frac{4}{2(2)}=-1\), where \(f(-1)=2-4-1=-3\). Adding \(k\) raises the graph by \(k\), so \(-3+k=0\) and \(k=3\).
 
@@ -1877,33 +2082,53 @@ Which expression is equivalent to \(\dfrac{x^{-2}\left(x^5\right)^{\frac{1}{3}}}
 
 ### FD-081 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
 
-What is the solution to the equation \(\sqrt{x+7}=x-5\)?
+Which of the following describes all solutions to the equation \(\sqrt{x+7}=x-5\)?
 
-**Answer:** 9
+- A) \(9\) only
+- B) \(2\) only
+- C) \(2\) and \(9\)
+- D) There is no solution.
+
+**Answer:** A
 
 **Explanation:** Isolate the square root (\(\sqrt{x + 7}=x - 5\)) and square both sides: \(x + 7=x^{2} - 10 x + 25\). This gives \(x=9\) or \(x=2\). Check both in the original equation: \(x=2\) makes the square root equal \(3\) but the other side \(-3\), so it's extraneous. The only solution is \(9\). Squaring can create false solutions, so always check.
 
 ### FD-082 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
 
-What is the solution to the equation \(\sqrt{2x+15}=x\)?
+Which of the following describes all solutions to the equation \(\sqrt{2x+15}=x\)?
 
-**Answer:** 5
+- A) \(5\) only
+- B) \(-3\) only
+- C) \(-3\) and \(5\)
+- D) There is no solution.
+
+**Answer:** A
 
 **Explanation:** Isolate the square root (\(\sqrt{2 x + 15}=x\)) and square both sides: \(2 x + 15=x^{2}\). This gives \(x=5\) or \(x=-3\). Check both in the original equation: \(x=-3\) makes the square root equal \(3\) but the other side \(-3\), so it's extraneous. The only solution is \(5\). Squaring can create false solutions, so always check.
 
 ### FD-083 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
 
-What is the solution to the equation \(x-\sqrt{x+1}=5\)?
+Which of the following describes all solutions to the equation \(x-\sqrt{x+1}=5\)?
 
-**Answer:** 8
+- A) \(8\) only
+- B) \(3\) only
+- C) \(3\) and \(8\)
+- D) There is no solution.
+
+**Answer:** A
 
 **Explanation:** Isolate the square root (\(\sqrt{x + 1}=x - 5\)) and square both sides: \(x + 1=x^{2} - 10 x + 25\). This gives \(x=8\) or \(x=3\). Check both in the original equation: \(x=3\) makes the square root equal \(2\) but the other side \(-2\), so it's extraneous. The only solution is \(8\). Squaring can create false solutions, so always check.
 
 ### FD-084 · Nonlinear equations in one variable and systems of equations in two variables · Very hard · Desmos · computed
 
-What is the solution to the equation \(\sqrt{3x+4}+2=x\)?
+Which of the following describes all solutions to the equation \(\sqrt{3x+4}+2=x\)?
 
-**Answer:** 7
+- A) \(7\) only
+- B) \(0\) only
+- C) \(0\) and \(7\)
+- D) There is no solution.
+
+**Answer:** A
 
 **Explanation:** Isolate the square root (\(\sqrt{3 x + 4}=x - 2\)) and square both sides: \(3 x + 4=x^{2} - 4 x + 4\). This gives \(x=7\) or \(x=0\). Check both in the original equation: \(x=0\) makes the square root equal \(2\) but the other side \(-2\), so it's extraneous. The only solution is \(7\). Squaring can create false solutions, so always check.
 
@@ -2634,7 +2859,12 @@ The positive number \(m\) is \(10\%\) greater than the positive number \(n\), an
 
 A rectangular room measures \(15\) feet by \(12\) feet. Carpet costs \(\$27\) per square yard. What is the cost, in dollars, of carpet to cover the entire floor of the room? \((1\text{ yard}=3\text{ feet})\)
 
-**Answer:** 540
+- A) \(60\)
+- B) \(180\)
+- C) \(540\)
+- D) \(1{,}620\)
+
+**Answer:** C
 
 **Explanation:** The area is \(15\times12=180\) square feet. One square yard is \(3\times3=9\) square feet, so the area is \(\frac{180}{9}=20\) square yards, and the cost is \(20\times\$27=\$540\). Dividing by 3 instead of 9 (giving \(\$1{,}620\)) is the trap: square units convert with the square of the factor.
 
@@ -2642,7 +2872,12 @@ A rectangular room measures \(15\) feet by \(12\) feet. Carpet costs \(\$27\) pe
 
 A train travels at a constant speed of \(90\) kilometers per hour. What is this speed in meters per second?
 
-**Answer:** 25
+- A) \(25\)
+- B) \(150\)
+- C) \(324\)
+- D) \(1{,}500\)
+
+**Answer:** A
 
 **Explanation:** \(90\) kilometers is \(90{,}000\) meters, and 1 hour is \(3{,}600\) seconds: \(\frac{90{,}000}{3{,}600}=25\) meters per second.
 
@@ -2650,15 +2885,25 @@ A train travels at a constant speed of \(90\) kilometers per hour. What is this 
 
 A leaky faucet drips at a constant rate of \(15\) milliliters per minute. How many liters of water drip from the faucet in one week? \((1\text{ liter}=1{,}000\text{ milliliters})\)
 
-**Answer:** 756/5
+- A) \(15.12\)
+- B) \(21.6\)
+- C) \(151.2\)
+- D) \(1{,}512\)
 
-**Explanation:** One week is \(7\times24\times60=10{,}080\) minutes. \(15\times10{,}080=151{,}200\) milliliters, which is \(151.2\) liters. Enter 151.2 or 756/5.
+**Answer:** C
+
+**Explanation:** One week is \(7\times24\times60=10{,}080\) minutes. \(15\times10{,}080=151{,}200\) milliliters, which is \(151.2\) liters.
 
 ### FP-034 · Ratios, rates, proportional relationships, and units · Very hard · By hand · computed
 
 A storage box is \(2\) feet long, \(3\) feet wide, and \(4\) feet high. What is the volume of the box in cubic inches? \((1\text{ foot}=12\text{ inches})\)
 
-**Answer:** 41472
+- A) \(24\)
+- B) \(288\)
+- C) \(3{,}456\)
+- D) \(41{,}472\)
+
+**Answer:** D
 
 **Explanation:** Convert each dimension first: \(24\), \(36\), and \(48\) inches. The volume is \(24\times36\times48=41{,}472\) cubic inches. (Equivalently, \(24\) cubic feet \(\times12^3=24\times1{,}728\).) Multiplying \(24\) by 12 only once is the trap.
 
@@ -2666,7 +2911,12 @@ A storage box is \(2\) feet long, \(3\) feet wide, and \(4\) feet high. What is 
 
 The mean of a data set of \(8\) numbers is \(15\). Two more numbers, whose mean is \(20\), are added to the data set. What is the mean of the new data set of \(10\) numbers?
 
-**Answer:** 16
+- A) \(15\)
+- B) \(16\)
+- C) \(17.5\)
+- D) \(20\)
+
+**Answer:** B
 
 **Explanation:** Use totals: the 8 numbers add up to \(120\) and the 2 new ones to \(40\), so the 10 numbers add up to \(160\), and the mean is \(16\). Averaging the two means (\(17.5\)) ignores that the groups have different sizes.
 
@@ -2674,7 +2924,12 @@ The mean of a data set of \(8\) numbers is \(15\). Two more numbers, whose mean 
 
 A student's mean score on \(12\) quizzes was \(70\). After three more quizzes, with a mean score of \(85\), what was the student's mean score on all \(15\) quizzes?
 
-**Answer:** 73
+- A) \(70\)
+- B) \(73\)
+- C) \(77.5\)
+- D) \(85\)
+
+**Answer:** B
 
 **Explanation:** Total for the first 12: \(840\). Total for the next 3: \(255\). Mean of all 15: \(\frac{840+255}{15}=\frac{1{,}095}{15}=73\).
 
@@ -2682,7 +2937,12 @@ A student's mean score on \(12\) quizzes was \(70\). After three more quizzes, w
 
 The mean of \(6\) numbers is \(24\). When one of the numbers, \(9\), is removed, what is the mean of the remaining \(5\) numbers?
 
-**Answer:** 27
+- A) \(15\)
+- B) \(24\)
+- C) \(27\)
+- D) \(28.8\)
+
+**Answer:** C
 
 **Explanation:** The 6 numbers add up to \(144\). Without the 9, the total is \(135\), and \(\frac{135}{5}=27\). Removing a number below the mean raises the mean.
 
@@ -2690,7 +2950,12 @@ The mean of \(6\) numbers is \(24\). When one of the numbers, \(9\), is removed,
 
 The mean of a data set of \(10\) values was calculated as \(31\). Later it was found that one value had been recorded as \(85\) instead of the correct value, \(58\). What is the mean of the corrected data set?
 
-**Answer:** 283/10
+- A) \(28.3\)
+- B) \(29\)
+- C) \(31\)
+- D) \(33.7\)
+
+**Answer:** A
 
 **Explanation:** The recorded total is \(10\times31=310\). Fixing the error lowers the total by \(85-58=27\), to \(283\). The corrected mean is \(\frac{283}{10}=28.3\).
 
@@ -2698,7 +2963,12 @@ The mean of a data set of \(10\) values was calculated as \(31\). Later it was f
 
 On the same test, the \(18\) students in Class A had a mean score of \(82\), and the \(24\) students in Class B had a mean score of \(75\). What was the mean score of all \(42\) people who took the test?
 
-**Answer:** 78
+- A) \(78\)
+- B) \(78.5\)
+- C) \(79\)
+- D) \(82\)
+
+**Answer:** A
 
 **Explanation:** Total points: \(18\times82+24\times75=1{,}476+1{,}800=3{,}276\). Divide by \(42\): \(78\). The simple average of the two means, \(78.5\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
 
@@ -2706,7 +2976,12 @@ On the same test, the \(18\) students in Class A had a mean score of \(82\), and
 
 On the same test, the \(12\) students in the morning section had a mean score of \(90\), and the \(28\) students in the afternoon section had a mean score of \(80\). What was the mean score of all \(40\) people who took the test?
 
-**Answer:** 83
+- A) \(83\)
+- B) \(85\)
+- C) \(87\)
+- D) \(90\)
+
+**Answer:** A
 
 **Explanation:** Total points: \(12\times90+28\times80=1{,}080+2{,}240=3{,}320\). Divide by \(40\): \(83\). The simple average of the two means, \(85\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
 
@@ -2714,7 +2989,12 @@ On the same test, the \(12\) students in the morning section had a mean score of
 
 On the same test, the \(30\) adults in an evening class had a mean score of \(64\), and the \(20\) teenagers in a summer class had a mean score of \(74\). What was the mean score of all \(50\) people who took the test?
 
-**Answer:** 68
+- A) \(68\)
+- B) \(69\)
+- C) \(70\)
+- D) \(74\)
+
+**Answer:** A
 
 **Explanation:** Total points: \(30\times64+20\times74=1{,}920+1{,}480=3{,}400\). Divide by \(50\): \(68\). The simple average of the two means, \(69\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
 
@@ -2722,7 +3002,12 @@ On the same test, the \(30\) adults in an evening class had a mean score of \(64
 
 On the same test, the \(15\) players on the varsity team had a mean score of \(92\), and the \(25\) players on the junior varsity team had a mean score of \(80\). What was the mean score of all \(40\) people who took the test?
 
-**Answer:** 169/2
+- A) \(84.5\)
+- B) \(86\)
+- C) \(87.5\)
+- D) \(92\)
+
+**Answer:** A
 
 **Explanation:** Total points: \(15\times92+25\times80=1{,}380+2{,}000=3{,}380\). Divide by \(40\): \(84.5\). The simple average of the two means, \(86\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.
 
@@ -2782,7 +3067,12 @@ A city surveyed 400 residents about whether they own a car and whether they use 
 
 A scatterplot shows the relationship between the hours studied and test score for a set of data. The line of best fit is \(y=2.4x+15\). One data point is \((10,41)\). What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?
 
-**Answer:** 2
+- A) \(-2\)
+- B) \(2\)
+- C) \(17\)
+- D) \(39\)
+
+**Answer:** B
 
 **Explanation:** Predicted: \(y=2.4(10)+15=39\). Residual: \(41-39=2\). A positive residual means the point lies above the line.
 
@@ -2790,7 +3080,12 @@ A scatterplot shows the relationship between the hours studied and test score fo
 
 A scatterplot shows the relationship between the age of a car, in years, and its resale value, in hundreds of dollars for a set of data. The line of best fit is \(y=-1.5x+80\). One data point is \((12,59)\). What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?
 
-**Answer:** -3
+- A) \(-3\)
+- B) \(3\)
+- C) \(62\)
+- D) \(77\)
+
+**Answer:** A
 
 **Explanation:** Predicted: \(y=-1.5(12)+80=62\). Residual: \(59-62=-3\). A negative residual means the point lies below the line.
 
@@ -2798,7 +3093,12 @@ A scatterplot shows the relationship between the age of a car, in years, and its
 
 A scatterplot shows the relationship between the outdoor temperature and number of iced drinks sold per hour for a set of data. The line of best fit is \(y=0.8x+3.2\). One data point is \((25,21)\). What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?
 
-**Answer:** -11/5
+- A) \(-2.2\)
+- B) \(1\)
+- C) \(2.2\)
+- D) \(23.2\)
+
+**Answer:** A
 
 **Explanation:** Predicted: \(y=0.8(25)+3.2=23.2\). Residual: \(21-23.2=-2.2\). A negative residual means the point lies below the line.
 
@@ -2806,7 +3106,12 @@ A scatterplot shows the relationship between the outdoor temperature and number 
 
 A scatterplot shows the relationship between the number of employees and weekly output for a set of data. The line of best fit is \(y=3.5x-4\). One data point is \((8,30)\). What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?
 
-**Answer:** 6
+- A) \(-6\)
+- B) \(2\)
+- C) \(6\)
+- D) \(24\)
+
+**Answer:** C
 
 **Explanation:** Predicted: \(y=3.5(8)-4=24\). Residual: \(30-24=6\). A positive residual means the point lies above the line.
 
@@ -2814,7 +3119,12 @@ A scatterplot shows the relationship between the number of employees and weekly 
 
 A cleaning solution is mixed in the ratio of \(3\) parts concentrate to \(5\) parts water. How many liters of concentrate are needed to make \(24\) liters of the solution?
 
-**Answer:** 9
+- A) \(3\)
+- B) \(9\)
+- C) \(14.4\)
+- D) \(15\)
+
+**Answer:** B
 
 **Explanation:** The ratio has \(3+5=8\) parts, and \(24\) liters divided into 8 parts is \(3\) liters per part. Concentrate is 3 parts: \(9\) liters. Using \(\frac35\) of 24 is the trap.
 
@@ -2822,7 +3132,12 @@ A cleaning solution is mixed in the ratio of \(3\) parts concentrate to \(5\) pa
 
 A jar contains red and blue marbles in the ratio \(3:5\). After \(12\) red marbles are added, the ratio of red to blue marbles is \(1:1\). How many blue marbles are in the jar?
 
-**Answer:** 30
+- A) \(12\)
+- B) \(18\)
+- C) \(20\)
+- D) \(30\)
+
+**Answer:** D
 
 **Explanation:** Let the jar start with \(3k\) red and \(5k\) blue. After adding 12 red: \(3k+12=5k\), so \(k=6\). There are \(5(6)=30\) blue marbles (and the number of blue marbles didn't change).
 
@@ -2830,7 +3145,12 @@ A jar contains red and blue marbles in the ratio \(3:5\). After \(12\) red marbl
 
 The ratio of boys to girls in a club is \(4:7\). There are \(18\) more girls than boys in the club. How many members does the club have?
 
-**Answer:** 66
+- A) \(24\)
+- B) \(42\)
+- C) \(44\)
+- D) \(66\)
+
+**Answer:** D
 
 **Explanation:** With \(4k\) boys and \(7k\) girls, the difference is \(3k=18\), so \(k=6\). The club has \(4k+7k=11k=66\) members.
 
@@ -2838,7 +3158,12 @@ The ratio of boys to girls in a club is \(4:7\). There are \(18\) more girls tha
 
 On a map, \(1\) centimeter represents \(2.5\) kilometers. Two towns are \(7.2\) centimeters apart on the map. What is the actual distance between the towns, in kilometers?
 
-**Answer:** 18
+- A) \(2.88\)
+- B) \(9.7\)
+- C) \(18\)
+- D) \(25\)
+
+**Answer:** C
 
 **Explanation:** Each centimeter is \(2.5\) kilometers, so \(7.2\) centimeters is \(7.2\times2.5=18\) kilometers.
 
@@ -2924,7 +3249,12 @@ List A: \(3, 7, 11, 15\) List B: \(103, 107, 111, 115\) Which statement correctl
 
 A solid metal cube has edges of length \(4\) centimeters and a mass of \(691.2\) grams. What is the density of the metal, in grams per cubic centimeter?
 
-**Answer:** 54/5
+- A) \(10.8\)
+- B) \(43.2\)
+- C) \(57.6\)
+- D) \(64\)
+
+**Answer:** A
 
 **Explanation:** The volume is \(4^3=64\) cubic centimeters. Density is mass divided by volume: \(\frac{691.2}{64}=10.8\) grams per cubic centimeter. Using \(4^2\) (the area of one face) is the trap.
 
@@ -2932,7 +3262,12 @@ A solid metal cube has edges of length \(4\) centimeters and a mass of \(691.2\)
 
 A rectangular block of wood measures \(10\) centimeters by \(5\) centimeters by \(4\) centimeters. The wood has a density of \(0.6\) gram per cubic centimeter. What is the mass of the block, in grams?
 
-**Answer:** 120
+- A) \(12\)
+- B) \(80\)
+- C) \(120\)
+- D) \(200\)
+
+**Answer:** C
 
 **Explanation:** The volume is \(10\times5\times4=200\) cubic centimeters, and mass is density times volume: \(0.6\times200=120\) grams.
 
@@ -2940,7 +3275,12 @@ A rectangular block of wood measures \(10\) centimeters by \(5\) centimeters by 
 
 A town has a population density of \(3{,}250\) people per square mile and an area of \(12\) square miles. What is the population of the town?
 
-**Answer:** 39000
+- A) \(3{,}262\)
+- B) \(6{,}500\)
+- C) \(36{,}000\)
+- D) \(39{,}000\)
+
+**Answer:** D
 
 **Explanation:** Population is density times area: \(3{,}250\times12=39{,}000\) people.
 
@@ -2948,7 +3288,12 @@ A town has a population density of \(3{,}250\) people per square mile and an are
 
 What is the median of the data set \(12, 7, 19, 4, 15, 7, 22, 10\)?
 
-**Answer:** 11
+- A) \(9.5\)
+- B) \(10\)
+- C) \(11\)
+- D) \(12\)
+
+**Answer:** C
 
 **Explanation:** Put the values in order: \(4, 7, 7, 10, 12, 15, 19, 22\). With 8 values, the median is the mean of the 4th and 5th: \(\frac{10+12}{2}=11\). Taking the middle of the unsorted list is the trap.
 
@@ -2956,7 +3301,12 @@ What is the median of the data set \(12, 7, 19, 4, 15, 7, 22, 10\)?
 
 A data set consists of the values \(3, 8, 8, 9, 14, 15, 21\). If the value \(30\) is added to the data set, by how much does the median increase?
 
-**Answer:** 5/2
+- A) \(1\)
+- B) \(2.5\)
+- C) \(5\)
+- D) \(11.5\)
+
+**Answer:** B
 
 **Explanation:** Before: 7 values, so the median is the 4th, \(9\). After: 8 values, so the median is the mean of the 4th and 5th, \(\frac{9+14}{2}=11.5\). The increase is \(2.5\). The size of the new value (30) doesn't matter, only that it's above the middle.
 
@@ -2964,7 +3314,12 @@ A data set consists of the values \(3, 8, 8, 9, 14, 15, 21\). If the value \(30\
 
 What is the range of the data set \(31, 18, 45, 27, 9, 52, 40\)?
 
-**Answer:** 43
+- A) \(34\)
+- B) \(40\)
+- C) \(43\)
+- D) \(52\)
+
+**Answer:** C
 
 **Explanation:** The range is the greatest value minus the least: \(52-9=43\).
 
@@ -2972,7 +3327,12 @@ What is the range of the data set \(31, 18, 45, 27, 9, 52, 40\)?
 
 For the data set \(2, 3, 3, 4, 13\), what is the mean minus the median?
 
-**Answer:** 2
+- A) \(0\)
+- B) \(2\)
+- C) \(3\)
+- D) \(5\)
+
+**Answer:** B
 
 **Explanation:** The mean is \(\frac{25}{5}=5\) and the median (the middle value) is \(3\), so the difference is \(2\). The outlier 13 pulls the mean up but barely affects the median.
 
@@ -3512,7 +3872,12 @@ In the equation \(\sin(x^\circ)=\cos\big((2x-30)^\circ\big)\), \(x\) is a consta
 
 A circle in the \(xy\)-plane has the equation \(x^2+y^2+6x-8y=11\). What is the radius of the circle?
 
-**Answer:** 6
+- A) \(3\)
+- B) \(6\)
+- C) \(12\)
+- D) \(36\)
+
+**Answer:** B
 
 **Explanation:** Complete the square in \(x\) and in \(y\): \((x+3)^2+(y-4)^2=36\). So the center is \((-3,4)\) and the radius is \(\sqrt{36}=6\). Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.
 
@@ -3520,7 +3885,12 @@ A circle in the \(xy\)-plane has the equation \(x^2+y^2+6x-8y=11\). What is the 
 
 A circle in the \(xy\)-plane has the equation \(x^2+y^2-14x+2y+34=0\). What is the radius of the circle?
 
-**Answer:** 4
+- A) \(2\)
+- B) \(4\)
+- C) \(8\)
+- D) \(16\)
+
+**Answer:** B
 
 **Explanation:** Complete the square in \(x\) and in \(y\): \((x-7)^2+(y+1)^2=16\). So the center is \((7,-1)\) and the radius is \(\sqrt{16}=4\). Answering with the number on the right side of the original equation is the trap: you must add the completed-square constants to both sides.
 
@@ -3528,7 +3898,12 @@ A circle in the \(xy\)-plane has the equation \(x^2+y^2-14x+2y+34=0\). What is t
 
 A circle in the \(xy\)-plane has the equation \(2x^2+2y^2-8x+12y=6\). The center of the circle is \((h,k)\). What is the value of \(h+k\)?
 
-**Answer:** -1
+- A) \(-5\)
+- B) \(-1\)
+- C) \(1\)
+- D) \(5\)
+
+**Answer:** B
 
 **Explanation:** Divide every term by 2 first so the squared terms have coefficient 1. Complete the square in \(x\) and in \(y\): \((x-2)^2+(y+3)^2=16\). So the center is \((2,-3)\) and the radius is \(\sqrt{16}=4\). So \(h+k=2+(-3)=-1\). Watch the signs: \((x-2)^2\) means \(h=2\).
 
@@ -3536,7 +3911,12 @@ A circle in the \(xy\)-plane has the equation \(2x^2+2y^2-8x+12y=6\). The center
 
 A circle in the \(xy\)-plane has the equation \(x^2+10x+y^2-4y=-20\). The area of the circle is \(m\pi\). What is the value of \(m\)?
 
-**Answer:** 9
+- A) \(3\)
+- B) \(6\)
+- C) \(9\)
+- D) \(81\)
+
+**Answer:** C
 
 **Explanation:** Complete the square in \(x\) and in \(y\): \((x+5)^2+(y-2)^2=9\). So the center is \((-5,2)\) and the radius is \(\sqrt{9}=3\). The area is \(\pi r^2=9\pi\), so \(m=9\).
 
@@ -3544,7 +3924,12 @@ A circle in the \(xy\)-plane has the equation \(x^2+10x+y^2-4y=-20\). The area o
 
 A circle has a radius of \(9\) inches. An arc of the circle has a central angle of \(80^\circ\). The length of the arc is \(k\pi\) inches. What is the value of \(k\)?
 
-**Answer:** 4
+- A) \(2\)
+- B) \(4\)
+- C) \(8\)
+- D) \(18\)
+
+**Answer:** B
 
 **Explanation:** An \(80^\circ\) arc is \(\frac{80}{360}=\frac29\) of the circle. The circumference is \(2\pi(9)=18\pi\), so the arc length is \(\frac29(18\pi)=4\pi\), and \(k=4\).
 
@@ -3552,7 +3937,12 @@ A circle has a radius of \(9\) inches. An arc of the circle has a central angle 
 
 A sector of a circle with radius \(12\) centimeters has a central angle of \(150^\circ\). The area of the sector is \(k\pi\) square centimeters. What is the value of \(k\)?
 
-**Answer:** 60
+- A) \(30\)
+- B) \(60\)
+- C) \(120\)
+- D) \(144\)
+
+**Answer:** B
 
 **Explanation:** The sector is \(\frac{150}{360}=\frac{5}{12}\) of the circle, whose area is \(144\pi\). So the sector's area is \(\frac{5}{12}(144\pi)=60\pi\).
 
@@ -3560,7 +3950,12 @@ A sector of a circle with radius \(12\) centimeters has a central angle of \(150
 
 In a circle with radius \(10\), an arc has length \(5\pi\). What is the measure, in degrees, of the arc's central angle?
 
-**Answer:** 90
+- A) \(25\)
+- B) \(45\)
+- C) \(90\)
+- D) \(180\)
+
+**Answer:** C
 
 **Explanation:** The circumference is \(20\pi\), and \(\frac{5\pi}{20\pi}=\frac14\) of it. A quarter of the circle has a central angle of \(\frac14(360^\circ)=90^\circ\).
 
@@ -3568,7 +3963,12 @@ In a circle with radius \(10\), an arc has length \(5\pi\). What is the measure,
 
 A sector of a circle with radius \(6\) has an area of \(15\pi\). What is the measure, in degrees, of the sector's central angle?
 
-**Answer:** 150
+- A) \(15\)
+- B) \(75\)
+- C) \(150\)
+- D) \(300\)
+
+**Answer:** C
 
 **Explanation:** The whole circle has area \(36\pi\), and the sector is \(\frac{15\pi}{36\pi}=\frac{5}{12}\) of it. So the central angle is \(\frac{5}{12}(360^\circ)=150^\circ\).
 
@@ -3576,7 +3976,12 @@ A sector of a circle with radius \(6\) has an area of \(15\pi\). What is the mea
 
 At the same time of day, a \(6\)-foot-tall person casts a shadow \(4\) feet long and a flagpole casts a shadow \(18\) feet long. Assuming the person and the flagpole stand vertically on level ground, what is the height of the flagpole, in feet?
 
-**Answer:** 27
+- A) \(12\)
+- B) \(24\)
+- C) \(27\)
+- D) \(28\)
+
+**Answer:** C
 
 **Explanation:** The sun's rays make similar right triangles, so height is proportional to shadow length: \(\frac{6}{4}=\frac{h}{18}\), and \(h=27\) feet.
 
@@ -3584,7 +3989,12 @@ At the same time of day, a \(6\)-foot-tall person casts a shadow \(4\) feet long
 
 Triangle \(ABC\) is similar to triangle \(DEF\), where \(A\), \(B\), and \(C\) correspond to \(D\), \(E\), and \(F\), respectively. The perimeter of triangle \(ABC\) is \(36\), \(AB=9\), and \(DE=12\). What is the perimeter of triangle \(DEF\)?
 
-**Answer:** 48
+- A) \(27\)
+- B) \(39\)
+- C) \(45\)
+- D) \(48\)
+
+**Answer:** D
 
 **Explanation:** The scale factor from \(ABC\) to \(DEF\) is \(\frac{12}{9}=\frac43\). Perimeters scale by the same factor as sides: \(36\times\frac43=48\).
 
@@ -3592,7 +4002,12 @@ Triangle \(ABC\) is similar to triangle \(DEF\), where \(A\), \(B\), and \(C\) c
 
 In triangle \(ABC\), point \(D\) lies on \(\overline{AB}\) and point \(E\) lies on \(\overline{AC}\) so that \(\overline{DE}\) is parallel to \(\overline{BC}\). If \(AD=4\), \(AB=10\), and \(AE=6\), what is the length of \(\overline{EC}\)?
 
-**Answer:** 9
+- A) \(4\)
+- B) \(6\)
+- C) \(9\)
+- D) \(15\)
+
+**Answer:** C
 
 **Explanation:** Triangle \(ADE\) is similar to triangle \(ABC\), so \(\frac{AD}{AB}=\frac{AE}{AC}\): \(\frac{4}{10}=\frac{6}{AC}\), so \(AC=15\). The question asks for \(EC=AC-AE=15-6=9\). Stopping at \(AC=15\) is the trap.
 
@@ -3600,7 +4015,12 @@ In triangle \(ABC\), point \(D\) lies on \(\overline{AB}\) and point \(E\) lies 
 
 Two similar triangles have areas of \(50\) square centimeters and \(72\) square centimeters. The shortest side of the smaller triangle is \(10\) centimeters long. How long, in centimeters, is the shortest side of the larger triangle?
 
-**Answer:** 12
+- A) \(\frac{36}{5}\)
+- B) \(10\)
+- C) \(12\)
+- D) \(\frac{72}{5}\)
+
+**Answer:** C
 
 **Explanation:** Areas scale by the square of the length scale factor. The area ratio is \(\frac{72}{50}=\frac{36}{25}\), so the length ratio is \(\sqrt{\frac{36}{25}}=\frac65\). The side is \(10\times\frac65=12\). Using \(\frac{72}{50}\) directly gives \(14.4\), the trap.
 
@@ -3608,7 +4028,12 @@ Two similar triangles have areas of \(50\) square centimeters and \(72\) square 
 
 In a right triangle, one angle measures \(30^\circ\) and the hypotenuse has length \(14\). The length of the longer leg is \(k\sqrt{3}\). What is the value of \(k\)?
 
-**Answer:** 7
+- A) \(\frac{7}{2}\)
+- B) \(7\)
+- C) \(14\)
+- D) \(21\)
+
+**Answer:** B
 
 **Explanation:** In a \(30^\circ\)-\(60^\circ\)-\(90^\circ\) triangle, the sides are in the ratio \(1:\sqrt3:2\). The hypotenuse is \(14\), so the short leg is \(7\) and the longer leg is \(7\sqrt3\): \(k=7\).
 
@@ -3616,7 +4041,12 @@ In a right triangle, one angle measures \(30^\circ\) and the hypotenuse has leng
 
 The diagonal of a square has length \(10\sqrt{2}\). What is the area of the square?
 
-**Answer:** 100
+- A) \(10\)
+- B) \(50\)
+- C) \(100\)
+- D) \(200\)
+
+**Answer:** C
 
 **Explanation:** A diagonal splits the square into two \(45^\circ\)-\(45^\circ\)-\(90^\circ\) triangles, where the hypotenuse is \(\sqrt2\) times a leg. So the side is \(10\) and the area is \(100\).
 
@@ -3624,7 +4054,12 @@ The diagonal of a square has length \(10\sqrt{2}\). What is the area of the squa
 
 An equilateral triangle has sides of length \(12\). Its height is \(k\sqrt{3}\). What is the value of \(k\)?
 
-**Answer:** 6
+- A) \(2\)
+- B) \(3\)
+- C) \(6\)
+- D) \(12\)
+
+**Answer:** C
 
 **Explanation:** The height splits the triangle into two \(30^\circ\)-\(60^\circ\)-\(90^\circ\) triangles with hypotenuse \(12\) and short leg \(6\). The height is the longer leg: \(6\sqrt3\), so \(k=6\).
 
@@ -3632,7 +4067,12 @@ An equilateral triangle has sides of length \(12\). Its height is \(k\sqrt{3}\).
 
 In a right triangle, the side opposite a \(30^\circ\) angle has length \(8\). What is the length of the hypotenuse?
 
-**Answer:** 16
+- A) \(4\)
+- B) \(8\)
+- C) \(12\)
+- D) \(16\)
+
+**Answer:** D
 
 **Explanation:** In a \(30^\circ\)-\(60^\circ\)-\(90^\circ\) triangle, the hypotenuse is twice the side opposite the \(30^\circ\) angle: \(16\). (Equivalently, \(\sin30^\circ=\frac{8}{c}=\frac12\).)
 
@@ -3679,7 +4119,12 @@ In a right triangle, \(\cos B=0.6\) for one of the acute angles \(B\). What is t
 
 In a right triangle with a hypotenuse of length \(25\), the sine of acute angle \(x\) is \(\dfrac{7}{25}\). What is the length of the leg adjacent to angle \(x\)?
 
-**Answer:** 24
+- A) \(7\)
+- B) \(18\)
+- C) \(24\)
+- D) \(32\)
+
+**Answer:** C
 
 **Explanation:** \(\sin x=\frac{7}{25}\) with hypotenuse 25 means the opposite leg is 7. The adjacent leg is \(\sqrt{25^2-7^2}=\sqrt{576}=24\).
 
@@ -3687,7 +4132,12 @@ In a right triangle with a hypotenuse of length \(25\), the sine of acute angle 
 
 A solid is made of a right circular cylinder with a right circular cone on top. The cylinder and the cone each have radius \(3\). The cylinder's height is \(10\) and the cone's height is \(4\). The volume of the solid is \(k\pi\). What is the value of \(k\)?
 
-**Answer:** 102
+- A) \(90\)
+- B) \(102\)
+- C) \(126\)
+- D) \(138\)
+
+**Answer:** B
 
 **Explanation:** Cylinder: \(\pi(3^2)(10)=90\pi\). Cone: \(\frac13\pi(3^2)(4)=12\pi\). Total: \(102\pi\). Forgetting the \(\frac13\) for the cone gives \(126\pi\).
 
@@ -3695,7 +4145,12 @@ A solid is made of a right circular cylinder with a right circular cone on top. 
 
 A sphere has a diameter of \(12\) centimeters. Its volume is \(k\pi\) cubic centimeters. What is the value of \(k\)?
 
-**Answer:** 288
+- A) \(144\)
+- B) \(216\)
+- C) \(288\)
+- D) \(2{,}304\)
+
+**Answer:** C
 
 **Explanation:** The radius is \(6\). The volume is \(\frac43\pi(6^3)=\frac43\pi(216)=288\pi\). Using the diameter in the formula is the trap.
 
@@ -3703,7 +4158,12 @@ A sphere has a diameter of \(12\) centimeters. Its volume is \(k\pi\) cubic cent
 
 A right circular cylinder has a volume of \(72\pi\) cubic inches and a radius of \(3\) inches. What is the height of the cylinder, in inches?
 
-**Answer:** 8
+- A) \(\frac{8}{3}\)
+- B) \(4\)
+- C) \(8\)
+- D) \(24\)
+
+**Answer:** C
 
 **Explanation:** \(V=\pi r^2h\): \(72\pi=\pi(9)h\), so \(h=8\).
 
@@ -3711,7 +4171,12 @@ A right circular cylinder has a volume of \(72\pi\) cubic inches and a radius of
 
 A right circular cone has a volume of \(96\pi\) cubic centimeters and a height of \(8\) centimeters. What is the radius of the base of the cone, in centimeters?
 
-**Answer:** 6
+- A) \(3\)
+- B) \(6\)
+- C) \(12\)
+- D) \(36\)
+
+**Answer:** B
 
 **Explanation:** \(V=\frac13\pi r^2h\): \(96\pi=\frac13\pi r^2(8)\), so \(r^2=\frac{96\times3}{8}=36\) and \(r=6\). Leaving out the \(\frac13\) gives \(r=\sqrt{12}\).
 
@@ -3719,7 +4184,12 @@ A right circular cone has a volume of \(96\pi\) cubic centimeters and a height o
 
 Two parallel lines are cut by a transversal. Two alternate interior angles formed by the lines measure \((5x+10)^\circ\) and \((3x+30)^\circ\). What is the value of \(x\)?
 
-**Answer:** 10
+- A) \(10\)
+- B) \(20\)
+- C) \(30\)
+- D) \(60\)
+
+**Answer:** A
 
 **Explanation:** Alternate interior angles formed by parallel lines are equal: \(5x+10=3x+30\), so \(2x=20\) and \(x=10\). (Each angle measures \(60^\circ\).)
 
@@ -3727,7 +4197,12 @@ Two parallel lines are cut by a transversal. Two alternate interior angles forme
 
 Two parallel lines are cut by a transversal. Two same-side interior angles formed by the lines measure \((2x+15)^\circ\) and \((4x-3)^\circ\). What is the value of \(x\)?
 
-**Answer:** 28
+- A) \(9\)
+- B) \(18\)
+- C) \(28\)
+- D) \(32\)
+
+**Answer:** C
 
 **Explanation:** Same-side interior angles are supplementary: \((2x+15)+(4x-3)=180\), so \(6x+12=180\) and \(x=28\). Setting them equal (as for alternate angles) is the trap.
 
@@ -3735,7 +4210,12 @@ Two parallel lines are cut by a transversal. Two same-side interior angles forme
 
 An exterior angle of a triangle measures \(120^\circ\). The two interior angles of the triangle that are not adjacent to it measure \((x+20)^\circ\) and \((2x+10)^\circ\). What is the value of \(x\)?
 
-**Answer:** 30
+- A) \(10\)
+- B) \(30\)
+- C) \(40\)
+- D) \(60\)
+
+**Answer:** B
 
 **Explanation:** An exterior angle equals the sum of the two remote interior angles: \((x+20)+(2x+10)=120\), so \(3x=90\) and \(x=30\).
 
@@ -3743,7 +4223,12 @@ An exterior angle of a triangle measures \(120^\circ\). The two interior angles 
 
 In an isosceles triangle, the angle between the two equal sides measures \(40^\circ\). What is the measure, in degrees, of each of the other two angles?
 
-**Answer:** 70
+- A) \(40\)
+- B) \(50\)
+- C) \(70\)
+- D) \(140\)
+
+**Answer:** C
 
 **Explanation:** The two base angles are equal and the three angles add up to \(180^\circ\): \(40+2x=180\), so \(x=70\).
 
@@ -3751,7 +4236,12 @@ In an isosceles triangle, the angle between the two equal sides measures \(40^\c
 
 A triangle has an area of \(14\) square units. Each side length of the triangle is multiplied by \(3\) to form a new triangle. What is the area of the new triangle, in square units?
 
-**Answer:** 126
+- A) \(42\)
+- B) \(126\)
+- C) \(252\)
+- D) \(378\)
+
+**Answer:** B
 
 **Explanation:** When lengths are multiplied by 3, area is multiplied by \(3^2=9\): \(14\times9=126\). Multiplying the area by 3 is the trap.
 
@@ -3759,7 +4249,12 @@ A triangle has an area of \(14\) square units. Each side length of the triangle 
 
 The radius of a circle is increased by \(50\%\). By what percent does the area of the circle increase?
 
-**Answer:** 125
+- A) \(50\)
+- B) \(125\)
+- C) \(150\)
+- D) \(225\)
+
+**Answer:** B
 
 **Explanation:** The new radius is \(1.5r\), so the new area is \(\pi(1.5r)^2=2.25\pi r^2\), which is \(225\%\) of the original area: an increase of \(125\%\). Answering 50 or 225 are the traps.
 
@@ -3767,7 +4262,12 @@ The radius of a circle is increased by \(50\%\). By what percent does the area o
 
 Each side of a square is decreased by \(20\%\). The area of the new square is \(p\%\) of the area of the original square. What is the value of \(p\)?
 
-**Answer:** 64
+- A) \(36\)
+- B) \(60\)
+- C) \(64\)
+- D) \(80\)
+
+**Answer:** C
 
 **Explanation:** The new side is \(0.8s\), so the new area is \((0.8s)^2=0.64s^2\), which is \(64\%\) of the original. Subtracting 20% from the area (80) is the trap.
 
@@ -3775,7 +4275,12 @@ Each side of a square is decreased by \(20\%\). The area of the new square is \(
 
 What is the distance between the points \((-3,5)\) and \((9,0)\) in the \(xy\)-plane?
 
-**Answer:** 13
+- A) \(12\)
+- B) \(13\)
+- C) \(17\)
+- D) \(169\)
+
+**Answer:** B
 
 **Explanation:** The horizontal change is \(12\) and the vertical change is \(5\). By the Pythagorean theorem, the distance is \(\sqrt{12^2+5^2}=\sqrt{169}=13\).
 
@@ -3783,7 +4288,12 @@ What is the distance between the points \((-3,5)\) and \((9,0)\) in the \(xy\)-p
 
 What is the distance between the points \((2,-1)\) and \((10,14)\) in the \(xy\)-plane?
 
-**Answer:** 17
+- A) \(15\)
+- B) \(17\)
+- C) \(23\)
+- D) \(289\)
+
+**Answer:** B
 
 **Explanation:** The changes are \(8\) and \(15\), so the distance is \(\sqrt{8^2+15^2}=\sqrt{289}=17\).
 
@@ -3791,7 +4301,12 @@ What is the distance between the points \((2,-1)\) and \((10,14)\) in the \(xy\)
 
 The midpoint of the segment with endpoints \((-4,7)\) and \((10,-3)\) is \((a,b)\). What is the value of \(a+b\)?
 
-**Answer:** 5
+- A) \(3\)
+- B) \(5\)
+- C) \(7\)
+- D) \(10\)
+
+**Answer:** B
 
 **Explanation:** The midpoint averages the coordinates: \(a=\frac{-4+10}{2}=3\) and \(b=\frac{7+(-3)}{2}=2\), so \(a+b=5\).
 
@@ -3799,7 +4314,12 @@ The midpoint of the segment with endpoints \((-4,7)\) and \((10,-3)\) is \((a,b)
 
 In a circle, an inscribed angle measures \(34^\circ\). What is the measure, in degrees, of the central angle that intercepts the same arc?
 
-**Answer:** 68
+- A) \(17\)
+- B) \(34\)
+- C) \(68\)
+- D) \(112\)
+
+**Answer:** C
 
 **Explanation:** A central angle is twice any inscribed angle that intercepts the same arc: \(2\times34^\circ=68^\circ\).
 
@@ -3807,7 +4327,12 @@ In a circle, an inscribed angle measures \(34^\circ\). What is the measure, in d
 
 In a circle, a central angle measures \(110^\circ\). What is the measure, in degrees, of an inscribed angle that intercepts the same arc?
 
-**Answer:** 55
+- A) \(55\)
+- B) \(70\)
+- C) \(110\)
+- D) \(220\)
+
+**Answer:** A
 
 **Explanation:** An inscribed angle is half the central angle that intercepts the same arc: \(\frac{110^\circ}{2}=55^\circ\).
 
@@ -3815,7 +4340,12 @@ In a circle, a central angle measures \(110^\circ\). What is the measure, in deg
 
 Triangle \(ABC\) is inscribed in a circle, and side \(\overline{AB}\) is a diameter of the circle. If angle \(A\) measures \(35^\circ\), what is the measure, in degrees, of angle \(B\)?
 
-**Answer:** 55
+- A) \(35\)
+- B) \(55\)
+- C) \(90\)
+- D) \(145\)
+
+**Answer:** B
 
 **Explanation:** An angle inscribed in a semicircle is a right angle, so angle \(C=90^\circ\). Then \(B=180-90-35=55^\circ\).
 
@@ -3823,7 +4353,12 @@ Triangle \(ABC\) is inscribed in a circle, and side \(\overline{AB}\) is a diame
 
 In a circle with radius \(9\), an arc has a measure of \(100^\circ\). The length of the arc is \(k\pi\). What is the value of \(k\)?
 
-**Answer:** 5
+- A) \(\frac{5}{2}\)
+- B) \(5\)
+- C) \(10\)
+- D) \(25\)
+
+**Answer:** B
 
 **Explanation:** The arc is \(\frac{100}{360}=\frac{5}{18}\) of the circumference \(18\pi\): \(\frac{5}{18}(18\pi)=5\pi\), so \(k=5\).
 
@@ -3855,7 +4390,12 @@ What is the value of \(\sin\left(\dfrac{\pi}{6}\right)+\cos\left(\dfrac{\pi}{3}\
 
 Each interior angle of a regular polygon measures \(156^\circ\). How many sides does the polygon have?
 
-**Answer:** 15
+- A) \(10\)
+- B) \(12\)
+- C) \(15\)
+- D) \(24\)
+
+**Answer:** C
 
 **Explanation:** Each exterior angle is \(180^\circ-156^\circ=24^\circ\), and the exterior angles of any polygon add up to \(360^\circ\), so there are \(\frac{360}{24}=15\) sides.
 
@@ -3863,7 +4403,12 @@ Each interior angle of a regular polygon measures \(156^\circ\). How many sides 
 
 What is the sum of the measures, in degrees, of the interior angles of an octagon?
 
-**Answer:** 1080
+- A) \(900\)
+- B) \(1{,}080\)
+- C) \(1{,}260\)
+- D) \(1{,}440\)
+
+**Answer:** B
 
 **Explanation:** A polygon with \(n\) sides can be cut into \(n-2\) triangles, so the angle sum is \(180(n-2)\). For an octagon: \(180\times6=1{,}080^\circ\).
 
@@ -3871,7 +4416,12 @@ What is the sum of the measures, in degrees, of the interior angles of an octago
 
 A regular hexagon has sides of length \(4\). Its area is \(k\sqrt{3}\). What is the value of \(k\)?
 
-**Answer:** 24
+- A) \(12\)
+- B) \(16\)
+- C) \(24\)
+- D) \(48\)
+
+**Answer:** C
 
 **Explanation:** A regular hexagon is six equilateral triangles with side 4. Each has area \(\frac{\sqrt3}{4}(4^2)=4\sqrt3\), so the hexagon's area is \(24\sqrt3\).
 
@@ -3879,7 +4429,12 @@ A regular hexagon has sides of length \(4\). Its area is \(k\sqrt{3}\). What is 
 
 Point \(P\) lies outside a circle with radius \(9\). A segment from \(P\) is tangent to the circle at point \(T\), and \(PT=12\). What is the distance from \(P\) to the center of the circle?
 
-**Answer:** 15
+- A) \(3\)
+- B) \(15\)
+- C) \(21\)
+- D) \(225\)
+
+**Answer:** B
 
 **Explanation:** A radius drawn to a point of tangency is perpendicular to the tangent, so the radius (9), the tangent segment (12), and the segment from \(P\) to the center form a right triangle with the last one as hypotenuse: \(\sqrt{81+144}=15\).
 
@@ -3887,7 +4442,12 @@ Point \(P\) lies outside a circle with radius \(9\). A segment from \(P\) is tan
 
 Point \(P\) is \(26\) units from the center of a circle with radius \(10\). A line through \(P\) is tangent to the circle at point \(T\). What is the length of \(\overline{PT}\)?
 
-**Answer:** 24
+- A) \(16\)
+- B) \(24\)
+- C) \(28\)
+- D) \(36\)
+
+**Answer:** B
 
 **Explanation:** The radius to \(T\) is perpendicular to the tangent, so \(PT^2+10^2=26^2\): \(PT=\sqrt{676-100}=\sqrt{576}=24\).
 
@@ -3895,15 +4455,25 @@ Point \(P\) is \(26\) units from the center of a circle with radius \(10\). A li
 
 The circle \(x^2+y^2=25\) and a line that is tangent to it at the point \((3,4)\) are graphed in the \(xy\)-plane. What is the \(y\)-coordinate of the \(y\)-intercept of the tangent line?
 
-**Answer:** 25/4
+- A) \(-\frac{25}{4}\)
+- B) \(\frac{7}{4}\)
+- C) \(4\)
+- D) \(\frac{25}{4}\)
 
-**Explanation:** The radius to \((3,4)\) has slope \(\frac43\). The tangent is perpendicular to it, so its slope is \(-\frac34\): \(y-4=-\frac34(x-3)\). At \(x=0\), \(y=4+\frac94=\frac{25}{4}\). Enter 25/4 or 6.25.
+**Answer:** D
+
+**Explanation:** The radius to \((3,4)\) has slope \(\frac43\). The tangent is perpendicular to it, so its slope is \(-\frac34\): \(y-4=-\frac34(x-3)\). At \(x=0\), \(y=4+\frac94=\frac{25}{4}\).
 
 ### FG-151 · Circles · Hard · Desmos · computed
 
 In the \(xy\)-plane, the points \((1,2)\) and \((7,10)\) are the endpoints of a diameter of a circle. The area of the circle is \(k\pi\). What is the value of \(k\)?
 
-**Answer:** 25
+- A) \(5\)
+- B) \(25\)
+- C) \(50\)
+- D) \(100\)
+
+**Answer:** B
 
 **Explanation:** The diameter is \(\sqrt{6^2+8^2}=10\), so the radius is 5 and the area is \(25\pi\). Using the diameter as the radius (giving 100) is the trap.
 
@@ -3911,7 +4481,12 @@ In the \(xy\)-plane, the points \((1,2)\) and \((7,10)\) are the endpoints of a 
 
 In the \(xy\)-plane, the points \((-3,4)\) and \((5,-2)\) are the endpoints of a diameter of a circle. The circumference of the circle is \(k\pi\). What is the value of \(k\)?
 
-**Answer:** 10
+- A) \(5\)
+- B) \(10\)
+- C) \(20\)
+- D) \(100\)
+
+**Answer:** B
 
 **Explanation:** The diameter is \(\sqrt{8^2+6^2}=10\), and the circumference is \(\pi d=10\pi\).
 
@@ -3919,7 +4494,12 @@ In the \(xy\)-plane, the points \((-3,4)\) and \((5,-2)\) are the endpoints of a
 
 In the \(xy\)-plane, the points \((2,-1)\) and \((8,7)\) are the endpoints of a diameter of a circle. An equation of the circle is \((x-h)^2+(y-k)^2=r^2\). What is the value of \(h+k+r^2\)?
 
-**Answer:** 33
+- A) \(13\)
+- B) \(17\)
+- C) \(33\)
+- D) \(108\)
+
+**Answer:** C
 
 **Explanation:** The center is the midpoint: \((5,3)\). The radius is half the diameter \(\sqrt{6^2+8^2}=10\), so \(r=5\) and \(r^2=25\). Then \(h+k+r^2=5+3+25=33\).
 

@@ -101,6 +101,35 @@ Passages use well-established facts (for example the 1815 Tambora eruption, the 
 
   Each was checked against its standard text.
 
+## At least 100 questions per domain (fourth batch)
+
+This batch added 181 math questions and 248 Reading & Writing questions, bringing every domain to at least 100.
+
+**Math: question families** (`bank/fam_*.py`, ids `FA`/`FD`/`FP`/`FG`).
+- **How a family works:** each family is one SAT pattern with several sets of numbers. Its code writes the stem, the explanation, and the key from the numbers.
+- **An independent check:** a separate `verify()` re-solves each question from the raw numbers in a different way (SymPy `solve`, geometry objects, brute-force search, or `statistics`). A slip in a formula or in how a number is printed fails the build.
+- **Bugs caught before shipping:**
+  - The first build found a gym-membership question that divided by zero.
+  - Ticket and coin problems counted the wrong kind of ticket or coin.
+  - Two price totals didn't give whole-number answers.
+  - Two "infinitely many / no solution" checks would always have failed.
+  - A missing space after `\ge` would have broken rendering.
+  - A geometry check returned the wrong value.
+- **Multiple-choice conversion:** 116 family questions were converted to multiple choice. Each distractor comes from a named mistake, and the build checks that exactly one choice equals the computed answer.
+- **Why it mattered:** before the conversion, simulated back-to-back full sections went from 27% grid-in to 70–90% grid-in after the third test, as the multiple-choice questions ran out. Afterward, the first four tests come out at about 27% grid-in, close to the real test's 25%. Tests 5–8 still vary (from 30% to 70%) because the hardest multiple-choice questions run low.
+- **Read-through:** every family's text was read in its rendered form. Fixes included "subtract \(-4\)" (now "add 4"), awkward group names in mean problems, and the right noun in each probability explanation.
+
+**Reading & Writing** (`bank_rw/sec2.py`, `expr2.py`, `craft2.py`, `info2.py`).
+- **Automated checks:** every question passes them, including the stricter key check.
+- **Key-first listing:** in these files, the keyed choice is always listed first in the code (the app shuffles choices), so a key can't be typed with the wrong letter.
+- **Planted wrong keys:** every possible wrong key on all 402 questions was tested, 1,206 in all.
+  - The checks catch every wrong key on short-answer questions except five whose choices contain quotation marks or long phrases.
+  - For the 142 long-answer questions (sentences and quotations), the key can't be checked mechanically. Key-first listing and the review below cover those.
+- **Second review:** a second read-through of the types most prone to a defensible wrong answer: transitions, words in context, and inferences.
+  - Each transition was checked for a second choice that could also fit (for example, "Moreover" vs. "Similarly," "As a result" vs. "Nevertheless").
+  - One modifier distractor (&ldquo;Tutankhamun's treasures numbered&rdquo;) could arguably have been correct and was replaced.
+- **Facts:** passages use well-documented research and history, and data tables use invented data, as many official data questions do. Literary quotations come from public-domain works (Shelley, Dickens, Thoreau, Whitman, Rossetti, Shakespeare, London, Alcott, Austen) and were checked against their standard texts.
+
 ## Your round
 
 In the app, the **Parent area** (link at the bottom of the home page) shows every question with its answer and explanation. If anything looks off to you, check **Remove from practice** and that question will never be served. [answer-key.md](answer-key.md) (Math) and [rw-answer-key.md](rw-answer-key.md) (Reading & Writing, grouped by rule) have the same content as plain documents you can read through or print.

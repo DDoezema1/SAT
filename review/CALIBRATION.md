@@ -79,6 +79,15 @@ The original bank was tuned for a 740 math / 700 Reading & Writing student. Two 
 
 The Placement Check uses the same question difficulty scale as everything else. In simulation (200 students at each of five levels from 550 to 740), 80% of estimates land within 90 points of the true level. The average is on target up to 650 and runs 15–20 points low at 700–740, where a 12-question check runs out of harder questions to tell students apart.
 
+## Several full-length tests
+
+| What was measured | Target | Now |
+|---|---|---|
+| Questions per domain | 100+ in each of the 8 domains | Math 101 / 100 / 100 / 100; R&W 102 / 100 / 100 / 100 |
+| Difficulty | Emphasis on Hard and Very hard | Math: 88% Hard or Very hard. R&W: 85% |
+| Math answer format across repeated full sections | About 25% grid-in, like the real test | About 27% in each of the first four simulated full sections without repeats; tests 5&ndash;8 vary (30&ndash;70%) as the hardest multiple-choice questions run low |
+| Full sections without a repeated question | Several | About 8 math and 7 Reading & Writing |
+
 ## Still not verified
 
 - **Item-level statistics.** The app's difficulty labels are calibrated by comparison with the official Hard tier, but not with real student response data, so they are informed estimates.

@@ -3,7 +3,7 @@ import statistics
 import sympy as sp
 from sympy import Rational as R, Eq, solve
 
-from .famkit import F, T, A, D, money, letter_of, x
+from .famkit import F, T, A, D, money, letter_of, pick, x
 
 P = "FP"
 SKR = "Ratios, rates, proportional relationships, and units"
@@ -37,39 +37,39 @@ for (a, b) in [(20, 25), (60, 25), (25, 30), (10, 10)]:
 # ---------------------------------------------------------------- 3. unit conversions (including squared and cubed units)
 F(P, 3, domain="PSD", skill=SKR, diff=3, desmos=False,
   stem=r"A rectangular room measures \(15\) feet by \(12\) feet. Carpet costs \(\$27\) per square yard. What is the cost, in dollars, of carpet to cover the entire floor of the room? \((1\text{ yard}=3\text{ feet})\)",
-  answer="540", verify=lambda: R(15 * 12, 3 * 3) * 27,
+  mc=[1620, 180, 60], answer="540", verify=lambda: R(15 * 12, 3 * 3) * 27,
   explain=r"The area is \(15\times12=180\) square feet. One square yard is \(3\times3=9\) square feet, so the area is \(\frac{180}{9}=20\) square yards, and the cost is \(20\times\$27=\$540\). "
           r"Dividing by 3 instead of 9 (giving \(\$1{,}620\)) is the trap: square units convert with the square of the factor.")
 F(P, 3, domain="PSD", skill=SKR, diff=2, desmos=False,
   stem=r"A train travels at a constant speed of \(90\) kilometers per hour. What is this speed in meters per second?",
-  answer="25", verify=lambda: R(90 * 1000, 3600),
+  mc=[324, 1500, 150], answer="25", verify=lambda: R(90 * 1000, 3600),
   explain=r"\(90\) kilometers is \(90{,}000\) meters, and 1 hour is \(3{,}600\) seconds: \(\frac{90{,}000}{3{,}600}=25\) meters per second.")
 F(P, 3, domain="PSD", skill=SKR, diff=3, desmos=False,
   stem=r"A leaky faucet drips at a constant rate of \(15\) milliliters per minute. How many liters of water drip from the faucet in one week? \((1\text{ liter}=1{,}000\text{ milliliters})\)",
-  answer="756/5", verify=lambda: R(15 * 60 * 24 * 7, 1000),
+  mc=[R("15.12"), 1512, R("21.6")], answer="756/5", verify=lambda: R(15 * 60 * 24 * 7, 1000),
   explain=r"One week is \(7\times24\times60=10{,}080\) minutes. \(15\times10{,}080=151{,}200\) milliliters, which is \(151.2\) liters. Enter 151.2 or 756/5.")
 F(P, 3, domain="PSD", skill=SKR, diff=3, desmos=False,
   stem=r"A storage box is \(2\) feet long, \(3\) feet wide, and \(4\) feet high. What is the volume of the box in cubic inches? \((1\text{ foot}=12\text{ inches})\)",
-  answer="41472", verify=lambda: (2 * 12) * (3 * 12) * (4 * 12),
+  mc=[288, 3456, 24], answer="41472", verify=lambda: (2 * 12) * (3 * 12) * (4 * 12),
   explain=r"Convert each dimension first: \(24\), \(36\), and \(48\) inches. The volume is \(24\times36\times48=41{,}472\) cubic inches. "
           r"(Equivalently, \(24\) cubic feet \(\times12^3=24\times1{,}728\).) Multiplying \(24\) by 12 only once is the trap.")
 
 # ---------------------------------------------------------------- 4. how a mean changes
 F(P, 4, domain="PSD", skill=SK1, diff=2, desmos=False,
   stem=r"The mean of a data set of \(8\) numbers is \(15\). Two more numbers, whose mean is \(20\), are added to the data set. What is the mean of the new data set of \(10\) numbers?",
-  answer="16", verify=lambda: R(8 * 15 + 2 * 20, 10),
+  mc=[R(35, 2), 15, 20], answer="16", verify=lambda: R(8 * 15 + 2 * 20, 10),
   explain=r"Use totals: the 8 numbers add up to \(120\) and the 2 new ones to \(40\), so the 10 numbers add up to \(160\), and the mean is \(16\). Averaging the two means (\(17.5\)) ignores that the groups have different sizes.")
 F(P, 4, domain="PSD", skill=SK1, diff=2, desmos=False,
   stem=r"A student's mean score on \(12\) quizzes was \(70\). After three more quizzes, with a mean score of \(85\), what was the student's mean score on all \(15\) quizzes?",
-  answer="73", verify=lambda: R(12 * 70 + 3 * 85, 15),
+  mc=[R(155, 2), 70, 85], answer="73", verify=lambda: R(12 * 70 + 3 * 85, 15),
   explain=r"Total for the first 12: \(840\). Total for the next 3: \(255\). Mean of all 15: \(\frac{840+255}{15}=\frac{1{,}095}{15}=73\).")
 F(P, 4, domain="PSD", skill=SK1, diff=2, desmos=False,
   stem=r"The mean of \(6\) numbers is \(24\). When one of the numbers, \(9\), is removed, what is the mean of the remaining \(5\) numbers?",
-  answer="27", verify=lambda: R(6 * 24 - 9, 5),
+  mc=[24, 15, R(144, 5)], answer="27", verify=lambda: R(6 * 24 - 9, 5),
   explain=r"The 6 numbers add up to \(144\). Without the 9, the total is \(135\), and \(\frac{135}{5}=27\). Removing a number below the mean raises the mean.")
 F(P, 4, domain="PSD", skill=SK1, diff=3, desmos=False,
   stem=r"The mean of a data set of \(10\) values was calculated as \(31\). Later it was found that one value had been recorded as \(85\) instead of the correct value, \(58\). What is the mean of the corrected data set?",
-  answer="283/10", verify=lambda: R(10 * 31 - 85 + 58, 10),
+  mc=[31, R(337, 10), 29], answer="283/10", verify=lambda: R(10 * 31 - 85 + 58, 10),
   explain=r"The recorded total is \(10\times31=310\). Fixing the error lowers the total by \(85-58=27\), to \(283\). The corrected mean is \(\frac{283}{10}=28.3\).")
 
 # ---------------------------------------------------------------- 5. combined (weighted) means
@@ -78,7 +78,7 @@ for (n1, m1, n2, m2, g1, g2) in [(18, 82, 24, 75, "students in Class A", "studen
     mean = R(n1 * m1 + n2 * m2, n1 + n2)
     F(P, 5, domain="PSD", skill=SK1, diff=2, desmos=False,
       stem=rf"On the same test, the \({n1}\) {g1} had a mean score of \({m1}\), and the \({n2}\) {g2} had a mean score of \({m2}\). What was the mean score of all \({n1 + n2}\) people who took the test?",
-      answer=A(mean),
+      mc=pick(mean, [R(m1 + m2, 2), R(n1 * m2 + n2 * m1, n1 + n2), max(m1, m2)]), answer=A(mean),
       verify=(lambda n1=n1, m1=m1, n2=n2, m2=m2: R(sum([m1] * n1 + [m2] * n2), n1 + n2)),
       explain=rf"Total points: \({n1}\times{m1}+{n2}\times{m2}={T(n1 * m1)}+{T(n2 * m2)}={T(n1 * m1 + n2 * m2)}\). Divide by \({n1 + n2}\): \({D(mean)}\). "
               rf"The simple average of the two means, \({D(R(m1 + m2, 2))}\), is wrong because the groups have different sizes; the result is pulled toward the larger group's mean.")
@@ -129,7 +129,7 @@ for (m, b, xv, actual, ctx) in [(R("2.4"), 15, 10, 41, "hours studied and test s
     F(P, 7, domain="PSD", skill=SK2, diff=2, desmos=False,
       stem=rf"A scatterplot shows the relationship between the {ctx} for a set of data. The line of best fit is \(y={D(m)}x{'+' if b >= 0 else '-'}{D(abs(b))}\). One data point is \(({xv},{actual})\). "
            rf"What is the residual for this data point (actual \(y\)-value minus the \(y\)-value predicted by the line)?",
-      answer=A(res),
+      mc=pick(res, [-res, pred, actual - m * xv]), answer=A(res),
       verify=(lambda m=m, b=b, xv=xv, actual=actual: actual - (m * x + b).subs(x, xv)),
       explain=rf"Predicted: \(y={D(m)}({xv}){'+' if b >= 0 else '-'}{D(abs(b))}={D(pred)}\). Residual: \({actual}-{D(pred)}={D(res)}\). "
               rf"{'A positive residual means the point lies above the line.' if res > 0 else 'A negative residual means the point lies below the line.'}")
@@ -137,19 +137,19 @@ for (m, b, xv, actual, ctx) in [(R("2.4"), 15, 10, 41, "hours studied and test s
 # ---------------------------------------------------------------- 8. ratios
 F(P, 8, domain="PSD", skill=SKR, diff=2, desmos=False,
   stem=r"A cleaning solution is mixed in the ratio of \(3\) parts concentrate to \(5\) parts water. How many liters of concentrate are needed to make \(24\) liters of the solution?",
-  answer="9", verify=lambda: solve(Eq(3 * x + 5 * x, 24), x)[0] * 3,
+  mc=[R(72, 5), 15, 3], answer="9", verify=lambda: solve(Eq(3 * x + 5 * x, 24), x)[0] * 3,
   explain=r"The ratio has \(3+5=8\) parts, and \(24\) liters divided into 8 parts is \(3\) liters per part. Concentrate is 3 parts: \(9\) liters. Using \(\frac35\) of 24 is the trap.")
 F(P, 8, domain="PSD", skill=SKR, diff=3, desmos=False,
   stem=r"A jar contains red and blue marbles in the ratio \(3:5\). After \(12\) red marbles are added, the ratio of red to blue marbles is \(1:1\). How many blue marbles are in the jar?",
-  answer="30", verify=lambda: 5 * solve(Eq(3 * x + 12, 5 * x), x)[0],
+  mc=[18, 12, 20], answer="30", verify=lambda: 5 * solve(Eq(3 * x + 12, 5 * x), x)[0],
   explain=r"Let the jar start with \(3k\) red and \(5k\) blue. After adding 12 red: \(3k+12=5k\), so \(k=6\). There are \(5(6)=30\) blue marbles (and the number of blue marbles didn't change).")
 F(P, 8, domain="PSD", skill=SKR, diff=2, desmos=False,
   stem=r"The ratio of boys to girls in a club is \(4:7\). There are \(18\) more girls than boys in the club. How many members does the club have?",
-  answer="66", verify=lambda: 11 * solve(Eq(7 * x - 4 * x, 18), x)[0],
+  mc=[42, 24, 44], answer="66", verify=lambda: 11 * solve(Eq(7 * x - 4 * x, 18), x)[0],
   explain=r"With \(4k\) boys and \(7k\) girls, the difference is \(3k=18\), so \(k=6\). The club has \(4k+7k=11k=66\) members.")
 F(P, 8, domain="PSD", skill=SKR, diff=2, desmos=False,
   stem=r"On a map, \(1\) centimeter represents \(2.5\) kilometers. Two towns are \(7.2\) centimeters apart on the map. What is the actual distance between the towns, in kilometers?",
-  answer="18", verify=lambda: R("7.2") * R("2.5"),
+  mc=[R(72, 25), R("9.7"), 25], answer="18", verify=lambda: R("7.2") * R("2.5"),
   explain=r"Each centimeter is \(2.5\) kilometers, so \(7.2\) centimeters is \(7.2\times2.5=18\) kilometers.")
 
 # ---------------------------------------------------------------- 9. margin of error: plausible values
@@ -193,32 +193,32 @@ for (la, lb) in SD10:
 # ---------------------------------------------------------------- 11. density
 F(P, 11, domain="PSD", skill=SKR, diff=3, desmos=False,
   stem=r"A solid metal cube has edges of length \(4\) centimeters and a mass of \(691.2\) grams. What is the density of the metal, in grams per cubic centimeter?",
-  answer="54/5", verify=lambda: R("691.2") / 4**3,
+  mc=[R("43.2"), R("57.6"), 64], answer="54/5", verify=lambda: R("691.2") / 4**3,
   explain=r"The volume is \(4^3=64\) cubic centimeters. Density is mass divided by volume: \(\frac{691.2}{64}=10.8\) grams per cubic centimeter. Using \(4^2\) (the area of one face) is the trap.")
 F(P, 11, domain="PSD", skill=SKR, diff=2, desmos=False,
   stem=r"A rectangular block of wood measures \(10\) centimeters by \(5\) centimeters by \(4\) centimeters. The wood has a density of \(0.6\) gram per cubic centimeter. What is the mass of the block, in grams?",
-  answer="120", verify=lambda: 10 * 5 * 4 * R("0.6"),
+  mc=[200, 12, 80], answer="120", verify=lambda: 10 * 5 * 4 * R("0.6"),
   explain=r"The volume is \(10\times5\times4=200\) cubic centimeters, and mass is density times volume: \(0.6\times200=120\) grams.")
 F(P, 11, domain="PSD", skill=SKR, diff=2, desmos=False,
   stem=r"A town has a population density of \(3{,}250\) people per square mile and an area of \(12\) square miles. What is the population of the town?",
-  answer="39000", verify=lambda: 3250 * 12,
+  mc=[3262, 6500, 36000], answer="39000", verify=lambda: 3250 * 12,
   explain=r"Population is density times area: \(3{,}250\times12=39{,}000\) people.")
 
 # ---------------------------------------------------------------- 12. median and range
 F(P, 12, domain="PSD", skill=SK1, diff=2, desmos=False,
   stem=r"What is the median of the data set \(12, 7, 19, 4, 15, 7, 22, 10\)?",
-  answer="11", verify=lambda: R(statistics.median([12, 7, 19, 4, 15, 7, 22, 10])).limit_denominator(),
+  mc=[R(19, 2), 12, 10], answer="11", verify=lambda: R(statistics.median([12, 7, 19, 4, 15, 7, 22, 10])).limit_denominator(),
   explain=r"Put the values in order: \(4, 7, 7, 10, 12, 15, 19, 22\). With 8 values, the median is the mean of the 4th and 5th: \(\frac{10+12}{2}=11\). Taking the middle of the unsorted list is the trap.")
 F(P, 12, domain="PSD", skill=SK1, diff=3, desmos=False,
   stem=r"A data set consists of the values \(3, 8, 8, 9, 14, 15, 21\). If the value \(30\) is added to the data set, by how much does the median increase?",
-  answer="5/2", verify=lambda: R(statistics.median([3, 8, 8, 9, 14, 15, 21, 30])).limit_denominator() - statistics.median([3, 8, 8, 9, 14, 15, 21]),
+  mc=[5, R(23, 2), 1], answer="5/2", verify=lambda: R(statistics.median([3, 8, 8, 9, 14, 15, 21, 30])).limit_denominator() - statistics.median([3, 8, 8, 9, 14, 15, 21]),
   explain=r"Before: 7 values, so the median is the 4th, \(9\). After: 8 values, so the median is the mean of the 4th and 5th, \(\frac{9+14}{2}=11.5\). The increase is \(2.5\). "
           r"The size of the new value (30) doesn't matter, only that it's above the middle.")
 F(P, 12, domain="PSD", skill=SK1, diff=2, desmos=False,
   stem=r"What is the range of the data set \(31, 18, 45, 27, 9, 52, 40\)?",
-  answer="43", verify=lambda: max([31, 18, 45, 27, 9, 52, 40]) - min([31, 18, 45, 27, 9, 52, 40]),
+  mc=[52, 34, 40], answer="43", verify=lambda: max([31, 18, 45, 27, 9, 52, 40]) - min([31, 18, 45, 27, 9, 52, 40]),
   explain=r"The range is the greatest value minus the least: \(52-9=43\).")
 F(P, 12, domain="PSD", skill=SK1, diff=2, desmos=False,
   stem=r"For the data set \(2, 3, 3, 4, 13\), what is the mean minus the median?",
-  answer="2", verify=lambda: R(sum([2, 3, 3, 4, 13]), 5) - statistics.median([2, 3, 3, 4, 13]),
+  mc=[3, 5, 0], answer="2", verify=lambda: R(sum([2, 3, 3, 4, 13]), 5) - statistics.median([2, 3, 3, 4, 13]),
   explain=r"The mean is \(\frac{25}{5}=5\) and the median (the middle value) is \(3\), so the difference is \(2\). The outlier 13 pulls the mean up but barely affects the median.")

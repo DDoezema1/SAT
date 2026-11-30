@@ -77,7 +77,7 @@ const server = http.createServer((req, res) => {
   await page.waitForSelector(".feedback.no");
   assert.match(await page.textContent(".feedback"), /Rule: Extra information[\s\S]*Trap:/);
   await shot("rw-04-drill-feedback");
-  const nDrill = await page.evaluate(() => window.SAT_QUESTIONS.filter((q) => q.rule === "nonessential").length);
+  const nDrill = await page.evaluate(() => Math.min(8, window.SAT_QUESTIONS.filter((q) => q.rule === "nonessential").length));   // a drill serves up to 8
   await page.click("#nextBtn");
   for (let i = 1; i < nDrill; i++) {
     const q = await answer(true);
