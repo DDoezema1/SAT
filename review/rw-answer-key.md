@@ -1794,6 +1794,606 @@ In 1956, physicists Tsung-Dao Lee and Chen-Ning Yang proposed that the weak nucl
 
 **Why:** Wu's exclusion contrasts with the recognition her colleagues received for the idea her experiment confirmed: “However,”. “In addition” treats the omission as one more piece of the same good news.
 
+### RW-EB-01 · Transitions · difficulty 1
+
+Parrots, mynas, and some crows have unusual control over the sound-producing organ in their throats. As a result, some birds can imitate human speech with remarkable accuracy. ______ African grey parrots have been documented using hundreds of words.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) For example,
+- B) However,
+- C) Instead,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “For example,” fits because the parrots are a specific case of the general claim about birds that imitate speech.
+
+### RW-EB-02 · Transitions · difficulty 1
+
+Apple trees bloom in spring, and each blossom that survives can become a fruit. A late frost in April damaged most of the apple blossoms in the valley's orchards. ______ the autumn harvest was less than half its usual size.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) As a result,
+- B) For instance,
+- C) Likewise,
+- D) Nevertheless,
+
+**Answer:** A
+
+**Why:** “As a result,” fits because the damaged blossoms caused the small harvest: cause, then effect.
+
+### RW-EB-03 · Transitions · difficulty 1
+
+Spiders have many ways of catching food. Most spiders build webs to trap their prey. Jumping spiders, ______ stalk insects and pounce on them, relying on their sharp eyesight.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) however,
+- B) for example,
+- C) therefore,
+- D) in addition,
+
+**Answer:** A
+
+**Why:** “however,” fits because jumping spiders hunt differently from most spiders: contrast. They aren't an example of web-builders.
+
+### RW-EB-04 · Transitions · difficulty 1
+
+To make sourdough bread, a baker first mixes flour and water with a spoonful of active starter and lets the dough rise for several hours. ______ the dough is shaped into a loaf and baked.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Then,
+- B) However,
+- C) For example,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “Then,” fits because the sentences describe steps in order: sequence.
+
+### RW-EB-05 · Transitions · difficulty 2
+
+The new library branch offers free evening classes in computer skills for adults. ______ it lends laptops and wireless hotspots to residents who don't have internet access at home.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) In addition,
+- B) In contrast,
+- C) Consequently,
+- D) For example,
+
+**Answer:** A
+
+**Why:** “In addition,” fits because lending laptops is a second, separate service, not an example of the classes or a result of them.
+
+### RW-EB-06 · Transitions · difficulty 2
+
+The documentary runs nearly three hours, and its slow opening scenes test the viewer's patience. ______ critics agree that its final hour, which follows the climbers' last push to the summit, is among the most gripping footage ever filmed on a mountain.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Still,
+- B) Therefore,
+- C) Similarly,
+- D) For instance,
+
+**Answer:** A
+
+**Why:** “Still,” fits because the second sentence praises the film despite the drawbacks just mentioned: concession. The drawbacks don't cause the praise, so “Therefore” is wrong.
+
+### RW-EB-07 · Transitions · difficulty 2
+
+The poet's later work is marked by extreme economy. ______ her poems from that period rarely run longer than ten lines, and many contain only a few words per line.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) That is,
+- B) However,
+- C) Similarly,
+- D) Meanwhile,
+
+**Answer:** A
+
+**Why:** “That is,” fits because the second sentence spells out what “extreme economy” means: clarification.
+
+### RW-EB-08 · Transitions · difficulty 2
+
+Early telescopes used glass lenses to bend light toward a focus. Isaac Newton's telescope, ______ used a curved mirror, which avoided the colored fringes that lenses produced around bright objects.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) by contrast,
+- B) for example,
+- C) as a result,
+- D) likewise,
+
+**Answer:** A
+
+**Why:** “by contrast,” fits because Newton's mirror design differs from the lens telescopes just described.
+
+### RW-EB-09 · Transitions · difficulty 2
+
+A cat's whiskers are sensitive enough to detect slight changes in air currents, which helps the cat move through dark spaces. ______ harbor seals use their whiskers to sense the trails of water left by swimming fish.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Similarly,
+- B) Consequently,
+- C) However,
+- D) For example,
+
+**Answer:** A
+
+**Why:** “Similarly,” fits because both animals use whiskers to sense movement in their surroundings: a true parallel. Seals aren't an example of cats.
+
+### RW-EB-10 · Transitions · difficulty 2
+
+The bridge's open steel framework lets wind pass through it instead of pushing against a solid side. ______ the structure has remained stable even during the region's frequent winter storms.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Consequently,
+- B) Nevertheless,
+- C) Instead,
+- D) For instance,
+
+**Answer:** A
+
+**Why:** “Consequently,” fits because the open design is the reason the bridge stays stable: cause and effect. “Nevertheless” would signal a contradiction.
+
+### RW-EB-11 · Transitions · difficulty 2
+
+Many everyday products were invented by accident. ______ the microwave oven was developed after engineer Percy Spencer noticed that a radar device had melted a candy bar in his pocket.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) For instance,
+- B) Nevertheless,
+- C) Meanwhile,
+- D) In contrast,
+
+**Answer:** A
+
+**Why:** “For instance,” fits because the microwave oven is one example of an accidental invention.
+
+### RW-EB-12 · Transitions · difficulty 2
+
+The ancient Romans valued salt highly. ______ soldiers were sometimes given allowances to buy it, and some historians link the English word “salary” to the Latin word for salt.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) In fact,
+- B) However,
+- C) Instead,
+- D) Second,
+
+**Answer:** A
+
+**Why:** “In fact,” fits because the second sentence strengthens the first with striking evidence of how much the Romans valued salt.
+
+### RW-EB-13 · Transitions · difficulty 2
+
+The architect didn't hide the building's heating pipes and air ducts behind walls and ceilings. ______ she painted them bright colors and left them exposed as part of the design.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Instead,
+- B) Similarly,
+- C) Therefore,
+- D) For example,
+
+**Answer:** A
+
+**Why:** “Instead,” fits because the second sentence says what she did in place of the thing she didn't do.
+
+### RW-EB-14 · Transitions · difficulty 2
+
+Laboratory studies have shown that a compound found in green tea slows the growth of certain cancer cells in petri dishes. ______ large studies of people who drink green tea regularly have not found clear evidence that the beverage prevents cancer.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) However,
+- B) Therefore,
+- C) Moreover,
+- D) For example,
+
+**Answer:** A
+
+**Why:** “However,” fits because the studies of people don't confirm the promising lab results: contrast.
+
+### RW-EB-15 · Transitions · difficulty 2
+
+Ice is less dense than liquid water, so it floats. As a lake cools in winter, ice forms at the surface and acts as an insulating layer over the water below. ______ even in very cold climates, many lakes stay liquid beneath the ice, and fish can survive until spring.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Thus,
+- B) Nevertheless,
+- C) Previously,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “Thus,” fits because the insulating ice explains why the water below stays liquid: a result of what came before.
+
+### RW-EB-16 · Transitions · difficulty 2
+
+Many scholars long assumed that the medieval Norse settlers of Greenland died out because they refused to adapt to the Arctic environment. ______ chemical analyses of bones from Norse settlements show that the settlers ate more and more seal meat over time, a sign that they did change their diet to suit local conditions.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) However,
+- B) Moreover,
+- C) For this reason,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “However,” fits because the new evidence challenges the old assumption: contrast. It doesn't add to the assumption or follow from it.
+
+### RW-EB-17 · Transitions · difficulty 3
+
+An evaluation found that the new reading program helped some students much more than others. ______ students who began the year reading below grade level improved twice as much as students who began at or above grade level.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Specifically,
+- B) Nevertheless,
+- C) In contrast,
+- D) Meanwhile,
+
+**Answer:** A
+
+**Why:** “Specifically,” fits because the second sentence gives the details of the general finding (which students gained more). “In contrast” is tempting because two groups are compared, but the sentence as a whole elaborates on the first one rather than opposing it.
+
+### RW-EB-18 · Transitions · difficulty 3
+
+The first smallpox vaccinations, given in the late 1790s, were crude by modern standards and occasionally caused serious infections. ______ they saved so many lives that vaccination spread across Europe within a few years.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Even so,
+- B) Therefore,
+- C) In other words,
+- D) For example,
+
+**Answer:** A
+
+**Why:** “Even so,” fits because vaccination spread despite its problems: concession. The problems didn't cause the spread, so “Therefore” is wrong.
+
+### RW-EB-19 · Transitions · difficulty 3
+
+In 1858, Charles Darwin was still at work on the long book in which he planned to present his theory of evolution by natural selection. ______ on the other side of the world, the naturalist Alfred Russel Wallace had independently arrived at nearly the same theory and mailed Darwin an essay describing it.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Meanwhile,
+- B) Consequently,
+- C) For instance,
+- D) Instead,
+
+**Answer:** A
+
+**Why:** “Meanwhile,” fits because the second sentence describes something happening at the same time elsewhere. Wallace's work didn't result from Darwin's, so “Consequently” is wrong.
+
+### RW-EB-20 · Transitions · difficulty 2
+
+Hospitals that adopted simple surgical checklists saw fewer complications after operations. ______ airlines that require pilots to work through preflight checklists have reduced errors before takeoff.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Likewise,
+- B) However,
+- C) As a result,
+- D) For example,
+
+**Answer:** A
+
+**Why:** “Likewise,” fits because the airline case parallels the hospital case: checklists reduce errors in both. The hospitals' results didn't cause the airlines' results.
+
+### RW-EB-21 · Transitions · difficulty 1
+
+The recipe has three steps. First, whisk the eggs and sugar together until pale. Second, gently fold in the flour. ______ bake the batter for twenty minutes.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Finally,
+- B) However,
+- C) For example,
+- D) Instead,
+
+**Answer:** A
+
+**Why:** “Finally,” fits because baking is the last of the three steps the passage announced.
+
+### RW-EB-22 · Transitions · difficulty 2
+
+Today, many commercial airliners can fly across the Pacific Ocean without stopping. ______ planes flying from the United States to Asia often had to land on islands such as Hawaii and Guam to refuel.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Previously,
+- B) Consequently,
+- C) Similarly,
+- D) In addition,
+
+**Answer:** A
+
+**Why:** “Previously,” fits because the second sentence describes how things were before: a contrast in time.
+
+### RW-EB-23 · Transitions · difficulty 1
+
+The three angles of a triangle always add up to 180 degrees. In this triangle, two of the angles measure 70 degrees and 60 degrees. ______ the third angle must measure 50 degrees.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Therefore,
+- B) However,
+- C) For example,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “Therefore,” fits because the third angle's measure follows logically from the facts before it.
+
+### RW-EB-24 · Transitions · difficulty 3
+
+Sylvia Plath's novel The Bell Jar was first published in 1963 under a pseudonym, and early reviews were mixed. ______ the book has since become a classic, widely praised for its candid portrayal of a young woman's struggle with depression.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Nonetheless,
+- B) Therefore,
+- C) Similarly,
+- D) For example,
+
+**Answer:** A
+
+**Why:** “Nonetheless,” fits because the book became a classic despite its uncertain start: concession. The mixed reviews didn't cause its later success.
+
+### RW-EB-25 · Transitions · difficulty 3
+
+To reach the island, visitors can take the ferry, which runs twice a day and takes about three hours. ______ they can book a seat on one of the small planes that land on the island's grass airstrip, a flight of about forty minutes.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Alternatively,
+- B) Consequently,
+- C) In fact,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “Alternatively,” fits because the plane is another option for making the same trip.
+
+### RW-EB-26 · Transitions · difficulty 3
+
+Economists describe the demand for insulin as highly inelastic. ______ people who need the medication keep buying about the same amount of it even when its price rises sharply.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) In other words,
+- B) However,
+- C) For instance,
+- D) As a result,
+
+**Answer:** A
+
+**Why:** “In other words,” fits because the second sentence explains what “inelastic demand” means in plain terms: restatement. It isn't a result of the label or a contrast with it.
+
+### RW-EB-27 · Transitions · difficulty 3
+
+The octopus has a remarkably decentralized nervous system. ______ about two-thirds of its neurons are located in its arms rather than in its brain, which allows each arm to respond to touch and taste on its own.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Indeed,
+- B) However,
+- C) Instead,
+- D) Even so,
+
+**Answer:** A
+
+**Why:** “Indeed,” fits because the second sentence confirms and strengthens the first with specific evidence.
+
+### RW-EB-28 · Transitions · difficulty 2
+
+The committee gave two reasons for rejecting the proposal. First, the plan would cost far more than the city's budget allowed. ______ it would have required closing the main road through downtown for nearly a year.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Second,
+- B) For example,
+- C) In contrast,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “Second,” fits because the passage announced two reasons and gave the first; this sentence gives the other one.
+
+### RW-EB-29 · Transitions · difficulty 2
+
+When the price of coffee beans rises, many cafés quickly raise the price of a cup of coffee. ______ when bean prices fall, cafés rarely lower their prices by the same amount.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Conversely,
+- B) Similarly,
+- C) For example,
+- D) As a result,
+
+**Answer:** A
+
+**Why:** “Conversely,” fits because the second sentence describes the opposite situation and a different response.
+
+### RW-EB-30 · Transitions · difficulty 3
+
+Unlike most metals, gold does not react with oxygen, so it does not tarnish or rust. ______ gold objects thousands of years old can still look almost new when archaeologists dig them up.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) For this reason,
+- B) Nevertheless,
+- C) In contrast,
+- D) Meanwhile,
+
+**Answer:** A
+
+**Why:** “For this reason,” fits because gold's resistance to tarnish explains why ancient gold objects look new: cause and effect.
+
+### RW-EB-31 · Transitions · difficulty 2
+
+More people in the city now ride bicycles to work than a decade ago. Cycling to work saves commuters money on gas and parking. ______ regular cycling lowers a person's risk of heart disease.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Moreover,
+- B) Instead,
+- C) Thus,
+- D) However,
+
+**Answer:** A
+
+**Why:** “Moreover,” fits because the second sentence adds another benefit of cycling: addition.
+
+### RW-EB-32 · Transitions · difficulty 3
+
+The engineers tested more than a dozen designs for the solar car's body, adjusting its shape after each round of wind tunnel tests. ______ they chose a teardrop-shaped design that produced the least air resistance.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Ultimately,
+- B) For example,
+- C) Similarly,
+- D) In contrast,
+
+**Answer:** A
+
+**Why:** “Ultimately,” fits because the second sentence gives the final outcome of a long process.
+
+### RW-EB-33 · Transitions · difficulty 2
+
+The museum's new wing is undeniably beautiful, with soaring ceilings and walls of glass. ______ visitors have complained that the bright sunlight makes some of the paintings hard to see.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) That said,
+- B) As a result,
+- C) For example,
+- D) Likewise,
+
+**Answer:** A
+
+**Why:** “That said,” fits because the second sentence introduces a drawback after the praise: concession.
+
+### RW-EB-34 · Transitions · difficulty 2
+
+For centuries, sailors feared the doldrums, a band of ocean near the equator where winds can die away for days. Ships that depended on sails could be stranded there, drifting while their supplies of food and water ran low. ______ the arrival of steamships in the nineteenth century made the doldrums far less dangerous to cross.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Eventually,
+- B) Similarly,
+- C) For example,
+- D) In other words,
+
+**Answer:** A
+
+**Why:** “Eventually,” fits because the last sentence describes a later development that changed the situation.
+
+### RW-EB-35 · Transitions · difficulty 3
+
+The clinical trial followed patients for only six weeks, and it found no clear improvement. The researchers did not conclude that the medication was ineffective. ______ they argued that the trial had been too short to detect its benefits.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Rather,
+- B) Similarly,
+- C) Therefore,
+- D) Furthermore,
+
+**Answer:** A
+
+**Why:** “Rather,” fits because it introduces what the researchers did conclude in place of what they didn't, after a negative statement.
+
+### RW-EB-36 · Transitions · difficulty 1
+
+The modern Olympic Games were revived by the French educator Pierre de Coubertin. The first modern Games were held in Athens, Greece, in 1896. ______ the Games were held in Paris in 1900, as part of a world's fair.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Subsequently,
+- B) However,
+- C) For instance,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “Subsequently,” fits because the 1900 Games came next in time: sequence.
+
+### RW-EB-37 · Transitions · difficulty 2
+
+Large volcanic eruptions can affect weather around the world. Ash and gas from the 1991 eruption of Mount Pinatubo in the Philippines spread through the upper atmosphere and reflected some sunlight back into space. ______ average global temperatures dropped by about half a degree Celsius over the following year.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) As a result,
+- B) However,
+- C) For example,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “As a result,” fits because the reflected sunlight caused the cooling: cause and effect.
+
+### RW-EB-38 · Transitions · difficulty 3
+
+A hummingbird's heart can beat more than 1,200 times per minute during flight. ______ a resting adult human's heart beats about 60 to 100 times per minute.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) By comparison,
+- B) As a result,
+- C) In other words,
+- D) For instance,
+
+**Answer:** A
+
+**Why:** “By comparison,” fits because the second sentence gives a figure to compare with the first, making the hummingbird's rate more striking.
+
+### RW-EB-39 · Transitions · difficulty 2
+
+The four-day school week has clear benefits for some rural districts, which save money on bus routes and find it easier to hire teachers. ______ some studies have found that students in these districts learn slightly less over the course of a year.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Admittedly,
+- B) Therefore,
+- C) Similarly,
+- D) In other words,
+
+**Answer:** A
+
+**Why:** “Admittedly,” fits because the writer acknowledges a drawback after listing benefits: concession.
+
+### RW-EB-40 · Transitions · difficulty 2
+
+Dictionaries record how words are used, and they are revised constantly because the meanings of words can change dramatically over time. ______ the English word “nice” once meant “foolish.”
+
+*Which choice completes the text with the most logical transition?*
+
+- A) To illustrate,
+- B) In contrast,
+- C) As a result,
+- D) Nevertheless,
+
+**Answer:** A
+
+**Why:** “To illustrate,” fits because “nice” is an example of a word whose meaning changed.
+
 ## Notes questions: the goal is everything
 
 ### RW-EXP-08 · Rhetorical Synthesis · difficulty 2
@@ -1990,6 +2590,471 @@ While researching a topic, a student has taken the following notes: Tu Youyou is
 **Answer:** A
 
 **Why:** An unfamiliar audience needs to know who made the discovery, what it is, and what it's for . Only the first choice gives all three. The others mention the prize, the drugs, or the search without saying what was discovered.
+
+### RW-EB-41 · Rhetorical Synthesis · difficulty 1
+
+While researching a topic, a student has taken the following notes: Angkor Wat is a temple complex in Cambodia. It was built in the twelfth century. It was originally dedicated to the Hindu god Vishnu. It later became a Buddhist temple.
+
+*The student wants to indicate where Angkor Wat is located. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Angkor Wat, a temple complex built in the twelfth century, is located in Cambodia.
+- B) Angkor Wat was built in the twelfth century.
+- C) Angkor Wat was originally dedicated to the Hindu god Vishnu.
+- D) Angkor Wat later became a Buddhist temple.
+
+**Answer:** A
+
+**Why:** The goal is location . Only the first choice says where Angkor Wat is (Cambodia). The others give its date or its religious history.
+
+### RW-EB-42 · Rhetorical Synthesis · difficulty 1
+
+While researching a topic, a student has taken the following notes: Ida B. Wells (1862–1931) was an investigative journalist. In 1892, she published Southern Horrors , a pamphlet documenting lynchings in the American South. She was one of the founders of the NAACP in 1909.
+
+*The student wants to state when Wells published Southern Horrors . Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Ida B. Wells published her pamphlet Southern Horrors in 1892.
+- B) Ida B. Wells, an investigative journalist, lived from 1862 to 1931.
+- C) Ida B. Wells was one of the founders of the NAACP in 1909.
+- D) Southern Horrors documented lynchings in the American South.
+
+**Answer:** A
+
+**Why:** The goal asks when the pamphlet was published. Only the first choice gives that year. The others give her lifespan, a different event, or the pamphlet's subject.
+
+### RW-EB-43 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: Alligators have wide, U-shaped snouts. Crocodiles have narrower, V-shaped snouts. When a crocodile's mouth is closed, some of its lower teeth are visible. Alligators live mostly in fresh water. Many crocodiles can tolerate salt water.
+
+*The student wants to emphasize a difference in the shape of the two animals' snouts. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Alligators have wide, U-shaped snouts, whereas crocodiles have narrower, V-shaped snouts.
+- B) Alligators live mostly in fresh water, while many crocodiles can tolerate salt water.
+- C) When a crocodile closes its mouth, some of its lower teeth remain visible.
+- D) Both alligators and crocodiles have snouts, though their habitats differ.
+
+**Answer:** A
+
+**Why:** The goal is a difference in snout shape . Only the first choice contrasts the shapes. The second choice states a difference, but in habitat, not shape.
+
+### RW-EB-44 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Nile flows north through northeastern Africa into the Mediterranean Sea. It is about 6,650 kilometers long. The Amazon flows east across South America into the Atlantic Ocean. It is about 6,400 kilometers long. The Amazon carries more water than any other river.
+
+*The student wants to emphasize a similarity between the two rivers. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The Nile and the Amazon are both more than 6,000 kilometers long.
+- B) The Nile flows north into the Mediterranean, while the Amazon flows east into the Atlantic.
+- C) The Amazon carries more water than any other river, including the Nile.
+- D) At about 6,650 kilometers, the Nile is longer than the Amazon.
+
+**Answer:** A
+
+**Why:** A similarity needs something the rivers share: both are more than 6,000 kilometers long. The other choices each emphasize a difference.
+
+### RW-EB-45 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: Hedy Lamarr (1914–2000) starred in Hollywood films in the 1930s and 1940s. In 1942, she and composer George Antheil patented a “frequency-hopping” radio system. It was designed to keep enemies from jamming the signals that guided torpedoes. Frequency hopping is a forerunner of techniques used in some wireless technologies today, such as Bluetooth.
+
+*The student wants to introduce Lamarr's invention to an audience unfamiliar with her. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Hollywood actress Hedy Lamarr co-invented a frequency-hopping radio system in 1942 that was meant to keep torpedo signals from being jammed.
+- B) Hedy Lamarr starred in Hollywood films in the 1930s and 1940s.
+- C) Frequency hopping is a forerunner of techniques used in some wireless technologies today.
+- D) In 1942, Lamarr and Antheil received a patent.
+
+**Answer:** A
+
+**Why:** An unfamiliar audience needs to know who Lamarr was (an actress) and what she invented. The first choice gives both. The others leave out the invention, leave out Lamarr, or don't say what was patented.
+
+### RW-EB-46 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Dust Bowl struck the southern Great Plains in the 1930s. Farmers had plowed up millions of acres of native grasses whose roots held the soil in place. A severe drought dried out the exposed topsoil. Strong winds lifted the soil into enormous dust storms.
+
+*The student wants to explain a cause of the Dust Bowl's dust storms. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Because farmers had plowed up the native grasses that held the soil in place, drought-dried topsoil was easily lifted by the wind.
+- B) The Dust Bowl struck the southern Great Plains in the 1930s.
+- C) Enormous dust storms swept across the southern Great Plains.
+- D) Farmers in the 1930s faced a severe drought.
+
+**Answer:** A
+
+**Why:** The goal is a cause . Only the first choice explains why the soil blew away: the grasses that anchored it were gone, and drought dried it out. The others describe when, where, or what happened, not why.
+
+### RW-EB-47 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Panama Canal opened in 1914. It connects the Atlantic and Pacific Oceans. Before it opened, ships sailing between New York and San Francisco had to travel around the southern tip of South America. The canal shortened that voyage by about 8,000 miles.
+
+*The student wants to emphasize the canal's effect on shipping distances. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The Panama Canal, which opened in 1914, shortened the sea voyage between New York and San Francisco by about 8,000 miles.
+- B) The Panama Canal connects the Atlantic and Pacific Oceans.
+- C) The Panama Canal opened in 1914.
+- D) Ships once had to sail around the southern tip of South America.
+
+**Answer:** A
+
+**Why:** The goal is the canal's effect on distances. Only the first choice gives the effect: about 8,000 miles saved. The others describe the canal or the old route without stating the change.
+
+### RW-EB-48 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: The Arecibo telescope in Puerto Rico had a dish 305 meters across. It detected radio waves from space. It collapsed in 2020. The two Keck telescopes in Hawaii each have a mirror 10 meters across. They observe visible and infrared light.
+
+*The student wants to emphasize a difference in the kinds of light the telescopes detect. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Whereas the Arecibo telescope detected radio waves, the Keck telescopes observe visible and infrared light.
+- B) Arecibo's 305-meter dish was much larger than either of the Keck telescopes' 10-meter mirrors.
+- C) The Arecibo telescope, which collapsed in 2020, was located in Puerto Rico, while the Keck telescopes are in Hawaii.
+- D) Both Arecibo and Keck have been important tools for astronomers.
+
+**Answer:** A
+
+**Why:** The goal is a difference in kinds of light . Only the first choice contrasts radio waves with visible and infrared light. The second choice contrasts size and the third contrasts location, which are differences too, but not the one the goal asks for.
+
+### RW-EB-49 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: In the 1950s, psychologist Solomon Asch asked participants to say which of three lines matched the length of a fourth. Each participant sat with a group of people secretly working with Asch, who sometimes all gave the same obviously wrong answer. About three-quarters of participants went along with the group's wrong answer at least once. Overall, participants conformed on about one-third of these trials.
+
+*The student wants to present the main finding of Asch's experiments. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) In Asch's experiments, about three-quarters of participants went along with a group's obviously wrong answer at least once.
+- B) In the 1950s, Solomon Asch asked participants to compare the lengths of lines.
+- C) Asch's participants sat with people who were secretly working with him.
+- D) Solomon Asch was a psychologist who conducted experiments in the 1950s.
+
+**Answer:** A
+
+**Why:** A finding is what the experiments showed. The first choice reports it: most participants conformed at least once. The others describe the setup or the researcher.
+
+### RW-EB-50 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: The fennec fox, which lives in the Sahara, has very large ears that release body heat. The black-tailed jackrabbit of the American Southwest also has large ears that help it shed heat. The Arctic fox has short, rounded ears that lose little heat.
+
+*The student wants to make a generalization about ear size and climate. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Mammals in hot places often have large ears that help release body heat, while those in cold places tend to have small ears that conserve it.
+- B) The fennec fox, which lives in the Sahara, has very large ears.
+- C) The Arctic fox has short, rounded ears.
+- D) Both the fennec fox and the black-tailed jackrabbit have large ears that help them shed heat.
+
+**Answer:** A
+
+**Why:** A generalization states a pattern across the examples. Only the first choice does: ear size tracks climate. The others describe one or two animals without stating the pattern.
+
+### RW-EB-51 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Human Genome Project ran from 1990 to 2003. It was an international research effort. Its aim was to determine the order of the roughly three billion base pairs that make up human DNA. Its data were made freely available to researchers.
+
+*The student wants to describe the aim of the Human Genome Project. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The Human Genome Project aimed to determine the order of the roughly three billion base pairs that make up human DNA.
+- B) The Human Genome Project ran from 1990 to 2003.
+- C) The Human Genome Project was an international research effort.
+- D) The Human Genome Project's data were made freely available.
+
+**Answer:** A
+
+**Why:** The goal is the project's aim . Only the first choice states what it set out to do.
+
+### RW-EB-52 · Rhetorical Synthesis · difficulty 1
+
+While researching a topic, a student has taken the following notes: A haiku is a form of Japanese poetry. Traditional haiku have three lines. Haiku often focus on nature and the seasons. Matsuo Bashō (1644–1694) is among the most famous writers of haiku.
+
+*The student wants to explain what a haiku is. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) A haiku is a short Japanese poetic form, traditionally three lines long, that often focuses on nature.
+- B) Matsuo Bashō is among the most famous writers of haiku.
+- C) Matsuo Bashō lived from 1644 to 1694.
+- D) Haiku and other poems can focus on the seasons.
+
+**Answer:** A
+
+**Why:** To explain what a haiku is, the sentence must define it. Only the first choice does: a short, three-line Japanese form that often focuses on nature.
+
+### RW-EB-53 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: Satellites can measure the temperature of the ocean's surface. About 4,000 robotic Argo floats drift through the world's oceans. Argo floats dive as deep as 2,000 meters and record temperatures as they rise. The Argo program began in the early 2000s.
+
+*The student wants to contrast the depths at which satellites and Argo floats measure ocean temperature. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Satellites measure only the ocean's surface temperature, but Argo floats record temperatures as deep as 2,000 meters.
+- B) About 4,000 Argo floats drift through the world's oceans.
+- C) The Argo program, which began in the early 2000s, uses robotic floats.
+- D) Both satellites and Argo floats measure ocean temperature.
+
+**Answer:** A
+
+**Why:** The goal is a contrast in depth . Only the first choice contrasts the surface with depths of 2,000 meters. The last choice states a similarity.
+
+### RW-EB-54 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: “Lucy” is a fossil skeleton of Australopithecus afarensis found in Ethiopia in 1974. She lived about 3.2 million years ago. Her hip and leg bones show that she walked upright. Her brain was about the size of a chimpanzee's. Many scientists had assumed that large brains evolved before upright walking.
+
+*The student wants to explain the significance of Lucy's skeleton. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Because Lucy walked upright but had a brain about the size of a chimpanzee's, her skeleton showed that upright walking evolved before large brains.
+- B) Lucy, a fossil skeleton found in Ethiopia in 1974, lived about 3.2 million years ago.
+- C) Lucy's hip and leg bones show that she walked upright.
+- D) Lucy is a fossil skeleton of Australopithecus afarensis .
+
+**Answer:** A
+
+**Why:** Significance means why the find mattered. The first choice explains it: Lucy combined upright walking with a small brain, overturning the assumption that big brains came first. The third choice gives one fact but not why it mattered.
+
+### RW-EB-55 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: Sally Ride became the first American woman in space in 1983. Mae Jemison became the first African American woman in space in 1992. After leaving NASA, Ride founded a company that created science programs for students. After leaving NASA, Jemison founded an international science camp for students.
+
+*The student wants to emphasize a similarity in the two astronauts' work after leaving NASA. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) After leaving NASA, both Sally Ride and Mae Jemison founded organizations that offered science programs to students.
+- B) Sally Ride became the first American woman in space in 1983, and Mae Jemison became the first African American woman in space in 1992.
+- C) Mae Jemison flew in space nine years after Sally Ride did.
+- D) Sally Ride and Mae Jemison were both NASA astronauts.
+
+**Answer:** A
+
+**Why:** The goal is a similarity in their work after NASA . Only the first choice addresses that period. The other choices concern their time at NASA.
+
+### RW-EB-56 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: Eastern North American monarch butterflies migrate up to 3,000 miles each fall. They spend the winter in fir forests in the mountains of central Mexico. Monarchs west of the Rocky Mountains migrate shorter distances. They spend the winter in groves of trees along the California coast.
+
+*The student wants to emphasize a difference between where the two populations spend the winter. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Eastern monarchs spend the winter in fir forests in Mexico, while western monarchs winter in groves along the California coast.
+- B) Eastern monarchs migrate up to 3,000 miles, farther than western monarchs do.
+- C) Both eastern and western monarchs migrate in the fall.
+- D) Monarch butterflies live on both sides of the Rocky Mountains.
+
+**Answer:** A
+
+**Why:** The goal is a difference in where they spend the winter . Only the first choice contrasts the two winter locations. The second states a difference in distance instead.
+
+### RW-EB-57 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Voynich manuscript is an illustrated book handwritten on parchment. Radiocarbon dating places it in the early 1400s. It is written in an unknown script that no one has deciphered. It is held at Yale University's Beinecke Library.
+
+*The student wants to introduce the Voynich manuscript to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The Voynich manuscript, an illustrated book from the early 1400s, is written in an unknown script that no one has been able to decipher.
+- B) The Voynich manuscript is held at Yale University's Beinecke Library.
+- C) Radiocarbon dating places the manuscript in the early 1400s.
+- D) No one has deciphered the manuscript's script.
+
+**Answer:** A
+
+**Why:** An unfamiliar audience needs to know what the manuscript is and why it's notable. The first choice gives both: an illustrated fifteenth-century book in an undeciphered script.
+
+### RW-EB-58 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: A hot-air balloon has a burner beneath an opening in its fabric envelope. The burner heats the air inside the envelope. Hot air is less dense than cooler air. This difference in density produces lift.
+
+*The student wants to explain why a hot-air balloon rises. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) A hot-air balloon rises because heated air inside it is less dense than the cooler air around it, which produces lift.
+- B) A hot-air balloon has a burner beneath an opening in its envelope.
+- C) Hot air is less dense than cooler air.
+- D) The burner on a hot-air balloon heats air.
+
+**Answer:** A
+
+**Why:** The goal asks why the balloon rises. Only the first choice connects the heated air, the difference in density, and the lift. The others give pieces without the explanation.
+
+### RW-EB-59 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: Cattle release methane, a potent greenhouse gas, mostly through belching. In a 2021 study, researchers added a small amount of the red seaweed Asparagopsis taxiformis to cattle feed. The cattle's methane emissions fell by more than 80 percent. The researchers say longer studies are needed.
+
+*The student wants to present the study's finding while acknowledging a limitation. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) A 2021 study found that adding a small amount of seaweed to cattle feed cut methane emissions by more than 80 percent, though the researchers say longer studies are needed.
+- B) Adding seaweed to cattle feed cut methane emissions by more than 80 percent in a 2021 study.
+- C) Cattle release methane, a potent greenhouse gas.
+- D) The researchers who studied seaweed in cattle feed say longer studies are needed.
+
+**Answer:** A
+
+**Why:** The goal has two parts: the finding and a limitation. Only the first choice includes both. The second gives the finding alone, and the fourth gives the limitation alone.
+
+### RW-EB-60 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: General Sherman is a giant sequoia in Sequoia National Park, California. It is the largest tree on Earth by volume. It is about 83 meters tall. It is estimated to be more than 2,000 years old.
+
+*The student wants to emphasize the tree's age. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) General Sherman, a giant sequoia in California, is estimated to be more than 2,000 years old.
+- B) General Sherman is the largest tree on Earth by volume.
+- C) General Sherman is about 83 meters tall.
+- D) General Sherman grows in Sequoia National Park, California.
+
+**Answer:** A
+
+**Why:** The goal is the tree's age . Only the first choice gives it.
+
+### RW-EB-61 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: American Sign Language (ASL) is used by hundreds of thousands of people in the United States and Canada. ASL has its own grammar and word order. It is not a signed version of English. ASL developed in the early 1800s and was influenced by French Sign Language.
+
+*The student wants to correct a common misconception about ASL. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Although many people assume ASL is simply English expressed with the hands, it is a complete language with its own grammar.
+- B) ASL is used by hundreds of thousands of people in the United States and Canada.
+- C) ASL developed in the early 1800s.
+- D) ASL was influenced by French Sign Language.
+
+**Answer:** A
+
+**Why:** To correct a misconception , the sentence must name the mistaken belief and correct it. Only the first choice does both.
+
+### RW-EB-62 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: Jupiter's diameter is about 143,000 kilometers. Earth's diameter is about 12,700 kilometers. About 1,300 Earths could fit inside Jupiter. Jupiter is the fifth planet from the Sun.
+
+*The student wants to emphasize how much larger Jupiter is than Earth. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Jupiter is so large that about 1,300 Earths could fit inside it.
+- B) Jupiter's diameter is about 143,000 kilometers.
+- C) Jupiter is the fifth planet from the Sun.
+- D) Earth's diameter is about 12,700 kilometers.
+
+**Answer:** A
+
+**Why:** The goal is a comparison of size. Only the first choice compares the planets directly. Each diameter on its own doesn't make the comparison.
+
+### RW-EB-63 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Nineteenth Amendment, which guaranteed women the right to vote in the United States, was ratified in 1920. Wyoming Territory gave women the right to vote in 1869. New Zealand gave women the right to vote in national elections in 1893.
+
+*The student wants to emphasize that some places in the United States gave women the vote decades before the Nineteenth Amendment. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Wyoming Territory gave women the right to vote in 1869, more than fifty years before the Nineteenth Amendment was ratified in 1920.
+- B) New Zealand gave women the right to vote in national elections in 1893.
+- C) The Nineteenth Amendment was ratified in 1920.
+- D) Both New Zealand and Wyoming Territory gave women the right to vote in the 1800s.
+
+**Answer:** A
+
+**Why:** The goal is about a place in the United States acting decades before 1920. Only the first choice compares Wyoming's 1869 law with the 1920 amendment. New Zealand isn't in the United States.
+
+### RW-EB-64 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: Naked mole-rats live in underground colonies in East Africa. They can live more than 30 years. Mice, which are about the same size, typically live two or three years. Naked mole-rats show few signs of aging and rarely develop cancer.
+
+*The student wants to emphasize how unusual the naked mole-rat's lifespan is. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Naked mole-rats can live more than 30 years, while mice of about the same size typically live only two or three years.
+- B) Naked mole-rats live in underground colonies in East Africa.
+- C) Naked mole-rats rarely develop cancer.
+- D) Naked mole-rats can live more than 30 years.
+
+**Answer:** A
+
+**Why:** To show how unusual the lifespan is, the sentence needs a comparison. The first choice compares it with mice. The last choice gives the lifespan but nothing to judge it against.
+
+### RW-EB-65 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: Sunlight contains all the colors of visible light. When sunlight enters a raindrop, it bends. It reflects off the back of the drop and bends again as it leaves. Each color bends by a slightly different amount, so the colors separate.
+
+*The student wants to explain how a rainbow forms. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) A rainbow forms when sunlight is bent and reflected inside raindrops, which separates it into its colors.
+- B) Sunlight contains all the colors of visible light.
+- C) Sunlight bends when it enters a raindrop.
+- D) Each color of light bends by a slightly different amount.
+
+**Answer:** A
+
+**Why:** The goal asks how a rainbow forms. Only the first choice describes the whole process. The others give single steps.
+
+### RW-EB-66 · Rhetorical Synthesis · difficulty 1
+
+While researching a topic, a student has taken the following notes: Garrett Morgan (1877–1963) was an American inventor. In 1923, he patented a three-position traffic signal. He also invented a safety hood that protected wearers from smoke.
+
+*The student wants to describe one of Morgan's inventions. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) In 1923, Garrett Morgan patented a three-position traffic signal.
+- B) Garrett Morgan was an American inventor.
+- C) Garrett Morgan lived from 1877 to 1963.
+- D) Garrett Morgan received a patent in 1923.
+
+**Answer:** A
+
+**Why:** The goal is to describe an invention . The first choice names one (a three-position traffic signal). The last choice mentions a patent but not what it was for.
+
+### RW-EB-67 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Day of the Dead, celebrated in Mexico on November 1 and 2, honors relatives who have died. Obon, a summer festival in Japan, honors the spirits of ancestors. Chuseok, a harvest festival in Korea, includes ceremonies honoring ancestors.
+
+*The student wants to emphasize a similarity among the three celebrations. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The Day of the Dead, Obon, and Chuseok all include ways of honoring ancestors or relatives who have died.
+- B) The Day of the Dead is celebrated in Mexico on November 1 and 2.
+- C) Obon takes place in summer, while Chuseok is a harvest festival.
+- D) Chuseok is a harvest festival celebrated in Korea.
+
+**Answer:** A
+
+**Why:** The goal is a similarity . Only the first choice names what the three share. The third choice emphasizes a difference.
+
+### RW-EB-68 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: World War I (1914–1918) killed an estimated 20 million people. The influenza pandemic of 1918–1919 infected about one-third of the world's population. It killed an estimated 50 million people.
+
+*The student wants to support the claim that the 1918 influenza pandemic was deadlier than World War I. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The 1918 influenza pandemic killed an estimated 50 million people, more than twice as many as the roughly 20 million killed in World War I.
+- B) The 1918 influenza pandemic infected about one-third of the world's population.
+- C) World War I lasted from 1914 to 1918.
+- D) Both World War I and the 1918 influenza pandemic killed millions of people.
+
+**Answer:** A
+
+**Why:** Supporting the claim requires comparing the death tolls. Only the first choice gives both numbers. Infection rates and a general statement that both killed millions don't show which was deadlier.
+
+### RW-EB-69 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: In 1610, Galileo Galilei observed four moons orbiting Jupiter. They are now called the Galilean moons: Io, Europa, Ganymede, and Callisto. Ganymede is the largest moon in the solar system.
+
+*The student wants to identify the largest of the moons Galileo observed. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Ganymede, one of the four moons Galileo observed in 1610, is the largest moon in the solar system.
+- B) In 1610, Galileo observed four moons orbiting Jupiter.
+- C) The Galilean moons are Io, Europa, Ganymede, and Callisto.
+- D) Galileo Galilei observed Jupiter's moons in 1610.
+
+**Answer:** A
+
+**Why:** The goal is to identify the largest . Only the first choice names Ganymede as the largest.
+
+### RW-EB-70 · Rhetorical Synthesis · difficulty 3
+
+While researching a topic, a student has taken the following notes: Desalination removes salt from seawater to produce fresh water. Distillation boils seawater and collects the vapor, which leaves the salt behind. Reverse osmosis pushes seawater through membranes that block salt. Reverse osmosis is now the most common method and usually uses less energy.
+
+*The student wants to emphasize a difference in how the two methods remove salt. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) Distillation removes salt by boiling seawater and collecting the vapor, whereas reverse osmosis pushes seawater through membranes that block the salt.
+- B) Reverse osmosis, now the most common method, usually uses less energy than distillation.
+- C) Both distillation and reverse osmosis remove salt from seawater.
+- D) Desalination produces fresh water from seawater.
+
+**Answer:** A
+
+**Why:** The goal is a difference in how the methods remove salt. Only the first choice contrasts the two processes. The second contrasts energy use and popularity, a different difference.
+
+### RW-EB-71 · Rhetorical Synthesis · difficulty 2
+
+While researching a topic, a student has taken the following notes: The Endangered Species Act became law in the United States in 1973. Its purpose is to protect species at risk of extinction and the ecosystems they depend on. The bald eagle was removed from the endangered species list in 2007.
+
+*The student wants to state the purpose of the Endangered Species Act. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The Endangered Species Act of 1973 was designed to protect species at risk of extinction and the ecosystems they depend on.
+- B) The Endangered Species Act became law in 1973.
+- C) The bald eagle was removed from the endangered species list in 2007.
+- D) The bald eagle was once protected under the Endangered Species Act.
+
+**Answer:** A
+
+**Why:** The goal is the law's purpose . Only the first choice states it.
 
 ## Words in context: predict, then match
 
