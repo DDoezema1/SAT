@@ -32,6 +32,7 @@ import bank_rw.sec2  # noqa: E402,F401
 import bank_rw.expr2  # noqa: E402,F401
 import bank_rw.craft2  # noqa: E402,F401
 import bank_rw.info2  # noqa: E402,F401
+import bank_rw.easy  # noqa: E402,F401  (Easy level, for the PSAT/NMSQT)
 import bank_rw.context  # noqa: E402,F401  (context sentences: official passage lengths)
 
 DOMAINS = {"CRAFT": "Craft and Structure", "INFO": "Information and Ideas",
@@ -42,7 +43,7 @@ SKILLS = {
     "SEC": ["Boundaries", "Form, Structure, and Sense"],
     "EXPR": ["Rhetorical Synthesis", "Transitions"],
 }
-FILL_STEMS = ("completes the text",)
+FILL_STEMS = ("completes the text", "complete the statement")
 BLANK = "______"
 LETTERS = "ABCD"
 rule_ids = {r["id"] for r in RULES}
@@ -65,7 +66,7 @@ for q in QUESTIONS:
     if q["domain"] not in SKILLS: e("bad domain"); continue
     if q["skill"] not in SKILLS[q["domain"]]: e(f"skill {q['skill']} not in {q['domain']}")
     if q["rule"] not in rule_ids: e(f"unknown rule {q['rule']}")
-    if q["diff"] not in (1, 2, 3): e("diff must be 1-3")
+    if q["diff"] not in (0, 1, 2, 3): e("diff must be 0-3")
     ch = q["choices"]
     if len(ch) != 4 or len({norm(c) for c in ch}) != 4: e("needs 4 distinct choices")
     if q["answer"] not in LETTERS: e("answer must be A-D"); continue
@@ -124,7 +125,7 @@ for q in QUESTIONS:
     # Choices are shuffled in the app and passages may open with a context sentence, so an
     # explanation must name a choice by quoting it and must not count sentences.
     outside = re.sub(r"“[^”]*”", " ", text(q["explain"]))
-    if re.search(r"\b(first|second|third|fourth|last)\b( (and|or) \w+)?( two)? (choice|option|quotation|answer)s?\b", outside, re.I):
+    if re.search(r"\b(first|second|third|fourth|last)\b( (and|or) \w+)?( two)? (choice|option|quotation|answer)s?\b|\bthe (first|second|third|last) (is|one)\b", outside, re.I):
         e("explanation refers to a choice by position")
     if re.search(r"\b(first|second|third|fourth|fifth) sentence\b", outside, re.I) and q["skill"] == "Transitions":
         e("transition explanation counts sentences")

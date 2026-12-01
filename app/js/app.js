@@ -11,8 +11,8 @@
   const SUBJ = RW ? "rw" : "math";
   // Per-subject facts that the combined coaching summary needs for both subjects.
   const SUBJECTS = {
-    math: { store: "satMathPractice.v1", page: "index.html", name: "Math", pace: 95, target: { 1: 60, 2: 90, 3: 120 }, bank: "js/questions.js", placementLen: 12 },
-    rw: { store: "satRWPractice.v1", page: "english.html", name: "Reading & Writing", pace: 71, target: { 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
+    math: { store: "satMathPractice.v1", page: "index.html", name: "Math", pace: 95, target: { 0: 45, 1: 60, 2: 90, 3: 120 }, bank: "js/questions.js", placementLen: 12 },
+    rw: { store: "satRWPractice.v1", page: "english.html", name: "Reading & Writing", pace: 71, target: { 0: 40, 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
   };
   // Students. Each has separate progress in each subject. The first student keeps the
   // original storage keys, so progress saved before profiles existed carries over.
@@ -21,7 +21,7 @@
   let profiles = loadProfiles();
   let STORE = profiles.current ? storeKey(profiles.current, SUBJ) : null;
   const RULES = Object.fromEntries((window.SAT_RULES || []).map((r) => [r.id, r]));
-  if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 },
+  if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 0: 40, 1: 45, 2: 65, 3: 85 },
     blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, moduleLen: 27, moduleSec: 32 * 60,
     sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17,
     // share of each skill within its domain in College Board's Question Bank (2,030 questions)
@@ -213,6 +213,12 @@
   const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
   const shuffle = (arr) => { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; };
   const level = (theta) => Engine.thetaToScore(theta);
+  // A subject's current level on the score scale: each domain's level weighted by its share of the test.
+  const BLUEPRINTS = { math: { ALG: 8, ADV: 8, PSD: 3, GEO: 3 }, rw: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 } };
+  const levelOf = (st, subj = SUBJ) => {
+    const qs = subj === SUBJ ? QUESTIONS : window.SAT_BANKS && window.SAT_BANKS[subj] && window.SAT_BANKS[subj].questions;
+    return level(qs ? Engine.overallTheta(st, qs, BLUEPRINTS[subj]) : st.theta);
+  };
   const lvlClass = (p) => (p == null ? "lvl-none" : p < 0.45 ? "lvl-low" : p < 0.7 ? "lvl-mid" : "lvl-hi");
   const diffTag = (d) => `<span class="tag">${Engine.DIFF_NAME[d]}</span>`;
   const ruleTitle = (id) => (RULES[id] || {}).title || "";
@@ -359,7 +365,29 @@
     save();
     renderTest();
   }
+  /** The student's own test date and goal, on her home page (they shape the coaching summary). */
+  function goalBar() {
+    const pr = profile(), d = daysUntil(pr.testDate);
+    const left = d == null ? "" : d > 0 ? `${d} day${d === 1 ? "" : "s"} to go` : d === 0 ? "Test day!" : "";
+    return `<div class="goalbar">
+        <label for="tdIn">My ${TS()} date</label><input id="tdIn" type="date" value="${esc(pr.testDate || "")}">
+        <label for="tgIn">My goal</label><input id="tgIn" type="number" min="320" max="1600" step="10" placeholder="total score" value="${esc(pr.target || "")}">
+        <button class="btn small" id="goalBtn">Save</button>
+        <span class="small muted" id="goalMsg">${left}</span>
+      </div>`;
+  }
+  function bindGoalBar() {
+    $("#goalBtn").onclick = () => {
+      const td = $("#tdIn").value, raw = $("#tgIn").value.trim();
+      const tg = raw === "" ? null : Math.round(+raw / 10) * 10;
+      if (tg != null && !(tg >= 320 && tg <= 1600)) { $("#goalMsg").textContent = "Enter a goal between 320 and 1600."; return; }
+      updateProfiles((ps) => { const p = ps.list.find((x) => x.id === ps.current); p.testDate = td || null; p.target = tg; });
+      const d = daysUntil(td);
+      $("#goalMsg").textContent = "Saved." + (d > 0 ? ` ${d} day${d === 1 ? "" : "s"} to go.` : "");
+    };
+  }
   function bindCommonHome() {
+    bindGoalBar();
     if ($("#focusBtn")) $("#focusBtn").onclick = startFocus;
     bindStudentPicker();
     if ($("#placeBtn")) $("#placeBtn").onclick = startPlacement;
@@ -387,9 +415,10 @@
     <div class="page">
       ${subjectTabs()}
       <div class="hero">
-        <div><h1>${TS()} Math Practice</h1><p>Hard questions &middot; faster pacing &middot; Desmos first</p></div>
+        <div><h1>${TS()} Math Practice</h1><p>${Engine.TEST === "psat" ? "Questions at your level" : "Hard questions"} &middot; faster pacing &middot; Desmos first</p></div>
         ${studentPicker()}
       </div>
+      ${goalBar()}
       <div class="cards">
         ${resume}
         ${placementCard(dis)}
@@ -488,6 +517,7 @@
         <div><h1>${TS()} Reading &amp; Writing</h1><p>The must-know rules that win the most points</p></div>
         ${studentPicker()}
       </div>
+      ${goalBar()}
       <div class="cards">
         ${resume}
         ${placementCard(dis)}
@@ -1217,7 +1247,7 @@
     }
     rec.started = S.started;
     rec.stats = statsOf(subjectCtx(SUBJ), rec);
-    rec.stats.level = level(state.theta);
+    rec.stats.level = levelOf(state);
     if (S.testId) { rec.testId = S.testId; recordTestSection(S.testId, rec); }
     state.sessions.push(rec);
     // Keep the most recent sessions in full; older ones keep their stats for the progress log.
@@ -1301,7 +1331,7 @@
           <span class="small muted">That's a wide range because it comes from only ${all.length} questions. It narrows as you practice, and a full section gives a better estimate.</span></div></div>`;
     } else {
       header = `<div class="scorecard"><div><div class="muted small">Correct</div><div class="bigscore">${correct}/${all.length}</div></div>
-        <div style="line-height:1.7">Current level: <b>${level(state.theta)}</b> on the score scale</div></div>`;
+        <div style="line-height:1.7">Current level: <b>${levelOf(state)}</b> on the score scale</div></div>`;
     }
 
     const timingCard = `<div class="card"><h2>Timing</h2>
@@ -1420,7 +1450,10 @@
   // question) plus enough text to make sense on their own in any Claude chat.
   function plain(h, max) {
     const d = document.createElement("textarea");
-    d.innerHTML = String(h || "").replace(/<svg[\s\S]*?<\/svg>/gi, " [figure] ").replace(/<(table|tr|p|li|br|div)[^>]*>/gi, " ").replace(/<[^>]+>/g, "");
+    d.innerHTML = String(h || "").replace(/<svg[\s\S]*?<\/svg>/gi, " [figure] ")
+      .replace(/<table[^>]*>/gi, " [table: ").replace(/<\/table>/gi, "] ")        // tables stay readable: cells "|", rows ";"
+      .replace(/<\/t[dh]>\s*(?=<t[dh])/gi, " | ").replace(/<\/tr>\s*(?=<tr)/gi, "; ")
+      .replace(/<(tr|p|li|br|div)[^>]*>/gi, " ").replace(/<[^>]+>/g, "");
     let t = d.value.replace(/\\[()[\]]/g, "").replace(/\\lt(?![a-zA-Z])/g, "<").replace(/\\gt(?![a-zA-Z])/g, ">").replace(/\\le(?![a-zA-Z])/g, "≤").replace(/\\ge(?![a-zA-Z])/g, "≥")
       .replace(/\{,\}/g, ",").replace(/\\(?:tfrac|dfrac)/g, "\\frac").replace(/\s+/g, " ").trim();
     if (max && t.length > max) t = t.slice(0, max - 1) + "…";
@@ -1455,7 +1488,7 @@
   function levelLine(c) {
     const st = c.state, b = st.settings.baseline, pl = st.settings.placement;
     return `Preparing for: ${TN()}. Latest official ${c.cfg.name} score (SAT or PSAT): ${b == null ? "none yet" : b}.` +
-      (pl ? ` Placement Check estimate: ${rangeText(pl)}.` : "") + ` App's current estimate: ${level(st.theta)}.`;
+      (pl ? ` Placement Check estimate: ${rangeText(pl)}.` : "") + ` App's current estimate: ${levelOf(st, c.subj)}.`;
   }
 
   /** Lines for one session: a header and every question, with details for misses and slow answers. */
@@ -1486,8 +1519,11 @@
       out.push(`${n + 1}. ${res} | ${q.id} | ${q.skill} | ${Engine.DIFF_NAME[q.diff]} | ${rule} | ${fmtTime(i.secs)} vs ${fmtTime(c.cfg.target[q.diff])}${notes ? " | " + notes : ""}`);
       if (!i.correct || slow) {
         if (c.rw) out.push(`   Passage: ${plain(q.passage, 320)}`);
-        out.push(`   Question: ${plain(q.stem, c.rw ? 160 : 300)}`);
-        if (!i.correct) out.push(`   Answer given: ${i.resp == null ? "(blank)" : choiceOf(q, i.resp)} | Correct: ${choiceOf(q, q.answer)}`);
+        out.push(`   Question: ${plain(q.stem, c.rw ? 160 : 450)}`);
+        if (!i.correct) {
+          out.push(`   Answer given: ${i.resp == null ? "(blank)" : choiceOf(q, i.resp)} | Correct: ${choiceOf(q, q.answer)}`);
+          out.push(`   App's explanation: ${plain(q.explain, 300)}`);
+        }
       }
     });
     return out;
@@ -1593,14 +1629,63 @@
       m ? "Math: where Desmos would have been faster, and one Desmos habit to build." : "",
       r ? "Reading & Writing: which rules to drill next, and the one trap I keep falling for." : "",
       "A pacing fix, if timing cost me points.",
+      (() => { const d = daysUntil(profile().testDate); return d != null && d > 0 ? `My test is ${d} days away: how to use that time (what to work on now, when to take full-length practice tests, and what to do in the last week).` : ""; })(),
+      profile().target ? `Whether my goal of ${profile().target} looks realistic from these results, and what has to improve to reach it.` : "",
       both ? "A plan for my next few practice sessions in the app: which mode, length, and focus, and how to split time between Math and Reading & Writing."
         : "Exactly what to practice next in the app (which mode, length, and focus).",
     ].filter(Boolean);
     return `Please act as my ${TN()} ${both ? "Math and Reading & Writing" : SUBJECTS[subjs[0]].name} coach. ` +
-      (Engine.TEST === "psat" ? "The PSAT/NMSQT has the SAT's format; each section is scored 160-760, and the National Merit Selection Index is (2 x Reading & Writing + Math) / 10. " : "") +
       `Focus first on my most recent sessions (listed newest first), but use my whole history (the weekly progress log, all full sections, and my overall skill levels) ` +
       `to judge which problems are current and which I've already fixed. Give me focused pointers:\n` +
       asks.map((a, k) => `${k + 1}. ${a}`).join("\n") + "\nKeep it short and specific.";
+  }
+
+  /** Days from today to a yyyy-mm-dd date (local time), or null. */
+  const daysUntil = (iso) => {
+    if (!iso) return null;
+    const [y, m, d] = iso.split("-").map(Number);
+    const t = new Date(); t.setHours(0, 0, 0, 0);
+    return Math.round((new Date(y, m - 1, d) - t) / 86400000);
+  };
+  /**
+   * What a coach needs to know before reading the results: the student's goal and timeline, the
+   * test's format, and what the app's modes, labels, and notes mean (so the plan can name them).
+   */
+  function contextLines(subjs) {
+    const pr = profile(), psat = Engine.TEST === "psat";
+    const days = daysUntil(pr.testDate);
+    const lvl = {};
+    for (const s of ["math", "rw"]) { const c = subjectCtx(s); if (c) lvl[s] = { off: c.state.settings.baseline, est: levelOf(c.state, s) }; }
+    const scoreBits = ["math", "rw"].filter((s) => lvl[s]).map((s) =>
+      `${SUBJECTS[s].name}: latest official ${lvl[s].off ?? "none yet"}, app's estimate ${lvl[s].est}`);
+    const est = lvl.math && lvl.rw ? lvl.math.est + lvl.rw.est : null;
+    return [
+      "WHAT THIS IS",
+      `I'm a high school student preparing for the ${TN()}, and I practice with an app that adapts to my level. This is my practice record from that app, copied for you. ` +
+        "Please read it as my coach: find the patterns behind my mistakes and slow answers, tell me what to fix first, and give me a plan of practice in the app that moves me toward my goal by test day. " +
+        "My specific questions are at the end.",
+      ...(psat ? ["For high school juniors, the PSAT/NMSQT is also the qualifying test for the National Merit Scholarship Program, which uses the Selection Index below."] : []),
+      "",
+      "ABOUT ME",
+      `- Preparing for: ${TN()}.` + (pr.testDate ? ` Test date: ${new Date(pr.testDate + "T12:00").toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric", year: "numeric" })}${days != null ? ` (${days > 0 ? days + " days away" : days === 0 ? "today" : Math.abs(days) + " days ago"})` : ""}.` : " Test date: not set."),
+      `- Goal: ${pr.target ? `a total of ${pr.target}` : "not set"}.` + (est ? ` The app's current estimates add up to about ${est}${psat && lvl.math && lvl.rw ? ` (Selection Index about ${Engine.selectionIndex(lvl.rw.est, lvl.math.est)})` : ""}.` : ""),
+      ...(scoreBits.length ? [`- Scores: ${scoreBits.join("; ")}.`] : []),
+      "",
+      "ABOUT THE TEST",
+      `- ${TN()}: Reading & Writing (2 modules of 27 questions, 32 minutes each), then Math (2 modules of 22 questions, 35 minutes each). Each section's Module 2 is harder or easier depending on Module 1. ` +
+        `Desmos and a reference sheet are built in for all of Math. No penalty for guessing. Each section is scored ${Engine.SCORE_MIN}-${Engine.SCORE_MAX}` +
+        (psat ? "; the National Merit Selection Index is (2 x Reading & Writing + Math) / 10, from 48 to 228." : "."),
+      ...(psat ? ["- The PSAT/NMSQT leaves out some SAT topics (circles, radians, and a few others), so the app skips them for me."] : []),
+      "",
+      "ABOUT THE APP (so your plan can name its modes)",
+      "- Modes: Timed Set (11 questions at test pace; difficulty follows my level in each area), Focus Set (11 questions on my 3 weakest skills; missed and slow questions come back first), " +
+        "Adaptive Practice (feedback after every question; timed or untimed), Trouble Spots (redo missed and slow questions), full section (2 modules routed like the real test), " +
+        "full-length test (both sections with a break), Math: Desmos Speed Drill and Desmos Playbook; Reading & Writing: Must-Know Rules and Rule Drill.",
+      `- Difficulty labels: Easy and Medium match College Board's labels; Hard and Very hard split College Board's Hard. Target times in Math: ${["0:45", "1:00", "1:30", "2:00"].join(", ")} for Easy to Very hard; ` +
+        "Reading & Writing: 0:40, 0:45, 1:05, 1:25. “Correct but slow” means more than 30% over the target; it counts as only partly mastered.",
+      "- Math route: “Desmos” marks questions where graphing is the fastest route; “no Desmos” means I didn't open the calculator on one of them. Question IDs are the app's own.",
+      "- “Chance on a hard question” is the app's estimate of how often I'd get a typical Hard question in that skill right. Score estimates come from a statistical model: a rough guide, not an official score.",
+    ];
   }
 
   /** The history every summary carries: overall levels, the weekly log, and full sections. */
@@ -1614,7 +1699,7 @@
   /** Summary of one session (the button on a results page), with the history for context. */
   function sessionSummary(rec) {
     const c = subjectCtx(SUBJ);
-    const out = [`${TN()} ${c.cfg.name} practice results for ${profile().name} (from the PSAT & SAT practice app), made ${fmtDateTime(Date.now())}.`, levelLine(c), ""];
+    const out = [`${TN()} ${c.cfg.name} practice results for ${profile().name} (from the PSAT & SAT practice app), made ${fmtDateTime(Date.now())}.`, "", ...contextLines([SUBJ]), "", levelLine(c), ""];
     out.push(...sessionLines(c, rec, "Most recent session"));
     out.push("", ...historyLines(c));
     out.push("", coachRequest([SUBJ], false));
@@ -1633,6 +1718,7 @@
     const now = Date.now();
     const since = (c) => range === "new" ? (c.state.coachMark || 0) : range === "all" ? 0 : now - (+range) * 86400000;
     const out = [`${TN()} practice summary for ${profile().name} (from the PSAT & SAT practice app), made ${fmtDateTime(now)}.`,
+      "", ...contextLines(subjs), "",
       `Sessions in detail: ${RANGE_TEXT[range]}, newest first. History: everything, for ${subjs.map((x) => SUBJECTS[x].name).join(" and ")}.`];
     if (subjs.length > 1) out.push("", ...testLines());
     const used = [];
@@ -1773,7 +1859,8 @@
       const p = prompt("Enter the parent PIN:");
       if (p !== state.settings.pin) { if (p != null) alert("Incorrect PIN."); return; }
     }
-    parent("ALL");
+    // the other subject's bank gives its level for the Selection Index estimate
+    loadBank(RW ? "math" : "rw").then(() => parent("ALL"));
   }
 
   function parent(filter) {
@@ -1813,11 +1900,11 @@
         <div class="card"><h2>Scores</h2>
           <p>Latest official score: <b>${state.settings.baseline ?? "not taken yet"}</b><br>
             ${state.settings.placement ? `Placement Check (${new Date(state.settings.placement.date).toLocaleDateString()}): <b>${rangeText(state.settings.placement)}</b><br>` : ""}
-            App's current estimate: <b>${level(state.theta)}</b>${(() => {
+            App's current estimate: <b>${levelOf(state)}</b>${(() => {
               if (Engine.TEST !== "psat") return "";
               const other = readState(profiles.current, RW ? "math" : "rw");
               if (!other) return "";
-              const rw = level((RW ? state : other).theta), m = level((RW ? other : state).theta);
+              const rw = levelOf(RW ? state : other, "rw"), m = levelOf(RW ? other : state, "math");
               return `<br>Estimated National Merit Selection Index from current levels: <b>${Engine.selectionIndex(rw, m)}</b> <span class="small muted">(2 &times; ${rw} R&amp;W + ${m} Math) &divide; 10</span>`;
             })()}</p>
           ${(() => { const full = state.sessions.filter((r) => r.score).slice(-5).reverse();

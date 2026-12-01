@@ -5,7 +5,7 @@ Every question is registered with Q(...). Fields:
   id       unique id, e.g. "ALG-01"
   domain   "ALG" | "ADV" | "PSD" | "GEO"
   skill    one of SKILLS[domain]
-  diff     1 = medium, 2 = hard, 3 = very hard (top-band SAT difficulty)
+  diff     0 = easy, 1 = medium (College Board labels), 2 = hard, 3 = very hard (top band)
   desmos   True if graphing in Desmos is the fastest/smartest route,
            False if the question is designed to be solved by reasoning/algebra
   stem     HTML; inline math in \\( ... \\), display math in \\[ ... \\]

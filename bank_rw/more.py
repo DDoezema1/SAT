@@ -190,7 +190,7 @@ Q(id="RW-M-21", domain="SEC", skill="Boundaries", diff=2, rule="however",
   stem=CONV, choices=["size; consequently,", "size, consequently,", "size consequently,", "size, consequently"], answer="A",
   explain="&ldquo;Consequently&rdquo; can't join two complete sentences with commas alone. Put a semicolon before it and a comma after: &ldquo;size; consequently,&rdquo;. The versions with only commas are comma splices, and &ldquo;size consequently,&rdquo; with no punctuation is a run-on.")
 
-Q(id="RW-M-22", domain="SEC", skill="Boundaries", diff=2, rule="possessive",
+Q(id="RW-M-22", domain="SEC", skill="Form, Structure, and Sense", diff=2, rule="possessive",
   passage=f"<p>Two research teams, one in Brazil and one in Kenya, independently tested the same drought-resistant variety of beans. Both {B} findings were published in the same issue of a scientific journal, and the results were strikingly similar.</p>",
   stem=CONV, choices=["teams'", "team's", "teams", "teams's"], answer="A",
   explain="The findings belong to the teams (more than one, as &ldquo;Both&rdquo; shows), so use the plural possessive: &ldquo;teams'&rdquo;. &ldquo;team's&rdquo; is singular, and &ldquo;teams&rdquo; with no apostrophe isn't possessive.")

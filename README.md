@@ -21,7 +21,8 @@ In simulation, the estimate usually lands within 70–90 points of a student's t
 **SAT or PSAT/NMSQT.** Each student is set to one test (change it in the Parent area). The digital PSAT/NMSQT has the SAT's format: the same domains and question types, two adaptive modules per section, 54 Reading & Writing questions in 64 minutes and 44 Math questions in 70, with Desmos. For a PSAT student:
 
 - scores use the PSAT scale: 160–760 per section and 320–1520 total. The SAT and PSAT share one scale, so the same performance earns the same score; the PSAT just stops at 760.
-- full sections and full-length tests use a slightly easier mix of questions
+- full sections and full-length tests use the PSAT's mix: on College Board's labels its questions are about 40% Easy, 31% Medium, and 29% Hard, so PSAT sections draw heavily on the Easy level
+- topics the PSAT/NMSQT doesn't test (circles, radians, and a few others) never appear
 - full-length tests also show the **National Merit Selection Index**: (2 × Reading & Writing + Math) ÷ 10, from 48 to 228, and the Parent area shows an estimated Selection Index from her current levels in both subjects
 - labels, pacing, and the coaching summary say PSAT
 
@@ -85,10 +86,12 @@ The test moves between the two pages on its own. It ends with a total score, the
 - Every results page also has a button for that one session, with the same history attached.
 - Downloaded files are named with the date and time, for example `sat-pointers-ava-2026-12-01-1635.txt`. The **Progress log** table in the Parent area shows the same week-by-week numbers.
 - The summary is plain text:
+  - **what it is and what to do with it** at the very top: a student preparing for the test, sharing her practice record so Claude can coach her toward her goal by test day (and, for the PSAT/NMSQT, that it is also the National Merit qualifying test for juniors)
+  - **context for Claude**: the test she's preparing for, her test date and goal (she sets them herself in the bar under the title on either home page; both optional), her latest official scores and the app's estimates, the test's format, and what the app's modes, difficulty labels, target times, and notes mean, so the advice can name the right practice
   - each subject's skills (weakest first), rules for Reading & Writing, and trouble spots
   - every question in every session, with its ID, result, time against target, and Desmos use
-  - for misses: the question, the answer given, and the correct answer
-  - a request for focused coaching, including a plan that splits time between the subjects
+  - for misses: the question (tables kept as rows and cells), the answer given, the correct answer, and the app's explanation
+  - a request for focused coaching, including a plan that splits time between the subjects, a plan for the days left before the test (when a test date is set), and whether the goal looks realistic (when a goal is set)
 - **Copy** it, **Share** it from a phone, or **Download** it as a text file, then paste or attach it in a chat with Claude.
 - Nothing is sent anywhere automatically.
 
@@ -113,14 +116,17 @@ The test moves between the two pages on its own. It ends with a total score, the
 
 ## Math question bank
 
-There are 433 original questions, at least 100 in every domain, weighted toward Hard and Very hard. 30 of them have a figure, graph, or table:
+There are 513 original questions, at least 100 in every domain. 30 of them have a figure, graph, or table:
 
-| Domain | Count | Medium / Hard / Very hard |
+| Domain | Count | Easy / Medium / Hard / Very hard |
 |---|---|---|
-| Algebra | 122 | 23 / 56 / 43 |
-| Advanced Math | 106 | 10 / 45 / 51 |
-| Problem-Solving & Data Analysis | 105 | 13 / 57 / 35 |
-| Geometry & Trigonometry | 100 | 11 / 49 / 40 |
+| Algebra | 150 | 28 / 25 / 69 / 28 |
+| Advanced Math | 122 | 16 / 13 / 44 / 49 |
+| Problem-Solving & Data Analysis | 129 | 24 / 21 / 59 / 25 |
+| Geometry & Trigonometry | 112 | 12 / 16 / 50 / 34 |
+
+- **80 Easy questions for the PSAT/NMSQT** (`EA`, `ED`, `EP`, `EG` ids): College Board's Easy level, one or two steps, in 20 families whose answers are re-derived by computer. Full SAT sections don't use them; PSAT sections and adaptive sets for students at that level do.
+- **45 questions are SAT-only**: circles, angles in radians, the sine-cosine complementary-angle identity, and rational exponents. College Board's Question Bank shows the PSAT/NMSQT doesn't test those topics, so PSAT practice leaves them out.
 
 - **153 are Desmos-route questions** (graphing is the intended fast route).
 - **23 by-hand questions also show a "Desmos alternative"**, so 176 questions teach a Desmos method.
@@ -137,9 +143,10 @@ Every answer key went through several review rounds before it could reach the ap
 
 ## Reading & Writing
 
-This page is built around **must-know rules**. Each of its 402 questions is tied to one of 21 high-impact rules, with at least 100 in each domain: Standard English Conventions 102, Expression of Ideas 100, Craft and Structure 100, and Information and Ideas 100. They include:
+This page is built around **must-know rules**. Each of its 461 questions is tied to one of 21 high-impact rules, with at least 100 in each domain: Standard English Conventions 120, Expression of Ideas 109, Craft and Structure 117, and Information and Ideas 115. They include:
 
 - 18 dense, official-style hard questions (100–150-word research passages and long-sentence grammar), calibrated against College Board's Question Bank
+- 59 Easy questions for the PSAT/NMSQT (`RW-EZ-xx`): short passages with the clue right next to the blank, across all ten skills
 - 51 added for a newer student and for full sections (`RW-M-xx`): Medium grammar and transitions, notes questions, two-text and literary questions, and the two grammar topics that were missing (a statement that reports a question, and an essential clause that takes no commas)
 - 248 more (`RW-SB`, `RW-EB`, `RW-CB`, `RW-IB`), mostly Hard and Very hard:
   - about four more per grammar rule, with the blank buried in long sentences
@@ -191,7 +198,7 @@ node tools/test_engine.js       # grading, adaptivity, pacing, and scoring tests
 node tools/e2e.js               # drives the Math page in a browser (needs Playwright)
 node tools/e2e_rw.js            # drives the Reading & Writing page
 node tools/e2e_edge.js          # reloads mid-test, time running out, two tabs, switching students, full storage
-node tools/sim_students.js math # simulated students: six months of practice through the real engine (also: rw)
+node tools/sim_students.js math # simulated students: six months of practice through the real engine (also: rw, and --psat)
 ```
 
 Math goes inside `\( ... \)` or `\[ ... \]`. A plain `$` is just a dollar sign.
@@ -199,7 +206,7 @@ Math goes inside `\( ... \)` or `\[ ... \]`. A plain `$` is just a dollar sign.
 ## Notes and limits
 
 - The score estimate comes from a statistical model of question difficulty (a Rasch model). It's a useful guide, not an official College Board conversion.
-- Target times per question: 1:00 for Medium, 1:30 for Hard, 2:00 for Very hard. A correct answer more than 30% over its target is counted as "slow".
+- Target times per question in Math: 0:45 for Easy, 1:00 for Medium, 1:30 for Hard, 2:00 for Very hard (Reading & Writing: 0:40, 0:45, 1:05, 1:25). A correct answer more than 30% over its target is counted as "slow".
 - Most geometry questions describe their figures in words; 13 math questions (FIG-01 to FIG-13) include a drawn graph, chart, or diagram.
 - The bank has enough questions for about seven or eight full-length tests (both sections) without repeating a question, plus many short timed sets. Once a student has seen everything at her level, the app re-serves trouble spots first.
 - Progress is saved in the browser on this device (about 150–200 KB per subject per student after six months of daily practice; browsers allow about 5 MB). If the browser's storage ever fills, the app keeps the latest 40 sessions question by question and the older ones as summary statistics, and warns once if it still can't save. Safari on iPhone and iPad may clear a site's saved data after about a week without a visit, so export a backup from the Parent area now and then.

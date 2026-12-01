@@ -33,7 +33,7 @@ RULES = [
          example="The supports had rotted<b>; therefore,</b> engineers replaced them.",
          trap="&ldquo;, however,&rdquo; between two complete sentences is a comma splice in disguise.",
          freq="Common"),
-    dict(id="possessive", group="Punctuation (Boundaries)", title="Possessives & its/it's",
+    dict(id="possessive", group="Grammar (Form, Structure, and Sense)", title="Possessives & its/it's",
          rule="<b>its</b> = belonging to it, <b>it's</b> = it is; <b>their</b> = belonging to them, <b>they're</b> = they are. Singular possessive: <b>condor's</b>. Plural possessive: <b>teams'</b>. Plain plural, no apostrophe: <b>teams</b>.",
          example="The Andean <b>condor's</b> wings allow <b>it</b> to soar.",
          trap="Use the rest of the sentence to decide singular or plural: &ldquo;allow <i>it</i>&rdquo; means one condor; &ldquo;<i>Both</i> research teams&rsquo;&rdquo; means plural.",

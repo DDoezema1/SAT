@@ -6,13 +6,16 @@
   // Item difficulty on a logit scale. The scale is anchored so that a student whose
   // ability theta equals b has a 50% chance on that item, and the SAT-like score is
   // roughly 500 + 100*theta. Medium is about a 550 item, hard 650, very hard 730.
-  const B = { 1: 0.5, 2: 1.5, 3: 2.3 };
-  const DIFF_NAME = { 1: "Medium", 2: "Hard", 3: "Very hard" };
+  // Easy (0) matches College Board's Easy label, Medium (1) its Medium; Hard (2) and Very hard (3)
+  // split its Hard band. Easy questions serve the PSAT/NMSQT and students still building up.
+  const B = { 0: -0.4, 1: 0.5, 2: 1.5, 3: 2.3 };
+  const DIFF_NAME = { 0: "Easy", 1: "Medium", 2: "Hard", 3: "Very hard" };
+  const LEVELS = [0, 1, 2, 3];
   let PACE_SEC = 95;              // 35 min / 22 questions, about the real pace
   let SPEED_PACE_SEC = 80;        // training pace: builds a time buffer for the hardest questions
   // Time a strong student should need per question, by difficulty. Correct answers that
   // take more than SLOW_FACTOR times this count as "slow" (only partly mastered).
-  const TARGET_SEC = { 1: 60, 2: 90, 3: 120 };
+  const TARGET_SEC = { 0: 45, 1: 60, 2: 90, 3: 120 };
   const SLOW_FACTOR = 1.3;
   let DEFAULT_BASELINE = null;    // a new state has no official score; each student's own score is set when she's added
   let MODULE_SEC = 35 * 60;
@@ -36,7 +39,9 @@
   // The PSAT/NMSQT has the SAT's format but is a little easier, and its scale stops at 760
   // per section (160-760). Its full sections use these mixes instead.
   const SAT_MIX = { m1: DIFF_MIX.m1, m2hard: DIFF_MIX.m2hard, m2std: DIFF_MIX.m2std };
-  const PSAT_MIX = { m1: { 1: 9, 2: 9, 3: 4 }, m2hard: { 1: 4, 2: 10, 3: 8 }, m2std: { 1: 13, 2: 8, 3: 1 } };
+  // In College Board's Question Bank the PSAT/NMSQT draws on the same questions as the SAT; on the
+  // SAT's labels its pool is about 40% Easy, 31% Medium, and 29% Hard. These mixes follow that.
+  const PSAT_MIX = { m1: { 0: 8, 1: 7, 2: 5, 3: 2 }, m2hard: { 0: 3, 1: 7, 2: 8, 3: 4 }, m2std: { 0: 12, 1: 7, 2: 3, 3: 0 } };
   const SCALES = { sat: { lo: 200, hi: 800, name: "SAT" }, psat: { lo: 160, hi: 760, name: "PSAT/NMSQT" } };
   let SCALE = SCALES.sat;
   // Share of each skill within its domain in College Board's Question Bank (all 2,095 math
@@ -194,6 +199,18 @@
     return questions.filter((q) => !state.disabled[q.id] && isTrouble(state.items[q.id])).map((q) => q.id);
   }
 
+  /**
+   * Overall level: each domain's level weighted by its share of the test. The running overall
+   * estimate (state.theta) counts every answer equally, so it sinks when practice concentrates
+   * on weak skills; this keeps the estimate tied to the test's blueprint instead.
+   */
+  function overallTheta(state, questions, blueprint) {
+    const bp = blueprint || BLUEPRINT;
+    const doms = Object.keys(bp).filter((d) => questions.some((q) => q.domain === d));
+    const tot = doms.reduce((a, d) => a + bp[d], 0);
+    return doms.reduce((a, d) => a + (bp[d] / tot) * domainTheta(state, questions, d), 0);
+  }
+
   /** Ability in one domain: the student's skill estimates there, weighted by how much each was practiced. */
   function domainTheta(state, questions, dom) {
     const skills = [...new Set(questions.filter((q) => q.domain === dom).map((q) => q.skill))];
@@ -213,7 +230,7 @@
    */
   function adaptiveMix(target) {
     const out = {};
-    for (const d of [1, 2, 3]) out[d] = Math.exp(-((B[d] - target) ** 2) / (2 * 0.7 * 0.7));
+    for (const d of LEVELS) out[d] = Math.exp(-((B[d] - target) ** 2) / (2 * 0.7 * 0.7));
     return out;
   }
   const stretchOf = (state) => STRETCH[(state.settings && state.settings.challenge) || "stretch"] ?? STRETCH.stretch;
@@ -245,7 +262,9 @@
   }
 
   function available(state, questions, exclude) {
-    return questions.filter((q) => !state.disabled[q.id] && !exclude.has(q.id));
+    // Topics the PSAT/NMSQT doesn't test (circles, radians, and a few others) stay out of PSAT practice.
+    const psat = api.TEST === "psat";
+    return questions.filter((q) => !state.disabled[q.id] && !exclude.has(q.id) && !(psat && q.satOnly));
   }
 
   function pickBest(cands, state, now, rng) {
@@ -280,7 +299,7 @@
   function focusSkills(state, questions, k) {
     k = k || 3;
     if ((state.n || 0) < FOCUS_MIN_ANSWERS) return null;
-    const inBank = new Set(questions.filter((q) => !state.disabled[q.id]).map((q) => q.skill));
+    const inBank = new Set(available(state, questions, new Set()).map((q) => q.skill));
     // Rank by how weak each skill might be: a skill with only a few answers gets the benefit of
     // the doubt toward "needs work", so a weak area that rarely comes up in regular sets is found
     // early instead of after months. Once it has enough answers, its estimate speaks for itself.
@@ -320,13 +339,14 @@
 
   /** Split n slots across difficulties in proportion to mix. */
   function allocate(n, mix) {
-    const total = mix[1] + mix[2] + mix[3];
-    const raw = [1, 2, 3].map((d) => (n * mix[d]) / total);
+    const w = LEVELS.map((d) => mix[d] || 0);
+    const total = w.reduce((a, b) => a + b, 0);
+    const raw = w.map((x) => (n * x) / total);
     const out = raw.map(Math.floor);
     let left = n - out.reduce((a, b) => a + b, 0);
-    const order = [0, 1, 2].sort((i, j) => (raw[j] - out[j]) - (raw[i] - out[i]));
-    for (let i = 0; left > 0; i = (i + 1) % 3, left--) out[order[i]]++;
-    return { 1: out[0], 2: out[1], 3: out[2] };
+    const order = [0, 1, 2, 3].filter((i) => w[i] > 0).sort((i, j) => (raw[j] - out[j]) - (raw[i] - out[i]));
+    for (let i = 0; left > 0; i = (i + 1) % order.length, left--) out[order[i]]++;
+    return { 0: out[0], 1: out[1], 2: out[2], 3: out[3] };
   }
 
   /** Scale the 22-question domain blueprint to n questions (largest-remainder rounding). */
@@ -371,12 +391,12 @@
     };
     for (const [dom, count] of Object.entries(scaleBlueprint(n, domains))) {
       const want = allocate(count, mixFor(dom));
-      for (const d of [3, 2, 1]) {
+      for (const d of [3, 2, 1, 0]) {
         for (let i = 0; i < want[d]; i++) {
           const pool = available(state, base, used).filter((q) => q.domain === dom);
           // Difficulty comes first: try the target difficulty in either allowed format before
           // stepping to the nearest difficulty.
-          const order = d === 2 ? [2, 3, 1] : d === 3 ? [3, 2, 1] : [1, 2, 3];
+          const order = { 0: [0, 1, 2, 3], 1: [1, 2, 0, 3], 2: [2, 3, 1, 0], 3: [3, 2, 1, 0] }[d];
           const types = typeOrder();
           let q = null;
           for (const dd of order) {
@@ -556,9 +576,9 @@
 
   const api = {
     configure, setTest, selectionIndex, TEST: "sat", TEST_NAME: "SAT", SCORE_MIN: 200, SCORE_MAX: 800,
-    B, DIFF_NAME, PACE_SEC, SPEED_PACE_SEC, TARGET_SEC, SLOW_FACTOR, MODULE_SEC, MODULE_LEN, BLUEPRINT, ROUTE_THRESHOLD, DEFAULT_BASELINE,
+    B, DIFF_NAME, LEVELS, PACE_SEC, SPEED_PACE_SEC, TARGET_SEC, SLOW_FACTOR, MODULE_SEC, MODULE_LEN, BLUEPRINT, ROUTE_THRESHOLD, DEFAULT_BASELINE,
     parseRational, sprInputAllowed, gradeSPR, isCorrect, isSlow, isTrouble, troubleIds,
-    defaultState, setBaseline, scoreToTheta, thetaToScore, recordAnswer, mastery, levelMix, scaleBlueprint, domainTheta, adaptiveMix, STRETCH,
+    defaultState, setBaseline, scoreToTheta, thetaToScore, overallTheta, recordAnswer, mastery, levelMix, scaleBlueprint, domainTheta, adaptiveMix, STRETCH,
     buildModule, orderModule, route, nextPractice, estimateScore, applyPlacement, UNKNOWN_START, focusSkills, buildFocus, FOCUS_MIN_ANSWERS,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

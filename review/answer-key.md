@@ -1310,6 +1310,330 @@ A volunteer signed up for \(34\) hours of service at a food bank. The equation \
 
 **Explanation:** \(2x+2y\) is \(x+x+y+y\), the sum of all four side lengths, so \(58\) is the perimeter of the garden in meters. One length plus one width would be half of that, \(29\).
 
+### EA-011 · Linear equations in one variable · Easy · By hand · computed
+
+\[7x+25=88\]What value of \(x\) is the solution to the given equation?
+
+- A) \(-\frac{87}{7}\)
+- B) \(9\)
+- C) \(\frac{113}{7}\)
+- D) \(63\)
+
+**Answer:** B
+
+**Explanation:** Subtract \(25\) from both sides: \(7x=63\). Then divide by \(7\): \(x=9\). Adding \(25\) instead gives \(x=\frac{113}{7}\), a common slip.
+
+### EA-012 · Linear equations in one variable · Easy · By hand · computed
+
+\[4x-15=33\]What value of \(x\) is the solution to the given equation?
+
+- A) \(4.5\)
+- B) \(12\)
+- C) \(23.25\)
+- D) \(48\)
+
+**Answer:** B
+
+**Explanation:** Add \(15\) to both sides: \(4x=48\). Then divide by \(4\): \(x=12\). Subtracting \(15\) instead gives \(x=4.5\), a common slip.
+
+### EA-013 · Linear equations in one variable · Easy · By hand · computed
+
+\[9x+12=-24\]What value of \(x\) is the solution to the given equation?
+
+- A) \(-36\)
+- B) \(-\frac{44}{3}\)
+- C) \(-4\)
+- D) \(-\frac{4}{3}\)
+
+**Answer:** C
+
+**Explanation:** Subtract \(12\) from both sides: \(9x=-36\). Then divide by \(9\): \(x=-4\). Adding \(12\) instead gives \(x=-\frac{4}{3}\), a common slip.
+
+### EA-014 · Linear equations in one variable · Easy · By hand · computed
+
+\[4x+2.5=18.5\]What value of \(x\) is the solution to the given equation?
+
+- A) \(2.125\)
+- B) \(4\)
+- C) \(5.25\)
+- D) \(16\)
+
+**Answer:** B
+
+**Explanation:** Subtract \(2.5\) from both sides: \(4x=16\). Then divide by \(4\): \(x=4\). Adding \(2.5\) instead gives \(x=5.25\), a common slip.
+
+### EA-021 · Linear equations in one variable · Easy · By hand · computed
+
+A gym charges a one-time fee of \$40 plus \$25 per month. Which equation gives the total cost \(C\), in dollars, of a membership for \(m\) months?
+
+- A) \(C=25m+40\)
+- B) \(C=40m+25\)
+- C) \(C=65m\)
+- D) \(C=25m-40\)
+
+**Answer:** A
+
+**Explanation:** The \$25 comes once for each unit of \(m\), so it multiplies \(m\); the \$40 counts only once. That gives \(C=25m+40\). Swapping the two numbers puts the one-time amount on \(m\).
+
+### EA-022 · Linear equations in one variable · Easy · By hand · computed
+
+A plumber charges \$65 for a visit plus \$48 for each hour of work. Which equation gives the total charge \(C\), in dollars, for a job that takes \(h\) hours?
+
+- A) \(C=48h+65\)
+- B) \(C=65h+48\)
+- C) \(C=113h\)
+- D) \(C=48h-65\)
+
+**Answer:** A
+
+**Explanation:** The \$48 comes once for each unit of \(h\), so it multiplies \(h\); the \$65 counts only once. That gives \(C=48h+65\). Swapping the two numbers puts the one-time amount on \(h\).
+
+### EA-023 · Linear equations in one variable · Easy · By hand · computed
+
+A bike rental costs \$12 plus \$7 per hour. Which equation gives the total cost \(C\), in dollars, of renting a bike for \(h\) hours?
+
+- A) \(C=7h+12\)
+- B) \(C=12h+7\)
+- C) \(C=19h\)
+- D) \(C=7h-12\)
+
+**Answer:** A
+
+**Explanation:** The \$7 comes once for each unit of \(h\), so it multiplies \(h\); the \$12 counts only once. That gives \(C=7h+12\). Swapping the two numbers puts the one-time amount on \(h\).
+
+### EA-024 · Linear equations in one variable · Easy · By hand · computed
+
+A school club has \$150 in its account and adds \$20 each week. Which equation gives the amount \(A\), in dollars, in the account after \(w\) weeks?
+
+- A) \(A=20w+150\)
+- B) \(A=150w+20\)
+- C) \(A=170w\)
+- D) \(A=20w-150\)
+
+**Answer:** A
+
+**Explanation:** The \$20 comes once for each unit of \(w\), so it multiplies \(w\); the \$150 counts only once. That gives \(A=20w+150\). Swapping the two numbers puts the one-time amount on \(w\).
+
+### EA-031 · Linear functions · Easy · Desmos · computed
+
+\[y=3x-7\]What is the \(y\)-intercept of the graph of this equation in the \(xy\)-plane?
+
+- A) \((0,-7)\)
+- B) \((0,3)\)
+- C) \((-7,0)\)
+- D) \((3,0)\)
+
+**Answer:** A
+
+**Explanation:** In \(y=mx+b\), the \(y\)-intercept is \((0,b)\). Here \(b=-7\), so the \(y\)-intercept is \((0,-7)\). The slope is \(3\), not part of the intercept.
+
+### EA-032 · Linear functions · Easy · By hand · computed
+
+\[y=-2x+9\]What is the slope of the graph of this equation in the \(xy\)-plane?
+
+- A) \(-2\)
+- B) \(9\)
+- C) \(2\)
+- D) \(7\)
+
+**Answer:** A
+
+**Explanation:** In \(y=mx+b\), the slope is the coefficient of \(x\): \(-2\). The constant \(9\) is the \(y\)-intercept.
+
+### EA-033 · Linear functions · Easy · Desmos · computed
+
+\[y=\frac{1}{2}x+4\]What is the \(y\)-intercept of the graph of this equation in the \(xy\)-plane?
+
+- A) \((0,4)\)
+- B) \((0,\frac{1}{2})\)
+- C) \((4,0)\)
+- D) \((\frac{1}{2},0)\)
+
+**Answer:** A
+
+**Explanation:** In \(y=mx+b\), the \(y\)-intercept is \((0,b)\). Here \(b=4\), so the \(y\)-intercept is \((0,4)\). The slope is \(\frac{1}{2}\), not part of the intercept.
+
+### EA-034 · Linear functions · Easy · By hand · computed
+
+\[y=5x+1\]What is the slope of the graph of this equation in the \(xy\)-plane?
+
+- A) \(5\)
+- B) \(1\)
+- C) \(-5\)
+- D) \(6\)
+
+**Answer:** A
+
+**Explanation:** In \(y=mx+b\), the slope is the coefficient of \(x\): \(5\). The constant \(1\) is the \(y\)-intercept.
+
+### EA-041 · Linear functions · Easy · By hand · computed
+
+The function \(f\) is defined by \(f(x)=4x-9\). What is the value of \(f(5)\)?
+
+**Answer:** 11
+
+**Explanation:** Substitute \(x=5\): \(f(5)=4(5)-9=11\).
+
+### EA-042 · Linear functions · Easy · By hand · computed
+
+The function \(f\) is defined by \(f(x)=-3x+20\). What is the value of \(f(6)\)?
+
+**Answer:** 2
+
+**Explanation:** Substitute \(x=6\): \(f(6)=-3(6)+20=2\).
+
+### EA-043 · Linear functions · Easy · By hand · computed
+
+The function \(f\) is defined by \(f(x)=\frac{1}{2}x+7\). What is the value of \(f(10)\)?
+
+**Answer:** 12
+
+**Explanation:** Substitute \(x=10\): \(f(10)=\frac{1}{2}(10)+7=12\).
+
+### EA-044 · Linear functions · Easy · By hand · computed
+
+The function \(f\) is defined by \(f(x)=6x\). What is the value of \(f(-4)\)?
+
+**Answer:** -24
+
+**Explanation:** Substitute \(x=-4\): \(f(-4)=6(-4)=-24\).
+
+### EA-051 · Linear equations in two variables · Easy · By hand · computed
+
+\[2a+3b=30\]In the given equation, if \(a=6\), what is the value of \(b\)?
+
+**Answer:** 6
+
+**Explanation:** Substitute \(a=6\): \(12+3b=30\), so \(3b=18\) and \(b=6\).
+
+### EA-052 · Linear equations in two variables · Easy · By hand · computed
+
+\[5a+2b=41\]In the given equation, if \(a=7\), what is the value of \(b\)?
+
+**Answer:** 3
+
+**Explanation:** Substitute \(a=7\): \(35+2b=41\), so \(2b=6\) and \(b=3\).
+
+### EA-053 · Linear equations in two variables · Easy · By hand · computed
+
+\[4a+5b=60\]In the given equation, if \(a=10\), what is the value of \(b\)?
+
+**Answer:** 4
+
+**Explanation:** Substitute \(a=10\): \(40+5b=60\), so \(5b=20\) and \(b=4\).
+
+### EA-054 · Linear equations in two variables · Easy · By hand · computed
+
+\[3a+8b=50\]In the given equation, if \(a=6\), what is the value of \(b\)?
+
+**Answer:** 4
+
+**Explanation:** Substitute \(a=6\): \(18+8b=50\), so \(8b=32\) and \(b=4\).
+
+### EA-061 · Systems of two linear equations in two variables · Easy · Desmos · computed
+
+\[x=6\]\[y=2x-3\]The solution to the given system of equations is \((x,y)\). What is the value of \(y\)?
+
+- A) \(-1\)
+- B) \(6\)
+- C) \(9\)
+- D) \(15\)
+
+**Answer:** C
+
+**Explanation:** The first equation gives \(x=6\). Substitute it into the second: \(y=2(6)-3=9\).
+
+### EA-062 · Systems of two linear equations in two variables · Easy · Desmos · computed
+
+\[x=-2\]\[y=3x+10\]The solution to the given system of equations is \((x,y)\). What is the value of \(y\)?
+
+- A) \(-16\)
+- B) \(-2\)
+- C) \(4\)
+- D) \(13\)
+
+**Answer:** C
+
+**Explanation:** The first equation gives \(x=-2\). Substitute it into the second: \(y=3(-2)+10=4\).
+
+### EA-063 · Systems of two linear equations in two variables · Easy · Desmos · computed
+
+\[x=7\]\[y=-x+12\]The solution to the given system of equations is \((x,y)\). What is the value of \(y\)?
+
+- A) \(-19\)
+- B) \(5\)
+- C) \(7\)
+- D) \(11\)
+
+**Answer:** B
+
+**Explanation:** The first equation gives \(x=7\). Substitute it into the second: \(y=-(7)+12=5\).
+
+### EA-064 · Systems of two linear equations in two variables · Easy · Desmos · computed
+
+\[x=3\]\[y=4x-5\]The solution to the given system of equations is \((x,y)\). What is the value of \(y\)?
+
+- A) \(-1\)
+- B) \(3\)
+- C) \(7\)
+- D) \(17\)
+
+**Answer:** C
+
+**Explanation:** The first equation gives \(x=3\). Substitute it into the second: \(y=4(3)-5=7\).
+
+### EA-071 · Linear inequalities in one or two variables · Easy · By hand · computed
+
+A student needs at least 40 volunteer hours to graduate. She has already completed 26 hours. What is the minimum number of additional hours she must complete?
+
+- A) \(14\)
+- B) \(26\)
+- C) \(40\)
+- D) \(66\)
+
+**Answer:** A
+
+**Explanation:** The total must satisfy \(26+n\ge40\), so \(n\ge40-26=14\). The minimum is \(14\).
+
+### EA-072 · Linear inequalities in one or two variables · Easy · By hand · computed
+
+A food drive aims to collect at least 500 cans. So far, 315 cans have been collected. What is the minimum number of additional cans needed to reach the goal?
+
+- A) \(185\)
+- B) \(315\)
+- C) \(500\)
+- D) \(815\)
+
+**Answer:** A
+
+**Explanation:** The total must satisfy \(315+n\ge500\), so \(n\ge500-315=185\). The minimum is \(185\).
+
+### EA-073 · Linear inequalities in one or two variables · Easy · By hand · computed
+
+To qualify for a race, a runner must log at least 120 miles of training. The runner has logged 87 miles. What is the minimum number of additional miles needed?
+
+- A) \(33\)
+- B) \(87\)
+- C) \(120\)
+- D) \(207\)
+
+**Answer:** A
+
+**Explanation:** The total must satisfy \(87+n\ge120\), so \(n\ge120-87=33\). The minimum is \(33\).
+
+### EA-074 · Linear inequalities in one or two variables · Easy · By hand · computed
+
+A library wants at least 75 people at its reading event. So far, 48 people have signed up. What is the minimum number of additional people needed?
+
+- A) \(27\)
+- B) \(48\)
+- C) \(75\)
+- D) \(123\)
+
+**Answer:** A
+
+**Explanation:** The total must satisfy \(48+n\ge75\), so \(n\ge75-48=27\). The minimum is \(27\).
+
 ## Advanced Math
 
 ### ADV-01 · Nonlinear equations in one variable and systems of equations in two variables · Hard · Desmos · computed
@@ -2419,6 +2743,194 @@ The expression \(\dfrac{2 x + 36}{x(x+12)}\) is equivalent to \(\dfrac{p}{x}+\df
 **Answer:** 3
 
 **Explanation:** Combine the right side over the common denominator: \(\frac{p(x+12)+wx}{x(x+12)}=\frac{(p+w)x+12p}{x(x+12)}\). Matching constant terms, \(12p=36\), so \(p=3\). (Matching \(x\)-terms then gives \(w=-1\).)
+
+### ED-011 · Equivalent expressions · Easy · By hand · computed
+
+Which expression is equivalent to \(9x^4-2x^4\)?
+
+- A) \(7x^4\)
+- B) \(7x^{8}\)
+- C) \(11x^4\)
+- D) \(-18x^4\)
+
+**Answer:** A
+
+**Explanation:** Like terms combine by adding coefficients and keeping the exponent: \((9-2)x^4=7x^4\). Adding the exponents is the trap; that happens only when multiplying.
+
+### ED-012 · Equivalent expressions · Easy · By hand · computed
+
+Which expression is equivalent to \(6x^2+7x^2\)?
+
+- A) \(13x^2\)
+- B) \(13x^{4}\)
+- C) \(-1x^2\)
+- D) \(42x^2\)
+
+**Answer:** A
+
+**Explanation:** Like terms combine by adding coefficients and keeping the exponent: \((6+7)x^2=13x^2\). Adding the exponents is the trap; that happens only when multiplying.
+
+### ED-013 · Equivalent expressions · Easy · By hand · computed
+
+Which expression is equivalent to \(6x+15\)?
+
+- A) \(3(2x+5)\)
+- B) \(3(2x+15)\)
+- C) \(6(x+5)\)
+- D) \(3(6x+5)\)
+
+**Answer:** A
+
+**Explanation:** Both terms are multiples of \(3\): \(6x=3\cdot2x\) and \(15=3\cdot5\). So \(6x+15=3(2x+5)\). Check by distributing.
+
+### ED-014 · Equivalent expressions · Easy · By hand · computed
+
+Which expression is equivalent to \(8x+20\)?
+
+- A) \(4(2x+5)\)
+- B) \(4(2x+20)\)
+- C) \(8(x+5)\)
+- D) \(4(8x+5)\)
+
+**Answer:** A
+
+**Explanation:** Both terms are multiples of \(4\): \(8x=4\cdot2x\) and \(20=4\cdot5\). So \(8x+20=4(2x+5)\). Check by distributing.
+
+### ED-021 · Nonlinear functions · Easy · Desmos · computed
+
+The function \(g\) is defined by \(g(x)=x^2+6\). What is the value of \(g(5)\)?
+
+**Answer:** 31
+
+**Explanation:** Substitute \(x=5\): \(g(5)=5^2+6=31\). Square first, then add.
+
+### ED-022 · Nonlinear functions · Easy · Desmos · computed
+
+The function \(g\) is defined by \(g(x)=2x^2-3\). What is the value of \(g(4)\)?
+
+**Answer:** 29
+
+**Explanation:** Substitute \(x=4\): \(g(4)=2(4^2)-3=29\). Square first, then multiply, then subtract.
+
+### ED-023 · Nonlinear functions · Easy · Desmos · computed
+
+The function \(g\) is defined by \(g(x)=5(2)^x\). What is the value of \(g(3)\)?
+
+**Answer:** 40
+
+**Explanation:** Substitute \(x=3\): \(g(3)=5(2)^3=5\cdot8=40\). Multiplying \(5\cdot2\) first and then raising to the power is the trap.
+
+### ED-024 · Nonlinear functions · Easy · Desmos · computed
+
+The function \(g\) is defined by \(g(x)=3(4)^x\). What is the value of \(g(2)\)?
+
+**Answer:** 48
+
+**Explanation:** Substitute \(x=2\): \(g(2)=3(4)^2=3\cdot16=48\). Multiplying \(3\cdot4\) first and then raising to the power is the trap.
+
+### ED-031 · Nonlinear functions · Easy · By hand · computed
+
+The function \(f(t)=300(1.1)^t\) gives the number of bacteria in a sample \(t\) hours after an experiment begins. What is the number at the start of the experiment?
+
+- A) \(0.1\)
+- B) \(1.1\)
+- C) \(300\)
+- D) \(330\)
+
+**Answer:** C
+
+**Explanation:** At the start, \(t=0\), and any nonzero number to the power 0 is 1: \(f(0)=300(1.1)^0=300\).
+
+### ED-032 · Nonlinear functions · Easy · By hand · computed
+
+The function \(f(t)=50(2)^t\) gives the number of bacteria in a sample \(t\) hours after an experiment begins. What is the number at the start of the experiment?
+
+- A) \(1\)
+- B) \(2\)
+- C) \(50\)
+- D) \(100\)
+
+**Answer:** C
+
+**Explanation:** At the start, \(t=0\), and any nonzero number to the power 0 is 1: \(f(0)=50(2)^0=50\).
+
+### ED-033 · Nonlinear functions · Easy · By hand · computed
+
+The function \(f(t)=1200(0.9)^t\) gives the number of grams of a substance remaining \(t\) hours after an experiment begins. By what factor does the number change each hour?
+
+- A) \(0.1\)
+- B) \(0.9\)
+- C) \(1{,}080\)
+- D) \(1{,}200\)
+
+**Answer:** B
+
+**Explanation:** In \(f(t)=a(b)^t\), the base \(b\) is the factor applied each hour: \(0.9\). The \(1200\) is the starting amount.
+
+### ED-034 · Nonlinear functions · Easy · By hand · computed
+
+The function \(f(t)=80(3)^t\) gives the number of bacteria in a sample \(t\) hours after an experiment begins. By what factor does the number change each hour?
+
+- A) \(2\)
+- B) \(3\)
+- C) \(80\)
+- D) \(240\)
+
+**Answer:** B
+
+**Explanation:** In \(f(t)=a(b)^t\), the base \(b\) is the factor applied each hour: \(3\). The \(80\) is the starting amount.
+
+### ED-041 · Nonlinear equations in one variable and systems of equations in two variables · Easy · By hand · computed
+
+\[x^2=49\]What is the positive solution to the given equation?
+
+- A) \(-7\)
+- B) \(7\)
+- C) \(24.5\)
+- D) \(49\)
+
+**Answer:** B
+
+**Explanation:** Take the square root of both sides: \(x=\pm\sqrt{49}=\pm7\). The positive solution is \(7\). Dividing \(49\) by 2 instead of taking the square root, or giving the negative solution, are the traps.
+
+### ED-042 · Nonlinear equations in one variable and systems of equations in two variables · Easy · By hand · computed
+
+\[x^2=121\]What is the positive solution to the given equation?
+
+- A) \(-11\)
+- B) \(11\)
+- C) \(60.5\)
+- D) \(121\)
+
+**Answer:** B
+
+**Explanation:** Take the square root of both sides: \(x=\pm\sqrt{121}=\pm11\). The positive solution is \(11\). Dividing \(121\) by 2 instead of taking the square root, or giving the negative solution, are the traps.
+
+### ED-043 · Nonlinear equations in one variable and systems of equations in two variables · Easy · Desmos · computed
+
+\[y=x^2+3\]\[y=3x+3\]Which ordered pair \((x,y)\) is a solution to the given system of equations?
+
+- A) \((3,12)\)
+- B) \((3,6)\)
+- C) \((9,6)\)
+- D) \((1,4)\)
+
+**Answer:** A
+
+**Explanation:** Check each pair in both equations. \((3,12)\): \(3^2+3=12\) ✓ and \(3(3)+3=12\) ✓. \((1,4)\) fits the first equation but not the second, and the other pairs fit neither. (\((0,3)\) is the other solution.)
+
+### ED-044 · Nonlinear equations in one variable and systems of equations in two variables · Easy · Desmos · computed
+
+\[y=x^2-5\]\[y=3x-5\]Which ordered pair \((x,y)\) is a solution to the given system of equations?
+
+- A) \((3,4)\)
+- B) \((3,-2)\)
+- C) \((9,-2)\)
+- D) \((1,-4)\)
+
+**Answer:** A
+
+**Explanation:** Check each pair in both equations. \((3,4)\): \(3^2-5=4\) ✓ and \(3(3)-5=4\) ✓. \((1,-4)\) fits the first equation but not the second, and the other pairs fit neither. (\((0,-5)\) is the other solution.)
 
 ## Problem-Solving and Data Analysis
 
@@ -3647,6 +4159,318 @@ The table shows the value \(y\), in dollars, of a collectible card \(x\) years a
 
 **Explanation:** The value grows by \(12\), then \(16\), then \(20\) every two years, so the change isn't constant (not linear). But the ratio is nearly constant: \(\frac{52}{40}=1.3\), \(\frac{68}{52}\approx1.31\), \(\frac{88}{68}\approx1.29\). Growth by about the same  percent  each period means an increasing exponential model.
 
+### EP-011 · Ratios, rates, proportional relationships, and units · Easy · By hand · computed
+
+A recipe calls for \(11.5\) kilograms of flour for a large catering order. How many grams of flour is that? There are 1,000 grams in 1 kilogram.
+
+- A) \(0.0115\)
+- B) \(1{,}011.5\)
+- C) \(1{,}150\)
+- D) \(11{,}500\)
+
+**Answer:** D
+
+**Explanation:** Each kilogram is 1,000 grams, so multiply: \(11.5\times1{,}000=11{,}500\). Dividing by 1,000 or multiplying by 100 are the traps. Check that the answer has a sensible size for the units.
+
+### EP-012 · Ratios, rates, proportional relationships, and units · Easy · By hand · computed
+
+A movie runs \(150\) minutes. How long is the movie, in hours?
+
+- A) \(1.5\)
+- B) \(2.5\)
+- C) \(15\)
+- D) \(9{,}000\)
+
+**Answer:** B
+
+**Explanation:** There are 60 minutes in an hour, so divide: \(\frac{150}{60}=2.5\) hours. Dividing by 100 instead of 60 gives 1.5, the trap. Check that the answer has a sensible size for the units.
+
+### EP-013 · Ratios, rates, proportional relationships, and units · Easy · By hand · computed
+
+A printer prints \(18\) pages per minute. At this rate, how many pages does it print in \(12\) minutes?
+
+- A) \(1.5\)
+- B) \(30\)
+- C) \(180\)
+- D) \(216\)
+
+**Answer:** D
+
+**Explanation:** Rate times time: \(18\times12=216\) pages. Check that the answer has a sensible size for the units.
+
+### EP-014 · Ratios, rates, proportional relationships, and units · Easy · By hand · computed
+
+A car travels \(30\) miles on each gallon of gas. How many gallons of gas does it use to travel \(210\) miles?
+
+- A) \(7\)
+- B) \(180\)
+- C) \(240\)
+- D) \(6{,}300\)
+
+**Answer:** A
+
+**Explanation:** Divide the distance by the miles per gallon: \(\frac{210}{30}=7\) gallons. Multiplying gives a far too large number of gallons. Check that the answer has a sensible size for the units.
+
+### EP-021 · Percentages · Easy · By hand · computed
+
+What is \(15\%\) of \(240\)?
+
+- A) \(16\)
+- B) \(36\)
+- C) \(204\)
+- D) \(3{,}600\)
+
+**Answer:** B
+
+**Explanation:** \(15\%\) means \(\frac{15}{100}\): \(\frac{15}{100}\times240=36\).
+
+### EP-022 · Percentages · Easy · By hand · computed
+
+What is \(40\%\) of \(85\)?
+
+- A) \(2.125\)
+- B) \(34\)
+- C) \(51\)
+- D) \(3{,}400\)
+
+**Answer:** B
+
+**Explanation:** \(40\%\) means \(\frac{40}{100}\): \(\frac{40}{100}\times85=34\).
+
+### EP-023 · Percentages · Easy · By hand · computed
+
+The price of a jacket was \(\$350\). The price was increased by \(20\%\). What is the new price, in dollars?
+
+- A) \(70\)
+- B) \(280\)
+- C) \(370\)
+- D) \(420\)
+
+**Answer:** D
+
+**Explanation:** The new price is \(120\%\) of the old one: \(350\times1.2=420\). Finding only the increase, \(70\), is the trap.
+
+### EP-024 · Percentages · Easy · By hand · computed
+
+The price of a jacket was \(\$64\). The price was decreased by \(25\%\). What is the new price, in dollars?
+
+- A) \(16\)
+- B) \(39\)
+- C) \(48\)
+- D) \(80\)
+
+**Answer:** C
+
+**Explanation:** The new price is \(75\%\) of the old one: \(64\times0.75=48\). Finding only the decrease, \(16\), is the trap.
+
+### EP-031 · One-variable data: distributions and measures of center and spread · Easy · Desmos · computed
+
+The list shows the number of points a player scored in each of 5 games: \(4, 9, 7, 12, 8\). What is the mean of the list?
+
+- A) \(7\)
+- B) \(8\)
+- C) \(9\)
+- D) \(40\)
+
+**Answer:** B
+
+**Explanation:** Add the values and divide by how many there are: \(\frac{40}{5}=8\).
+
+### EP-032 · One-variable data: distributions and measures of center and spread · Easy · Desmos · computed
+
+The list shows the number of points a player scored in each of 7 games: \(15, 3, 11, 8, 6, 20, 9\). What is the median of the list?
+
+- A) \(8\)
+- B) \(9\)
+- C) \(\frac{72}{7}\)
+- D) \(17\)
+
+**Answer:** B
+
+**Explanation:** Put the values in order: \(3, 6, 8, 9, 11, 15, 20\). The middle (4th of 7) value is \(9\). Taking the middle of the unsorted list is the trap.
+
+### EP-033 · One-variable data: distributions and measures of center and spread · Easy · Desmos · computed
+
+The list shows the number of points a player scored in each of 5 games: \(31, 22, 18, 27, 40\). What is the range of the list?
+
+- A) \(22\)
+- B) \(27\)
+- C) \(27.6\)
+- D) \(40\)
+
+**Answer:** A
+
+**Explanation:** Range is greatest minus least: \(40-18=22\).
+
+### EP-034 · One-variable data: distributions and measures of center and spread · Easy · Desmos · computed
+
+The list shows the number of points a player scored in each of 4 games: \(6, 10, 10, 14\). What is the mean of the list?
+
+- A) \(8\)
+- B) \(10\)
+- C) \(11\)
+- D) \(40\)
+
+**Answer:** B
+
+**Explanation:** Add the values and divide by how many there are: \(\frac{40}{4}=10\).
+
+### EP-041 · Probability and conditional probability · Easy · By hand · computed
+
+A bag contains 6 red marbles, 9 blue marbles, and 5 green marbles. If one marble is chosen at random, what is the probability that it is blue?
+
+- A) \(\frac{3}{10}\)
+- B) \(\frac{1}{3}\)
+- C) \(\frac{9}{20}\)
+- D) \(\frac{9}{11}\)
+
+**Answer:** C
+
+**Explanation:** Probability is the number of favorable outcomes divided by the total: \(\frac{9}{6+9+5}=\frac{9}{20}\). Dividing by only the other items, \(11\), is the trap.
+
+### EP-042 · Probability and conditional probability · Easy · By hand · computed
+
+A class has 7 students who walk to school, 12 who ride the bus, and 11 who are driven. If one student is chosen at random, what is the probability that the student rides the bus?
+
+- A) \(\frac{7}{30}\)
+- B) \(\frac{1}{3}\)
+- C) \(\frac{2}{5}\)
+- D) \(\frac{2}{3}\)
+
+**Answer:** C
+
+**Explanation:** Probability is the number of favorable outcomes divided by the total: \(\frac{12}{7+12+11}=\frac{12}{30}=\frac{2}{5}\). Dividing by only the other items, \(18\), is the trap.
+
+### EP-043 · Probability and conditional probability · Easy · By hand · computed
+
+A box holds 10 chocolate cookies, 4 oatmeal cookies, and 6 sugar cookies. If one cookie is chosen at random, what is the probability that it is an oatmeal cookie?
+
+- A) \(\frac{1}{5}\)
+- B) \(\frac{1}{4}\)
+- C) \(\frac{1}{3}\)
+- D) \(\frac{1}{2}\)
+
+**Answer:** A
+
+**Explanation:** Probability is the number of favorable outcomes divided by the total: \(\frac{4}{10+4+6}=\frac{4}{20}=\frac{1}{5}\). Dividing by only the other items, \(16\), is the trap.
+
+### EP-044 · Probability and conditional probability · Easy · By hand · computed
+
+A playlist has 18 pop songs, 15 rock songs, and 7 jazz songs. If one song is played at random, what is the probability that it is a rock song?
+
+- A) \(\frac{1}{3}\)
+- B) \(\frac{3}{8}\)
+- C) \(\frac{9}{20}\)
+- D) \(\frac{3}{5}\)
+
+**Answer:** B
+
+**Explanation:** Probability is the number of favorable outcomes divided by the total: \(\frac{15}{18+15+7}=\frac{15}{40}=\frac{3}{8}\). Dividing by only the other items, \(25\), is the trap.
+
+### EP-051 · Two-variable data: models and scatterplots · Easy · By hand · computed
+
+A scatterplot shows data for several stores, and the line of best fit is \(y=\frac{5}{2}x+10\), where \(y\) is weekly sales, in hundreds of dollars, and \(x\) is the number of advertisements. Based on the line of best fit, what are the predicted weekly sales, in hundreds of dollars, for \(x=4\)?
+
+- A) \(10\)
+- B) \(12.5\)
+- C) \(20\)
+- D) \(21\)
+
+**Answer:** C
+
+**Explanation:** Substitute \(x=4\) into the equation of the line: \(y=\frac{5}{2}(4)+10=20\). Leaving off the \(10\) is the trap.
+
+### EP-052 · Two-variable data: models and scatterplots · Easy · By hand · computed
+
+A scatterplot shows data for several stores, and the line of best fit is \(y=3x+25\), where \(y\) is weekly sales, in hundreds of dollars, and \(x\) is the number of advertisements. Based on the line of best fit, what are the predicted weekly sales, in hundreds of dollars, for \(x=7\)?
+
+- A) \(21\)
+- B) \(25\)
+- C) \(28\)
+- D) \(46\)
+
+**Answer:** D
+
+**Explanation:** Substitute \(x=7\) into the equation of the line: \(y=3(7)+25=46\). Leaving off the \(25\) is the trap.
+
+### EP-053 · Two-variable data: models and scatterplots · Easy · By hand · computed
+
+A scatterplot shows data for several stores, and the line of best fit is \(y=\frac{3}{2}x+60\), where \(y\) is weekly sales, in hundreds of dollars, and \(x\) is the number of advertisements. Based on the line of best fit, what are the predicted weekly sales, in hundreds of dollars, for \(x=8\)?
+
+- A) \(12\)
+- B) \(60\)
+- C) \(61.5\)
+- D) \(72\)
+
+**Answer:** D
+
+**Explanation:** Substitute \(x=8\) into the equation of the line: \(y=\frac{3}{2}(8)+60=72\). Leaving off the \(60\) is the trap.
+
+### EP-054 · Two-variable data: models and scatterplots · Easy · By hand · computed
+
+A scatterplot shows data for several stores, and the line of best fit is \(y=12x+150\), where \(y\) is weekly sales, in hundreds of dollars, and \(x\) is the number of advertisements. Based on the line of best fit, what are the predicted weekly sales, in hundreds of dollars, for \(x=5\)?
+
+- A) \(60\)
+- B) \(150\)
+- C) \(162\)
+- D) \(210\)
+
+**Answer:** D
+
+**Explanation:** Substitute \(x=5\) into the equation of the line: \(y=12(5)+150=210\). Leaving off the \(150\) is the trap.
+
+### EP-061 · Inference from sample statistics and margin of error · Easy · By hand · computed
+
+In a random sample of \(200\) students at a school, \(30\) said they walk to school. There are \(5{,}000\) students at the school. Based on the sample, about how many students at the school walk to school?
+
+- A) \(25\)
+- B) \(300\)
+- C) \(750\)
+- D) \(4{,}250\)
+
+**Answer:** C
+
+**Explanation:** The sample proportion is \(\frac{30}{200}=0.15\). Apply it to the whole school: \(0.15\times5000=750\). Because the sample was random, it fairly represents the school.
+
+### EP-062 · Inference from sample statistics and margin of error · Easy · By hand · computed
+
+In a random sample of \(150\) students at a school, \(45\) said they walk to school. There are \(1{,}200\) students at the school. Based on the sample, about how many students at the school walk to school?
+
+- A) \(8\)
+- B) \(360\)
+- C) \(450\)
+- D) \(840\)
+
+**Answer:** B
+
+**Explanation:** The sample proportion is \(\frac{45}{150}=0.3\). Apply it to the whole school: \(0.3\times1200=360\). Because the sample was random, it fairly represents the school.
+
+### EP-063 · Inference from sample statistics and margin of error · Easy · By hand · computed
+
+In a random sample of \(80\) students at a school, \(12\) said they walk to school. There are \(2{,}000\) students at the school. Based on the sample, about how many students at the school walk to school?
+
+- A) \(25\)
+- B) \(120\)
+- C) \(300\)
+- D) \(1{,}700\)
+
+**Answer:** C
+
+**Explanation:** The sample proportion is \(\frac{12}{80}=0.15\). Apply it to the whole school: \(0.15\times2000=300\). Because the sample was random, it fairly represents the school.
+
+### EP-064 · Inference from sample statistics and margin of error · Easy · By hand · computed
+
+In a random sample of \(250\) students at a school, \(100\) said they walk to school. There are \(3{,}000\) students at the school. Based on the sample, about how many students at the school walk to school?
+
+- A) \(12\)
+- B) \(1{,}000\)
+- C) \(1{,}200\)
+- D) \(1{,}800\)
+
+**Answer:** C
+
+**Explanation:** The sample proportion is \(\frac{100}{250}=0.4\). Apply it to the whole school: \(0.4\times3000=1{,}200\). Because the sample was random, it fairly represents the school.
+
 ## Geometry and Trigonometry
 
 ### GEO-01 · Circles · Hard · By hand · computed
@@ -4818,4 +5642,160 @@ In the \(xy\)-plane, the points \((2,-1)\) and \((8,7)\) are the endpoints of a 
 **Answer:** C
 
 **Explanation:** The center is the midpoint: \((5,3)\). The radius is half the diameter \(\sqrt{6^2+8^2}=10\), so \(r=5\) and \(r^2=25\). Then \(h+k+r^2=5+3+25=33\).
+
+### EG-011 · Lines, angles, and triangles · Easy · By hand · computed
+
+Two angles form a straight line. One angle measures \(115^\circ\). What is the measure, in degrees, of the other angle?
+
+- A) \(25\)
+- B) \(65\)
+- C) \(115\)
+- D) \(245\)
+
+**Answer:** B
+
+**Explanation:** Angles that form a straight line add to \(180^\circ\): \(180-115=65\). Subtracting \(90\) instead (as if the angles formed a right angle) is the trap.
+
+### EG-012 · Lines, angles, and triangles · Easy · By hand · computed
+
+In a triangle, two of the angles measure \(48^\circ\) and \(67^\circ\). What is the measure, in degrees, of the third angle?
+
+- A) \(65\)
+- B) \(66\)
+- C) \(115\)
+- D) \(245\)
+
+**Answer:** A
+
+**Explanation:** The angles of a triangle add to \(180^\circ\): \(180-48-67=65\).
+
+### EG-013 · Lines, angles, and triangles · Easy · By hand · computed
+
+Two lines intersect, forming vertical angles that measure \(3x^\circ\) and \(63^\circ\). What is the value of \(x\)?
+
+- A) \(21\)
+- B) \(39\)
+- C) \(60\)
+- D) \(63\)
+
+**Answer:** A
+
+**Explanation:** Vertical angles are equal: \(3x=63\), so \(x=21\).
+
+### EG-014 · Lines, angles, and triangles · Easy · By hand · computed
+
+Two angles form a straight line. One angle measures \(72^\circ\). What is the measure, in degrees, of the other angle?
+
+- A) \(18\)
+- B) \(72\)
+- C) \(108\)
+- D) \(288\)
+
+**Answer:** C
+
+**Explanation:** Angles that form a straight line add to \(180^\circ\): \(180-72=108\). Subtracting \(90\) instead (as if the angles formed a right angle) is the trap.
+
+### EG-021 · Area and volume · Easy · By hand · computed
+
+A rectangular garden is \(14\) meters long and \(9\) meters wide. What is the area of the garden, in square meters?
+
+- A) \(23\)
+- B) \(46\)
+- C) \(126\)
+- D) \(252\)
+
+**Answer:** C
+
+**Explanation:** Area of a rectangle is length times width: \(14\times9=126\). The perimeter, \(46\), is the trap. The formulas are on the reference sheet.
+
+### EG-022 · Area and volume · Easy · By hand · computed
+
+A triangle has a base of \(12\) inches and a height of \(7\) inches. What is the area of the triangle, in square inches?
+
+- A) \(19\)
+- B) \(38\)
+- C) \(42\)
+- D) \(84\)
+
+**Answer:** C
+
+**Explanation:** Area of a triangle is \(\frac12bh=\frac12(12)(7)=42\). Forgetting the \(\frac12\) gives \(84\). The formulas are on the reference sheet.
+
+### EG-023 · Area and volume · Easy · By hand · computed
+
+A rectangular box is \(5\) centimeters long, \(4\) centimeters wide, and \(6\) centimeters tall. What is the volume of the box, in cubic centimeters?
+
+- A) \(15\)
+- B) \(20\)
+- C) \(120\)
+- D) \(148\)
+
+**Answer:** C
+
+**Explanation:** Volume of a rectangular box is length \(\times\) width \(\times\) height: \(5\times4\times6=120\). The formulas are on the reference sheet.
+
+### EG-024 · Area and volume · Easy · By hand · computed
+
+A rectangular box is \(10\) centimeters long, \(3\) centimeters wide, and \(2\) centimeters tall. What is the volume of the box, in cubic centimeters?
+
+- A) \(15\)
+- B) \(30\)
+- C) \(60\)
+- D) \(112\)
+
+**Answer:** C
+
+**Explanation:** Volume of a rectangular box is length \(\times\) width \(\times\) height: \(10\times3\times2=60\). The formulas are on the reference sheet.
+
+### EG-031 · Right triangles and trigonometry · Easy · By hand · computed
+
+A right triangle has legs of length \(6\) and \(8\). What is the length of the hypotenuse?
+
+- A) \(2\)
+- B) \(10\)
+- C) \(14\)
+- D) \(100\)
+
+**Answer:** B
+
+**Explanation:** By the Pythagorean theorem, \(c^2=6^2+8^2=100\), so \(c=10\). Adding the legs, \(14\), is the trap.
+
+### EG-032 · Right triangles and trigonometry · Easy · By hand · computed
+
+A right triangle has a hypotenuse of length \(13\) and one leg of length \(5\). What is the length of the other leg?
+
+- A) \(8\)
+- B) \(12\)
+- C) \(18\)
+- D) \(144\)
+
+**Answer:** B
+
+**Explanation:** \(5^2+x^2=13^2\), so \(x^2=169-25=144\) and \(x=12\). Stopping at \(x^2=144\), or just subtracting \(13-5=8\), are the traps.
+
+### EG-033 · Right triangles and trigonometry · Easy · By hand · computed
+
+In right triangle \(ABC\), angle \(C\) is a right angle, \(AB=41\), \(BC=9\), and \(AC=40\). What is the value of \(\sin A\)?
+
+- A) \(\frac{9}{41}\)
+- B) \(\frac{9}{40}\)
+- C) \(\frac{40}{41}\)
+- D) \(\frac{40}{9}\)
+
+**Answer:** A
+
+**Explanation:** \(\sin A\) is the side opposite \(A\) over the hypotenuse. The side opposite \(A\) is \(BC=9\), and the hypotenuse is \(AB=41\): \(\sin A=\frac{9}{41}\).
+
+### EG-034 · Right triangles and trigonometry · Easy · By hand · computed
+
+In right triangle \(ABC\), angle \(C\) is a right angle, \(AB=29\), \(AC=20\), and \(BC=21\). What is the value of \(\cos A\)?
+
+- A) \(\frac{20}{29}\)
+- B) \(\frac{21}{29}\)
+- C) \(\frac{20}{21}\)
+- D) \(\frac{21}{20}\)
+
+**Answer:** A
+
+**Explanation:** \(\cos A\) is the side adjacent to \(A\) over the hypotenuse. The side adjacent to \(A\) (other than the hypotenuse) is \(AC=20\), and the hypotenuse is \(AB=29\): \(\cos A=\frac{20}{29}\).
 

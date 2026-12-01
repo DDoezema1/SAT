@@ -40,6 +40,8 @@ import bank.fam_adv  # noqa: F401
 import bank.fam_psd  # noqa: F401
 import bank.fam_geo  # noqa: F401
 import bank.fam_official  # noqa: F401
+import bank.fam_easy  # noqa: F401  (Easy level, for the PSAT/NMSQT)
+import bank.psat  # noqa: F401  (tag the topics the PSAT/NMSQT leaves out; must come last)
 import bank.desmos_alt  # noqa: F401
 
 DOMAIN_NAMES = {"ALG": "Algebra", "ADV": "Advanced Math",
@@ -100,7 +102,7 @@ for q in QUESTIONS:
         continue
     if q["skill"] not in SKILLS[q["domain"]]:
         err(q, f"skill '{q['skill']}' not in domain {q['domain']}")
-    if q["diff"] not in (1, 2, 3):
+    if q["diff"] not in (0, 1, 2, 3):
         err(q, "diff must be 1, 2, or 3")
     if not isinstance(q["desmos"], bool):
         err(q, "desmos flag must be bool")
@@ -197,7 +199,7 @@ for q in QUESTIONS:
 out = []
 for q in QUESTIONS:
     out.append({k: q[k] for k in ("id", "domain", "skill", "diff", "desmos", "type", "stem", "answer", "explain", "tip", "verified", "ordered")}
-               | ({"choices": q["choices"]} if q["type"] == "mc" else {}))
+               | ({"choices": q["choices"]} if q["type"] == "mc" else {}) | ({"satOnly": True} if q.get("satOnly") else {}))
 
 os.makedirs(os.path.join(ROOT, "app", "js"), exist_ok=True)
 with open(os.path.join(ROOT, "app", "js", "questions.js"), "w") as f:
@@ -213,7 +215,7 @@ with open(os.path.join(ROOT, "app", "js", "questions.js"), "w") as f:
 
 # Human-readable answer key for parent review.
 os.makedirs(os.path.join(ROOT, "review"), exist_ok=True)
-DIFF = {1: "Medium", 2: "Hard", 3: "Very hard"}
+DIFF = {0: "Easy", 1: "Medium", 2: "Hard", 3: "Very hard"}
 with open(os.path.join(ROOT, "review", "answer-key.md"), "w") as f:
     f.write("# Answer key (generated)\n\n")
     f.write("Every question below passed the automated checks in `tools/build_bank.py`. "
@@ -235,13 +237,14 @@ with open(os.path.join(ROOT, "review", "answer-key.md"), "w") as f:
 
 counts = {}
 for q in QUESTIONS:
-    counts.setdefault(q["domain"], [0, 0, 0, 0])
-    counts[q["domain"]][q["diff"]] += 1
+    counts.setdefault(q["domain"], [0, 0, 0, 0, 0])
+    counts[q["domain"]][q["diff"] + 1] += 1
     counts[q["domain"]][0] += 1
 print(f"OK: {len(QUESTIONS)} questions verified "
       f"({sum(q['verified'] == 'computed' for q in QUESTIONS)} computed, "
       f"{sum(q['verified'] == 'reasoning' for q in QUESTIONS)} reasoning-only).")
-for d, (n, d1, d2, d3) in counts.items():
-    print(f"  {d}: {n:3d}  medium={d1} hard={d2} very-hard={d3}")
+for d, (n, d0, d1, d2, d3) in counts.items():
+    print(f"  {d}: {n:3d}  easy={d0} medium={d1} hard={d2} very-hard={d3}")
+print(f"  SAT-only (not on the PSAT/NMSQT): {sum(bool(q.get('satOnly')) for q in QUESTIONS)}")
 print(f"  Desmos-route: {sum(q['desmos'] for q in QUESTIONS)}, by-hand: {sum(not q['desmos'] for q in QUESTIONS)}")
 print(f"  Student-produced: {sum(q['type'] == 'spr' for q in QUESTIONS)}, multiple choice: {sum(q['type'] == 'mc' for q in QUESTIONS)}")
