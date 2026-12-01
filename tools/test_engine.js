@@ -260,6 +260,34 @@ test("timed sets: 11 and 22 questions, scaled blueprint, top-band mix for a top-
   assert(alg.length === 11 && alg.every((q) => q.domain === "ALG"));
 });
 
+test("PSAT/NMSQT: 160-760 scale, Selection Index, and slightly easier full sections", () => {
+  const mean = (qs) => qs.reduce((a, q) => a + q.diff, 0) / qs.length;
+  const sections = (kind) => {
+    E.setTest(kind);
+    const out = [];
+    for (let seed = 1; seed <= 10; seed++) out.push(...E.buildModule(strong(), Q, "m1", new Set(), rng(seed)), ...E.buildModule(strong(), Q, "m2hard", new Set(), rng(seed + 50)));
+    return out;
+  };
+  const sat = sections("sat"), psat = sections("psat");
+  assert(mean(psat) < mean(sat) - 0.15, `PSAT sections are easier: ${mean(psat).toFixed(2)} vs ${mean(sat).toFixed(2)}`);
+  E.setTest("psat");
+  assert.strictEqual(E.TEST_NAME, "PSAT/NMSQT");
+  assert.strictEqual(E.thetaToScore(5), 760);
+  assert.strictEqual(E.thetaToScore(-5), 160);
+  const allRight = Array.from({ length: 44 }, () => ({ diff: 3, correct: true }));
+  assert.strictEqual(E.estimateScore(allRight).score, 760);
+  assert.strictEqual(E.estimateScore(allRight.map((r) => ({ diff: 1, correct: false }))).low, 160);
+  assert.strictEqual(E.selectionIndex(760, 760), 228);
+  assert.strictEqual(E.selectionIndex(160, 160), 48);
+  assert.strictEqual(E.selectionIndex(700, 650), 205);
+  // a mid-range student scores the same on both tests (one vertical scale)
+  const mid = Array.from({ length: 44 }, (_, i) => ({ diff: 2, correct: i % 2 === 0 }));
+  const p = E.estimateScore(mid).score;
+  E.setTest("sat");
+  assert.strictEqual(E.estimateScore(mid).score, p);
+  assert.strictEqual(E.estimateScore(allRight).score, 800);
+});
+
 test("modules are about 25% student-produced response, like the real test", () => {
   for (let seed = 1; seed <= 20; seed++) {
     const st = strong();

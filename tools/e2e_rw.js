@@ -48,6 +48,7 @@ const server = http.createServer((req, res) => {
   await page.waitForSelector(".welcome");
   assert.strictEqual(await page.locator("#profSel").count(), 0);
   await page.fill("#nsName", "Test Student");
+  await page.selectOption("#nsTest", "sat");
   await page.fill("#nsMath", "750");
   await page.fill("#nsRW", "690");
   await page.click("#nsAdd");
@@ -151,7 +152,7 @@ const server = http.createServer((req, res) => {
   for (let i = 0; i < 27; i++) { await answer(i % 3 !== 0); await page.click("#nextBtn"); }
   await page.click("#nextBtn");
   await page.waitForSelector(".bigscore");
-  assert.match(await page.textContent(".scorecard"), /Estimated Reading & Writing score[\s\S]*Module 1: 20\/27[\s\S]*harder/);
+  assert.match(await page.textContent(".scorecard"), /Estimated SAT Reading & Writing score[\s\S]*Module 1: 20\/27[\s\S]*harder/);
   await shot("rw-06b-full-results");
 
   // ------------------------------------------------ combined summary from the R&W page
@@ -215,7 +216,7 @@ const server = http.createServer((req, res) => {
   await module(22, (i) => i % 2 === 0);
   await page.waitForSelector(".testtotal");
   const tot = await page.textContent(".testtotal");
-  const m = tot.match(/Full-length test total(\d{3,4})[\s\S]*Reading & Writing: (\d{3})[\s\S]*Math: (\d{3})/);
+  const m = tot.match(/Full-length SAT total(\d{3,4})[\s\S]*Reading & Writing: (\d{3})[\s\S]*Math: (\d{3})/);
   assert(m && +m[1] === +m[2] + +m[3], "total = R&W + Math: " + tot);
   await shot("rw-10-test-total");
   await page.click("#homeBtn");

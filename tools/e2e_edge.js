@@ -47,6 +47,7 @@ const MATH = "satMathPractice.v1";
   await page.goto(url);
   await page.waitForSelector(".welcome");
   await page.fill("#nsName", "Student A");
+  await page.selectOption("#nsTest", "sat");
   await page.fill("#nsMath", "750");
   await page.fill("#nsRW", "690");
   await page.click("#nsAdd");
@@ -167,6 +168,49 @@ const MATH = "satMathPractice.v1";
   assert.strictEqual(after2.sessions.length, nBefore + 2, "both tabs' sessions are saved");
   await tab2.close();
   await page.click("#homeBtn");
+
+  // ---------------------------------------------------------------- a PSAT student
+  step("PSAT/NMSQT student: PSAT labels, a full-length test on the 320-1520 scale, and the Selection Index");
+  await page.selectOption("#profSel", "__new");
+  await page.fill("#nsName", "Student C");
+  assert.strictEqual(await page.inputValue("#nsTest"), "psat", "PSAT/NMSQT is the default");
+  await page.fill("#nsMath", "600");
+  await page.fill("#nsRW", "620");
+  await page.click("#nsAdd");
+  await page.waitForSelector("#ftBtn");
+  assert.match(await page.textContent("h1"), /PSAT Math Practice/);
+  assert.match(await page.textContent("body"), /The whole PSAT\/NMSQT in one sitting/);
+  await page.click("#ftBtn");
+  await page.waitForURL(/english\.html/);
+  await page.waitForSelector("#test");
+  await expire(); await page.waitForSelector(".between", { timeout: 5000 });
+  await page.click("#beginM2"); await page.waitForSelector("#test");
+  await expire(); await page.waitForSelector("#toMath", { timeout: 5000 });
+  assert.match(await page.textContent(".scorecard"), /Estimated PSAT Reading & Writing score/);
+  await page.click("#toMath");
+  await page.waitForURL(/index\.html|\/$/);
+  await page.waitForSelector("#test");
+  assert.match((await S()).title, /Full-Length PSAT: Math/);
+  await expire(); await page.waitForSelector(".between", { timeout: 5000 });
+  await page.click("#beginM2"); await page.waitForSelector("#test");
+  await expire(); await page.waitForSelector(".testtotal", { timeout: 5000 });
+  const pt = (await stored("satProfiles.v1")).list.find((x) => x.name === "Student C").tests[0];
+  assert.strictEqual(pt.test, "psat");
+  assert(pt.rw.score >= 160 && pt.rw.score <= 760 && pt.math.score >= 160 && pt.math.score <= 760);
+  assert.strictEqual(pt.si, (2 * pt.rw.score + pt.math.score) / 10);
+  assert.match(await page.textContent(".testtotal"), new RegExp(`Full-length PSAT/NMSQT total[\\s\\S]*National Merit Selection Index: ${pt.si}`));
+  await page.click("#homeBtn");
+  // the parent area switches a student between the tests
+  await page.click("#parentBtn");
+  await page.waitForSelector("#testSet");
+  assert.strictEqual(await page.inputValue("#testSet"), "psat");
+  assert.match(await page.textContent(".cards"), /Estimated National Merit Selection Index from current levels: \d{2,3}/);
+  await page.selectOption("#testSet", "sat");
+  await page.click("#saveSet");
+  await page.click("#homeBtn");
+  assert.match(await page.textContent("h1"), /^SAT Math Practice/);
+  await page.selectOption("#profSel", "p1");
+  await page.waitForSelector("#fullBtn");
 
   // ---------------------------------------------------------------- storage
   step("storage: size of a heavy user's history, then a full browser storage");
