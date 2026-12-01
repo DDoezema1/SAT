@@ -828,7 +828,8 @@ var BANK = {"subject": "math",
    "\\(x\\)",
    "\\(x^{\\frac{5}{6}}\\)",
    "\\(x^{\\frac{6}{13}}\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "ADV-25",
@@ -1372,7 +1373,8 @@ var BANK = {"subject": "math",
   "explain": "Complete the square: \\((x+5)^2-25+(y-3)^2-9=k\\), so \\((x+5)^2+(y-3)^2=k+34\\). The radius is 7, so \\(k+34=49\\) and \\(k=15\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "GEO-02",
@@ -1392,7 +1394,8 @@ var BANK = {"subject": "math",
    "\\(17\\)",
    "\\(\\sqrt{34}\\)",
    "\\(2\\sqrt{17}\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "GEO-03",
@@ -1412,7 +1415,8 @@ var BANK = {"subject": "math",
    "\\(15\\pi\\)",
    "\\(30\\pi\\)",
    "\\(60\\pi\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "GEO-04",
@@ -1432,7 +1436,8 @@ var BANK = {"subject": "math",
    "\\(6\\)",
    "\\(8\\)",
    "\\(2\\sqrt{34}\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "GEO-05",
@@ -1446,7 +1451,8 @@ var BANK = {"subject": "math",
   "explain": "The center is \\((2,-1)\\). The radius to \\((5,3)\\) has slope \\(\\frac{3-(-1)}{5-2}=\\frac43\\). A tangent line is perpendicular to the radius at the point of tangency, so its slope is \\(-\\frac34\\).",
   "tip": "Graph the circle and type \\(y-3=m(x-5)\\) with a slider for \\(m\\). Adjust \\(m\\) until the line just touches the circle: \\(m=-0.75\\).",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "GEO-06",
@@ -1474,7 +1480,8 @@ var BANK = {"subject": "math",
   "explain": "For acute angles, \\(\\sin a^\\circ=\\cos b^\\circ\\) exactly when the angles are complementary: \\(a+b=90\\). So \\(x+(3x-10)=90\\). So \\(4x=100\\) and \\(x=25\\).",
   "tip": "In <b>degree</b> mode (wrench icon), graph \\(y=\\sin(x)\\) and \\(y=\\cos(3x-10)\\). The intersection with both angles acute is at \\(x=25\\).",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "GEO-08",
@@ -1624,7 +1631,8 @@ var BANK = {"subject": "math",
    "\\(12\\)",
    "\\(24\\)",
    "\\(48\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "GEO-17",
@@ -1644,7 +1652,8 @@ var BANK = {"subject": "math",
    "\\(7\\pi\\)",
    "\\(14\\pi\\)",
    "\\(35\\pi\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "GEO-18",
@@ -1752,7 +1761,8 @@ var BANK = {"subject": "math",
    "\\(5\\sqrt2\\)",
    "\\(7\\sqrt2\\)",
    "\\(14\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "ADV-31",
@@ -1860,7 +1870,8 @@ var BANK = {"subject": "math",
    "\\(-1\\)",
    "\\(2\\)",
    "\\(4\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "ALG-25",
@@ -1954,7 +1965,8 @@ var BANK = {"subject": "math",
    "\\(-\\dfrac35\\)",
    "\\(\\dfrac35\\)",
    "\\(\\dfrac45\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "GEO-26",
@@ -2068,7 +2080,8 @@ var BANK = {"subject": "math",
   "explain": "The points \\((8,0)\\), \\((0,0)\\), and \\((0,6)\\) form a right angle at the origin. An inscribed right angle intercepts a semicircle, so the segment from \\((8,0)\\) to \\((0,6)\\) is a diameter. Its length is \\(\\sqrt{64+36}=10\\), so the radius is 5.",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "ALG-27",
@@ -2684,7 +2697,8 @@ var BANK = {"subject": "math",
   "explain": "The radius to a point of tangency is perpendicular to the tangent line, so \\(r\\) is the distance from \\((4,3)\\) to the line \\(3x+4y-8=0\\): \\(\\frac{|3(4)+4(3)-8|}{\\sqrt{3^2+4^2}}=\\frac{16}{5}=3.2\\).",
   "tip": "Graph \\((x-4)^2+(y-3)^2=r^2\\) with a slider for \\(r\\), plus the line. Increase \\(r\\) until the circle just touches the line: \\(r=3.2\\).",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "TOP-13",
@@ -2718,7 +2732,8 @@ var BANK = {"subject": "math",
   "explain": "Subtract the equations: \\(x^2-(x-6)^2=12\\), so \\(12x-36=12\\) and \\(x=4\\). Then \\(y^2=25-16=9\\), so the points are \\((4,3)\\) and \\((4,-3)\\), which are 6 apart.",
   "tip": "Graph both circles and click the two intersections: \\((4,3)\\) and \\((4,-3)\\). They're 6 apart vertically.",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "TOP-22",
@@ -2812,7 +2827,8 @@ var BANK = {"subject": "math",
    "\\((x-2)^2+(y+1)^2=25\\)",
    "\\((x+2)^2+(y-1)^2=5\\)",
    "\\((x-2)^2+(y+1)^2=5\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FIG-05",
@@ -3140,7 +3156,8 @@ var BANK = {"subject": "math",
    "\\((19,14)\\)",
    "\\((12,21)\\)",
    "\\((-5,4)\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "HM-12",
@@ -3698,7 +3715,8 @@ var BANK = {"subject": "math",
    "\\(18\\)",
    "\\(81\\)",
    "\\(324\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "MM-32",
@@ -3738,7 +3756,8 @@ var BANK = {"subject": "math",
    "\\(\\dfrac{15}{17}\\)",
    "\\(\\dfrac{8}{15}\\)",
    "\\(\\dfrac{17}{8}\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "MM-34",
@@ -3752,7 +3771,8 @@ var BANK = {"subject": "math",
   "explain": "Complete the square for each variable: \\((x^2-10x+25)+(y^2+4y+4)=7+25+4\\), so \\((x-5)^2+(y+2)^2=36\\). The radius is \\(\\sqrt{36}=6\\). Answering 36 (\\(r^2\\)) or forgetting to add 25 and 4 to the right side are the common mistakes.",
   "tip": "Type the equation exactly as given, then add the line <code>y=-2</code> through the middle of the circle and click where it crosses the circle: \\((-1,-2)\\) and \\((11,-2)\\). The diameter is 12, so the radius is 6.",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "MM-35",
@@ -3786,7 +3806,8 @@ var BANK = {"subject": "math",
   "explain": "A sector is the same fraction of the circle for both its area and its arc: \\(\\frac{24\\pi}{\\pi r^2}=\\frac{4\\pi}{2\\pi r}\\). Simplify: \\(\\frac{24}{r^2}=\\frac{2}{r}\\), so \\(24=2r\\) and \\(r=12\\). (Equivalently, sector area \\(=\\frac12\\times r\\times\\text{arc length}\\).) Check: the full circle has area \\(144\\pi\\) and circumference \\(24\\pi\\), and \\(\\frac{24\\pi}{144\\pi}=\\frac{4\\pi}{24\\pi}=\\frac16\\). ✓",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "MM-37",
@@ -5184,7 +5205,8 @@ var BANK = {"subject": "math",
    "\\(x^{\\frac{1}{2}}\\)",
    "\\(x^{\\frac{3}{2}}\\)",
    "\\(x^{\\frac{4}{5}}\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FD-072",
@@ -5204,7 +5226,8 @@ var BANK = {"subject": "math",
    "\\(16x^4\\)",
    "\\(\\frac{16}{3}x^4\\)",
    "\\(4x^9\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FD-073",
@@ -5224,7 +5247,8 @@ var BANK = {"subject": "math",
    "\\(x^{\\frac{2}{3}}\\)",
    "\\(\\dfrac{1}{x}\\)",
    "\\(x^{\\frac{4}{3}}\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FD-081",
@@ -6232,7 +6256,8 @@ var BANK = {"subject": "math",
    "\\(6\\)",
    "\\(12\\)",
    "\\(36\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-012",
@@ -6252,7 +6277,8 @@ var BANK = {"subject": "math",
    "\\(4\\)",
    "\\(8\\)",
    "\\(16\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-013",
@@ -6272,7 +6298,8 @@ var BANK = {"subject": "math",
    "\\(-1\\)",
    "\\(1\\)",
    "\\(5\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-014",
@@ -6292,7 +6319,8 @@ var BANK = {"subject": "math",
    "\\(6\\)",
    "\\(9\\)",
    "\\(81\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-021",
@@ -6312,7 +6340,8 @@ var BANK = {"subject": "math",
    "\\(4\\)",
    "\\(8\\)",
    "\\(18\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-022",
@@ -6332,7 +6361,8 @@ var BANK = {"subject": "math",
    "\\(60\\)",
    "\\(120\\)",
    "\\(144\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-023",
@@ -6352,7 +6382,8 @@ var BANK = {"subject": "math",
    "\\(45\\)",
    "\\(90\\)",
    "\\(180\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-024",
@@ -6372,7 +6403,8 @@ var BANK = {"subject": "math",
    "\\(75\\)",
    "\\(150\\)",
    "\\(300\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-031",
@@ -6912,7 +6944,8 @@ var BANK = {"subject": "math",
    "\\(34\\)",
    "\\(68\\)",
    "\\(112\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-102",
@@ -6932,7 +6965,8 @@ var BANK = {"subject": "math",
    "\\(70\\)",
    "\\(110\\)",
    "\\(220\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-103",
@@ -6952,7 +6986,8 @@ var BANK = {"subject": "math",
    "\\(55\\)",
    "\\(90\\)",
    "\\(145\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-104",
@@ -6972,7 +7007,8 @@ var BANK = {"subject": "math",
    "\\(5\\)",
    "\\(10\\)",
    "\\(25\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-111",
@@ -6986,7 +7022,8 @@ var BANK = {"subject": "math",
   "explain": "\\(\\pi\\) radians is \\(180^\\circ\\), so multiply by \\(\\frac{180}{\\pi}\\): \\(\\frac{5\\pi}{6}\\times\\frac{180}{\\pi}=150^\\circ\\).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "FG-112",
@@ -7000,7 +7037,8 @@ var BANK = {"subject": "math",
   "explain": "Multiply by \\(\\frac{\\pi}{180}\\): \\(135\\times\\frac{\\pi}{180}=\\frac34\\pi\\), so \\(k=\\frac34\\) (enter 3/4 or .75).",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "FG-113",
@@ -7014,7 +7052,8 @@ var BANK = {"subject": "math",
   "explain": "\\(\\frac{\\pi}{6}\\) is \\(30^\\circ\\) and \\(\\frac{\\pi}{3}\\) is \\(60^\\circ\\). \\(\\sin30^\\circ=\\frac12\\) and \\(\\cos60^\\circ=\\frac12\\), so the sum is 1. (A calculator in degree mode gives the wrong answer here; check the mode.)",
   "tip": "",
   "verified": "computed",
-  "ordered": false
+  "ordered": false,
+  "satOnly": true
  },
  {
   "id": "FG-121",
@@ -7094,7 +7133,8 @@ var BANK = {"subject": "math",
    "\\(15\\)",
    "\\(21\\)",
    "\\(225\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-132",
@@ -7114,7 +7154,8 @@ var BANK = {"subject": "math",
    "\\(24\\)",
    "\\(28\\)",
    "\\(36\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-133",
@@ -7134,7 +7175,8 @@ var BANK = {"subject": "math",
    "\\(\\frac{7}{4}\\)",
    "\\(4\\)",
    "\\(\\frac{25}{4}\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-151",
@@ -7154,7 +7196,8 @@ var BANK = {"subject": "math",
    "\\(25\\)",
    "\\(50\\)",
    "\\(100\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-152",
@@ -7174,7 +7217,8 @@ var BANK = {"subject": "math",
    "\\(10\\)",
    "\\(20\\)",
    "\\(100\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FG-153",
@@ -7194,7 +7238,8 @@ var BANK = {"subject": "math",
    "\\(17\\)",
    "\\(33\\)",
    "\\(108\\)"
-  ]
+  ],
+  "satOnly": true
  },
  {
   "id": "FA-151",
@@ -7708,6 +7753,1534 @@ var BANK = {"subject": "math",
    "Increasing linear",
    "Decreasing exponential",
    "Decreasing linear"
+  ]
+ },
+ {
+  "id": "EA-011",
+  "domain": "ALG",
+  "skill": "Linear equations in one variable",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "\\[7x+25=88\\]What value of \\(x\\) is the solution to the given equation?",
+  "answer": "B",
+  "explain": "Subtract \\(25\\) from both sides: \\(7x=63\\). Then divide by \\(7\\): \\(x=9\\). Adding \\(25\\) instead gives \\(16.142857142857142\\), a common slip.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(-\\frac{87}{7}\\)",
+   "\\(9\\)",
+   "\\(\\frac{113}{7}\\)",
+   "\\(63\\)"
+  ]
+ },
+ {
+  "id": "EA-012",
+  "domain": "ALG",
+  "skill": "Linear equations in one variable",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "\\[4x-15=33\\]What value of \\(x\\) is the solution to the given equation?",
+  "answer": "B",
+  "explain": "Add \\(15\\) to both sides: \\(4x=48\\). Then divide by \\(4\\): \\(x=12\\). Subtracting \\(15\\) instead gives \\(4.5\\), a common slip.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(4.5\\)",
+   "\\(12\\)",
+   "\\(23.25\\)",
+   "\\(48\\)"
+  ]
+ },
+ {
+  "id": "EA-013",
+  "domain": "ALG",
+  "skill": "Linear equations in one variable",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "\\[9x+12=-24\\]What value of \\(x\\) is the solution to the given equation?",
+  "answer": "C",
+  "explain": "Subtract \\(12\\) from both sides: \\(9x=-36\\). Then divide by \\(9\\): \\(x=-4\\). Adding \\(12\\) instead gives \\(-1.3333333333333333\\), a common slip.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(-36\\)",
+   "\\(-\\frac{44}{3}\\)",
+   "\\(-4\\)",
+   "\\(-\\frac{4}{3}\\)"
+  ]
+ },
+ {
+  "id": "EA-014",
+  "domain": "ALG",
+  "skill": "Linear equations in one variable",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "\\[4x+2.5=18.5\\]What value of \\(x\\) is the solution to the given equation?",
+  "answer": "B",
+  "explain": "Subtract \\(2.5\\) from both sides: \\(4x=16\\). Then divide by \\(4\\): \\(x=4\\). Adding \\(2.5\\) instead gives \\(5.25\\), a common slip.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(2.125\\)",
+   "\\(4\\)",
+   "\\(5.25\\)",
+   "\\(16\\)"
+  ]
+ },
+ {
+  "id": "EA-021",
+  "domain": "ALG",
+  "skill": "Linear equations in one variable",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A gym charges a one-time fee of \\$40 plus \\$25 per month. Which equation gives the total cost \\(C\\), in dollars, of a membership for \\(m\\) months?",
+  "answer": "A",
+  "explain": "The \\$25 is charged once for each unit of \\(m\\), so it multiplies \\(m\\); the \\$40 is added once. That gives \\(C=25m+40\\). Swapping the two numbers puts the one-time amount on \\(m\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(C=25m+40\\)",
+   "\\(C=40m+25\\)",
+   "\\(C=65m\\)",
+   "\\(C=25m-40\\)"
+  ]
+ },
+ {
+  "id": "EA-022",
+  "domain": "ALG",
+  "skill": "Linear equations in one variable",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A plumber charges \\$65 for a visit plus \\$48 for each hour of work. Which equation gives the total charge \\(C\\), in dollars, for a job that takes \\(h\\) hours?",
+  "answer": "A",
+  "explain": "The \\$48 is charged once for each unit of \\(h\\), so it multiplies \\(h\\); the \\$65 is added once. That gives \\(C=48h+65\\). Swapping the two numbers puts the one-time amount on \\(h\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(C=48h+65\\)",
+   "\\(C=65h+48\\)",
+   "\\(C=113h\\)",
+   "\\(C=48h-65\\)"
+  ]
+ },
+ {
+  "id": "EA-023",
+  "domain": "ALG",
+  "skill": "Linear equations in one variable",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A bike rental costs \\$12 plus \\$7 per hour. Which equation gives the total cost \\(C\\), in dollars, of renting a bike for \\(h\\) hours?",
+  "answer": "A",
+  "explain": "The \\$7 is charged once for each unit of \\(h\\), so it multiplies \\(h\\); the \\$12 is added once. That gives \\(C=7h+12\\). Swapping the two numbers puts the one-time amount on \\(h\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(C=7h+12\\)",
+   "\\(C=12h+7\\)",
+   "\\(C=19h\\)",
+   "\\(C=7h-12\\)"
+  ]
+ },
+ {
+  "id": "EA-024",
+  "domain": "ALG",
+  "skill": "Linear equations in one variable",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A school club has \\$150 in its account and adds \\$20 each week. Which equation gives the amount \\(A\\), in dollars, in the account after \\(w\\) weeks?",
+  "answer": "A",
+  "explain": "The \\$20 is charged once for each unit of \\(w\\), so it multiplies \\(w\\); the \\$150 is added once. That gives \\(A=20w+150\\). Swapping the two numbers puts the one-time amount on \\(w\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(A=20w+150\\)",
+   "\\(A=150w+20\\)",
+   "\\(A=170w\\)",
+   "\\(A=20w-150\\)"
+  ]
+ },
+ {
+  "id": "EA-031",
+  "domain": "ALG",
+  "skill": "Linear functions",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "\\[y=3x-7\\]What is the \\(y\\)-intercept of the graph of this equation in the \\(xy\\)-plane?",
+  "answer": "A",
+  "explain": "In \\(y=mx+b\\), the \\(y\\)-intercept is \\((0,b)\\). Here \\(b=-7\\), so the \\(y\\)-intercept is \\((0,-7)\\). The slope is \\(3\\), not part of the intercept.",
+  "tip": "Graph <code>y=3x-7</code> and click where it crosses the \\(y\\)-axis.",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\((0,-7)\\)",
+   "\\((0,3)\\)",
+   "\\((-7,0)\\)",
+   "\\((3,0)\\)"
+  ]
+ },
+ {
+  "id": "EA-032",
+  "domain": "ALG",
+  "skill": "Linear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "\\[y=-2x+9\\]What is the slope of the graph of this equation in the \\(xy\\)-plane?",
+  "answer": "A",
+  "explain": "In \\(y=mx+b\\), the slope is the coefficient of \\(x\\): \\(-2\\). The constant \\(9\\) is the \\(y\\)-intercept.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(-2\\)",
+   "\\(9\\)",
+   "\\(2\\)",
+   "\\(7\\)"
+  ]
+ },
+ {
+  "id": "EA-033",
+  "domain": "ALG",
+  "skill": "Linear functions",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "\\[y=\\frac{1}{2}x+4\\]What is the \\(y\\)-intercept of the graph of this equation in the \\(xy\\)-plane?",
+  "answer": "A",
+  "explain": "In \\(y=mx+b\\), the \\(y\\)-intercept is \\((0,b)\\). Here \\(b=4\\), so the \\(y\\)-intercept is \\((0,4)\\). The slope is \\(\\frac{1}{2}\\), not part of the intercept.",
+  "tip": "Graph <code>y=1/2x+4</code> and click where it crosses the \\(y\\)-axis.",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\((0,4)\\)",
+   "\\((0,\\frac{1}{2})\\)",
+   "\\((4,0)\\)",
+   "\\((\\frac{1}{2},0)\\)"
+  ]
+ },
+ {
+  "id": "EA-034",
+  "domain": "ALG",
+  "skill": "Linear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "\\[y=5x+1\\]What is the slope of the graph of this equation in the \\(xy\\)-plane?",
+  "answer": "A",
+  "explain": "In \\(y=mx+b\\), the slope is the coefficient of \\(x\\): \\(5\\). The constant \\(1\\) is the \\(y\\)-intercept.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(5\\)",
+   "\\(1\\)",
+   "\\(-5\\)",
+   "\\(6\\)"
+  ]
+ },
+ {
+  "id": "EA-041",
+  "domain": "ALG",
+  "skill": "Linear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "spr",
+  "stem": "The function \\(f\\) is defined by \\(f(x)=4x-9\\). What is the value of \\(f(5)\\)?",
+  "answer": "11",
+  "explain": "Substitute \\(x=5\\): \\(f(5)=4(5)-9=11\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "EA-042",
+  "domain": "ALG",
+  "skill": "Linear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "spr",
+  "stem": "The function \\(f\\) is defined by \\(f(x)=-3x+20\\). What is the value of \\(f(6)\\)?",
+  "answer": "2",
+  "explain": "Substitute \\(x=6\\): \\(f(6)=-3(6)+20=2\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "EA-043",
+  "domain": "ALG",
+  "skill": "Linear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "spr",
+  "stem": "The function \\(f\\) is defined by \\(f(x)=\\frac{1}{2}x+7\\). What is the value of \\(f(10)\\)?",
+  "answer": "12",
+  "explain": "Substitute \\(x=10\\): \\(f(10)=\\frac{1}{2}(10)+7=12\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "EA-044",
+  "domain": "ALG",
+  "skill": "Linear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "spr",
+  "stem": "The function \\(f\\) is defined by \\(f(x)=6x\\). What is the value of \\(f(-4)\\)?",
+  "answer": "-24",
+  "explain": "Substitute \\(x=-4\\): \\(f(-4)=6(-4)+0=-24\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "EA-051",
+  "domain": "ALG",
+  "skill": "Linear equations in two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "spr",
+  "stem": "\\[2a+3b=30\\]In the given equation, if \\(a=6\\), what is the value of \\(b\\)?",
+  "answer": "6",
+  "explain": "Substitute \\(a=6\\): \\(12+3b=30\\), so \\(3b=18\\) and \\(b=6\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "EA-052",
+  "domain": "ALG",
+  "skill": "Linear equations in two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "spr",
+  "stem": "\\[5a+2b=41\\]In the given equation, if \\(a=7\\), what is the value of \\(b\\)?",
+  "answer": "3",
+  "explain": "Substitute \\(a=7\\): \\(35+2b=41\\), so \\(2b=6\\) and \\(b=3\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "EA-053",
+  "domain": "ALG",
+  "skill": "Linear equations in two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "spr",
+  "stem": "\\[4a+5b=60\\]In the given equation, if \\(a=10\\), what is the value of \\(b\\)?",
+  "answer": "4",
+  "explain": "Substitute \\(a=10\\): \\(40+5b=60\\), so \\(5b=20\\) and \\(b=4\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "EA-054",
+  "domain": "ALG",
+  "skill": "Linear equations in two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "spr",
+  "stem": "\\[3a+8b=50\\]In the given equation, if \\(a=6\\), what is the value of \\(b\\)?",
+  "answer": "4",
+  "explain": "Substitute \\(a=6\\): \\(18+8b=50\\), so \\(8b=32\\) and \\(b=4\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "EA-061",
+  "domain": "ALG",
+  "skill": "Systems of two linear equations in two variables",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "\\[x=4\\]\\[y=2x-3\\]The solution to the given system of equations is \\((x,y)\\). What is the value of \\(y\\)?",
+  "answer": "C",
+  "explain": "The first equation gives \\(x=4\\). Substitute it into the second: \\(y=2(4)-3=5\\).",
+  "tip": "Graph <code>x=4</code> and <code>y=2x-3</code> and click the intersection.",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(-1\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(11\\)"
+  ]
+ },
+ {
+  "id": "EA-062",
+  "domain": "ALG",
+  "skill": "Systems of two linear equations in two variables",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "\\[x=-2\\]\\[y=3x+10\\]The solution to the given system of equations is \\((x,y)\\). What is the value of \\(y\\)?",
+  "answer": "C",
+  "explain": "The first equation gives \\(x=-2\\). Substitute it into the second: \\(y=3(-2)+10=4\\).",
+  "tip": "Graph <code>x=-2</code> and <code>y=3x+10</code> and click the intersection.",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(-16\\)",
+   "\\(-2\\)",
+   "\\(4\\)",
+   "\\(13\\)"
+  ]
+ },
+ {
+  "id": "EA-063",
+  "domain": "ALG",
+  "skill": "Systems of two linear equations in two variables",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "\\[x=5\\]\\[y=-x+9\\]The solution to the given system of equations is \\((x,y)\\). What is the value of \\(y\\)?",
+  "answer": "B",
+  "explain": "The first equation gives \\(x=5\\). Substitute it into the second: \\(y=-1(5)+9=4\\).",
+  "tip": "Graph <code>x=5</code> and <code>y=-1x+9</code> and click the intersection.",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(-14\\)",
+   "\\(4\\)",
+   "\\(5\\)",
+   "\\(8\\)"
+  ]
+ },
+ {
+  "id": "EA-064",
+  "domain": "ALG",
+  "skill": "Systems of two linear equations in two variables",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "\\[x=3\\]\\[y=4x-5\\]The solution to the given system of equations is \\((x,y)\\). What is the value of \\(y\\)?",
+  "answer": "C",
+  "explain": "The first equation gives \\(x=3\\). Substitute it into the second: \\(y=4(3)-5=7\\).",
+  "tip": "Graph <code>x=3</code> and <code>y=4x-5</code> and click the intersection.",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(-1\\)",
+   "\\(3\\)",
+   "\\(7\\)",
+   "\\(17\\)"
+  ]
+ },
+ {
+  "id": "EA-071",
+  "domain": "ALG",
+  "skill": "Linear inequalities in one or two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A student needs at least 40 volunteer hours to graduate. She has already completed 26 hours. What is the minimum number of additional hours she must complete?",
+  "answer": "A",
+  "explain": "The total must satisfy \\(26+n\\ge40\\), so \\(n\\ge40-26=14\\). The minimum is \\(14\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(14\\)",
+   "\\(26\\)",
+   "\\(40\\)",
+   "\\(66\\)"
+  ]
+ },
+ {
+  "id": "EA-072",
+  "domain": "ALG",
+  "skill": "Linear inequalities in one or two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A food drive aims to collect at least 500 cans. So far, 315 cans have been collected. What is the minimum number of additional cans needed to reach the goal?",
+  "answer": "A",
+  "explain": "The total must satisfy \\(315+n\\ge500\\), so \\(n\\ge500-315=185\\). The minimum is \\(185\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(185\\)",
+   "\\(315\\)",
+   "\\(500\\)",
+   "\\(815\\)"
+  ]
+ },
+ {
+  "id": "EA-073",
+  "domain": "ALG",
+  "skill": "Linear inequalities in one or two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "To qualify for a race, a runner must log at least 120 miles of training. The runner has logged 87 miles. What is the minimum number of additional miles needed?",
+  "answer": "A",
+  "explain": "The total must satisfy \\(87+n\\ge120\\), so \\(n\\ge120-87=33\\). The minimum is \\(33\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(33\\)",
+   "\\(87\\)",
+   "\\(120\\)",
+   "\\(207\\)"
+  ]
+ },
+ {
+  "id": "EA-074",
+  "domain": "ALG",
+  "skill": "Linear inequalities in one or two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A library wants at least 75 people at its reading event. 48 people have signed up. What is the minimum number of additional people needed?",
+  "answer": "A",
+  "explain": "The total must satisfy \\(48+n\\ge75\\), so \\(n\\ge75-48=27\\). The minimum is \\(27\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(27\\)",
+   "\\(48\\)",
+   "\\(75\\)",
+   "\\(123\\)"
+  ]
+ },
+ {
+  "id": "ED-011",
+  "domain": "ADV",
+  "skill": "Equivalent expressions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "Which expression is equivalent to \\(11x^3-5x^3\\)?",
+  "answer": "A",
+  "explain": "Like terms combine by adding coefficients and keeping the exponent: \\((11-5)x^3=6x^3\\). Adding the exponents is the trap; that happens only when multiplying.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(6x^3\\)",
+   "\\(6x^{6}\\)",
+   "\\(16x^3\\)",
+   "\\(-55x^3\\)"
+  ]
+ },
+ {
+  "id": "ED-012",
+  "domain": "ADV",
+  "skill": "Equivalent expressions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "Which expression is equivalent to \\(4x^2+9x^2\\)?",
+  "answer": "A",
+  "explain": "Like terms combine by adding coefficients and keeping the exponent: \\((4+9)x^2=13x^2\\). Adding the exponents is the trap; that happens only when multiplying.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(13x^2\\)",
+   "\\(13x^{4}\\)",
+   "\\(-5x^2\\)",
+   "\\(36x^2\\)"
+  ]
+ },
+ {
+  "id": "ED-013",
+  "domain": "ADV",
+  "skill": "Equivalent expressions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "Which expression is equivalent to \\(6x+15\\)?",
+  "answer": "A",
+  "explain": "Both terms are multiples of \\(3\\): \\(6x=3\\cdot2x\\) and \\(15=3\\cdot5\\). So \\(6x+15=3(2x+5)\\). Check by distributing.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(3(2x+5)\\)",
+   "\\(3(2x+15)\\)",
+   "\\(6(x+5)\\)",
+   "\\(3(6x+5)\\)"
+  ]
+ },
+ {
+  "id": "ED-014",
+  "domain": "ADV",
+  "skill": "Equivalent expressions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "Which expression is equivalent to \\(8x+20\\)?",
+  "answer": "A",
+  "explain": "Both terms are multiples of \\(4\\): \\(8x=4\\cdot2x\\) and \\(20=4\\cdot5\\). So \\(8x+20=4(2x+5)\\). Check by distributing.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\(4(2x+5)\\)",
+   "\\(4(2x+20)\\)",
+   "\\(8(x+5)\\)",
+   "\\(4(8x+5)\\)"
+  ]
+ },
+ {
+  "id": "ED-021",
+  "domain": "ADV",
+  "skill": "Nonlinear functions",
+  "diff": 0,
+  "desmos": true,
+  "type": "spr",
+  "stem": "The function \\(g\\) is defined by \\(g(x)=x^2+6\\). What is the value of \\(g(5)\\)?",
+  "answer": "31",
+  "explain": "Substitute \\(x=5\\): \\(g(5)=5^2+6=31\\). Square first, then multiply.",
+  "tip": "Define the function in Desmos and type <code>g(5)</code>.",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "ED-022",
+  "domain": "ADV",
+  "skill": "Nonlinear functions",
+  "diff": 0,
+  "desmos": true,
+  "type": "spr",
+  "stem": "The function \\(g\\) is defined by \\(g(x)=2x^2-3\\). What is the value of \\(g(4)\\)?",
+  "answer": "29",
+  "explain": "Substitute \\(x=4\\): \\(g(4)=2(4^2)-3=29\\). Square first, then multiply.",
+  "tip": "Define the function in Desmos and type <code>g(4)</code>.",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "ED-023",
+  "domain": "ADV",
+  "skill": "Nonlinear functions",
+  "diff": 0,
+  "desmos": true,
+  "type": "spr",
+  "stem": "The function \\(g\\) is defined by \\(g(x)=5(2)^x\\). What is the value of \\(g(3)\\)?",
+  "answer": "40",
+  "explain": "Substitute \\(x=3\\): \\(g(3)=5(2)^3=5\\cdot8=40\\). Multiplying \\(5\\cdot2\\) first and then raising to the power is the trap.",
+  "tip": "Define the function in Desmos and type <code>g(3)</code>.",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "ED-024",
+  "domain": "ADV",
+  "skill": "Nonlinear functions",
+  "diff": 0,
+  "desmos": true,
+  "type": "spr",
+  "stem": "The function \\(g\\) is defined by \\(g(x)=3(4)^x\\). What is the value of \\(g(2)\\)?",
+  "answer": "48",
+  "explain": "Substitute \\(x=2\\): \\(g(2)=3(4)^2=3\\cdot16=48\\). Multiplying \\(3\\cdot4\\) first and then raising to the power is the trap.",
+  "tip": "Define the function in Desmos and type <code>g(2)</code>.",
+  "verified": "computed",
+  "ordered": false
+ },
+ {
+  "id": "ED-031",
+  "domain": "ADV",
+  "skill": "Nonlinear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "The function \\(f(t)=300(1.1)^t\\) gives the number of bacteria in a sample \\(t\\) hours after an experiment begins. What is the number at the start of the experiment?",
+  "answer": "C",
+  "explain": "At the start, \\(t=0\\), and any nonzero number to the power 0 is 1: \\(f(0)=300(1.1)^0=300\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(0.1\\)",
+   "\\(1.1\\)",
+   "\\(300\\)",
+   "\\(330\\)"
+  ]
+ },
+ {
+  "id": "ED-032",
+  "domain": "ADV",
+  "skill": "Nonlinear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "The function \\(f(t)=50(2)^t\\) gives the number of bacteria in a sample \\(t\\) hours after an experiment begins. What is the number at the start of the experiment?",
+  "answer": "C",
+  "explain": "At the start, \\(t=0\\), and any nonzero number to the power 0 is 1: \\(f(0)=50(2)^0=50\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(1\\)",
+   "\\(2\\)",
+   "\\(50\\)",
+   "\\(100\\)"
+  ]
+ },
+ {
+  "id": "ED-033",
+  "domain": "ADV",
+  "skill": "Nonlinear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "The function \\(f(t)=1200(0.9)^t\\) gives the number of grams of a substance remaining \\(t\\) hours after an experiment begins. By what factor does the number change each hour?",
+  "answer": "B",
+  "explain": "In \\(f(t)=a(b)^t\\), the base \\(b\\) is the factor applied each hour: \\(0.9\\). The \\(1200\\) is the starting amount.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(0.1\\)",
+   "\\(0.9\\)",
+   "\\(1{,}080\\)",
+   "\\(1{,}200\\)"
+  ]
+ },
+ {
+  "id": "ED-034",
+  "domain": "ADV",
+  "skill": "Nonlinear functions",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "The function \\(f(t)=80(3)^t\\) gives the number of bacteria in a sample \\(t\\) hours after an experiment begins. By what factor does the number change each hour?",
+  "answer": "B",
+  "explain": "In \\(f(t)=a(b)^t\\), the base \\(b\\) is the factor applied each hour: \\(3\\). The \\(80\\) is the starting amount.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(2\\)",
+   "\\(3\\)",
+   "\\(80\\)",
+   "\\(240\\)"
+  ]
+ },
+ {
+  "id": "ED-041",
+  "domain": "ADV",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "\\[x^2=49\\]What is the positive solution to the given equation?",
+  "answer": "A",
+  "explain": "Take the square root of both sides: \\(x=\\pm\\sqrt{49}=\\pm7\\). The positive solution is \\(7\\). Dividing \\(49\\) by 2 is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(7\\)",
+   "\\(24\\)",
+   "\\(49\\)",
+   "\\(98\\)"
+  ]
+ },
+ {
+  "id": "ED-042",
+  "domain": "ADV",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "\\[x^2=121\\]What is the positive solution to the given equation?",
+  "answer": "A",
+  "explain": "Take the square root of both sides: \\(x=\\pm\\sqrt{121}=\\pm11\\). The positive solution is \\(11\\). Dividing \\(121\\) by 2 is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(11\\)",
+   "\\(60\\)",
+   "\\(121\\)",
+   "\\(242\\)"
+  ]
+ },
+ {
+  "id": "ED-043",
+  "domain": "ADV",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "\\[y=x+3\\]\\[y=x^2+3\\]Which ordered pair \\((x,y)\\) is a solution to the given system of equations?",
+  "answer": "A",
+  "explain": "Check each pair in both equations. \\((0,3)\\): \\(3=0+3\\) ✓ and \\(3=0^2+3\\) ✓. The other pairs fit only one equation. (\\((1,4)\\) is the other solution.)",
+  "tip": "Graph both equations and click the intersection points.",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\((0,3)\\)",
+   "\\((2,5)\\)",
+   "\\((3,6)\\)",
+   "\\((2,7)\\)"
+  ]
+ },
+ {
+  "id": "ED-044",
+  "domain": "ADV",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "\\[y=x-5\\]\\[y=x^2-5\\]Which ordered pair \\((x,y)\\) is a solution to the given system of equations?",
+  "answer": "A",
+  "explain": "Check each pair in both equations. \\((0,-5)\\): \\(-5=0-5\\) ✓ and \\(-5=0^2-5\\) ✓. The other pairs fit only one equation. (\\((1,-4)\\) is the other solution.)",
+  "tip": "Graph both equations and click the intersection points.",
+  "verified": "computed",
+  "ordered": false,
+  "choices": [
+   "\\((0,-5)\\)",
+   "\\((2,-3)\\)",
+   "\\((3,-2)\\)",
+   "\\((2,-1)\\)"
+  ]
+ },
+ {
+  "id": "EP-011",
+  "domain": "PSD",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A box of books has a mass of \\(11.5\\) kilograms. What is the mass of the box, in grams? (1 kilogram = 1,000 grams)",
+  "answer": "D",
+  "explain": "Each kilogram is 1,000 grams, so multiply: \\(11.5\\times1{,}000=11{,}500\\). Dividing by 1,000 or multiplying by 100 are the traps. Check that the answer has a sensible size for the units.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(0.0115\\)",
+   "\\(1{,}011.5\\)",
+   "\\(1{,}150\\)",
+   "\\(11{,}500\\)"
+  ]
+ },
+ {
+  "id": "EP-012",
+  "domain": "PSD",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A movie runs \\(150\\) minutes. How long is the movie, in hours?",
+  "answer": "B",
+  "explain": "There are 60 minutes in an hour, so divide: \\(\\frac{150}{60}=2.5\\) hours. Reading 150 minutes as 1 hour 50 minutes, or 1.5 hours, is the trap. Check that the answer has a sensible size for the units.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(1.5\\)",
+   "\\(2.5\\)",
+   "\\(15\\)",
+   "\\(9{,}000\\)"
+  ]
+ },
+ {
+  "id": "EP-013",
+  "domain": "PSD",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A printer prints \\(18\\) pages per minute. At this rate, how many pages does it print in \\(12\\) minutes?",
+  "answer": "D",
+  "explain": "Rate times time: \\(18\\times12=216\\) pages. Check that the answer has a sensible size for the units.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(1.5\\)",
+   "\\(30\\)",
+   "\\(180\\)",
+   "\\(216\\)"
+  ]
+ },
+ {
+  "id": "EP-014",
+  "domain": "PSD",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A car travels \\(30\\) miles on each gallon of gas. How many gallons of gas does it use to travel \\(210\\) miles?",
+  "answer": "A",
+  "explain": "Divide the distance by the miles per gallon: \\(\\frac{210}{30}=7\\) gallons. Multiplying gives a far too large number of gallons. Check that the answer has a sensible size for the units.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(7\\)",
+   "\\(180\\)",
+   "\\(240\\)",
+   "\\(6{,}300\\)"
+  ]
+ },
+ {
+  "id": "EP-021",
+  "domain": "PSD",
+  "skill": "Percentages",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "What is \\(15\\%\\) of \\(240\\)?",
+  "answer": "B",
+  "explain": "\\(15\\%\\) means \\(\\frac{15}{100}\\): \\(\\frac{15}{100}\\times240=36\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(16\\)",
+   "\\(36\\)",
+   "\\(204\\)",
+   "\\(3{,}600\\)"
+  ]
+ },
+ {
+  "id": "EP-022",
+  "domain": "PSD",
+  "skill": "Percentages",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "What is \\(40\\%\\) of \\(85\\)?",
+  "answer": "B",
+  "explain": "\\(40\\%\\) means \\(\\frac{40}{100}\\): \\(\\frac{40}{100}\\times85=34\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(2.125\\)",
+   "\\(34\\)",
+   "\\(51\\)",
+   "\\(3{,}400\\)"
+  ]
+ },
+ {
+  "id": "EP-023",
+  "domain": "PSD",
+  "skill": "Percentages",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "The price of a jacket was \\(\\$350\\). The price was increased by \\(20\\%\\). What is the new price, in dollars?",
+  "answer": "D",
+  "explain": "The new price is \\(120\\%\\) of the old one: \\(350\\times1.2=420\\). Finding only the increase, \\(70\\), is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(70\\)",
+   "\\(280\\)",
+   "\\(370\\)",
+   "\\(420\\)"
+  ]
+ },
+ {
+  "id": "EP-024",
+  "domain": "PSD",
+  "skill": "Percentages",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "The price of a jacket was \\(\\$64\\). The price was decreased by \\(25\\%\\). What is the new price, in dollars?",
+  "answer": "C",
+  "explain": "The new price is \\(75\\%\\) of the old one: \\(64\\times0.75=48\\). Finding only the decrease, \\(16\\), is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(16\\)",
+   "\\(39\\)",
+   "\\(48\\)",
+   "\\(80\\)"
+  ]
+ },
+ {
+  "id": "EP-031",
+  "domain": "PSD",
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "The list shows the number of points a player scored in each of 5 games: \\(4, 9, 7, 12, 8\\). What is the mean of the list?",
+  "answer": "B",
+  "explain": "Add the values and divide by how many there are: \\(\\frac{40}{5}=8\\).",
+  "tip": "Type <code>mean([4,9,7,12,8])</code> into Desmos.",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(7\\)",
+   "\\(8\\)",
+   "\\(9\\)",
+   "\\(40\\)"
+  ]
+ },
+ {
+  "id": "EP-032",
+  "domain": "PSD",
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "The list shows the number of points a player scored in each of 7 games: \\(15, 3, 11, 8, 6, 20, 9\\). What is the median of the list?",
+  "answer": "B",
+  "explain": "Put the values in order: \\(3, 6, 8, 9, 11, 15, 20\\). The middle (4th of 7) value is \\(9\\). Taking the middle of the unsorted list is the trap.",
+  "tip": "Type <code>median([15,3,11,8,6,20,9])</code> into Desmos.",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(8\\)",
+   "\\(9\\)",
+   "\\(\\frac{72}{7}\\)",
+   "\\(17\\)"
+  ]
+ },
+ {
+  "id": "EP-033",
+  "domain": "PSD",
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "The list shows the number of points a player scored in each of 5 games: \\(22, 31, 18, 27, 40\\). What is the range of the list?",
+  "answer": "A",
+  "explain": "Range is greatest minus least: \\(40-18=22\\).",
+  "tip": "Type <code>max([22,31,18,27,40])</code> and <code>min(...)</code> into Desmos.",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(22\\)",
+   "\\(27\\)",
+   "\\(27.6\\)",
+   "\\(40\\)"
+  ]
+ },
+ {
+  "id": "EP-034",
+  "domain": "PSD",
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "diff": 0,
+  "desmos": true,
+  "type": "mc",
+  "stem": "The list shows the number of points a player scored in each of 4 games: \\(6, 10, 10, 14\\). What is the mean of the list?",
+  "answer": "B",
+  "explain": "Add the values and divide by how many there are: \\(\\frac{40}{4}=10\\).",
+  "tip": "Type <code>mean([6,10,10,14])</code> into Desmos.",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(8\\)",
+   "\\(10\\)",
+   "\\(11\\)",
+   "\\(40\\)"
+  ]
+ },
+ {
+  "id": "EP-041",
+  "domain": "PSD",
+  "skill": "Probability and conditional probability",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A bag contains 6 red marbles, 9 blue marbles, and 5 green marbles. If one marble is chosen at random, what is the probability that it is blue?",
+  "answer": "C",
+  "explain": "Probability is the number of favorable outcomes divided by the total: \\(\\frac{9}{6+9+5}=\\frac{9}{20}=\\frac{9}{20}\\). Dividing by only the other items, \\(11\\), is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(0.3\\)",
+   "\\(\\frac{1}{3}\\)",
+   "\\(0.45\\)",
+   "\\(\\frac{9}{11}\\)"
+  ]
+ },
+ {
+  "id": "EP-042",
+  "domain": "PSD",
+  "skill": "Probability and conditional probability",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A class has 7 students who walk to school, 12 who ride the bus, and 11 who are driven. If one student is chosen at random, what is the probability that the student rides the bus?",
+  "answer": "C",
+  "explain": "Probability is the number of favorable outcomes divided by the total: \\(\\frac{12}{7+12+11}=\\frac{12}{30}=\\frac{2}{5}\\). Dividing by only the other items, \\(18\\), is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{7}{30}\\)",
+   "\\(\\frac{1}{3}\\)",
+   "\\(0.4\\)",
+   "\\(\\frac{2}{3}\\)"
+  ]
+ },
+ {
+  "id": "EP-043",
+  "domain": "PSD",
+  "skill": "Probability and conditional probability",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A box holds 10 chocolate cookies, 4 oatmeal cookies, and 6 sugar cookies. If one cookie is chosen at random, what is the probability that it is an oatmeal cookie?",
+  "answer": "A",
+  "explain": "Probability is the number of favorable outcomes divided by the total: \\(\\frac{4}{10+4+6}=\\frac{4}{20}=\\frac{1}{5}\\). Dividing by only the other items, \\(16\\), is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(0.2\\)",
+   "\\(0.25\\)",
+   "\\(\\frac{1}{3}\\)",
+   "\\(0.5\\)"
+  ]
+ },
+ {
+  "id": "EP-044",
+  "domain": "PSD",
+  "skill": "Probability and conditional probability",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A playlist has 18 pop songs, 15 rock songs, and 7 jazz songs. If one song is played at random, what is the probability that it is a rock song?",
+  "answer": "B",
+  "explain": "Probability is the number of favorable outcomes divided by the total: \\(\\frac{15}{18+15+7}=\\frac{15}{40}=\\frac{3}{8}\\). Dividing by only the other items, \\(25\\), is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{1}{3}\\)",
+   "\\(0.375\\)",
+   "\\(0.45\\)",
+   "\\(0.6\\)"
+  ]
+ },
+ {
+  "id": "EP-051",
+  "domain": "PSD",
+  "skill": "Two-variable data: models and scatterplots",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A scatterplot shows data for several stores, and the line of best fit is \\(y=\\frac{5}{2}x+10\\), where \\(y\\) is weekly sales, in hundreds of dollars, and \\(x\\) is the number of advertisements. Based on the line of best fit, what are the predicted weekly sales, in hundreds of dollars, for \\(x=4\\)?",
+  "answer": "C",
+  "explain": "Substitute \\(x=4\\) into the equation of the line: \\(y=\\frac{5}{2}(4)+10=20\\). Leaving off the \\(10\\) is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(10\\)",
+   "\\(12.5\\)",
+   "\\(20\\)",
+   "\\(21\\)"
+  ]
+ },
+ {
+  "id": "EP-052",
+  "domain": "PSD",
+  "skill": "Two-variable data: models and scatterplots",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A scatterplot shows data for several stores, and the line of best fit is \\(y=3x+25\\), where \\(y\\) is weekly sales, in hundreds of dollars, and \\(x\\) is the number of advertisements. Based on the line of best fit, what are the predicted weekly sales, in hundreds of dollars, for \\(x=7\\)?",
+  "answer": "D",
+  "explain": "Substitute \\(x=7\\) into the equation of the line: \\(y=3(7)+25=46\\). Leaving off the \\(25\\) is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(21\\)",
+   "\\(25\\)",
+   "\\(28\\)",
+   "\\(46\\)"
+  ]
+ },
+ {
+  "id": "EP-053",
+  "domain": "PSD",
+  "skill": "Two-variable data: models and scatterplots",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A scatterplot shows data for several stores, and the line of best fit is \\(y=\\frac{3}{2}x+60\\), where \\(y\\) is weekly sales, in hundreds of dollars, and \\(x\\) is the number of advertisements. Based on the line of best fit, what are the predicted weekly sales, in hundreds of dollars, for \\(x=8\\)?",
+  "answer": "D",
+  "explain": "Substitute \\(x=8\\) into the equation of the line: \\(y=\\frac{3}{2}(8)+60=72\\). Leaving off the \\(60\\) is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(12\\)",
+   "\\(60\\)",
+   "\\(61.5\\)",
+   "\\(72\\)"
+  ]
+ },
+ {
+  "id": "EP-054",
+  "domain": "PSD",
+  "skill": "Two-variable data: models and scatterplots",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A scatterplot shows data for several stores, and the line of best fit is \\(y=12x+150\\), where \\(y\\) is weekly sales, in hundreds of dollars, and \\(x\\) is the number of advertisements. Based on the line of best fit, what are the predicted weekly sales, in hundreds of dollars, for \\(x=5\\)?",
+  "answer": "D",
+  "explain": "Substitute \\(x=5\\) into the equation of the line: \\(y=12(5)+150=210\\). Leaving off the \\(150\\) is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(60\\)",
+   "\\(150\\)",
+   "\\(162\\)",
+   "\\(210\\)"
+  ]
+ },
+ {
+  "id": "EP-061",
+  "domain": "PSD",
+  "skill": "Inference from sample statistics and margin of error",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "In a random sample of \\(200\\) students at a school, \\(30\\) said they walk to school. There are \\(5{,}000\\) students at the school. Based on the sample, about how many students at the school walk to school?",
+  "answer": "C",
+  "explain": "The sample proportion is \\(\\frac{30}{200}=0.15\\). Apply it to the whole school: \\(0.15\\times5000=750\\). Because the sample was random, it fairly represents the school.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(25\\)",
+   "\\(300\\)",
+   "\\(750\\)",
+   "\\(4{,}250\\)"
+  ]
+ },
+ {
+  "id": "EP-062",
+  "domain": "PSD",
+  "skill": "Inference from sample statistics and margin of error",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "In a random sample of \\(150\\) students at a school, \\(45\\) said they walk to school. There are \\(1{,}200\\) students at the school. Based on the sample, about how many students at the school walk to school?",
+  "answer": "B",
+  "explain": "The sample proportion is \\(\\frac{45}{150}=0.3\\). Apply it to the whole school: \\(0.3\\times1200=360\\). Because the sample was random, it fairly represents the school.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(8\\)",
+   "\\(360\\)",
+   "\\(450\\)",
+   "\\(840\\)"
+  ]
+ },
+ {
+  "id": "EP-063",
+  "domain": "PSD",
+  "skill": "Inference from sample statistics and margin of error",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "In a random sample of \\(80\\) students at a school, \\(12\\) said they walk to school. There are \\(2{,}000\\) students at the school. Based on the sample, about how many students at the school walk to school?",
+  "answer": "C",
+  "explain": "The sample proportion is \\(\\frac{12}{80}=0.15\\). Apply it to the whole school: \\(0.15\\times2000=300\\). Because the sample was random, it fairly represents the school.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(25\\)",
+   "\\(120\\)",
+   "\\(300\\)",
+   "\\(1{,}700\\)"
+  ]
+ },
+ {
+  "id": "EP-064",
+  "domain": "PSD",
+  "skill": "Inference from sample statistics and margin of error",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "In a random sample of \\(250\\) students at a school, \\(100\\) said they walk to school. There are \\(3{,}000\\) students at the school. Based on the sample, about how many students at the school walk to school?",
+  "answer": "C",
+  "explain": "The sample proportion is \\(\\frac{100}{250}=0.4\\). Apply it to the whole school: \\(0.4\\times3000=1{,}200\\). Because the sample was random, it fairly represents the school.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(12\\)",
+   "\\(1{,}000\\)",
+   "\\(1{,}200\\)",
+   "\\(1{,}800\\)"
+  ]
+ },
+ {
+  "id": "EG-011",
+  "domain": "GEO",
+  "skill": "Lines, angles, and triangles",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "Two angles form a straight line. One angle measures \\(115^\\circ\\). What is the measure, in degrees, of the other angle?",
+  "answer": "B",
+  "explain": "Angles that form a straight line add to \\(180^\\circ\\): \\(180-115=65\\). Using \\(90^\\circ\\) instead is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(25\\)",
+   "\\(65\\)",
+   "\\(115\\)",
+   "\\(245\\)"
+  ]
+ },
+ {
+  "id": "EG-012",
+  "domain": "GEO",
+  "skill": "Lines, angles, and triangles",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "In a triangle, two of the angles measure \\(48^\\circ\\) and \\(67^\\circ\\). What is the measure, in degrees, of the third angle?",
+  "answer": "A",
+  "explain": "The angles of a triangle add to \\(180^\\circ\\): \\(180-48-67=65\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(65\\)",
+   "\\(66\\)",
+   "\\(115\\)",
+   "\\(245\\)"
+  ]
+ },
+ {
+  "id": "EG-013",
+  "domain": "GEO",
+  "skill": "Lines, angles, and triangles",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "Two lines intersect, forming vertical angles that measure \\(3x^\\circ\\) and \\(63^\\circ\\). What is the value of \\(x\\)?",
+  "answer": "A",
+  "explain": "Vertical angles are equal: \\(3x=63\\), so \\(x=21\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(21\\)",
+   "\\(39\\)",
+   "\\(60\\)",
+   "\\(63\\)"
+  ]
+ },
+ {
+  "id": "EG-014",
+  "domain": "GEO",
+  "skill": "Lines, angles, and triangles",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "Two angles form a straight line. One angle measures \\(72^\\circ\\). What is the measure, in degrees, of the other angle?",
+  "answer": "C",
+  "explain": "Angles that form a straight line add to \\(180^\\circ\\): \\(180-72=108\\). Using \\(90^\\circ\\) instead is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(18\\)",
+   "\\(72\\)",
+   "\\(108\\)",
+   "\\(288\\)"
+  ]
+ },
+ {
+  "id": "EG-021",
+  "domain": "GEO",
+  "skill": "Area and volume",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A rectangular garden is \\(14\\) meters long and \\(9\\) meters wide. What is the area of the garden, in square meters?",
+  "answer": "C",
+  "explain": "Area of a rectangle is length times width: \\(14\\times9=126\\). The perimeter, \\(46\\), is the trap. The formulas are on the reference sheet.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(23\\)",
+   "\\(46\\)",
+   "\\(126\\)",
+   "\\(252\\)"
+  ]
+ },
+ {
+  "id": "EG-022",
+  "domain": "GEO",
+  "skill": "Area and volume",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A triangle has a base of \\(12\\) inches and a height of \\(7\\) inches. What is the area of the triangle, in square inches?",
+  "answer": "C",
+  "explain": "Area of a triangle is \\(\\frac12bh=\\frac12(12)(7)=42\\). Forgetting the \\(\\frac12\\) gives \\(84\\). The formulas are on the reference sheet.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(19\\)",
+   "\\(38\\)",
+   "\\(42\\)",
+   "\\(84\\)"
+  ]
+ },
+ {
+  "id": "EG-023",
+  "domain": "GEO",
+  "skill": "Area and volume",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A rectangular box is \\(5\\) centimeters long, \\(4\\) centimeters wide, and \\(6\\) centimeters tall. What is the volume of the box, in cubic centimeters?",
+  "answer": "C",
+  "explain": "Volume of a rectangular box is length \\(\\times\\) width \\(\\times\\) height: \\(5\\times4\\times6=120\\). The formulas are on the reference sheet.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(15\\)",
+   "\\(20\\)",
+   "\\(120\\)",
+   "\\(148\\)"
+  ]
+ },
+ {
+  "id": "EG-024",
+  "domain": "GEO",
+  "skill": "Area and volume",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A rectangular box is \\(10\\) centimeters long, \\(3\\) centimeters wide, and \\(2\\) centimeters tall. What is the volume of the box, in cubic centimeters?",
+  "answer": "C",
+  "explain": "Volume of a rectangular box is length \\(\\times\\) width \\(\\times\\) height: \\(10\\times3\\times2=60\\). The formulas are on the reference sheet.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(15\\)",
+   "\\(30\\)",
+   "\\(60\\)",
+   "\\(112\\)"
+  ]
+ },
+ {
+  "id": "EG-031",
+  "domain": "GEO",
+  "skill": "Right triangles and trigonometry",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A right triangle has legs of length \\(6\\) and \\(8\\). What is the length of the hypotenuse?",
+  "answer": "B",
+  "explain": "By the Pythagorean theorem, \\(c^2=6^2+8^2=100\\), so \\(c=10\\). Adding the legs, \\(14\\), is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(2\\)",
+   "\\(10\\)",
+   "\\(14\\)",
+   "\\(100\\)"
+  ]
+ },
+ {
+  "id": "EG-032",
+  "domain": "GEO",
+  "skill": "Right triangles and trigonometry",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "A right triangle has a hypotenuse of length \\(13\\) and one leg of length \\(5\\). What is the length of the other leg?",
+  "answer": "B",
+  "explain": "\\(5^2+x^2=13^2\\), so \\(x^2=169-25=144\\) and \\(x=12\\). Adding the squares instead of subtracting is the trap.",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(8\\)",
+   "\\(12\\)",
+   "\\(18\\)",
+   "\\(144\\)"
+  ]
+ },
+ {
+  "id": "EG-033",
+  "domain": "GEO",
+  "skill": "Right triangles and trigonometry",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "In right triangle \\(ABC\\), angle \\(C\\) is a right angle, \\(AB=41\\), \\(BC=9\\), and \\(AC=40\\). What is the value of \\(\\sin A\\)?",
+  "answer": "A",
+  "explain": "\\(\\sin A\\) is the side opposite \\(A\\) over the hypotenuse. The side opposite \\(A\\) is \\(BC=9\\), and the hypotenuse is \\(AB=41\\): \\(\\sin A=\\frac{9}{41}\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{9}{41}\\)",
+   "\\(\\frac{9}{40}\\)",
+   "\\(\\frac{40}{41}\\)",
+   "\\(\\frac{40}{9}\\)"
+  ]
+ },
+ {
+  "id": "EG-034",
+  "domain": "GEO",
+  "skill": "Right triangles and trigonometry",
+  "diff": 0,
+  "desmos": false,
+  "type": "mc",
+  "stem": "In right triangle \\(ABC\\), angle \\(C\\) is a right angle, \\(AB=29\\), \\(AC=20\\), and \\(BC=21\\). What is the value of \\(\\cos A\\)?",
+  "answer": "A",
+  "explain": "\\(\\cos A\\) is the side adjacent to \\(A\\) over the hypotenuse. The side adjacent to \\(A\\) (other than the hypotenuse) is \\(AC=20\\), and the hypotenuse is \\(AB=29\\): \\(\\cos A=\\frac{20}{29}\\).",
+  "tip": "",
+  "verified": "computed",
+  "ordered": true,
+  "choices": [
+   "\\(\\frac{20}{29}\\)",
+   "\\(\\frac{21}{29}\\)",
+   "\\(\\frac{20}{21}\\)",
+   "\\(\\frac{21}{20}\\)"
   ]
  }
 ]};

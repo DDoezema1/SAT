@@ -11,8 +11,8 @@
   const SUBJ = RW ? "rw" : "math";
   // Per-subject facts that the combined coaching summary needs for both subjects.
   const SUBJECTS = {
-    math: { store: "satMathPractice.v1", page: "index.html", name: "Math", pace: 95, target: { 1: 60, 2: 90, 3: 120 }, bank: "js/questions.js", placementLen: 12 },
-    rw: { store: "satRWPractice.v1", page: "english.html", name: "Reading & Writing", pace: 71, target: { 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
+    math: { store: "satMathPractice.v1", page: "index.html", name: "Math", pace: 95, target: { 0: 45, 1: 60, 2: 90, 3: 120 }, bank: "js/questions.js", placementLen: 12 },
+    rw: { store: "satRWPractice.v1", page: "english.html", name: "Reading & Writing", pace: 71, target: { 0: 35, 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
   };
   // Students. Each has separate progress in each subject. The first student keeps the
   // original storage keys, so progress saved before profiles existed carries over.
@@ -21,7 +21,7 @@
   let profiles = loadProfiles();
   let STORE = profiles.current ? storeKey(profiles.current, SUBJ) : null;
   const RULES = Object.fromEntries((window.SAT_RULES || []).map((r) => [r.id, r]));
-  if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 },
+  if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 0: 35, 1: 45, 2: 65, 3: 85 },
     blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, moduleLen: 27, moduleSec: 32 * 60,
     sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17,
     // share of each skill within its domain in College Board's Question Bank (2,030 questions)
@@ -213,6 +213,12 @@
   const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
   const shuffle = (arr) => { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; };
   const level = (theta) => Engine.thetaToScore(theta);
+  // A subject's current level on the score scale: each domain's level weighted by its share of the test.
+  const BLUEPRINTS = { math: { ALG: 8, ADV: 8, PSD: 3, GEO: 3 }, rw: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 } };
+  const levelOf = (st, subj = SUBJ) => {
+    const qs = subj === SUBJ ? QUESTIONS : window.SAT_BANKS && window.SAT_BANKS[subj] && window.SAT_BANKS[subj].questions;
+    return level(qs ? Engine.overallTheta(st, qs, BLUEPRINTS[subj]) : st.theta);
+  };
   const lvlClass = (p) => (p == null ? "lvl-none" : p < 0.45 ? "lvl-low" : p < 0.7 ? "lvl-mid" : "lvl-hi");
   const diffTag = (d) => `<span class="tag">${Engine.DIFF_NAME[d]}</span>`;
   const ruleTitle = (id) => (RULES[id] || {}).title || "";
@@ -1217,7 +1223,7 @@
     }
     rec.started = S.started;
     rec.stats = statsOf(subjectCtx(SUBJ), rec);
-    rec.stats.level = level(state.theta);
+    rec.stats.level = levelOf(state);
     if (S.testId) { rec.testId = S.testId; recordTestSection(S.testId, rec); }
     state.sessions.push(rec);
     // Keep the most recent sessions in full; older ones keep their stats for the progress log.
@@ -1301,7 +1307,7 @@
           <span class="small muted">That's a wide range because it comes from only ${all.length} questions. It narrows as you practice, and a full section gives a better estimate.</span></div></div>`;
     } else {
       header = `<div class="scorecard"><div><div class="muted small">Correct</div><div class="bigscore">${correct}/${all.length}</div></div>
-        <div style="line-height:1.7">Current level: <b>${level(state.theta)}</b> on the score scale</div></div>`;
+        <div style="line-height:1.7">Current level: <b>${levelOf(state)}</b> on the score scale</div></div>`;
     }
 
     const timingCard = `<div class="card"><h2>Timing</h2>
@@ -1455,7 +1461,7 @@
   function levelLine(c) {
     const st = c.state, b = st.settings.baseline, pl = st.settings.placement;
     return `Preparing for: ${TN()}. Latest official ${c.cfg.name} score (SAT or PSAT): ${b == null ? "none yet" : b}.` +
-      (pl ? ` Placement Check estimate: ${rangeText(pl)}.` : "") + ` App's current estimate: ${level(st.theta)}.`;
+      (pl ? ` Placement Check estimate: ${rangeText(pl)}.` : "") + ` App's current estimate: ${levelOf(st, c.subj)}.`;
   }
 
   /** Lines for one session: a header and every question, with details for misses and slow answers. */
@@ -1773,7 +1779,8 @@
       const p = prompt("Enter the parent PIN:");
       if (p !== state.settings.pin) { if (p != null) alert("Incorrect PIN."); return; }
     }
-    parent("ALL");
+    // the other subject's bank gives its level for the Selection Index estimate
+    loadBank(RW ? "math" : "rw").then(() => parent("ALL"));
   }
 
   function parent(filter) {
@@ -1813,11 +1820,11 @@
         <div class="card"><h2>Scores</h2>
           <p>Latest official score: <b>${state.settings.baseline ?? "not taken yet"}</b><br>
             ${state.settings.placement ? `Placement Check (${new Date(state.settings.placement.date).toLocaleDateString()}): <b>${rangeText(state.settings.placement)}</b><br>` : ""}
-            App's current estimate: <b>${level(state.theta)}</b>${(() => {
+            App's current estimate: <b>${levelOf(state)}</b>${(() => {
               if (Engine.TEST !== "psat") return "";
               const other = readState(profiles.current, RW ? "math" : "rw");
               if (!other) return "";
-              const rw = level((RW ? state : other).theta), m = level((RW ? other : state).theta);
+              const rw = levelOf(RW ? state : other, "rw"), m = levelOf(RW ? other : state, "math");
               return `<br>Estimated National Merit Selection Index from current levels: <b>${Engine.selectionIndex(rw, m)}</b> <span class="small muted">(2 &times; ${rw} R&amp;W + ${m} Math) &divide; 10</span>`;
             })()}</p>
           ${(() => { const full = state.sessions.filter((r) => r.score).slice(-5).reverse();

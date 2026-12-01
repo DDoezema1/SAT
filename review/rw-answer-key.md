@@ -167,6 +167,36 @@ Some languages, such as Hawaiian, use only about a dozen distinct sounds, while 
 
 **Why:** The sentence reports what the studies asked; it isn't itself a question, so it ends with a period: “it. The”. A question mark is only for a direct question. The comma version is a splice, and no punctuation is a run-on.
 
+### RW-EZ-22 · Boundaries · difficulty 0
+
+Snow days are rare in the town, but this winter was colder than usual. The weather forecast called for heavy snow on ______ the school district canceled classes the night before to keep students safe.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Monday, so
+- B) Monday so
+- C) Monday,
+- D) Monday, and so,
+
+**Answer:** A
+
+**Why:** Two complete sentences can be joined with a comma and a conjunction: “Monday, so”. A comma alone makes a comma splice, and no comma before “so” makes a run-on here.
+
+### RW-EZ-23 · Boundaries · difficulty 0
+
+Collecting can be a hobby that lasts a lifetime. My grandfather has collected stamps for more than fifty ______ he owns stamps from over one hundred countries.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) years;
+- B) years,
+- C) years
+- D) years, and,
+
+**Answer:** A
+
+**Why:** Both parts are complete sentences, so a semicolon joins them: “years;”. A comma alone is a comma splice, and no punctuation makes a run-on.
+
 ## Colons
 
 ### RW-SEC-06 · Boundaries · difficulty 2
@@ -288,6 +318,21 @@ Twenty bakers from across the state competed for first prize. The winning entry 
 **Answer:** A
 
 **Why:** “contest:” is right: the complete sentence before the colon is followed by a phrase that names the secret ingredient. A semicolon can't introduce a phrase, and the two comma versions are comma splices.
+
+### RW-EZ-26 · Boundaries · difficulty 0
+
+The science class held a contest to see whose paper airplane could fly the farthest. To make the airplanes, students needed only three ______ paper, a ruler, and a pencil.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) supplies:
+- B) supplies;
+- C) supplies
+- D) supplies, such as:
+
+**Answer:** A
+
+**Why:** A complete sentence that introduces a list takes a colon: “supplies:”. A semicolon must join two complete sentences, and the version with no punctuation runs the list into the sentence.
 
 ## Extra information: match the pair
 
@@ -471,6 +516,21 @@ The Nabataeans grew wealthy by controlling desert trade routes that carried ince
 
 **Why:** “Jordan, was” is right: the description “carved into … southern Jordan” opened with a comma after “Petra,” so a comma must close it before the verb “was.” Adding “it” gives the sentence two subjects for one verb.
 
+### RW-EZ-25 · Boundaries · difficulty 0
+
+Small acts of courage can change history, and one ride on a city bus is a famous example. Rosa Parks, a civil rights activist from ______ refused to give up her seat on a Montgomery bus in 1955.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) Alabama,
+- B) Alabama
+- C) Alabama;
+- D) Alabama:
+
+**Answer:** A
+
+**Why:** The phrase “a civil rights activist from Alabama” opens with a comma, so it must close with a comma: “Alabama,”. A semicolon or colon would cut the subject off from its verb, “refused.”
+
 ## Don't punctuate the core
 
 ### RW-SEC-13 · Boundaries · difficulty 2
@@ -577,6 +637,21 @@ Drawing on sediment layers and the shapes of ancient riverbeds, a team of geolog
 **Answer:** A
 
 **Why:** “that” with no punctuation is right: the that-clause is what the geologists proposed, the object of the verb. No punctuation goes before or right after “that” here.
+
+### RW-EZ-24 · Boundaries · difficulty 0
+
+Students had been rehearsing their songs for weeks. The poster in the school hallway announced that the spring ______ would be held in the gym on Friday night.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) concert
+- B) concert,
+- C) concert:
+- D) concert;
+
+**Answer:** A
+
+**Why:** “concert” with no punctuation is right: the subject (“the spring concert”) flows directly into its verb (“would be held”), and nothing should separate them.
 
 ## However, therefore & lists with commas
 
@@ -700,6 +775,21 @@ The first powered flight by Orville and Wilbur Wright, in December 1903, lasted 
 
 **Why:** “feet; still,” is right. “Still” (meaning “even so”) works like “however”: it can't join two complete sentences with commas alone. Put a semicolon before it and a comma after.
 
+### RW-EZ-27 · Boundaries · difficulty 0
+
+The soccer team wanted to win the city tournament. The players practiced every day for a month. On the day of the tournament, ______ two players were sick and couldn't play.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) however,
+- B) however;
+- C) however
+- D) however:
+
+**Answer:** A
+
+**Why:** “however,” with a comma is right: “However” sits in the middle of a single sentence here, so commas set it off. A semicolon or colon after it would break the sentence apart.
+
 ## Possessives & its/it's
 
 ### RW-SEC-18 · Boundaries · difficulty 2
@@ -821,6 +911,36 @@ Arctic terns migrate farther than any other animal, as scientists have learned b
 **Answer:** A
 
 **Why:** “tern's” is the singular possessive: “A single” and “its” show there is one tern. “terns'” is plural, and “terns” isn't possessive.
+
+### RW-EZ-18 · Boundaries · difficulty 0
+
+The family spent two weekends painting the farmhouse a pale yellow. The ______ new coat of paint made the old farmhouse look bright and cheerful again.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) house's
+- B) houses
+- C) houses'
+- D) house
+
+**Answer:** A
+
+**Why:** The new coat of paint belongs to one house, so the singular possessive “house's” is right. “Houses” is a plain plural, “houses'” is plural possessive, and “house” shows no possession.
+
+### RW-EZ-28 · Boundaries · difficulty 0
+
+The museum held an exhibit about two painters who were friends. The two ______ paintings were displayed side by side so that visitors could compare their styles.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) artists'
+- B) artist's
+- C) artists
+- D) artist
+
+**Answer:** A
+
+**Why:** The paintings belong to two artists, so the plural possessive “artists'” is right. “Artist's” is singular, and “artists” and “artist” show no possession.
 
 ## Subject–verb agreement
 
@@ -1004,6 +1124,51 @@ People were making music long before they built cities or kept written records. 
 
 **Why:** “is” is right. The sentence is inverted; the subject comes after the verb: “a set of flutes … is among the oldest.” “A set” is singular, so the verb is singular. “Instruments” is in a prepositional phrase and isn't the subject.
 
+### RW-EZ-13 · Form, Structure, and Sense · difficulty 0
+
+Hands-on projects help students learn how plants grow. The students in Ms. Chen's biology class ______ a garden behind the school every spring. They plant tomatoes, beans, and sunflowers.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) grow
+- B) grows
+- C) is growing
+- D) has grown
+
+**Answer:** A
+
+**Why:** “grow” agrees with the plural subject, “The students.” “Grows,” “is growing,” and “has grown” are singular forms; “class” is part of a phrase, not the subject.
+
+### RW-EZ-14 · Form, Structure, and Sense · difficulty 0
+
+The box of old photographs ______ in the attic for many years before the family found it while cleaning. Some of the pictures showed the house when it was first built.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) sat
+- B) were sitting
+- C) have sat
+- D) are sitting
+
+**Answer:** A
+
+**Why:** “sat” works with the singular subject, “The box.” “Of old photographs” describes the box, so plural verbs such as “were sitting” don't fit, and the past time calls for the past tense.
+
+### RW-EZ-58 · Form, Structure, and Sense · difficulty 0
+
+More than two hundred people signed up for the town's charity race, which raised money for the local food bank. Each of the runners ______ a water bottle at the start of the race.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) receives
+- B) receive
+- C) are receiving
+- D) have received
+
+**Answer:** A
+
+**Why:** The subject is “Each,” which is singular, so “receives” is right. “Runners” is in a phrase that describes “each”; plural verbs are the trap.
+
 ## Pronoun agreement & clarity
 
 ### RW-SEC-25 · Form, Structure, and Sense · difficulty 2
@@ -1125,6 +1290,36 @@ Young honeybees develop properly only if they are kept at about 35 degrees Celsi
 **Answer:** A
 
 **Why:** “their” is right because the wings belong to the worker bees, a plural noun. “Its” is singular, “it's” means “it is,” and “there” is a place.
+
+### RW-EZ-17 · Form, Structure, and Sense · difficulty 0
+
+The city's parks department plants hundreds of trees each year. Workers choose species that can survive dry summers so that ______ roots will hold the soil in place.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) their
+- B) its
+- C) it's
+- D) they're
+
+**Answer:** A
+
+**Why:** “their” refers to the plural “species” (the trees) and shows possession. “Its” is singular, “it's” means “it is,” and “they're” means “they are.”
+
+### RW-EZ-57 · Form, Structure, and Sense · difficulty 0
+
+Kai and his sister spent a Saturday building a wooden birdhouse from a kit. When they finished, ______ hung it on a branch outside the kitchen window.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) they
+- B) he
+- C) it
+- D) she
+
+**Answer:** A
+
+**Why:** “they” refers to both people who finished the birdhouse, Kai and his sister. “He” or “she” would name only one of them, and “it” would mean the birdhouse.
 
 ## Verb tense: follow the timeline
 
@@ -1293,6 +1488,36 @@ Critics had begun to wonder whether one celebrated novelist would ever publish a
 
 **Why:** “released” matches the passage's past-tense timeline (“had published,” “later won”): the simple past is right. The present, present perfect, and future break that timeline.
 
+### RW-EZ-15 · Form, Structure, and Sense · difficulty 0
+
+Maya has always loved animals. Last summer, she ______ a job at a local animal shelter. She fed the dogs and cats and helped families choose pets to adopt.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) took
+- B) takes
+- C) will take
+- D) is taking
+
+**Answer:** A
+
+**Why:** “Last summer” and the past-tense verbs “fed” and “helped” show past time, so “took” is right. The other choices are present or future.
+
+### RW-EZ-16 · Form, Structure, and Sense · difficulty 0
+
+The bakery on Main Street is famous for its warm loaves. Every morning, the baker ______ the ovens before sunrise so that fresh bread is ready when the shop opens.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) turns on
+- B) turned on
+- C) had turned on
+- D) will have turned on
+
+**Answer:** A
+
+**Why:** “Every morning” describes a habit, and “is ready” and “opens” are in the present, so “turns on” fits. The past and future forms break the time pattern.
+
 ## Dangling modifiers
 
 ### RW-SEC-31 · Form, Structure, and Sense · difficulty 3
@@ -1414,6 +1639,21 @@ A group of students from a high school science club spent the day studying plant
 **Answer:** A
 
 **Why:** “the students rested” is right. Who was tired? The students, so they must come right after the comma. The other choices make the lake, a rest, or “resting” the thing that was tired.
+
+### RW-EZ-21 · Form, Structure, and Sense · difficulty 0
+
+A group of hikers set out early on a cool morning. The trail was still wet from a night of heavy rain. Walking through the forest after the rain, ______
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) the hikers noticed small mushrooms growing along the path.
+- B) small mushrooms were noticed along the path by the hikers.
+- C) the path had small mushrooms growing along it.
+- D) there were small mushrooms along the path.
+
+**Answer:** A
+
+**Why:** The opening phrase describes someone walking, so the hikers must come right after the comma: “the hikers noticed small mushrooms growing along the path.” The other choices make the mushrooms, the path, or no one the walkers.
 
 ## Complete sentences & parallel forms
 
@@ -1551,6 +1791,36 @@ Fin whales, the second-largest animals on Earth, produce some of the lowest-pitc
 **Answer:** A
 
 **Why:** “finding” is right: after a comma, an -ing phrase can describe the result of the main clause (“Researchers analyzed …, finding that …”). “found” would give the sentence two verbs with no conjunction, “they found” makes a comma splice, and “and finding” isn't grammatical.
+
+### RW-EZ-19 · Form, Structure, and Sense · difficulty 0
+
+The nature center is busiest on weekends. A volunteer there, Jamal ______ visitors on guided walks every Saturday and points out birds along the trail.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) leads
+- B) leading
+- C) to lead
+- D) having led
+
+**Answer:** A
+
+**Why:** The sentence needs a main verb for “Jamal,” and “leads” matches “points” later in the sentence. “Leading,” “to lead,” and “having led” can't be main verbs, so they leave a fragment.
+
+### RW-EZ-20 · Form, Structure, and Sense · difficulty 0
+
+The school spelling bee includes some very long words. To prepare for it, Priya studied a list of difficult words, practiced with her brother, and ______ herself every night before bed.
+
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
+
+- A) quizzed
+- B) quizzing
+- C) quizzes
+- D) to quiz
+
+**Answer:** A
+
+**Why:** The list is “studied,” “practiced,” and a third past-tense verb, so “quizzed” keeps the list parallel. The other forms break the pattern.
 
 ## Transitions: name the relationship first
 
@@ -2394,6 +2664,111 @@ The first English dictionaries appeared in the early 1600s. Dictionaries record 
 
 **Why:** “To illustrate,” fits because “nice” is an example of a word whose meaning changed.
 
+### RW-EZ-29 · Transitions · difficulty 0
+
+Penguins are birds, and like other birds, they have wings and feathers. Unlike most birds, however, penguins cannot fly. ______ they are excellent swimmers, using their wings like flippers to move quickly through the water.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) However,
+- B) Therefore,
+- C) For example,
+- D) Similarly,
+
+**Answer:** A
+
+**Why:** “However,” sets up a contrast: penguins can't fly, but they swim well. “Therefore” would mean swimming results from not flying, and nothing here is an example or a similarity.
+
+### RW-EZ-30 · Transitions · difficulty 0
+
+This vegetable soup takes about thirty minutes to make. To make the soup, first chop the onions and carrots. ______ cook them in a large pot with a little oil until they are soft.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Next,
+- B) However,
+- C) For instance,
+- D) In contrast,
+
+**Answer:** A
+
+**Why:** The text gives steps in order, so “Next,” introduces the second step. The other transitions signal a contrast or an example, not a sequence.
+
+### RW-EZ-31 · Transitions · difficulty 0
+
+Students had asked for more evening study space. The library extended its hours to stay open until 10:00 p.m. ______ many more students now study there in the evening.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) As a result,
+- B) In contrast,
+- C) Nevertheless,
+- D) For example,
+
+**Answer:** A
+
+**Why:** Longer hours cause more evening visits, so “As a result,” fits. There is no contrast here, and the sentence with the blank isn't an example of the one before it.
+
+### RW-EZ-32 · Transitions · difficulty 0
+
+Deserts can be very hot during the day and cool at night. Many desert animals avoid the heat of the day. ______ the fennec fox sleeps in a cool underground den and hunts at night.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) For example,
+- B) However,
+- C) In addition,
+- D) Finally,
+
+**Answer:** A
+
+**Why:** The fennec fox is one desert animal that avoids the heat, so “For example,” fits. “However” would signal a contrast, and nothing in the text is a list or a series of steps.
+
+### RW-EZ-33 · Transitions · difficulty 0
+
+The town replaced its bridge over the river last year. The old bridge was narrow and could carry only a few cars at a time. ______ the new bridge has four wide lanes and can handle heavy traffic.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) In contrast,
+- B) Similarly,
+- C) As a result,
+- D) For example,
+
+**Answer:** A
+
+**Why:** The sentences compare a narrow old bridge with a wide new one, so “In contrast,” fits. “Similarly” signals a likeness, and the new bridge's lanes aren't a result of the old bridge being narrow.
+
+### RW-EZ-34 · Transitions · difficulty 0
+
+Doctors recommend that most people be active for at least thirty minutes a day. Regular exercise strengthens the heart. ______ it can improve sleep and help people manage stress.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) In addition,
+- B) Instead,
+- C) In contrast,
+- D) For instance,
+
+**Answer:** A
+
+**Why:** The sentence with the blank adds more benefits, so “In addition,” fits. “Instead” and “In contrast” signal opposition, and better sleep isn't an example of a stronger heart.
+
+### RW-EZ-35 · Transitions · difficulty 0
+
+The history test covered three chapters about the American Revolution. Jordan studied for the history test every night for a week. ______ he earned the highest score in the class.
+
+*Which choice completes the text with the most logical transition?*
+
+- A) Consequently,
+- B) However,
+- C) Similarly,
+- D) For example,
+
+**Answer:** A
+
+**Why:** The high score followed from all the studying, so “Consequently,” fits. “However” would suggest the studying didn't help.
+
 ## Notes questions: the goal is everything
 
 ### RW-EXP-08 · Rhetorical Synthesis · difficulty 2
@@ -3055,6 +3430,36 @@ While researching a topic, a student has taken the following notes: The Endanger
 **Answer:** A
 
 **Why:** The goal is the law's purpose . Only the choice “The Endangered Species Act of 1973 was…” states it.
+
+### RW-EZ-36 · Rhetorical Synthesis · difficulty 0
+
+While researching a topic, a student has taken the following notes: The Mississippi River flows through or along ten US states. It begins at Lake Itasca in Minnesota. It ends at the Gulf of Mexico. It is about 2,340 miles long.
+
+*The student wants to state where the Mississippi River begins. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The Mississippi River begins at Lake Itasca in Minnesota.
+- B) The Mississippi River is about 2,340 miles long.
+- C) The Mississippi River ends at the Gulf of Mexico.
+- D) The Mississippi River flows through or along ten US states.
+
+**Answer:** A
+
+**Why:** The goal is where the river begins , and only the choice “The Mississippi River begins at Lake Itasca in Minnesota.” says that. The others give its length, its end, or the states it passes.
+
+### RW-EZ-37 · Rhetorical Synthesis · difficulty 0
+
+While researching a topic, a student has taken the following notes: The cheetah is the fastest land animal. It can run up to about 70 miles per hour. It can reach top speed in only a few seconds. Cheetahs live mainly in Africa.
+
+*The student wants to emphasize how fast the cheetah is. Which choice most effectively uses relevant information from the notes to accomplish this goal?*
+
+- A) The cheetah, the fastest land animal, can run up to about 70 miles per hour.
+- B) Cheetahs live mainly in Africa.
+- C) The cheetah is an animal that lives mainly in Africa.
+- D) Cheetahs are animals that can be found in parts of Africa.
+
+**Answer:** A
+
+**Why:** The goal is speed. Only the choice “The cheetah, the fastest land animal, can run…” gives the speed, about 70 miles per hour, and calls it the fastest land animal. The others give only where cheetahs live.
 
 ## Words in context: predict, then match
 
@@ -3793,6 +4198,201 @@ One museum in a small college town was founded with a gift from a local collecto
 
 **Why:** “Modest in size” contrasts with the rare, important pieces, so “modest” means “small”. “Humble” and “shy” describe people.
 
+### RW-EZ-01 · Words in Context · difficulty 0
+
+Farmers in the valley have learned to plan around the region's ______ weather. A sunny morning can turn into a heavy rainstorm by noon, and a cold night can follow a hot afternoon.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) unpredictable
+- B) pleasant
+- C) dry
+- D) familiar
+
+**Answer:** A
+
+**Why:** The next sentence describes sudden, surprising changes, so the weather is “unpredictable.” Nothing in the text says it is pleasant or dry, and changes that catch farmers off guard aren't familiar.
+
+### RW-EZ-02 · Words in Context · difficulty 0
+
+The new library app is easy to use. Even people who rarely use phones can ______ it after a few minutes of practice: they find books, place holds, and renew loans without any help.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) master
+- B) avoid
+- C) replace
+- D) question
+
+**Answer:** A
+
+**Why:** People quickly learn to use the app well, as the examples after the colon show, so they “master” it. They use the app rather than avoid or replace it.
+
+### RW-EZ-03 · Words in Context · difficulty 0
+
+Scientists who study bees noticed that a single hive can contain tens of thousands of insects. This ______ population works together to gather food, care for young bees, and protect the hive.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) large
+- B) lonely
+- C) silent
+- D) temporary
+
+**Answer:** A
+
+**Why:** “Tens of thousands of insects” describes a “large” population. A group working together isn't lonely, and nothing in the text describes the hive as silent or temporary.
+
+### RW-EZ-04 · Words in Context · difficulty 0
+
+The museum's new exhibit was so ______ that the line to enter stretched around the block on the first weekend, and the museum added extra hours to fit in all the visitors.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) popular
+- B) expensive
+- C) brief
+- D) quiet
+
+**Answer:** A
+
+**Why:** A long line and extra hours show that many people wanted to see it, so the exhibit was “popular.” The text says nothing about cost, and a crowded exhibit isn't quiet.
+
+### RW-EZ-05 · Words in Context · difficulty 0
+
+After the storm, volunteers worked to ______ the damaged trail. They removed fallen branches, filled holes, and rebuilt a wooden bridge so that hikers could use the trail again.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) repair
+- B) measure
+- C) close
+- D) describe
+
+**Answer:** A
+
+**Why:** Removing branches, filling holes, and rebuilding a bridge so hikers could return all fix the trail, so the volunteers “repair” it. Closing the trail is the opposite of what they did.
+
+### RW-EZ-06 · Words in Context · difficulty 0
+
+Chef Lena Ortiz keeps her recipes ______ : most use five or six ingredients and take less than thirty minutes to prepare, so beginners can follow them easily.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) simple
+- B) secret
+- C) ancient
+- D) costly
+
+**Answer:** A
+
+**Why:** The details after the colon, few ingredients and little time for beginners, describe recipes that are “simple.” Nothing suggests they are secret, old, or expensive.
+
+### RW-EZ-07 · Words in Context · difficulty 0
+
+Because the team's first plan for the science fair project did not work, the students had to ______ it. They changed the materials and tested a new design the following week.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) revise
+- B) celebrate
+- C) ignore
+- D) copy
+
+**Answer:** A
+
+**Why:** Changing the materials and testing a new design means changing the plan, so the students “revise” it. They didn't celebrate a plan that failed, and they didn't ignore it.
+
+### RW-EZ-08 · Words in Context · difficulty 0
+
+Growing up in the same house doesn't mean two people will enjoy the same things. The two sisters have very ______ interests. One spends every weekend hiking in the mountains, while the other prefers to stay home and paint.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) different
+- B) similar
+- C) recent
+- D) shared
+
+**Answer:** A
+
+**Why:** Hiking and staying home to paint are contrasting activities, so the interests are “different.” “Similar” and “shared” mean the opposite.
+
+### RW-EZ-09 · Words in Context · difficulty 0
+
+The town's annual festival is a ______ event. It has been held every summer for more than eighty years, and many families attend it together each year.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) traditional
+- B) sudden
+- C) private
+- D) unusual
+
+**Answer:** A
+
+**Why:** An event held every summer for eighty years is long-established, so it is “traditional.” It isn't sudden or unusual, and families attending together suggests it isn't private.
+
+### RW-EZ-10 · Words in Context · difficulty 0
+
+Sea turtles spend almost their entire lives in the ocean, coming ashore mainly to lay eggs. They are ______ swimmers. Some travel thousands of miles across the ocean, and they can stay underwater for hours while they rest.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) strong
+- B) nervous
+- C) careless
+- D) slow
+
+**Answer:** A
+
+**Why:** Traveling thousands of miles and staying underwater for hours show ability, so the turtles are “strong” swimmers. “Slow” and “careless” don't fit those details.
+
+### RW-EZ-11 · Words in Context · difficulty 0
+
+The coach was ______ about the team's chances. She told reporters that the players had trained hard all season and that she expected them to win the championship.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) confident
+- B) worried
+- C) uncertain
+- D) silent
+
+**Answer:** A
+
+**Why:** Expecting to win shows that the coach was “confident.” She spoke to reporters, so she wasn't silent, and she expressed no worry or doubt.
+
+### RW-EZ-12 · Words in Context · difficulty 0
+
+Rainfall in the region was far below normal for the third year in a row. To ______ water during the dry summer, the city asked residents to water their lawns only twice a week and to fix leaking pipes quickly.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) save
+- B) heat
+- C) sell
+- D) test
+
+**Answer:** A
+
+**Why:** Watering less and fixing leaks both keep water from being used up, so the city wanted to “save” it. Nothing in the text is about heating, selling, or testing water.
+
+### RW-EZ-59 · Words in Context · difficulty 0
+
+The park has trails for every skill level. The Lakeside Trail is ______ for beginners. It is flat, well marked, and only two miles long, so most families can finish it in about an hour.
+
+*Which choice completes the text with the most logical and precise word or phrase?*
+
+- A) suitable
+- B) dangerous
+- C) closed
+- D) confusing
+
+**Answer:** A
+
+**Why:** A flat, well-marked, short trail is right for beginners, so it is “suitable.” Those same details show it isn't dangerous or confusing.
+
 ## Purpose & structure: what does it DO?
 
 ### RW-CRF-05 · Text Structure and Purpose · difficulty 3
@@ -4200,6 +4800,51 @@ Three years ago, a neighborhood group turned an empty lot into a community garde
 
 **Why:** “To describe a community garden and its plans for the future” fits: the text describes the garden (what it is, how it's used, its donations) and its plan for a greenhouse. It doesn't argue that every neighborhood should have one or give growing instructions.
 
+### RW-EZ-53 · Text Structure and Purpose · difficulty 0
+
+Each spring, the town of Riverside holds a cleanup day. Volunteers pick up litter along the river, plant flowers in public spaces, and repaint park benches. Last year, more than three hundred people took part, and the town collected over two tons of trash.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To describe a yearly community event and what it accomplishes
+- B) To argue that rivers should be closed to the public
+- C) To explain how flowers are grown
+- D) To compare two different towns
+
+**Answer:** A
+
+**Why:** The text describes the cleanup day, what volunteers do, and the results, so its purpose is the choice “To describe a yearly community event and what it…”. It makes no argument about closing rivers and compares no towns.
+
+### RW-EZ-54 · Text Structure and Purpose · difficulty 0
+
+Bats are often thought of as pests, but they are helpful to people. Many bats eat huge numbers of insects, including mosquitoes, each night. Other bats spread seeds and pollinate plants such as bananas and mangoes.
+
+*Which choice best states the main purpose of the text?*
+
+- A) To explain ways that bats are helpful to people
+- B) To describe how bats find their way in the dark
+- C) To argue that people should keep bats as pets
+- D) To list the foods that people grow
+
+**Answer:** A
+
+**Why:** The text says bats are helpful and gives examples: eating insects and spreading seeds and pollen. Its purpose is the choice “To explain ways that bats are helpful to people”. It never discusses how bats navigate or keeping them as pets.
+
+### RW-EZ-55 · Text Structure and Purpose · difficulty 0
+
+Recycling paper saves trees and energy. However, paper can be recycled only a limited number of times, because its fibers get shorter and weaker each time. For this reason, recycled paper is often mixed with new fibers.
+
+*Which choice best describes the function of the underlined sentence in the text as a whole?*
+
+- A) It presents a limit on recycling paper that explains the practice described in the next sentence.
+- B) It argues that people should stop recycling paper.
+- C) It describes how trees are grown for paper.
+- D) It gives an example of how recycling saves energy.
+
+**Answer:** A
+
+**Why:** The underlined sentence names a limit (fibers weaken), and the next sentence explains what people do about it (mix in new fibers). So it is the choice “It presents a limit on recycling paper that explains…”. It doesn't argue against recycling.
+
 ## Two texts: how would author 2 respond?
 
 ### RW-CRF-07 · Cross-Text Connections · difficulty 1
@@ -4562,6 +5207,21 @@ Text 1 Birds that fly in V formations are often said to do so mainly for social 
 
 **Why:** Text 2's data show the birds save energy by catching rising air from the bird ahead, an aerodynamic reason that Text 1's social explanation leaves out.
 
+### RW-EZ-56 · Cross-Text Connections · difficulty 0
+
+Text 1 Some people think homework should be banned in elementary school. They say young children need time to play, rest, and spend time with their families after a full day of classes. Text 2 A small amount of homework can help young students. Short reading assignments, for example, build good habits and let families see what children are learning, as long as the work takes only a few minutes.
+
+*Based on the texts, how would the author of Text 2 most likely respond to the people described in Text 1?*
+
+- A) By suggesting that a little homework can be useful if it doesn't take much time
+- B) By agreeing that all homework should be banned
+- C) By arguing that children should have more homework than older students
+- D) By claiming that families never help with homework
+
+**Answer:** A
+
+**Why:** Text 2 supports short, small assignments, so its author would answer the call for a ban “By suggesting that a little homework can be useful…”. Text 2 doesn't agree with a ban or call for more homework.
+
 ## Evidence must match the whole claim
 
 ### RW-INF-01 · Command of Evidence · difficulty 2
@@ -4923,6 +5583,51 @@ Sonnet 18 is a poem by William Shakespeare, first published in 1609. In the poem
 **Answer:** A
 
 **Why:** The claim links the beauty's survival to the poem being read. Only the final couplet does that: as long as people read “this” poem, it gives life to the beloved. The other lines praise the beloved or describe summer's flaws.
+
+### RW-EZ-43 · Command of Evidence · difficulty 0
+
+Many parents read to their young children, and researchers have studied whether this helps the children learn. A student claims that reading aloud to young children helps them learn new words.
+
+*Which finding, if true, would most directly support the student's claim?*
+
+- A) Children who were read to aloud every day learned more new words in a year than children who were not.
+- B) Many parents read aloud to their children at bedtime.
+- C) Some children prefer picture books to chapter books.
+- D) Libraries in many cities offer free story time for families.
+
+**Answer:** A
+
+**Why:** The claim connects reading aloud with learning words. Only the finding “Children who were read to aloud every day learned more new words…” compares word learning between children who were read to and those who weren't. The others don't mention word learning.
+
+### RW-EZ-44 · Command of Evidence · difficulty 0
+
+Mosses are small plants that often grow on rocks, logs, and the ground in forests. A scientist claims that a certain kind of moss grows best in shady places.
+
+*Which finding, if true, would most directly support the scientist's claim?*
+
+- A) Moss planted in the shade grew twice as much as moss planted in full sun.
+- B) The moss is found on several continents.
+- C) Some insects live in patches of the moss.
+- D) The moss turns brown in very cold weather.
+
+**Answer:** A
+
+**Why:** The claim is about shade and growth, so the support must compare growth in shade with growth in sun: “Moss planted in the shade grew twice as much…”. The other findings say nothing about shade.
+
+### RW-EZ-45 · Command of Evidence · difficulty 0
+
+In the poem “The Rainy Day” (1842) by Henry Wadsworth Longfellow, the speaker describes a gloomy day. In the first lines, the speaker emphasizes how cold and dark the weather is.
+
+*Which quotation from the poem most effectively illustrates the claim?*
+
+- A) “The day is cold, and dark, and dreary; / It rains, and the wind is never weary;”
+- B) “Be still, sad heart! and cease repining;”
+- C) “Thy fate is the common fate of all,”
+- D) “Some days must be dark and dreary.”
+
+**Answer:** A
+
+**Why:** The claim is about the weather being cold and dark in the first lines. The quotation “The day is cold, and dark, and dreary; / It rains…” names both. The others speak to the sad heart or to fate, and the last is from the end of the poem, not the first lines.
 
 ## Tables & graphs: read the claim first
 
@@ -5300,6 +6005,66 @@ A school district compared students' reading scores with the time they spent rea
 **Answer:** A
 
 **Why:** The claim has two parts: reading helps, and more than two hours adds nothing. Only the choice “Scores rose from 480 for students who…” shows the rise and then the leveling off.
+
+### RW-EZ-46 · Command of Evidence · difficulty 0
+
+A school wanted to know which clubs and teams to fund next year, so it surveyed students about their favorite after-school activity. The student council claims that sports were the most popular choice. Activity Number of students Sports 142 Music 96 Art club 61 Robotics 54
+
+*Which choice most effectively uses data from the table to support the student council's claim?*
+
+- A) More students chose sports (142) than any other activity.
+- B) Music was chosen by 96 students.
+- C) Robotics was chosen by 54 students.
+- D) Art club was chosen by fewer students than music.
+
+**Answer:** A
+
+**Why:** To show sports was the most popular, the support must compare sports with the other activities: “More students chose sports (142) than any other activity.” The other choices describe other activities only.
+
+### RW-EZ-47 · Command of Evidence · difficulty 0
+
+Parks often get more visitors in warm weather. A park ranger recorded the number of visitors to a state park in four months. The ranger notes that the park had the most visitors in ______ Month Visitors April 3,200 May 4,800 June 7,100 July 6,500
+
+*Which choice most effectively uses data from the table to complete the statement?*
+
+- A) June.
+- B) April.
+- C) May.
+- D) July.
+
+**Answer:** A
+
+**Why:** The largest number in the table is 7,100, in June, so “June.” completes the statement. July is close, with 6,500, but smaller.
+
+### RW-EZ-48 · Command of Evidence · difficulty 0
+
+For a science project, a student planted four types of seeds in the same soil and recorded how long each type took to sprout. The student says that the seeds that sprouted fastest were the ______ Seed type Days to sprout Bean 6 Radish 3 Squash 8 Carrot 14
+
+*Which choice most effectively uses data from the table to complete the statement?*
+
+- A) radish seeds.
+- B) bean seeds.
+- C) squash seeds.
+- D) carrot seeds.
+
+**Answer:** A
+
+**Why:** The fastest seeds took the fewest days. Radish seeds sprouted in 3 days, fewer than any other type, so “radish seeds.” is right. Carrot seeds took the longest.
+
+### RW-EZ-49 · Command of Evidence · difficulty 0
+
+A town started a program to plant more shade trees. It counted the trees planted in its parks over four years. A town official says the number of trees planted went up every year. Year Trees planted 2021 120 2022 185 2023 240 2024 310
+
+*Which choice most effectively uses data from the table to support the official's statement?*
+
+- A) The number of trees planted rose from 120 in 2021 to 185, 240, and then 310 in the following years.
+- B) The town planted 310 trees in 2024.
+- C) The town planted 120 trees in 2021.
+- D) The town planted 240 trees in 2023 and 310 in 2024.
+
+**Answer:** A
+
+**Why:** “Went up every year” needs every year's number, so the choice “The number of trees planted rose from 120 in 2021…” is right. Single years, or just two of them, can't show a rise every year.
 
 ## Inferences: the most modest conclusion
 
@@ -5738,6 +6503,51 @@ A scholar examining one poet's handwritten drafts finds that the final line of n
 
 **Why:** “probably considered the endings of her poems especially important.” is the modest conclusion: she reworked final lines far more than any others. The drafts show heavy revision, so “never revised” is false, and nothing shows the order she wrote lines in or how she felt about published work.
 
+### RW-EZ-50 · Inferences · difficulty 0
+
+A gardener planted the same kind of tomato in two beds. One bed got full sun all day, and the other was shaded by a tall fence for most of the day. By the end of the summer, the plants in the sunny bed had produced many more tomatoes. This suggests that these tomato plants ______
+
+*Which choice most logically completes the text?*
+
+- A) produce more fruit when they get more sunlight.
+- B) grow best when they are planted near a fence.
+- C) need less water than other kinds of plants.
+- D) produce the same amount of fruit in any location.
+
+**Answer:** A
+
+**Why:** The only difference between the beds was sunlight, and the sunny bed produced more, so the plants likely “produce more fruit when they get more sunlight.” Nothing in the text tests water, and the fence bed did worse, not better.
+
+### RW-EZ-51 · Inferences · difficulty 0
+
+A bakery sells out of its blueberry muffins by 9:00 a.m. almost every day, while its other muffins are often still available in the afternoon. The owner could reasonably conclude that ______
+
+*Which choice most logically completes the text?*
+
+- A) blueberry muffins are the most popular muffins at the bakery.
+- B) the bakery should stop selling blueberry muffins.
+- C) customers do not like any muffins in the afternoon.
+- D) the other muffins are more expensive than blueberry muffins.
+
+**Answer:** A
+
+**Why:** Selling out early every day while other kinds remain suggests customers want blueberry muffins most: “blueberry muffins are the most popular muffins at the bakery.” Nothing supports stopping sales or a difference in price.
+
+### RW-EZ-52 · Inferences · difficulty 0
+
+Students in a class measured the temperature of a cup of hot water every five minutes. The temperature dropped quickly at first and then more slowly as the water got closer to the temperature of the room. Based on these results, the water will most likely ______
+
+*Which choice most logically completes the text?*
+
+- A) keep cooling until it reaches about room temperature.
+- B) start to heat up again after an hour.
+- C) freeze if it is left on the table overnight.
+- D) stay at its starting temperature.
+
+**Answer:** A
+
+**Why:** The water cools more and more slowly as it nears room temperature, so it will likely “keep cooling until it reaches about room temperature.” Water on a table in a room won't freeze or heat up on its own, and it already cooled from the start.
+
 ## Main idea: the whole text, not one detail
 
 ### RW-INF-08 · Central Ideas and Details · difficulty 1
@@ -6069,4 +6879,79 @@ When an octopus is threatened, it can squirt a cloud of dark ink into the water.
 **Answer:** A
 
 **Why:** The text says the ink contains a chemical that can dull a predator's sense of smell, making the octopus harder to follow. It never says the ink kills predators or speeds up the octopus.
+
+### RW-EZ-38 · Central Ideas and Details · difficulty 0
+
+Many people think of honey only as a sweet food, but people have used it in other ways for thousands of years. Ancient Egyptians put honey on wounds, and some modern hospitals use special honey in bandages because it can help keep wounds clean.
+
+*Which choice best states the main idea of the text?*
+
+- A) People have used honey for purposes other than food for a long time.
+- B) Honey is sweeter than any other natural food.
+- C) Ancient Egyptians ate more honey than people do today.
+- D) Most hospitals no longer use bandages.
+
+**Answer:** A
+
+**Why:** The text says honey has long had uses beyond food and gives examples from ancient and modern times, so the main idea is the choice “People have used honey for purposes other than food…”. The other choices aren't supported.
+
+### RW-EZ-39 · Central Ideas and Details · difficulty 0
+
+The following text is adapted from a short story. Nora has just moved to a new town. On her first morning, Nora stood at the edge of the schoolyard, holding her backpack straps tightly. Everyone else seemed to know where to go. Then a girl with a green scarf waved and called, “You can sit with us!” Nora smiled for the first time all day.
+
+*According to the text, how does Nora feel after the girl waves to her?*
+
+- A) Happier and more welcome
+- B) Angry and embarrassed
+- C) Bored and sleepy
+- D) Confused about the schedule
+
+**Answer:** A
+
+**Why:** Nora “smiled for the first time all day” after being invited to sit with the group, so she feels “Happier and more welcome”. Nothing in the text suggests anger, boredom, or confusion about a schedule.
+
+### RW-EZ-40 · Central Ideas and Details · difficulty 0
+
+Community gardens give city residents a place to grow their own fruits and vegetables. Researchers who studied several of these gardens found that they also bring neighbors together: gardeners often share tools, trade advice, and become friends while they work.
+
+*Which choice best states the main idea of the text?*
+
+- A) Community gardens provide food and also help build friendships among neighbors.
+- B) City residents cannot grow vegetables at home.
+- C) Gardeners should not share their tools.
+- D) Researchers prefer to grow fruits rather than vegetables.
+
+**Answer:** A
+
+**Why:** The text describes two benefits, homegrown food and neighbors getting to know each other, so the main idea is the choice “Community gardens provide food and also help build…”. The other choices aren't stated or contradict the text.
+
+### RW-EZ-41 · Central Ideas and Details · difficulty 0
+
+Each fall, the town of Maple Ridge holds a contest for the largest pumpkin. This year's winner weighed more than 1,000 pounds. The farmer who grew it said she watered the pumpkin every day and protected it from frost with blankets.
+
+*According to the text, what did the farmer do to help her pumpkin grow?*
+
+- A) She watered it every day and protected it from frost.
+- B) She planted it in the spring with a group of friends.
+- C) She moved it to a greenhouse in the winter.
+- D) She fed it a special fertilizer from another town.
+
+**Answer:** A
+
+**Why:** The farmer “watered the pumpkin every day and protected it from frost with blankets,” which matches the choice “She watered it every day and protected it from frost.” The other actions aren't mentioned.
+
+### RW-EZ-42 · Central Ideas and Details · difficulty 0
+
+Some birds use tools. Researchers have watched certain crows bend twigs into hooks and use them to pull insects out of holes in trees. This behavior shows that the birds can plan ahead and solve problems.
+
+*Which choice best states the main idea of the text?*
+
+- A) Some crows make and use tools, which shows they can solve problems.
+- B) Crows eat only insects that live inside trees.
+- C) Researchers taught crows how to bend twigs.
+- D) Most birds build their nests inside tree holes.
+
+**Answer:** A
+
+**Why:** The text describes crows making hook tools and says this shows planning and problem solving, which is the choice “Some crows make and use tools, which shows…”. It never says crows eat only insects, that researchers taught them, or anything about nests.
 

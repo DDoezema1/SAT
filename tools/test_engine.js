@@ -288,6 +288,38 @@ test("PSAT/NMSQT: 160-760 scale, Selection Index, and slightly easier full secti
   assert.strictEqual(E.estimateScore(allRight).score, 800);
 });
 
+test("Easy level: in PSAT sections, out of SAT sections; SAT-only topics never reach a PSAT student", () => {
+  const count = (kind, key) => {
+    E.setTest(kind);
+    const qs = [];
+    for (let seed = 1; seed <= 12; seed++) qs.push(...E.buildModule(strong(), Q, key, new Set(), rng(seed)));
+    return qs;
+  };
+  const psat = [...count("psat", "m1"), ...count("psat", "m2std")], sat = [...count("sat", "m1"), ...count("sat", "m2hard")];
+  assert(psat.filter((q) => q.diff === 0).length / psat.length > 0.3, "PSAT sections lean on Easy questions");
+  assert.strictEqual(sat.filter((q) => q.diff === 0).length, 0, "SAT sections keep their harder mix");
+  assert.strictEqual(psat.filter((q) => q.satOnly).length, 0, "no circles, radians, or other SAT-only topics on the PSAT");
+  assert(sat.some((q) => q.satOnly), "SAT sections still include them");
+  // adaptive practice for a beginning student reaches the Easy level, and a strong student's doesn't
+  E.setTest("psat");
+  const low = E.defaultState(); E.setBaseline(low, 450);
+  const lowSet = E.buildModule(low, Q, "adaptive", new Set(), rng(3), null, 11, { adaptive: true });
+  assert(lowSet.filter((q) => q.diff === 0).length >= 4, "a 450 student gets mostly Easy questions: " + lowSet.map((q) => q.diff));
+  assert(!lowSet.some((q) => q.satOnly));
+  E.setTest("sat");
+  const topSet = E.buildModule(strong(), Q, "adaptive", new Set(), rng(3), null, 11, { adaptive: true });
+  assert(!topSet.some((q) => q.diff === 0), "a top-band student doesn't get Easy questions");
+  assert.strictEqual(E.DIFF_NAME[0], "Easy");
+  // Focus Sets for a PSAT student never pick an SAT-only skill
+  E.setTest("psat");
+  const st = strong();
+  for (const q of Q.filter((q) => q.skill === "Circles").slice(0, 5)) E.recordAnswer(st, q, false, Date.now(), { secs: 60 });
+  for (const q of Q.filter((q) => q.skill !== "Circles").slice(0, 30)) E.recordAnswer(st, q, true, Date.now(), { secs: 40 });
+  assert(!E.focusSkills(st, Q, 3).some((f) => f.skill === "Circles"), "Circles isn't a PSAT focus skill");
+  E.setTest("sat");
+  assert(E.focusSkills(st, Q, 3).some((f) => f.skill === "Circles"), "but it is for the SAT");
+});
+
 test("modules are about 25% student-produced response, like the real test", () => {
   for (let seed = 1; seed <= 20; seed++) {
     const st = strong();
@@ -444,7 +476,7 @@ test("Reading & Writing bank supports a full two-module section without repeats"
   require("../app/js/rw_questions.js");
   const RQ = window.SAT_BANKS.rw.questions;
   assert.strictEqual(window.SAT_QUESTIONS, Q, "loading the R&W bank lazily leaves the math globals alone");
-  R.configure({ pace: 71, speedPace: 60, target: { 1: 45, 2: 65, 3: 85 }, blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 },
+  R.configure({ pace: 71, speedPace: 60, target: { 0: 35, 1: 45, 2: 65, 3: 85 }, blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 },
     moduleLen: 27, moduleSec: 1920, sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17 });
   for (let seed = 1; seed <= 10; seed++) {
     for (const second of ["m2hard", "m2std"]) {

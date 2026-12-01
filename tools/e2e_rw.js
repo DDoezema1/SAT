@@ -232,6 +232,7 @@ const server = http.createServer((req, res) => {
   // ------------------------------------------------ parent area
   step("parent area renders every R&W question");
   await page.click("#parentBtn");
+  await page.waitForSelector(".bank-q");
   const n = await page.locator(".bank-q").count();
   assert.strictEqual(n, await page.evaluate(() => window.SAT_QUESTIONS.length));
   assert.strictEqual(await page.locator(".bank-q .passage-r").count(), n);
