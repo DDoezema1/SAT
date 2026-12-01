@@ -315,6 +315,7 @@ const server = http.createServer((req, res) => {
   await page.waitForSelector("#coachText");
   const overall = await page.inputValue("#coachText");
   // context for the coach: the student's goal and timeline, the test, and what the app's modes and labels mean
+  assert.match(overall, /WHAT THIS IS\nI'm a high school student preparing for the SAT[\s\S]*Please read it as my coach/);
   assert.match(overall, /ABOUT ME\n- Preparing for: SAT\. Test date: not set\.\n- Goal: not set\./);
   assert.match(overall, /ABOUT THE TEST\n- SAT: Reading & Writing \(2 modules of 27 questions[\s\S]*scored 200-800/);
   assert.match(overall, /ABOUT THE APP[\s\S]*Focus Set \(11 questions[\s\S]*Correct but slow/);

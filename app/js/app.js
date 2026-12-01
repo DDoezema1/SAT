@@ -365,7 +365,29 @@
     save();
     renderTest();
   }
+  /** The student's own test date and goal, on her home page (they shape the coaching summary). */
+  function goalBar() {
+    const pr = profile(), d = daysUntil(pr.testDate);
+    const left = d == null ? "" : d > 0 ? `${d} day${d === 1 ? "" : "s"} to go` : d === 0 ? "Test day!" : "";
+    return `<div class="goalbar">
+        <label for="tdIn">My ${TS()} date</label><input id="tdIn" type="date" value="${esc(pr.testDate || "")}">
+        <label for="tgIn">My goal</label><input id="tgIn" type="number" min="320" max="1600" step="10" placeholder="total score" value="${esc(pr.target || "")}">
+        <button class="btn small" id="goalBtn">Save</button>
+        <span class="small muted" id="goalMsg">${left}</span>
+      </div>`;
+  }
+  function bindGoalBar() {
+    $("#goalBtn").onclick = () => {
+      const td = $("#tdIn").value, raw = $("#tgIn").value.trim();
+      const tg = raw === "" ? null : Math.round(+raw / 10) * 10;
+      if (tg != null && !(tg >= 320 && tg <= 1600)) { $("#goalMsg").textContent = "Enter a goal between 320 and 1600."; return; }
+      updateProfiles((ps) => { const p = ps.list.find((x) => x.id === ps.current); p.testDate = td || null; p.target = tg; });
+      const d = daysUntil(td);
+      $("#goalMsg").textContent = "Saved." + (d > 0 ? ` ${d} day${d === 1 ? "" : "s"} to go.` : "");
+    };
+  }
   function bindCommonHome() {
+    bindGoalBar();
     if ($("#focusBtn")) $("#focusBtn").onclick = startFocus;
     bindStudentPicker();
     if ($("#placeBtn")) $("#placeBtn").onclick = startPlacement;
@@ -393,9 +415,10 @@
     <div class="page">
       ${subjectTabs()}
       <div class="hero">
-        <div><h1>${TS()} Math Practice</h1><p>Hard questions &middot; faster pacing &middot; Desmos first</p></div>
+        <div><h1>${TS()} Math Practice</h1><p>${Engine.TEST === "psat" ? "Questions at your level" : "Hard questions"} &middot; faster pacing &middot; Desmos first</p></div>
         ${studentPicker()}
       </div>
+      ${goalBar()}
       <div class="cards">
         ${resume}
         ${placementCard(dis)}
@@ -494,6 +517,7 @@
         <div><h1>${TS()} Reading &amp; Writing</h1><p>The must-know rules that win the most points</p></div>
         ${studentPicker()}
       </div>
+      ${goalBar()}
       <div class="cards">
         ${resume}
         ${placementCard(dis)}
@@ -1636,6 +1660,12 @@
       `${SUBJECTS[s].name}: latest official ${lvl[s].off ?? "none yet"}, app's estimate ${lvl[s].est}`);
     const est = lvl.math && lvl.rw ? lvl.math.est + lvl.rw.est : null;
     return [
+      "WHAT THIS IS",
+      `I'm a high school student preparing for the ${TN()}, and I practice with an app that adapts to my level. This is my practice record from that app, copied for you. ` +
+        "Please read it as my coach: find the patterns behind my mistakes and slow answers, tell me what to fix first, and give me a plan of practice in the app that moves me toward my goal by test day. " +
+        "My specific questions are at the end.",
+      ...(psat ? ["For high school juniors, the PSAT/NMSQT is also the qualifying test for the National Merit Scholarship Program, which uses the Selection Index below."] : []),
+      "",
       "ABOUT ME",
       `- Preparing for: ${TN()}.` + (pr.testDate ? ` Test date: ${new Date(pr.testDate + "T12:00").toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric", year: "numeric" })}${days != null ? ` (${days > 0 ? days + " days away" : days === 0 ? "today" : Math.abs(days) + " days ago"})` : ""}.` : " Test date: not set."),
       `- Goal: ${pr.target ? `a total of ${pr.target}` : "not set"}.` + (est ? ` The app's current estimates add up to about ${est}${psat && lvl.math && lvl.rw ? ` (Selection Index about ${Engine.selectionIndex(lvl.rw.est, lvl.math.est)})` : ""}.` : ""),
@@ -1886,10 +1916,6 @@
           <p>This is <b>${esc(profile().name)}</b>'s progress. Each student has separate progress in Math and in Reading &amp; Writing; switch with the Student menu at the top of the home page.</p>
           <div class="form"><label for="renIn">Name</label><input id="renIn" value="${esc(profile().name)}" maxlength="30"></div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn small" id="renBtn">Rename</button> <button class="btn small" id="addStu">Add a student</button></div>
-          <div class="form" style="margin-top:12px"><label for="tdIn">Test date</label><input id="tdIn" type="date" value="${esc(profile().testDate || "")}">
-            <label for="tgIn">Goal (total score)</label><input id="tgIn" type="number" min="320" max="1600" step="10" placeholder="optional" value="${esc(profile().target || "")}"></div>
-          <div style="margin-top:8px"><button class="btn small" id="goalBtn">Save test date and goal</button></div>
-          <p class="small muted">Both are optional. They go into the summary for Claude, so its advice can fit the time left and the goal.</p>
           ${profiles.list.length > 1 ? `<p class="small" style="margin-top:10px">Remove a student and erase her progress in both subjects: ${profiles.list.filter((x) => x.id !== profiles.current).map((x) => `<button class="linkbtn" data-delstu="${x.id}">${esc(x.name)}</button>`).join(" &middot; ")}</p>` : ""}</div>
         <div class="card"><h2>Progress data</h2>
           <p class="grow">${esc(profile().name)}'s ${RW ? "Reading &amp; Writing" : "Math"} progress is saved in this browser only. Export it to back it up or move it to another computer.</p>
@@ -1918,13 +1944,6 @@
     $("#expBtn").onclick = () => {
       const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `sat-${SUBJ}-progress-${fileSlug(profile().name)}-${new Date().toISOString().slice(0, 10)}.json`; a.click();
-    };
-    $("#goalBtn").onclick = () => {
-      const td = $("#tdIn").value, raw = $("#tgIn").value.trim();
-      const tg = raw === "" ? null : Math.round(+raw / 10) * 10;
-      if (tg != null && !(tg >= 320 && tg <= 1600)) { alert("Enter a goal between 320 and 1600, or leave it blank."); return; }
-      updateProfiles((ps) => { const p = ps.list.find((x) => x.id === ps.current); p.testDate = td || null; p.target = tg; });
-      alert("Saved.");
     };
     $("#renBtn").onclick = () => {
       const n = $("#renIn").value.trim();

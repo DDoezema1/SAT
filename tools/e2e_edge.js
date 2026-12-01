@@ -200,18 +200,27 @@ const MATH = "satMathPractice.v1";
   assert.strictEqual(pt.si, (2 * pt.rw.score + pt.math.score) / 10);
   assert.match(await page.textContent(".testtotal"), new RegExp(`Full-length PSAT/NMSQT total[\\s\\S]*National Merit Selection Index: ${pt.si}`));
   await page.click("#homeBtn");
+  // the student sets her own test date and goal on her home page; they go into the summary for Claude
+  await page.fill("#tdIn", "2027-10-13");
+  await page.fill("#tgIn", "1250");
+  await page.click("#goalBtn");
+  assert.match(await page.textContent("#goalMsg"), /Saved\. \d+ days to go\./);
+  const prC = (await stored("satProfiles.v1")).list.find((x) => x.name === "Student C");
+  assert.strictEqual(prC.testDate, "2027-10-13");
+  assert.strictEqual(prC.target, 1250);
+  await page.click("#coachAll");
+  await page.waitForSelector("#coachText");
+  const sumC = await page.inputValue("#coachText");
+  assert.match(sumC, /^PSAT\/NMSQT practice summary[\s\S]*WHAT THIS IS\nI'm a high school student preparing for the PSAT\/NMSQT[\s\S]*National Merit Scholarship Program/);
+  assert.match(sumC, /Test date: .*Oct 13, 2027 \(\d+ days away\)\.\n- Goal: a total of 1250\./);
+  assert.match(sumC, /My test is \d+ days away: how to use that time/);
+  await page.click("#overlay .close");
   // the parent area switches a student between the tests
   await page.click("#parentBtn");
   await page.waitForSelector("#testSet");
   assert.strictEqual(await page.inputValue("#testSet"), "psat");
   assert.match(await page.textContent(".cards"), /Estimated National Merit Selection Index from current levels: \d{2,3}/);
-  // test date and goal go into the summary for Claude
-  await page.fill("#tdIn", "2027-10-13");
-  await page.fill("#tgIn", "1250");
-  await page.click("#goalBtn");
-  const prC = (await stored("satProfiles.v1")).list.find((x) => x.name === "Student C");
-  assert.strictEqual(prC.testDate, "2027-10-13");
-  assert.strictEqual(prC.target, 1250);
+
   await page.selectOption("#testSet", "sat");
   await page.click("#saveSet");
   await page.click("#homeBtn");
