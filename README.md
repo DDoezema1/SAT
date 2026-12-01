@@ -1,12 +1,12 @@
-# SAT & PSAT Practice: Math and Reading & Writing
+# PSAT & SAT Practice: Math and Reading & Writing
 
-A practice app for the digital SAT and PSAT/NMSQT. The **Math** page (`app/index.html`) and the **Reading & Writing** page (`app/english.html`) share one interface and switch with the tabs at the top.
+A practice app for the digital PSAT/NMSQT and SAT. The **Math** page (`app/index.html`) and the **Reading & Writing** page (`app/english.html`) share one interface and switch with the tabs at the top.
 
 The math section was first tuned for a student who already scores in the 700s, so the goal is the last 50–60 points. In practice that means three things: more accuracy on the hardest questions, faster pacing, and reaching for Desmos whenever it's the fastest route.
 
 ## Students and sharing
 
-The first time anyone opens the site on a device, it asks **who's practicing**: a name, the test she's preparing for (SAT or PSAT/NMSQT), and her latest official SAT or PSAT scores (or blank). Progress is saved only in that browser and is never uploaded. If you share the link, everyone who opens it starts fresh with their own progress, and no one sees anyone else's results.
+The first time anyone opens the site on a device, it asks **who's practicing**: a name, the test she's preparing for (PSAT/NMSQT, the default, or SAT), and her latest official SAT or PSAT scores (or blank). Progress is saved only in that browser and is never uploaded. If you share the link, everyone who opens it starts fresh with their own progress, and no one sees anyone else's results.
 
 The app keeps **separate progress for each student**, in each subject. Pick the student from the **Student** menu at the top of either home page, or choose **+ Add a student…** to add one. Enter her latest official SAT or PSAT scores, or leave them blank if she hasn't taken either yet.
 
@@ -22,7 +22,7 @@ In simulation, the estimate usually lands within 70–90 points of a student's t
 
 - scores use the PSAT scale: 160–760 per section and 320–1520 total. The SAT and PSAT share one scale, so the same performance earns the same score; the PSAT just stops at 760.
 - full sections and full-length tests use a slightly easier mix of questions
-- full-length tests also show the **National Merit Selection Index**: (2 × Reading & Writing + Math) ÷ 10, from 48 to 228
+- full-length tests also show the **National Merit Selection Index**: (2 × Reading & Writing + Math) ÷ 10, from 48 to 228, and the Parent area shows an estimated Selection Index from her current levels in both subjects
 - labels, pacing, and the coaching summary say PSAT
 
 Rename or remove students in the Parent area. Progress that was in the browser before students were added belongs to the first student.

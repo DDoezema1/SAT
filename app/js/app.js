@@ -147,7 +147,7 @@
   }
   const studentForm = (btn) => `<div class="form">
           <label for="nsName">Name</label><input id="nsName" maxlength="30" placeholder="First name">
-          <label for="nsTest">Preparing for</label><select id="nsTest"><option value="sat">SAT</option><option value="psat">PSAT/NMSQT</option></select>
+          <label for="nsTest">Preparing for</label><select id="nsTest"><option value="psat" selected>PSAT/NMSQT</option><option value="sat">SAT</option></select>
           <label for="nsMath">Latest Math score</label><input id="nsMath" type="number" min="160" max="800" step="10" placeholder="not taken yet">
           <label for="nsRW">Latest R&amp;W score</label><input id="nsRW" type="number" min="160" max="800" step="10" placeholder="not taken yet">
         </div>
@@ -156,7 +156,7 @@
   /** First visit on this device: ask who's practicing. */
   function welcome() {
     view(`<div class="page">${subjectTabs()}
-      <div class="hero"><div><h1>SAT &amp; PSAT Practice</h1><p>Math and Reading &amp; Writing practice that adapts to each student</p></div></div>
+      <div class="hero"><div><h1>PSAT &amp; SAT Practice</h1><p>Math and Reading &amp; Writing practice that adapts to each student</p></div></div>
       <div class="cards"><div class="card feature welcome">
         <h2>Who's practicing?</h2>
         <p>Enter the student's name, the test she's preparing for, and her latest official scores.</p>
@@ -1614,7 +1614,7 @@
   /** Summary of one session (the button on a results page), with the history for context. */
   function sessionSummary(rec) {
     const c = subjectCtx(SUBJ);
-    const out = [`${TN()} ${c.cfg.name} practice results for ${profile().name} (from the SAT & PSAT practice app), made ${fmtDateTime(Date.now())}.`, levelLine(c), ""];
+    const out = [`${TN()} ${c.cfg.name} practice results for ${profile().name} (from the PSAT & SAT practice app), made ${fmtDateTime(Date.now())}.`, levelLine(c), ""];
     out.push(...sessionLines(c, rec, "Most recent session"));
     out.push("", ...historyLines(c));
     out.push("", coachRequest([SUBJ], false));
@@ -1632,7 +1632,7 @@
     await Promise.all(subjs.map(loadBank));
     const now = Date.now();
     const since = (c) => range === "new" ? (c.state.coachMark || 0) : range === "all" ? 0 : now - (+range) * 86400000;
-    const out = [`${TN()} practice summary for ${profile().name} (from the SAT & PSAT practice app), made ${fmtDateTime(now)}.`,
+    const out = [`${TN()} practice summary for ${profile().name} (from the PSAT & SAT practice app), made ${fmtDateTime(now)}.`,
       `Sessions in detail: ${RANGE_TEXT[range]}, newest first. History: everything, for ${subjs.map((x) => SUBJECTS[x].name).join(" and ")}.`];
     if (subjs.length > 1) out.push("", ...testLines());
     const used = [];
@@ -1813,7 +1813,13 @@
         <div class="card"><h2>Scores</h2>
           <p>Latest official score: <b>${state.settings.baseline ?? "not taken yet"}</b><br>
             ${state.settings.placement ? `Placement Check (${new Date(state.settings.placement.date).toLocaleDateString()}): <b>${rangeText(state.settings.placement)}</b><br>` : ""}
-            App's current estimate: <b>${level(state.theta)}</b></p>
+            App's current estimate: <b>${level(state.theta)}</b>${(() => {
+              if (Engine.TEST !== "psat") return "";
+              const other = readState(profiles.current, RW ? "math" : "rw");
+              if (!other) return "";
+              const rw = level((RW ? state : other).theta), m = level((RW ? other : state).theta);
+              return `<br>Estimated National Merit Selection Index from current levels: <b>${Engine.selectionIndex(rw, m)}</b> <span class="small muted">(2 &times; ${rw} R&amp;W + ${m} Math) &divide; 10</span>`;
+            })()}</p>
           ${(() => { const full = state.sessions.filter((r) => r.score).slice(-5).reverse();
             return full.length ? `<p class="small"><b>Recent full-section estimates:</b><br>${full.map((r) => `${new Date(r.date).toLocaleDateString()}: ${r.score.score} (${r.score.low}&ndash;${r.score.high})${r.harder ? ", harder version" : ""}`).join("<br>")}</p>` : `<p class="small muted">No full sections yet.</p>`; })()}
           ${(() => { const done = tests().filter((t) => t.stage === "done" && t.total).slice(-5).reverse();
