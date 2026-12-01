@@ -102,6 +102,16 @@ This round compared the whole app with College Board's Question Bank. The compar
 
 Still shorter than official: cross-text pairs (median 82 words vs. 140) and inference passages (56 vs. 83).
 
+## The PSAT/NMSQT (December 2026)
+
+College Board's Question Bank lists 1,955 PSAT/NMSQT and PSAT 10 Math questions and 2,029 Reading & Writing questions. Matching them to the SAT bank by question ID shows:
+
+- **The PSAT draws on the SAT's questions.** All 2,029 Reading & Writing questions and 1,533 of the 1,955 Math questions are also SAT questions. The difficulty labels shift for PSAT takers: of the questions labeled Easy for the SAT, about 30% (Math) to 50% (R&W) are labeled Medium for the PSAT, and of those labeled Medium for the SAT, about 35-45% are labeled Hard for the PSAT. On the SAT's labels, the PSAT pool is about 40% Easy, 31% Medium, and 29% Hard. The app's PSAT sections follow that mix, which is why the bank needed an Easy level.
+- **What the PSAT leaves out:** every Circles question, and SAT questions on angles in radians, the sine-cosine relationship between complementary angles, rational exponents and radicals, and a few complex rational expressions and statistics questions. The app tags its questions on those topics SAT-only (`bank/psat.py`) and keeps them out of PSAT practice.
+- **The Easy level** (College Board's Easy) is new. A sample of 79 official Easy questions, about three per skill, set its style: one or two steps, a familiar setup, a context clue right next to the blank, and wrong choices that each come from one slip.
+- **Score scale:** the digital SAT Suite shares one vertical scale, so the app estimates PSAT scores the same way as SAT scores and caps them at 760 per section. The National Merit Selection Index is (2 × R&W + Math) ÷ 10.
+- **In simulation** (three students per subject, five runs, six months), PSAT students' estimates land within about 10 points of their true level in a typical month and within about 20 in nine months of ten. Every set is full length, and no PSAT set includes an SAT-only topic.
+
 ## Still not verified
 
 - **Item-level statistics.** The app's difficulty labels are calibrated by comparison with the official Hard tier, but not with real student response data, so they are informed estimates.

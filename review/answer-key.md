@@ -1321,7 +1321,7 @@ A volunteer signed up for \(34\) hours of service at a food bank. The equation \
 
 **Answer:** B
 
-**Explanation:** Subtract \(25\) from both sides: \(7x=63\). Then divide by \(7\): \(x=9\). Adding \(25\) instead gives \(16.142857142857142\), a common slip.
+**Explanation:** Subtract \(25\) from both sides: \(7x=63\). Then divide by \(7\): \(x=9\). Adding \(25\) instead gives \(x=\frac{113}{7}\), a common slip.
 
 ### EA-012 · Linear equations in one variable · Easy · By hand · computed
 
@@ -1334,7 +1334,7 @@ A volunteer signed up for \(34\) hours of service at a food bank. The equation \
 
 **Answer:** B
 
-**Explanation:** Add \(15\) to both sides: \(4x=48\). Then divide by \(4\): \(x=12\). Subtracting \(15\) instead gives \(4.5\), a common slip.
+**Explanation:** Add \(15\) to both sides: \(4x=48\). Then divide by \(4\): \(x=12\). Subtracting \(15\) instead gives \(x=4.5\), a common slip.
 
 ### EA-013 · Linear equations in one variable · Easy · By hand · computed
 
@@ -1347,7 +1347,7 @@ A volunteer signed up for \(34\) hours of service at a food bank. The equation \
 
 **Answer:** C
 
-**Explanation:** Subtract \(12\) from both sides: \(9x=-36\). Then divide by \(9\): \(x=-4\). Adding \(12\) instead gives \(-1.3333333333333333\), a common slip.
+**Explanation:** Subtract \(12\) from both sides: \(9x=-36\). Then divide by \(9\): \(x=-4\). Adding \(12\) instead gives \(x=-\frac{4}{3}\), a common slip.
 
 ### EA-014 · Linear equations in one variable · Easy · By hand · computed
 
@@ -1360,7 +1360,7 @@ A volunteer signed up for \(34\) hours of service at a food bank. The equation \
 
 **Answer:** B
 
-**Explanation:** Subtract \(2.5\) from both sides: \(4x=16\). Then divide by \(4\): \(x=4\). Adding \(2.5\) instead gives \(5.25\), a common slip.
+**Explanation:** Subtract \(2.5\) from both sides: \(4x=16\). Then divide by \(4\): \(x=4\). Adding \(2.5\) instead gives \(x=5.25\), a common slip.
 
 ### EA-021 · Linear equations in one variable · Easy · By hand · computed
 
@@ -1373,7 +1373,7 @@ A gym charges a one-time fee of \$40 plus \$25 per month. Which equation gives t
 
 **Answer:** A
 
-**Explanation:** The \$25 is charged once for each unit of \(m\), so it multiplies \(m\); the \$40 is added once. That gives \(C=25m+40\). Swapping the two numbers puts the one-time amount on \(m\).
+**Explanation:** The \$25 comes once for each unit of \(m\), so it multiplies \(m\); the \$40 counts only once. That gives \(C=25m+40\). Swapping the two numbers puts the one-time amount on \(m\).
 
 ### EA-022 · Linear equations in one variable · Easy · By hand · computed
 
@@ -1386,7 +1386,7 @@ A plumber charges \$65 for a visit plus \$48 for each hour of work. Which equati
 
 **Answer:** A
 
-**Explanation:** The \$48 is charged once for each unit of \(h\), so it multiplies \(h\); the \$65 is added once. That gives \(C=48h+65\). Swapping the two numbers puts the one-time amount on \(h\).
+**Explanation:** The \$48 comes once for each unit of \(h\), so it multiplies \(h\); the \$65 counts only once. That gives \(C=48h+65\). Swapping the two numbers puts the one-time amount on \(h\).
 
 ### EA-023 · Linear equations in one variable · Easy · By hand · computed
 
@@ -1399,7 +1399,7 @@ A bike rental costs \$12 plus \$7 per hour. Which equation gives the total cost 
 
 **Answer:** A
 
-**Explanation:** The \$7 is charged once for each unit of \(h\), so it multiplies \(h\); the \$12 is added once. That gives \(C=7h+12\). Swapping the two numbers puts the one-time amount on \(h\).
+**Explanation:** The \$7 comes once for each unit of \(h\), so it multiplies \(h\); the \$12 counts only once. That gives \(C=7h+12\). Swapping the two numbers puts the one-time amount on \(h\).
 
 ### EA-024 · Linear equations in one variable · Easy · By hand · computed
 
@@ -1412,7 +1412,7 @@ A school club has \$150 in its account and adds \$20 each week. Which equation g
 
 **Answer:** A
 
-**Explanation:** The \$20 is charged once for each unit of \(w\), so it multiplies \(w\); the \$150 is added once. That gives \(A=20w+150\). Swapping the two numbers puts the one-time amount on \(w\).
+**Explanation:** The \$20 comes once for each unit of \(w\), so it multiplies \(w\); the \$150 counts only once. That gives \(A=20w+150\). Swapping the two numbers puts the one-time amount on \(w\).
 
 ### EA-031 · Linear functions · Easy · Desmos · computed
 
@@ -1496,7 +1496,7 @@ The function \(f\) is defined by \(f(x)=6x\). What is the value of \(f(-4)\)?
 
 **Answer:** -24
 
-**Explanation:** Substitute \(x=-4\): \(f(-4)=6(-4)+0=-24\).
+**Explanation:** Substitute \(x=-4\): \(f(-4)=6(-4)=-24\).
 
 ### EA-051 · Linear equations in two variables · Easy · By hand · computed
 
@@ -1532,16 +1532,16 @@ The function \(f\) is defined by \(f(x)=6x\). What is the value of \(f(-4)\)?
 
 ### EA-061 · Systems of two linear equations in two variables · Easy · Desmos · computed
 
-\[x=4\]\[y=2x-3\]The solution to the given system of equations is \((x,y)\). What is the value of \(y\)?
+\[x=6\]\[y=2x-3\]The solution to the given system of equations is \((x,y)\). What is the value of \(y\)?
 
 - A) \(-1\)
-- B) \(4\)
-- C) \(5\)
-- D) \(11\)
+- B) \(6\)
+- C) \(9\)
+- D) \(15\)
 
 **Answer:** C
 
-**Explanation:** The first equation gives \(x=4\). Substitute it into the second: \(y=2(4)-3=5\).
+**Explanation:** The first equation gives \(x=6\). Substitute it into the second: \(y=2(6)-3=9\).
 
 ### EA-062 · Systems of two linear equations in two variables · Easy · Desmos · computed
 
@@ -1558,16 +1558,16 @@ The function \(f\) is defined by \(f(x)=6x\). What is the value of \(f(-4)\)?
 
 ### EA-063 · Systems of two linear equations in two variables · Easy · Desmos · computed
 
-\[x=5\]\[y=-x+9\]The solution to the given system of equations is \((x,y)\). What is the value of \(y\)?
+\[x=7\]\[y=-x+12\]The solution to the given system of equations is \((x,y)\). What is the value of \(y\)?
 
-- A) \(-14\)
-- B) \(4\)
-- C) \(5\)
-- D) \(8\)
+- A) \(-19\)
+- B) \(5\)
+- C) \(7\)
+- D) \(11\)
 
 **Answer:** B
 
-**Explanation:** The first equation gives \(x=5\). Substitute it into the second: \(y=-1(5)+9=4\).
+**Explanation:** The first equation gives \(x=7\). Substitute it into the second: \(y=-(7)+12=5\).
 
 ### EA-064 · Systems of two linear equations in two variables · Easy · Desmos · computed
 
@@ -1623,7 +1623,7 @@ To qualify for a race, a runner must log at least 120 miles of training. The run
 
 ### EA-074 · Linear inequalities in one or two variables · Easy · By hand · computed
 
-A library wants at least 75 people at its reading event. 48 people have signed up. What is the minimum number of additional people needed?
+A library wants at least 75 people at its reading event. So far, 48 people have signed up. What is the minimum number of additional people needed?
 
 - A) \(27\)
 - B) \(48\)
@@ -2746,29 +2746,29 @@ The expression \(\dfrac{2 x + 36}{x(x+12)}\) is equivalent to \(\dfrac{p}{x}+\df
 
 ### ED-011 · Equivalent expressions · Easy · By hand · computed
 
-Which expression is equivalent to \(11x^3-5x^3\)?
+Which expression is equivalent to \(9x^4-2x^4\)?
 
-- A) \(6x^3\)
-- B) \(6x^{6}\)
-- C) \(16x^3\)
-- D) \(-55x^3\)
+- A) \(7x^4\)
+- B) \(7x^{8}\)
+- C) \(11x^4\)
+- D) \(-18x^4\)
 
 **Answer:** A
 
-**Explanation:** Like terms combine by adding coefficients and keeping the exponent: \((11-5)x^3=6x^3\). Adding the exponents is the trap; that happens only when multiplying.
+**Explanation:** Like terms combine by adding coefficients and keeping the exponent: \((9-2)x^4=7x^4\). Adding the exponents is the trap; that happens only when multiplying.
 
 ### ED-012 · Equivalent expressions · Easy · By hand · computed
 
-Which expression is equivalent to \(4x^2+9x^2\)?
+Which expression is equivalent to \(6x^2+7x^2\)?
 
 - A) \(13x^2\)
 - B) \(13x^{4}\)
-- C) \(-5x^2\)
-- D) \(36x^2\)
+- C) \(-1x^2\)
+- D) \(42x^2\)
 
 **Answer:** A
 
-**Explanation:** Like terms combine by adding coefficients and keeping the exponent: \((4+9)x^2=13x^2\). Adding the exponents is the trap; that happens only when multiplying.
+**Explanation:** Like terms combine by adding coefficients and keeping the exponent: \((6+7)x^2=13x^2\). Adding the exponents is the trap; that happens only when multiplying.
 
 ### ED-013 · Equivalent expressions · Easy · By hand · computed
 
@@ -2802,7 +2802,7 @@ The function \(g\) is defined by \(g(x)=x^2+6\). What is the value of \(g(5)\)?
 
 **Answer:** 31
 
-**Explanation:** Substitute \(x=5\): \(g(5)=5^2+6=31\). Square first, then multiply.
+**Explanation:** Substitute \(x=5\): \(g(5)=5^2+6=31\). Square first, then add.
 
 ### ED-022 · Nonlinear functions · Easy · Desmos · computed
 
@@ -2810,7 +2810,7 @@ The function \(g\) is defined by \(g(x)=2x^2-3\). What is the value of \(g(4)\)?
 
 **Answer:** 29
 
-**Explanation:** Substitute \(x=4\): \(g(4)=2(4^2)-3=29\). Square first, then multiply.
+**Explanation:** Substitute \(x=4\): \(g(4)=2(4^2)-3=29\). Square first, then multiply, then subtract.
 
 ### ED-023 · Nonlinear functions · Easy · Desmos · computed
 
@@ -2884,53 +2884,53 @@ The function \(f(t)=80(3)^t\) gives the number of bacteria in a sample \(t\) hou
 
 \[x^2=49\]What is the positive solution to the given equation?
 
-- A) \(7\)
-- B) \(24\)
-- C) \(49\)
-- D) \(98\)
+- A) \(-7\)
+- B) \(7\)
+- C) \(24.5\)
+- D) \(49\)
 
-**Answer:** A
+**Answer:** B
 
-**Explanation:** Take the square root of both sides: \(x=\pm\sqrt{49}=\pm7\). The positive solution is \(7\). Dividing \(49\) by 2 is the trap.
+**Explanation:** Take the square root of both sides: \(x=\pm\sqrt{49}=\pm7\). The positive solution is \(7\). Dividing \(49\) by 2 instead of taking the square root, or giving the negative solution, are the traps.
 
 ### ED-042 · Nonlinear equations in one variable and systems of equations in two variables · Easy · By hand · computed
 
 \[x^2=121\]What is the positive solution to the given equation?
 
-- A) \(11\)
-- B) \(60\)
-- C) \(121\)
-- D) \(242\)
+- A) \(-11\)
+- B) \(11\)
+- C) \(60.5\)
+- D) \(121\)
 
-**Answer:** A
+**Answer:** B
 
-**Explanation:** Take the square root of both sides: \(x=\pm\sqrt{121}=\pm11\). The positive solution is \(11\). Dividing \(121\) by 2 is the trap.
+**Explanation:** Take the square root of both sides: \(x=\pm\sqrt{121}=\pm11\). The positive solution is \(11\). Dividing \(121\) by 2 instead of taking the square root, or giving the negative solution, are the traps.
 
 ### ED-043 · Nonlinear equations in one variable and systems of equations in two variables · Easy · Desmos · computed
 
-\[y=x+3\]\[y=x^2+3\]Which ordered pair \((x,y)\) is a solution to the given system of equations?
+\[y=x^2+3\]\[y=3x+3\]Which ordered pair \((x,y)\) is a solution to the given system of equations?
 
-- A) \((0,3)\)
-- B) \((2,5)\)
-- C) \((3,6)\)
-- D) \((2,7)\)
+- A) \((3,12)\)
+- B) \((3,6)\)
+- C) \((9,6)\)
+- D) \((1,4)\)
 
 **Answer:** A
 
-**Explanation:** Check each pair in both equations. \((0,3)\): \(3=0+3\) ✓ and \(3=0^2+3\) ✓. The other pairs fit only one equation. (\((1,4)\) is the other solution.)
+**Explanation:** Check each pair in both equations. \((3,12)\): \(3^2+3=12\) ✓ and \(3(3)+3=12\) ✓. \((1,4)\) fits the first equation but not the second, and the other pairs fit neither. (\((0,3)\) is the other solution.)
 
 ### ED-044 · Nonlinear equations in one variable and systems of equations in two variables · Easy · Desmos · computed
 
-\[y=x-5\]\[y=x^2-5\]Which ordered pair \((x,y)\) is a solution to the given system of equations?
+\[y=x^2-5\]\[y=3x-5\]Which ordered pair \((x,y)\) is a solution to the given system of equations?
 
-- A) \((0,-5)\)
-- B) \((2,-3)\)
-- C) \((3,-2)\)
-- D) \((2,-1)\)
+- A) \((3,4)\)
+- B) \((3,-2)\)
+- C) \((9,-2)\)
+- D) \((1,-4)\)
 
 **Answer:** A
 
-**Explanation:** Check each pair in both equations. \((0,-5)\): \(-5=0-5\) ✓ and \(-5=0^2-5\) ✓. The other pairs fit only one equation. (\((1,-4)\) is the other solution.)
+**Explanation:** Check each pair in both equations. \((3,4)\): \(3^2-5=4\) ✓ and \(3(3)-5=4\) ✓. \((1,-4)\) fits the first equation but not the second, and the other pairs fit neither. (\((0,-5)\) is the other solution.)
 
 ## Problem-Solving and Data Analysis
 
@@ -4161,7 +4161,7 @@ The table shows the value \(y\), in dollars, of a collectible card \(x\) years a
 
 ### EP-011 · Ratios, rates, proportional relationships, and units · Easy · By hand · computed
 
-A box of books has a mass of \(11.5\) kilograms. What is the mass of the box, in grams? (1 kilogram = 1,000 grams)
+A recipe calls for \(11.5\) kilograms of flour for a large catering order. How many grams of flour is that? There are 1,000 grams in 1 kilogram.
 
 - A) \(0.0115\)
 - B) \(1{,}011.5\)
@@ -4183,7 +4183,7 @@ A movie runs \(150\) minutes. How long is the movie, in hours?
 
 **Answer:** B
 
-**Explanation:** There are 60 minutes in an hour, so divide: \(\frac{150}{60}=2.5\) hours. Reading 150 minutes as 1 hour 50 minutes, or 1.5 hours, is the trap. Check that the answer has a sensible size for the units.
+**Explanation:** There are 60 minutes in an hour, so divide: \(\frac{150}{60}=2.5\) hours. Dividing by 100 instead of 60 gives 1.5, the trap. Check that the answer has a sensible size for the units.
 
 ### EP-013 · Ratios, rates, proportional relationships, and units · Easy · By hand · computed
 
@@ -4291,7 +4291,7 @@ The list shows the number of points a player scored in each of 7 games: \(15, 3,
 
 ### EP-033 · One-variable data: distributions and measures of center and spread · Easy · Desmos · computed
 
-The list shows the number of points a player scored in each of 5 games: \(22, 31, 18, 27, 40\). What is the range of the list?
+The list shows the number of points a player scored in each of 5 games: \(31, 22, 18, 27, 40\). What is the range of the list?
 
 - A) \(22\)
 - B) \(27\)
@@ -4319,14 +4319,14 @@ The list shows the number of points a player scored in each of 4 games: \(6, 10,
 
 A bag contains 6 red marbles, 9 blue marbles, and 5 green marbles. If one marble is chosen at random, what is the probability that it is blue?
 
-- A) \(0.3\)
+- A) \(\frac{3}{10}\)
 - B) \(\frac{1}{3}\)
-- C) \(0.45\)
+- C) \(\frac{9}{20}\)
 - D) \(\frac{9}{11}\)
 
 **Answer:** C
 
-**Explanation:** Probability is the number of favorable outcomes divided by the total: \(\frac{9}{6+9+5}=\frac{9}{20}=\frac{9}{20}\). Dividing by only the other items, \(11\), is the trap.
+**Explanation:** Probability is the number of favorable outcomes divided by the total: \(\frac{9}{6+9+5}=\frac{9}{20}\). Dividing by only the other items, \(11\), is the trap.
 
 ### EP-042 · Probability and conditional probability · Easy · By hand · computed
 
@@ -4334,7 +4334,7 @@ A class has 7 students who walk to school, 12 who ride the bus, and 11 who are d
 
 - A) \(\frac{7}{30}\)
 - B) \(\frac{1}{3}\)
-- C) \(0.4\)
+- C) \(\frac{2}{5}\)
 - D) \(\frac{2}{3}\)
 
 **Answer:** C
@@ -4345,10 +4345,10 @@ A class has 7 students who walk to school, 12 who ride the bus, and 11 who are d
 
 A box holds 10 chocolate cookies, 4 oatmeal cookies, and 6 sugar cookies. If one cookie is chosen at random, what is the probability that it is an oatmeal cookie?
 
-- A) \(0.2\)
-- B) \(0.25\)
+- A) \(\frac{1}{5}\)
+- B) \(\frac{1}{4}\)
 - C) \(\frac{1}{3}\)
-- D) \(0.5\)
+- D) \(\frac{1}{2}\)
 
 **Answer:** A
 
@@ -4359,9 +4359,9 @@ A box holds 10 chocolate cookies, 4 oatmeal cookies, and 6 sugar cookies. If one
 A playlist has 18 pop songs, 15 rock songs, and 7 jazz songs. If one song is played at random, what is the probability that it is a rock song?
 
 - A) \(\frac{1}{3}\)
-- B) \(0.375\)
-- C) \(0.45\)
-- D) \(0.6\)
+- B) \(\frac{3}{8}\)
+- C) \(\frac{9}{20}\)
+- D) \(\frac{3}{5}\)
 
 **Answer:** B
 
@@ -5654,7 +5654,7 @@ Two angles form a straight line. One angle measures \(115^\circ\). What is the m
 
 **Answer:** B
 
-**Explanation:** Angles that form a straight line add to \(180^\circ\): \(180-115=65\). Using \(90^\circ\) instead is the trap.
+**Explanation:** Angles that form a straight line add to \(180^\circ\): \(180-115=65\). Subtracting \(90\) instead (as if the angles formed a right angle) is the trap.
 
 ### EG-012 · Lines, angles, and triangles · Easy · By hand · computed
 
@@ -5693,7 +5693,7 @@ Two angles form a straight line. One angle measures \(72^\circ\). What is the me
 
 **Answer:** C
 
-**Explanation:** Angles that form a straight line add to \(180^\circ\): \(180-72=108\). Using \(90^\circ\) instead is the trap.
+**Explanation:** Angles that form a straight line add to \(180^\circ\): \(180-72=108\). Subtracting \(90\) instead (as if the angles formed a right angle) is the trap.
 
 ### EG-021 · Area and volume · Easy · By hand · computed
 
@@ -5771,7 +5771,7 @@ A right triangle has a hypotenuse of length \(13\) and one leg of length \(5\). 
 
 **Answer:** B
 
-**Explanation:** \(5^2+x^2=13^2\), so \(x^2=169-25=144\) and \(x=12\). Adding the squares instead of subtracting is the trap.
+**Explanation:** \(5^2+x^2=13^2\), so \(x^2=169-25=144\) and \(x=12\). Stopping at \(x^2=144\), or just subtracting \(13-5=8\), are the traps.
 
 ### EG-033 · Right triangles and trigonometry · Easy · By hand · computed
 

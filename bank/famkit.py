@@ -110,6 +110,7 @@ def F(prefix, fam, **kw):
     """
     mc = kw.pop("mc", None)
     decimals = kw.pop("decimals", False)   # a context given in decimals gets decimal choices
+    fractions = kw.pop("fractions", False)  # probabilities read best as fractions, all four alike
     if mc is not None:
         key = sp.nsimplify(sp.Rational(kw["answer"]))
         vals = [key] + [sp.nsimplify(v) for v in mc]
@@ -119,7 +120,7 @@ def F(prefix, fam, **kw):
         vals = [vals[i] for i in order]
         def fmt(v):
             # Data questions show terminating values as decimals (78.5, not 157/2), as the SAT does.
-            if (decimals or kw.get("domain") == "PSD") and not v.is_Integer and 10**4 % v.q == 0:
+            if not fractions and (decimals or kw.get("domain") == "PSD") and not v.is_Integer and 10**4 % v.q == 0:
                 return D(v)
             return T(v)
         kw["choices"] = [rf"\({fmt(v)}\)" for v in vals]

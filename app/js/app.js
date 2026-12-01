@@ -12,7 +12,7 @@
   // Per-subject facts that the combined coaching summary needs for both subjects.
   const SUBJECTS = {
     math: { store: "satMathPractice.v1", page: "index.html", name: "Math", pace: 95, target: { 0: 45, 1: 60, 2: 90, 3: 120 }, bank: "js/questions.js", placementLen: 12 },
-    rw: { store: "satRWPractice.v1", page: "english.html", name: "Reading & Writing", pace: 71, target: { 0: 35, 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
+    rw: { store: "satRWPractice.v1", page: "english.html", name: "Reading & Writing", pace: 71, target: { 0: 40, 1: 45, 2: 65, 3: 85 }, bank: "js/rw_questions.js", placementLen: 14 },
   };
   // Students. Each has separate progress in each subject. The first student keeps the
   // original storage keys, so progress saved before profiles existed carries over.
@@ -21,7 +21,7 @@
   let profiles = loadProfiles();
   let STORE = profiles.current ? storeKey(profiles.current, SUBJ) : null;
   const RULES = Object.fromEntries((window.SAT_RULES || []).map((r) => [r.id, r]));
-  if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 0: 35, 1: 45, 2: 65, 3: 85 },
+  if (RW) Engine.configure({ pace: 71, speedPace: 60, target: { 0: 40, 1: 45, 2: 65, 3: 85 },
     blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 }, moduleLen: 27, moduleSec: 32 * 60,
     sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17,
     // share of each skill within its domain in College Board's Question Bank (2,030 questions)

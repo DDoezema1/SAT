@@ -476,7 +476,7 @@ test("Reading & Writing bank supports a full two-module section without repeats"
   require("../app/js/rw_questions.js");
   const RQ = window.SAT_BANKS.rw.questions;
   assert.strictEqual(window.SAT_QUESTIONS, Q, "loading the R&W bank lazily leaves the math globals alone");
-  R.configure({ pace: 71, speedPace: 60, target: { 0: 35, 1: 45, 2: 65, 3: 85 }, blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 },
+  R.configure({ pace: 71, speedPace: 60, target: { 0: 40, 1: 45, 2: 65, 3: 85 }, blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 },
     moduleLen: 27, moduleSec: 1920, sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17 });
   for (let seed = 1; seed <= 10; seed++) {
     for (const second of ["m2hard", "m2std"]) {

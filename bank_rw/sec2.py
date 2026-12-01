@@ -113,19 +113,19 @@ S("nopunct", BND, 3, "Drawing on sediment layers and the shapes of ancient river
   "&ldquo;that&rdquo; with no punctuation is right: the that-clause is what the geologists proposed, the object of the verb. No punctuation goes before or right after &ldquo;that&rdquo; here.")
 
 # ------------------------------------------------------------------ possessives
-S("possessive", BND, 1, "Several pairs of bald eagles nest along the river each spring. The ",
+S("possessive", FSS, 1, "Several pairs of bald eagles nest along the river each spring. The ",
   " enormous nests, some of which weigh more than a ton, are reused and enlarged year after year.",
   ["eagles'", "eagle's", "eagles", "eagles's"],
   "&ldquo;eagles'&rdquo; is right: the nests belong to several eagles, so the plural possessive puts the apostrophe after the s. &ldquo;eagle's&rdquo; is singular, and &ldquo;eagles&rdquo; with no apostrophe isn't possessive.")
-S("possessive", BND, 2, "Halley's Comet passes close enough to the Sun to be seen from Earth only about once every 76 years. It last appeared in 1986, and ",
+S("possessive", FSS, 2, "Halley's Comet passes close enough to the Sun to be seen from Earth only about once every 76 years. It last appeared in 1986, and ",
   " expected to return in 2061.",
   ["it's", "its", "its'", "they're"],
   "&ldquo;it's&rdquo; (it is) is right: &ldquo;it is expected to return.&rdquo; &ldquo;Its&rdquo; is possessive, &ldquo;its'&rdquo; is never correct, and &ldquo;they're&rdquo; is plural.")
-S("possessive", BND, 2, "Agricultural researchers had waited years for a clear answer about the product, and two independent studies finally tested it. The two ",
+S("possessive", FSS, 2, "Agricultural researchers had waited years for a clear answer about the product, and two independent studies finally tested it. The two ",
   " findings, published within a week of each other, reached opposite conclusions about whether the new fertilizer increased crop yields.",
   ["studies'", "study's", "studies", "studys'"],
   "&ldquo;studies'&rdquo; is the plural possessive: the findings belong to two studies. &ldquo;study's&rdquo; is singular, &ldquo;studies&rdquo; isn't possessive, and &ldquo;studys'&rdquo; misspells the plural.")
-S("possessive", BND, 2, "Arctic terns migrate farther than any other animal, as scientists have learned by tracking them with tiny geolocators. A single Arctic ",
+S("possessive", FSS, 2, "Arctic terns migrate farther than any other animal, as scientists have learned by tracking them with tiny geolocators. A single Arctic ",
   " yearly round trip between its breeding grounds in the Arctic and its feeding grounds in Antarctica can cover more than 70,000 kilometers.",
   ["tern's", "terns'", "terns", "terns's"],
   "&ldquo;tern's&rdquo; is the singular possessive: &ldquo;A single&rdquo; and &ldquo;its&rdquo; show there is one tern. &ldquo;terns'&rdquo; is plural, and &ldquo;terns&rdquo; isn't possessive.")

@@ -42,7 +42,7 @@ BND, FSS = "Boundaries", "Form, Structure, and Sense"
 # ====================================================================== Words in Context
 WC("Farmers in the valley have learned to plan around the region's {B} weather. A sunny morning can turn into a heavy rainstorm by noon, and a cold night can follow a hot afternoon.",
    ["unpredictable", "pleasant", "dry", "familiar"],
-   "The next sentence describes sudden, surprising changes, so the weather is &ldquo;unpredictable.&rdquo; Nothing in the text says it is pleasant or dry, and changes that catch farmers off guard aren't familiar.")
+   "The next sentence describes sudden, surprising changes, so the weather is &ldquo;unpredictable.&rdquo; Nothing in the text says it is pleasant or dry, and &ldquo;familiar&rdquo; doesn't describe sudden swings from sun to storm.")
 WC("The new library app is easy to use. Even people who rarely use phones can {B} it after a few minutes of practice: they find books, place holds, and renew loans without any help.",
    ["master", "avoid", "replace", "question"],
    "People quickly learn to use the app well, as the examples after the colon show, so they &ldquo;master&rdquo; it. They use the app rather than avoid or replace it.")
@@ -93,7 +93,7 @@ SEC("tense", FSS, "The bakery on Main Street is famous for its warm loaves. Ever
 SEC("pronoun", FSS, "The city's parks department plants hundreds of trees each year. Workers choose species that can survive dry summers so that {B} roots will hold the soil in place.",
     ["their", "its", "it's", "they're"],
     "&ldquo;their&rdquo; refers to the plural &ldquo;species&rdquo; (the trees) and shows possession. &ldquo;Its&rdquo; is singular, &ldquo;it's&rdquo; means &ldquo;it is,&rdquo; and &ldquo;they're&rdquo; means &ldquo;they are.&rdquo;")
-SEC("possessive", BND, "The family spent two weekends painting the farmhouse a pale yellow. The {B} new coat of paint made the old farmhouse look bright and cheerful again.",
+SEC("possessive", FSS, "The family spent two weekends painting their old farmhouse a pale yellow and fixing its broken shutters. The {B} new coat of paint made it look bright and cheerful again.",
     ["house's", "houses", "houses'", "house"],
     "The new coat of paint belongs to one house, so the singular possessive &ldquo;house's&rdquo; is right. &ldquo;Houses&rdquo; is a plain plural, &ldquo;houses'&rdquo; is plural possessive, and &ldquo;house&rdquo; shows no possession.")
 SEC("verbform", FSS, "The nature center is busiest on weekends. A volunteer there, Jamal {B} visitors on guided walks every Saturday and points out birds along the trail.",
@@ -102,7 +102,7 @@ SEC("verbform", FSS, "The nature center is busiest on weekends. A volunteer ther
 SEC("verbform", FSS, "The school spelling bee includes some very long words. To prepare for it, Priya studied a list of difficult words, practiced with her brother, and {B} herself every night before bed.",
     ["quizzed", "quizzing", "quizzes", "to quiz"],
     "The list is &ldquo;studied,&rdquo; &ldquo;practiced,&rdquo; and a third past-tense verb, so &ldquo;quizzed&rdquo; keeps the list parallel. The other forms break the pattern.")
-SEC("modifier", FSS, "A group of hikers set out early on a cool morning. The trail was still wet from a night of heavy rain. Walking through the forest after the rain, {B}",
+SEC("modifier", FSS, "A group of hikers set out early on a cool morning. It had rained heavily all night, and the trail was still wet. Walking through the forest after the rain, {B}",
     ["the hikers noticed small mushrooms growing along the path.", "small mushrooms were noticed along the path by the hikers.", "the path had small mushrooms growing along it.", "there were small mushrooms along the path."],
     "The opening phrase describes someone walking, so the hikers must come right after the comma: &ldquo;the hikers noticed small mushrooms growing along the path.&rdquo; The other choices make the mushrooms, the path, or no one the walkers.")
 SEC("clauses", BND, "Snow days are rare in the town, but this winter was colder than usual. The weather forecast called for heavy snow on {B} the school district canceled classes the night before to keep students safe.",
@@ -123,12 +123,12 @@ SEC("colon", BND, "The science class held a contest to see whose paper airplane 
 SEC("however", BND, "The soccer team wanted to win the city tournament. The players practiced every day for a month. On the day of the tournament, {B} two players were sick and couldn't play.",
     ["however,", "however;", "however", "however:"],
     "&ldquo;however,&rdquo; with a comma is right: &ldquo;However&rdquo; sits in the middle of a single sentence here, so commas set it off. A semicolon or colon after it would break the sentence apart.")
-SEC("possessive", BND, "The museum held an exhibit about two painters who were friends. The two {B} paintings were displayed side by side so that visitors could compare their styles.",
+SEC("possessive", FSS, "The museum held an exhibit about two painters who were friends. The two {B} paintings were displayed side by side so that visitors could compare their styles.",
     ["artists'", "artist's", "artists", "artist"],
     "The paintings belong to two artists, so the plural possessive &ldquo;artists'&rdquo; is right. &ldquo;Artist's&rdquo; is singular, and &ldquo;artists&rdquo; and &ldquo;artist&rdquo; show no possession.")
 
 # ====================================================================== Transitions
-TR("Penguins are birds, and like other birds, they have wings and feathers. Unlike most birds, however, penguins cannot fly. {B} they are excellent swimmers, using their wings like flippers to move quickly through the water.",
+TR("Penguins are birds, and like other birds, they have wings and feathers. Unlike most birds, penguins cannot fly. {B} they are excellent swimmers, using their wings like flippers to move quickly through the water.",
    ["However,", "Therefore,", "For example,", "Similarly,"],
    "&ldquo;However,&rdquo; sets up a contrast: penguins can't fly, but they swim well. &ldquo;Therefore&rdquo; would mean swimming results from not flying, and nothing here is an example or a similarity.")
 TR("This vegetable soup takes about thirty minutes to make. To make the soup, first chop the onions and carrots. {B} cook them in a large pot with a little oil until they are soft.",
@@ -161,8 +161,8 @@ _q("EXPR", "Rhetorical Synthesis", "synthesis",
    notes(["The cheetah is the fastest land animal.", "It can run up to about 70 miles per hour.", "It can reach top speed in only a few seconds.", "Cheetahs live mainly in Africa."]),
    "The student wants to emphasize how fast the cheetah is. " + SYN,
    ["The cheetah, the fastest land animal, can run up to about 70 miles per hour.", "Cheetahs live mainly in Africa.",
-    "The cheetah is an animal that lives mainly in Africa.", "Cheetahs are animals that can be found in parts of Africa."],
-   "The goal is speed. Only the choice “The cheetah, the fastest land animal, can run…” gives the speed, about 70 miles per hour, and calls it the fastest land animal. The others give only where cheetahs live.")
+    "Cheetahs are large cats with spotted coats.", "The cheetah is one of many animals that live in Africa."],
+   "The goal is speed. Only the choice “The cheetah, the fastest land animal, can run…” gives the speed, about 70 miles per hour, and calls it the fastest land animal. The others describe where cheetahs live or what they look like, not their speed.")
 
 # ====================================================================== Central Ideas and Details
 _q("INFO", "Central Ideas and Details", "mainidea",
@@ -173,7 +173,7 @@ _q("INFO", "Central Ideas and Details", "mainidea",
    "The text says honey has long had uses beyond food and gives examples from ancient and modern times, so the main idea is the choice “People have used honey for purposes other than food…”. The other choices aren't supported.")
 _q("INFO", "Central Ideas and Details", "mainidea",
    "<p>The following text is adapted from a short story. Nora has just moved to a new town.</p><p>On her first morning, Nora stood at the edge of the schoolyard, holding her backpack straps tightly. Everyone else seemed to know where to go. Then a girl with a green scarf waved and called, &ldquo;You can sit with us!&rdquo; Nora smiled for the first time all day.</p>",
-   "According to the text, how does Nora feel after the girl waves to her?",
+   "Based on the text, how does Nora most likely feel after the girl invites her to sit with the group?",
    ["Happier and more welcome", "Angry and embarrassed", "Bored and sleepy", "Confused about the schedule"],
    "Nora &ldquo;smiled for the first time all day&rdquo; after being invited to sit with the group, so she feels “Happier and more welcome”. Nothing in the text suggests anger, boredom, or confusion about a schedule.")
 _q("INFO", "Central Ideas and Details", "mainidea",
@@ -209,11 +209,11 @@ _q("INFO", "Command of Evidence", "evidence",
     "Some insects live in patches of the moss.", "The moss turns brown in very cold weather."],
    "The claim is about shade and growth, so the support must compare growth in shade with growth in sun: “Moss planted in the shade grew twice as much…”. The other findings say nothing about shade.")
 _q("INFO", "Command of Evidence", "evidence",
-   "<p>In the poem &ldquo;The Rainy Day&rdquo; (1842) by Henry Wadsworth Longfellow, the speaker describes a gloomy day. In the first lines, the speaker emphasizes how cold and dark the weather is.</p>",
+   "<p>In the poem &ldquo;The Rainy Day&rdquo; by Henry Wadsworth Longfellow, the speaker describes a gloomy day. In the first lines, the speaker emphasizes how cold and dark the weather is.</p>",
    "Which quotation from the poem most effectively illustrates the claim?",
    ["&ldquo;The day is cold, and dark, and dreary; / It rains, and the wind is never weary;&rdquo;", "&ldquo;Be still, sad heart! and cease repining;&rdquo;",
     "&ldquo;Thy fate is the common fate of all,&rdquo;", "&ldquo;Some days must be dark and dreary.&rdquo;"],
-   "The claim is about the weather being cold and dark in the first lines. The quotation “The day is cold, and dark, and dreary; / It rains…” names both. The others speak to the sad heart or to fate, and the last is from the end of the poem, not the first lines.")
+   "The claim is about the weather being cold and dark in the first lines. The quotation “The day is cold, and dark, and dreary; / It rains…” names both. The others speak to the sad heart or to fate, and &ldquo;Some days must be dark and dreary&rdquo; is a general statement that never mentions cold.")
 _q("INFO", "Command of Evidence", "quant",
    "<p>A school wanted to know which clubs and teams to fund next year, so it surveyed students about their favorite after-school activity. The student council claims that sports were the most popular choice.</p>" +
    TB(["Activity", "Number of students"], [["Sports", "142"], ["Music", "96"], ["Art club", "61"], ["Robotics", "54"]]),
@@ -292,7 +292,7 @@ _q("CRAFT", "Cross-Text Connections", "crosstext",
 SEC("pronoun", FSS, "Kai and his sister spent a Saturday building a wooden birdhouse from a kit. When they finished, {B} hung it on a branch outside the kitchen window.",
     ["they", "he", "it", "she"],
     "&ldquo;they&rdquo; refers to both people who finished the birdhouse, Kai and his sister. &ldquo;He&rdquo; or &ldquo;she&rdquo; would name only one of them, and &ldquo;it&rdquo; would mean the birdhouse.")
-SEC("agreement", FSS, "More than two hundred people signed up for the town's charity race, which raised money for the local food bank. Each of the runners {B} a water bottle at the start of the race.",
+SEC("agreement", FSS, "More than two hundred people have signed up for the town's charity race, which raises money for the local food bank. Each of the runners {B} a water bottle at the start of the race.",
     ["receives", "receive", "are receiving", "have received"],
     "The subject is &ldquo;Each,&rdquo; which is singular, so &ldquo;receives&rdquo; is right. &ldquo;Runners&rdquo; is in a phrase that describes &ldquo;each&rdquo;; plural verbs are the trap.")
 

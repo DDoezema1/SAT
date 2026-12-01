@@ -7,19 +7,21 @@
 //   * Focus Sets find the weak skills early and move on once those improve,
 //   * questions stay fresh (how long until the student has seen everything at her level), and
 //   * the saved history stays small enough for browser storage.
-// Usage: node tools/sim_students.js [math|rw] [--days=180] [--runs=5] [--seed=1234] [--verbose]
+// Usage: node tools/sim_students.js [math|rw] [--psat] [--days=180] [--runs=5] [--seed=1234] [--verbose]
 const assert = require("assert");
 global.window = {};
 const SUBJ = process.argv.includes("rw") ? "rw" : "math";
 const DAYS = +((process.argv.find((a) => a.startsWith("--days=")) || "=180").split("=")[1]);
 const VERBOSE = process.argv.includes("--verbose");
+const PSAT = process.argv.includes("--psat");   // students preparing for the PSAT/NMSQT
 const RUNS = +((process.argv.find((a) => a.startsWith("--runs=")) || "=5").split("=")[1]);
 const SEED = +((process.argv.find((a) => a.startsWith("--seed=")) || "=1234").split("=")[1]);
 require(SUBJ === "rw" ? "../app/js/rw_questions.js" : "../app/js/questions.js");
 const E = require("../app/js/engine.js");
 const Q = window.SAT_QUESTIONS;
-if (SUBJ === "rw") E.configure({ pace: 71, speedPace: 60, target: { 0: 35, 1: 45, 2: 65, 3: 85 }, blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 },
+if (SUBJ === "rw") E.configure({ pace: 71, speedPace: 60, target: { 0: 40, 1: 45, 2: 65, 3: 85 }, blueprint: { CRAFT: 7, INFO: 7, SEC: 7, EXPR: 6 },
   moduleLen: 27, moduleSec: 32 * 60, sprShare: null, order: "domain", ungrouped: ["SEC"], routeThreshold: 17 });
+if (PSAT) E.setTest("psat");
 const B = E.B;   // the engine's own difficulty scale (includes Easy)
 const DAY = 86400000;
 const sig = (x) => 1 / (1 + Math.exp(-x));
@@ -51,15 +53,16 @@ function simulate(name, trueScore, weak, official, seed) {
   function answer(q) {
     const p = sig(truth[q.skill] - B[q.diff]);
     const correct = r() < p;
-    E.recordAnswer(st, q, correct, now, { secs: 50, calc: false, hint: false });
+    E.recordAnswer(st, q, correct, now, { secs: Math.round(0.8 * E.TARGET_SEC[q.diff]), calc: false, hint: false });   // answered within the target time
     truth[q.skill] = Math.min(truth[q.skill] + gainOf(q.skill), 3.2);
     log.answers++;
-    return { id: q.id, resp: "x", correct, secs: 50 };
+    return { id: q.id, resp: "x", correct, secs: Math.round(0.8 * E.TARGET_SEC[q.diff]) };
   }
   function runSet(qs, n) {
     log.sets++;
     if (qs.length < n) log.short++;
     if (new Set(qs.map((q) => q.id)).size !== qs.length) log.dupes++;
+    if (PSAT && qs.some((q) => q.satOnly)) log.satOnly = (log.satOnly || 0) + 1;
     const items = qs.map(answer);
     sessions.push({ id: "s" + sessions.length, kind: "set", title: "Set", date: now, modules: [{ label: "Set", items }] });
   }
@@ -110,7 +113,8 @@ function simulate(name, trueScore, weak, official, seed) {
   return { name, st, log, unseen, bytes, nSessions: sessions.length, truth, truthMid };
 }
 
-const domSkills = (d) => [...new Set(Q.filter((q) => q.domain === d).map((q) => q.skill))];
+// skills the student can actually practice (PSAT practice leaves out SAT-only topics such as circles)
+const domSkills = (d) => [...new Set(Q.filter((q) => q.domain === d && !(PSAT && q.satOnly)).map((q) => q.skill))].filter((sk) => !(PSAT && Q.filter((q) => q.skill === sk).every((q) => q.satOnly)));
 const PROFILES = SUBJ === "math" ? [
   ["750 student, weak in geometry", 750, [domSkills("GEO")[0]], 750],
   ["650 student, weak in two areas", 650, [domSkills("ADV")[0], domSkills("PSD")[0]], 650],
@@ -121,7 +125,7 @@ const PROFILES = SUBJ === "math" ? [
   ["520 student, no score yet", 520, ["Inferences"], null],
 ];
 
-console.log(`Simulated ${SUBJ === "math" ? "Math" : "Reading & Writing"} students, ${DAYS} days of practice, ${RUNS} runs each\n`);
+console.log(`Simulated ${PSAT ? "PSAT/NMSQT " : ""}${SUBJ === "math" ? "Math" : "Reading & Writing"} students, ${DAYS} days of practice, ${RUNS} runs each\n`);
 let failures = 0;
 const check = (ok, msg) => { if (!ok) { failures++; console.log("  FAIL " + msg); } };
 // Focus Sets are judged across all runs: chance alone can hide a weak skill in one run.
@@ -143,6 +147,7 @@ for (let run = 0; run < RUNS; run++) {
     }
     check(log.short === 0, `${name}: ${log.short} sets came out short`);
     check(log.dupes === 0, `${name}: ${log.dupes} sets repeated a question`);
+    check(!log.satOnly, `${name}: ${log.satOnly} PSAT sets included an SAT-only topic`);
     for (const e of log.estimates.slice(2)) errs.push(Math.abs(e.est - e.truth));
     for (const e of log.estimates.slice(2)) check(Math.abs(e.est - e.truth) <= 100, `${name}, month ${e.day / 30}: estimate ${e.est} is far from true level ${e.truth}`);
     check(out.bytes < 1.2e6, "saved history too large");
@@ -159,10 +164,8 @@ for (let run = 0; run < RUNS; run++) {
 }
 errs.sort((a, b) => a - b);
 console.log(`Estimate error from month 3 on: median ${errs[errs.length >> 1]} points, 90th percentile ${errs[Math.floor(errs.length * 0.9)]}, worst ${errs[errs.length - 1]}`);
-// Known limit: for a beginning Reading & Writing student with no official score, the estimate
-// runs about 30-50 points low in simulation (it was further off before the blueprint weighting).
-check(errs[Math.floor(errs.length * 0.9)] <= 65, "the estimate is often far from the true level");
-check(errs[errs.length >> 1] <= 30, "the typical estimate error is too large");
+check(errs[Math.floor(errs.length * 0.9)] <= 45, "the estimate is often far from the true level");
+check(errs[errs.length >> 1] <= 20, "the typical estimate error is too large");
 const earlyAvg = focus.early.reduce((a, b) => a + b, 0) / focus.early.length;
 console.log(`Across ${RUNS} runs: weak skills found by the Focus Set within four months ${focus.found}/${focus.weak}; ` +
   `average share of early Focus Sets ${Math.round(100 * earlyAvg)}%; moved on after catching up ${focus.movedOn}/${focus.caughtUp}`);

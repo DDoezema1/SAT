@@ -792,7 +792,7 @@ The soccer team wanted to win the city tournament. The players practiced every d
 
 ## Possessives & its/it's
 
-### RW-SEC-18 · Boundaries · difficulty 2
+### RW-SEC-18 · Form, Structure, and Sense · difficulty 2
 
 Community gardening has grown quickly in the city over the past five years, and many neighborhoods now have waiting lists. Each spring, the city's community gardens open ______ gates to new volunteers, who are assigned plots in the order in which their applications were received.
 
@@ -807,7 +807,7 @@ Community gardening has grown quickly in the city over the past five years, and 
 
 **Why:** The pronoun refers to “gardens” (plural) and shows possession: “their”. “It's” and “they're” are contractions (it is, they are).
 
-### RW-SEC-19 · Boundaries · difficulty 3
+### RW-SEC-19 · Form, Structure, and Sense · difficulty 3
 
 Scientists have long suspected that sleep does more than simply rest the brain. Two independent groups, one in Canada and one in Japan, studied how sleep affects memory. Both research ______ findings suggest that sleep helps consolidate memories formed during the day.
 
@@ -822,7 +822,7 @@ Scientists have long suspected that sleep does more than simply rest the brain. 
 
 **Why:** “Both” means more than one team, and the findings belong to them, so the plural possessive is needed: “teams'”. “Teams” with no apostrophe isn't possessive, and “team's” is singular.
 
-### RW-SEC-20 · Boundaries · difficulty 2
+### RW-SEC-20 · Form, Structure, and Sense · difficulty 2
 
 The Andes stretch for about 7,000 kilometers along the western edge of South America. Andean condors are among the largest flying birds in the world. The Andean ______ wings, which can span ten feet, allow it to soar for hours over the mountains while barely flapping.
 
@@ -837,7 +837,7 @@ The Andes stretch for about 7,000 kilometers along the western edge of South Ame
 
 **Why:** “Allow it” tells you there is one condor, and the wings belong to it: singular possessive “condor's”.
 
-### RW-M-22 · Boundaries · difficulty 2
+### RW-M-22 · Form, Structure, and Sense · difficulty 2
 
 Droughts are becoming more frequent in many farming regions, and plant breeders are working to develop crops that need less water. Two research teams, one in Brazil and one in Kenya, independently tested the same drought-resistant variety of beans. Both ______ findings were published in the same issue of a scientific journal, and the results were strikingly similar.
 
@@ -852,7 +852,7 @@ Droughts are becoming more frequent in many farming regions, and plant breeders 
 
 **Why:** The findings belong to the teams (more than one, as “Both” shows), so use the plural possessive: “teams'”. “team's” is singular, and “teams” with no apostrophe isn't possessive.
 
-### RW-SB-22 · Boundaries · difficulty 1
+### RW-SB-22 · Form, Structure, and Sense · difficulty 1
 
 Bald eagles typically mate for life and return to the same territory each year. Several pairs of bald eagles nest along the river each spring. The ______ enormous nests, some of which weigh more than a ton, are reused and enlarged year after year.
 
@@ -867,7 +867,7 @@ Bald eagles typically mate for life and return to the same territory each year. 
 
 **Why:** “eagles'” is right: the nests belong to several eagles, so the plural possessive puts the apostrophe after the s. “eagle's” is singular, and “eagles” with no apostrophe isn't possessive.
 
-### RW-SB-23 · Boundaries · difficulty 2
+### RW-SB-23 · Form, Structure, and Sense · difficulty 2
 
 Few comets are as famous as the one named for the English astronomer Edmond Halley, who predicted its return. Halley's Comet passes close enough to the Sun to be seen from Earth only about once every 76 years. It last appeared in 1986, and ______ expected to return in 2061.
 
@@ -882,7 +882,7 @@ Few comets are as famous as the one named for the English astronomer Edmond Hall
 
 **Why:** “it's” (it is) is right: “it is expected to return.” “Its” is possessive, “its'” is never correct, and “they're” is plural.
 
-### RW-SB-24 · Boundaries · difficulty 2
+### RW-SB-24 · Form, Structure, and Sense · difficulty 2
 
 A new fertilizer was marketed as a way to raise yields without increasing water use. Agricultural researchers had waited years for a clear answer about the product, and two independent studies finally tested it. The two ______ findings, published within a week of each other, reached opposite conclusions about whether the new fertilizer increased crop yields.
 
@@ -897,7 +897,7 @@ A new fertilizer was marketed as a way to raise yields without increasing water 
 
 **Why:** “studies'” is the plural possessive: the findings belong to two studies. “study's” is singular, “studies” isn't possessive, and “studys'” misspells the plural.
 
-### RW-SB-25 · Boundaries · difficulty 2
+### RW-SB-25 · Form, Structure, and Sense · difficulty 2
 
 Arctic terns migrate farther than any other animal, as scientists have learned by tracking them with tiny geolocators. A single Arctic ______ yearly round trip between its breeding grounds in the Arctic and its feeding grounds in Antarctica can cover more than 70,000 kilometers.
 
@@ -912,9 +912,9 @@ Arctic terns migrate farther than any other animal, as scientists have learned b
 
 **Why:** “tern's” is the singular possessive: “A single” and “its” show there is one tern. “terns'” is plural, and “terns” isn't possessive.
 
-### RW-EZ-18 · Boundaries · difficulty 0
+### RW-EZ-18 · Form, Structure, and Sense · difficulty 0
 
-The family spent two weekends painting the farmhouse a pale yellow. The ______ new coat of paint made the old farmhouse look bright and cheerful again.
+The family spent two weekends painting their old farmhouse a pale yellow and fixing its broken shutters. The ______ new coat of paint made it look bright and cheerful again.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -927,7 +927,7 @@ The family spent two weekends painting the farmhouse a pale yellow. The ______ n
 
 **Why:** The new coat of paint belongs to one house, so the singular possessive “house's” is right. “Houses” is a plain plural, “houses'” is plural possessive, and “house” shows no possession.
 
-### RW-EZ-28 · Boundaries · difficulty 0
+### RW-EZ-28 · Form, Structure, and Sense · difficulty 0
 
 The museum held an exhibit about two painters who were friends. The two ______ paintings were displayed side by side so that visitors could compare their styles.
 
@@ -1156,7 +1156,7 @@ The box of old photographs ______ in the attic for many years before the family 
 
 ### RW-EZ-58 · Form, Structure, and Sense · difficulty 0
 
-More than two hundred people signed up for the town's charity race, which raised money for the local food bank. Each of the runners ______ a water bottle at the start of the race.
+More than two hundred people have signed up for the town's charity race, which raises money for the local food bank. Each of the runners ______ a water bottle at the start of the race.
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -1642,7 +1642,7 @@ A group of students from a high school science club spent the day studying plant
 
 ### RW-EZ-21 · Form, Structure, and Sense · difficulty 0
 
-A group of hikers set out early on a cool morning. The trail was still wet from a night of heavy rain. Walking through the forest after the rain, ______
+A group of hikers set out early on a cool morning. It had rained heavily all night, and the trail was still wet. Walking through the forest after the rain, ______
 
 *Which choice completes the text so that it conforms to the conventions of Standard English?*
 
@@ -2666,7 +2666,7 @@ The first English dictionaries appeared in the early 1600s. Dictionaries record 
 
 ### RW-EZ-29 · Transitions · difficulty 0
 
-Penguins are birds, and like other birds, they have wings and feathers. Unlike most birds, however, penguins cannot fly. ______ they are excellent swimmers, using their wings like flippers to move quickly through the water.
+Penguins are birds, and like other birds, they have wings and feathers. Unlike most birds, penguins cannot fly. ______ they are excellent swimmers, using their wings like flippers to move quickly through the water.
 
 *Which choice completes the text with the most logical transition?*
 
@@ -3454,12 +3454,12 @@ While researching a topic, a student has taken the following notes: The cheetah 
 
 - A) The cheetah, the fastest land animal, can run up to about 70 miles per hour.
 - B) Cheetahs live mainly in Africa.
-- C) The cheetah is an animal that lives mainly in Africa.
-- D) Cheetahs are animals that can be found in parts of Africa.
+- C) Cheetahs are large cats with spotted coats.
+- D) The cheetah is one of many animals that live in Africa.
 
 **Answer:** A
 
-**Why:** The goal is speed. Only the choice “The cheetah, the fastest land animal, can run…” gives the speed, about 70 miles per hour, and calls it the fastest land animal. The others give only where cheetahs live.
+**Why:** The goal is speed. Only the choice “The cheetah, the fastest land animal, can run…” gives the speed, about 70 miles per hour, and calls it the fastest land animal. The others describe where cheetahs live or what they look like, not their speed.
 
 ## Words in context: predict, then match
 
@@ -4211,7 +4211,7 @@ Farmers in the valley have learned to plan around the region's ______ weather. A
 
 **Answer:** A
 
-**Why:** The next sentence describes sudden, surprising changes, so the weather is “unpredictable.” Nothing in the text says it is pleasant or dry, and changes that catch farmers off guard aren't familiar.
+**Why:** The next sentence describes sudden, surprising changes, so the weather is “unpredictable.” Nothing in the text says it is pleasant or dry, and “familiar” doesn't describe sudden swings from sun to storm.
 
 ### RW-EZ-02 · Words in Context · difficulty 0
 
@@ -5616,7 +5616,7 @@ Mosses are small plants that often grow on rocks, logs, and the ground in forest
 
 ### RW-EZ-45 · Command of Evidence · difficulty 0
 
-In the poem “The Rainy Day” (1842) by Henry Wadsworth Longfellow, the speaker describes a gloomy day. In the first lines, the speaker emphasizes how cold and dark the weather is.
+In the poem “The Rainy Day” by Henry Wadsworth Longfellow, the speaker describes a gloomy day. In the first lines, the speaker emphasizes how cold and dark the weather is.
 
 *Which quotation from the poem most effectively illustrates the claim?*
 
@@ -5627,7 +5627,7 @@ In the poem “The Rainy Day” (1842) by Henry Wadsworth Longfellow, the speake
 
 **Answer:** A
 
-**Why:** The claim is about the weather being cold and dark in the first lines. The quotation “The day is cold, and dark, and dreary; / It rains…” names both. The others speak to the sad heart or to fate, and the last is from the end of the poem, not the first lines.
+**Why:** The claim is about the weather being cold and dark in the first lines. The quotation “The day is cold, and dark, and dreary; / It rains…” names both. The others speak to the sad heart or to fate, and “Some days must be dark and dreary” is a general statement that never mentions cold.
 
 ## Tables & graphs: read the claim first
 
@@ -6899,7 +6899,7 @@ Many people think of honey only as a sweet food, but people have used it in othe
 
 The following text is adapted from a short story. Nora has just moved to a new town. On her first morning, Nora stood at the edge of the schoolyard, holding her backpack straps tightly. Everyone else seemed to know where to go. Then a girl with a green scarf waved and called, “You can sit with us!” Nora smiled for the first time all day.
 
-*According to the text, how does Nora feel after the girl waves to her?*
+*Based on the text, how does Nora most likely feel after the girl invites her to sit with the group?*
 
 - A) Happier and more welcome
 - B) Angry and embarrassed

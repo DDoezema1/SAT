@@ -107,17 +107,17 @@ Q(id="RW-SEC-17", domain="SEC", skill="Boundaries", diff=2, rule="however",
   stem=CONV, choices=["water, therefore,", "water; therefore,", "water therefore", "water, therefore"], answer="B",
   explain="&ldquo;Therefore&rdquo; can't join two complete sentences with commas alone; a semicolon must come before it: &ldquo;water; therefore,&rdquo;.")
 
-Q(id="RW-SEC-18", domain="SEC", skill="Boundaries", diff=2, rule="possessive",
+Q(id="RW-SEC-18", domain="SEC", skill="Form, Structure, and Sense", diff=2, rule="possessive",
   passage=f"<p>Each spring, the city's community gardens open {B} gates to new volunteers, who are assigned plots in the order in which their applications were received.</p>",
   stem=CONV, choices=["its", "it's", "their", "they're"], answer="C",
   explain="The pronoun refers to &ldquo;gardens&rdquo; (plural) and shows possession: &ldquo;their&rdquo;. &ldquo;It's&rdquo; and &ldquo;they're&rdquo; are contractions (it is, they are).")
 
-Q(id="RW-SEC-19", domain="SEC", skill="Boundaries", diff=3, rule="possessive",
+Q(id="RW-SEC-19", domain="SEC", skill="Form, Structure, and Sense", diff=3, rule="possessive",
   passage=f"<p>Two independent groups, one in Canada and one in Japan, studied how sleep affects memory. Both research {B} findings suggest that sleep helps consolidate memories formed during the day.</p>",
   stem=CONV, choices=["team's", "teams", "teams'", "teams's"], answer="C",
   explain="&ldquo;Both&rdquo; means more than one team, and the findings belong to them, so the plural possessive is needed: &ldquo;teams'&rdquo;. &ldquo;Teams&rdquo; with no apostrophe isn't possessive, and &ldquo;team's&rdquo; is singular.")
 
-Q(id="RW-SEC-20", domain="SEC", skill="Boundaries", diff=2, rule="possessive",
+Q(id="RW-SEC-20", domain="SEC", skill="Form, Structure, and Sense", diff=2, rule="possessive",
   passage=f"<p>Andean condors are among the largest flying birds in the world. The Andean {B} wings, which can span ten feet, allow it to soar for hours over the mountains while barely flapping.</p>",
   stem=CONV, choices=["condors", "condors'", "condor's", "condors's"], answer="C",
   explain="&ldquo;Allow it&rdquo; tells you there is one condor, and the wings belong to it: singular possessive &ldquo;condor's&rdquo;.")
