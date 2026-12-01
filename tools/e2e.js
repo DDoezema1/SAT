@@ -314,6 +314,11 @@ const server = http.createServer((req, res) => {
   await page.click("#coachAll");             // default: sessions since the last summary, both subjects
   await page.waitForSelector("#coachText");
   const overall = await page.inputValue("#coachText");
+  // context for the coach: the student's goal and timeline, the test, and what the app's modes and labels mean
+  assert.match(overall, /ABOUT ME\n- Preparing for: SAT\. Test date: not set\.\n- Goal: not set\./);
+  assert.match(overall, /ABOUT THE TEST\n- SAT: Reading & Writing \(2 modules of 27 questions[\s\S]*scored 200-800/);
+  assert.match(overall, /ABOUT THE APP[\s\S]*Focus Set \(11 questions[\s\S]*Correct but slow/);
+  assert.match(overall, /App's explanation: /, "missed questions carry the app's explanation");
   const nSess = await page.evaluate(() => window.SATApp.state().sessions.length);
   assert.match(overall, /^SAT practice summary for /);
   assert.match(overall, /=+ MATH =+/);

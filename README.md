@@ -86,10 +86,11 @@ The test moves between the two pages on its own. It ends with a total score, the
 - Every results page also has a button for that one session, with the same history attached.
 - Downloaded files are named with the date and time, for example `sat-pointers-ava-2026-12-01-1635.txt`. The **Progress log** table in the Parent area shows the same week-by-week numbers.
 - The summary is plain text:
+  - **context for Claude** at the top: the test she's preparing for, her test date and goal (set them in the Parent area under Students; both optional), her latest official scores and the app's estimates, the test's format, and what the app's modes, difficulty labels, target times, and notes mean, so the advice can name the right practice
   - each subject's skills (weakest first), rules for Reading & Writing, and trouble spots
   - every question in every session, with its ID, result, time against target, and Desmos use
-  - for misses: the question, the answer given, and the correct answer
-  - a request for focused coaching, including a plan that splits time between the subjects
+  - for misses: the question (tables kept as rows and cells), the answer given, the correct answer, and the app's explanation
+  - a request for focused coaching, including a plan that splits time between the subjects, a plan for the days left before the test (when a test date is set), and whether the goal looks realistic (when a goal is set)
 - **Copy** it, **Share** it from a phone, or **Download** it as a text file, then paste or attach it in a chat with Claude.
 - Nothing is sent anywhere automatically.
 

@@ -205,6 +205,13 @@ const MATH = "satMathPractice.v1";
   await page.waitForSelector("#testSet");
   assert.strictEqual(await page.inputValue("#testSet"), "psat");
   assert.match(await page.textContent(".cards"), /Estimated National Merit Selection Index from current levels: \d{2,3}/);
+  // test date and goal go into the summary for Claude
+  await page.fill("#tdIn", "2027-10-13");
+  await page.fill("#tgIn", "1250");
+  await page.click("#goalBtn");
+  const prC = (await stored("satProfiles.v1")).list.find((x) => x.name === "Student C");
+  assert.strictEqual(prC.testDate, "2027-10-13");
+  assert.strictEqual(prC.target, 1250);
   await page.selectOption("#testSet", "sat");
   await page.click("#saveSet");
   await page.click("#homeBtn");
