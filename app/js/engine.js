@@ -33,6 +33,12 @@
     top: { 1: 0, 2: 8, 3: 14 },   // for students already near the top of the scale: hard and very hard only
     m1hard: { 1: 2, 2: 10, 3: 10 },   // "harder than the real test" full sections
   };
+  // The PSAT/NMSQT has the SAT's format but is a little easier, and its scale stops at 760
+  // per section (160-760). Its full sections use these mixes instead.
+  const SAT_MIX = { m1: DIFF_MIX.m1, m2hard: DIFF_MIX.m2hard, m2std: DIFF_MIX.m2std };
+  const PSAT_MIX = { m1: { 1: 9, 2: 9, 3: 4 }, m2hard: { 1: 4, 2: 10, 3: 8 }, m2std: { 1: 13, 2: 8, 3: 1 } };
+  const SCALES = { sat: { lo: 200, hi: 800, name: "SAT" }, psat: { lo: 160, hi: 760, name: "PSAT/NMSQT" } };
+  let SCALE = SCALES.sat;
   // Share of each skill within its domain in College Board's Question Bank (all 2,095 math
   // questions; the Reading & Writing page replaces this with its own shares). Modules and sets
   // follow these shares, so practice has the real test's mix of question types.
@@ -121,7 +127,8 @@
 
   // ---------------------------------------------------------------- student model
   const scoreToTheta = (score) => (score - 500) / 100;
-  const thetaToScore = (th) => Math.max(200, Math.min(800, Math.round((500 + 100 * th) / 10) * 10));
+  const clampScore = (v) => Math.max(SCALE.lo, Math.min(SCALE.hi, Math.round(v / 10) * 10));
+  const thetaToScore = (th) => clampScore(500 + 100 * th);
 
   function defaultState() {
     return {
@@ -486,7 +493,7 @@
 
   // ---------------------------------------------------------------- scoring
   /**
-   * Estimate an SAT-style math score (200-800) from responses [{diff, correct}] using a
+   * Estimate a section score (200-800 for the SAT, 160-760 for the PSAT/NMSQT) from responses [{diff, correct}] using a
    * one-parameter (Rasch) model with a mild prior, so all-correct or all-wrong still
    * gives a finite estimate. This is an approximation, not an official conversion.
    */
@@ -508,7 +515,7 @@
     let info = 1 / (sd * sd);
     for (const r of responses) { const p = sigmoid(th - B[r.diff]); info += p * (1 - p); }
     const se = 1 / Math.sqrt(info);
-    const clamp = (v) => Math.max(200, Math.min(800, Math.round(v / 10) * 10));
+    const clamp = clampScore;
     return { score: clamp(500 + 100 * th), low: clamp(500 + 100 * (th - se)), high: clamp(500 + 100 * (th + se)), theta: th };
   }
 
@@ -533,8 +540,22 @@
     Object.assign(api, { PACE_SEC, SPEED_PACE_SEC, MODULE_LEN, MODULE_SEC, DEFAULT_BASELINE, ROUTE_THRESHOLD });
   }
 
+  /**
+   * Which test the student is preparing for: "sat" or "psat". The digital SAT Suite shares one
+   * vertical scale, so the same performance earns the same score on both; the PSAT just stops at
+   * 760 per section and its full sections are a little easier.
+   */
+  function setTest(kind) {
+    const k = kind === "psat" ? "psat" : "sat";
+    SCALE = SCALES[k];
+    Object.assign(DIFF_MIX, k === "psat" ? PSAT_MIX : SAT_MIX);
+    api.TEST = k; api.TEST_NAME = SCALE.name; api.SCORE_MIN = SCALE.lo; api.SCORE_MAX = SCALE.hi;
+  }
+  /** Selection Index for National Merit, from PSAT/NMSQT section scores: (2 x R&W + Math) / 10. */
+  const selectionIndex = (rw, math) => (2 * rw + math) / 10;
+
   const api = {
-    configure,
+    configure, setTest, selectionIndex, TEST: "sat", TEST_NAME: "SAT", SCORE_MIN: 200, SCORE_MAX: 800,
     B, DIFF_NAME, PACE_SEC, SPEED_PACE_SEC, TARGET_SEC, SLOW_FACTOR, MODULE_SEC, MODULE_LEN, BLUEPRINT, ROUTE_THRESHOLD, DEFAULT_BASELINE,
     parseRational, sprInputAllowed, gradeSPR, isCorrect, isSlow, isTrouble, troubleIds,
     defaultState, setBaseline, scoreToTheta, thetaToScore, recordAnswer, mastery, levelMix, scaleBlueprint, domainTheta, adaptiveMix, STRETCH,

@@ -35,6 +35,11 @@
   const MAX_SESSIONS = 150;     // sessions kept question by question; older ones are kept as stats
 
   const app = document.getElementById("app");
+  /** The test the current student is preparing for: sets the score scale and full-section difficulty. */
+  const applyTest = () => Engine.setTest((profiles.current && profile() && profile().test) || "sat");
+  const TN = () => Engine.TEST_NAME;                              // "SAT" or "PSAT/NMSQT"
+  const TS = () => (Engine.TEST === "psat" ? "PSAT" : "SAT");    // short form for tight spots
+  applyTest();
   let state = load();
   let S = null;                 // the active session (also mirrored to state.active)
   let tickTimer = null, tickCount = 0, timerHidden = false, crossMode = false;
@@ -109,16 +114,17 @@
     if (S) save();
     profiles.current = id;
     writeJSON(PROFILES, profiles);
+    applyTest();
     STORE = storeKey(id, SUBJ);
     state = load();
     S = state.active;
     home();
   }
-  /** Add a student. Scores are the latest official SAT scores, or null if not taken yet. */
-  function addStudent(name, scores) {
+  /** Add a student. Scores are the latest official SAT or PSAT section scores, or null if not taken yet. */
+  function addStudent(name, scores, test) {
     // The first student on a device uses the original storage keys.
     const id = profiles.list.length ? "p" + Date.now().toString(36) : "p1";
-    profiles.list.push({ id, name });
+    profiles.list.push({ id, name, test: test === "psat" ? "psat" : "sat" });
     for (const subj of ["math", "rw"]) {
       const st = Engine.defaultState();
       st.name = name;
@@ -141,18 +147,19 @@
   }
   const studentForm = (btn) => `<div class="form">
           <label for="nsName">Name</label><input id="nsName" maxlength="30" placeholder="First name">
-          <label for="nsMath">Latest SAT Math</label><input id="nsMath" type="number" min="200" max="800" step="10" placeholder="not taken yet">
-          <label for="nsRW">Latest SAT R&amp;W</label><input id="nsRW" type="number" min="200" max="800" step="10" placeholder="not taken yet">
+          <label for="nsTest">Preparing for</label><select id="nsTest"><option value="sat">SAT</option><option value="psat">PSAT/NMSQT</option></select>
+          <label for="nsMath">Latest Math score</label><input id="nsMath" type="number" min="160" max="800" step="10" placeholder="not taken yet">
+          <label for="nsRW">Latest R&amp;W score</label><input id="nsRW" type="number" min="160" max="800" step="10" placeholder="not taken yet">
         </div>
-        <p class="small muted">Leave a score blank if the student hasn't taken the SAT or an official practice test. That subject then starts with a short Placement Check to find the right level.</p>
+        <p class="small muted">Use the latest official SAT or PSAT section scores (they're on the same scale). Leave a score blank if the student hasn't taken either test or an official practice test; that subject then starts with a short Placement Check to find the right level.</p>
         <p><button class="btn primary" id="nsAdd">${btn}</button> <span class="small warnmsg" id="nsMsg"></span></p>`;
   /** First visit on this device: ask who's practicing. */
   function welcome() {
     view(`<div class="page">${subjectTabs()}
-      <div class="hero"><div><h1>SAT Practice</h1><p>Math and Reading &amp; Writing practice that adapts to each student</p></div></div>
+      <div class="hero"><div><h1>SAT &amp; PSAT Practice</h1><p>Math and Reading &amp; Writing practice that adapts to each student</p></div></div>
       <div class="cards"><div class="card feature welcome">
         <h2>Who's practicing?</h2>
-        <p>Enter the student's name and latest official SAT scores.</p>
+        <p>Enter the student's name, the test she's preparing for, and her latest official scores.</p>
         ${studentForm("Start practicing")}
         <p class="small muted">Progress is saved only in this browser, on this device. Nothing is uploaded. If you share this site's link, everyone who opens it starts fresh with their own progress, and no one sees anyone else's results. To keep more than one student on this device, add them later from the Student menu.</p>
       </div></div></div>`);
@@ -162,13 +169,13 @@
   function bindStudentForm(ov) {
     $("#nsAdd", ov).onclick = () => {
       const name = $("#nsName", ov).value.trim();
-      const score = (el) => { const v = el.value.trim(); if (!v) return null; const n = Math.round(+v / 10) * 10; return n >= 200 && n <= 800 ? n : NaN; };
+      const score = (el) => { const v = el.value.trim(); if (!v) return null; const n = Math.round(+v / 10) * 10; return n >= 160 && n <= 800 ? n : NaN; };
       const m = score($("#nsMath", ov)), r = score($("#nsRW", ov));
       if (!name) { $("#nsMsg", ov).textContent = "Enter a name."; return; }
       if (profiles.list.some((x) => x.name.toLowerCase() === name.toLowerCase())) { $("#nsMsg", ov).textContent = "There's already a student with that name."; return; }
-      if (Number.isNaN(m) || Number.isNaN(r)) { $("#nsMsg", ov).textContent = "Scores must be between 200 and 800 (or blank)."; return; }
+      if (Number.isNaN(m) || Number.isNaN(r)) { $("#nsMsg", ov).textContent = "Scores must be between 160 and 800 (or blank)."; return; }
       closeOverlay();
-      addStudent(name, { math: m, rw: r });
+      addStudent(name, { math: m, rw: r }, $("#nsTest", ov).value);
     };
   }
   function showAddStudent() {
@@ -244,7 +251,7 @@
     const n = SUBJECTS[SUBJ].placementLen;
     return `<div class="card feature placement">
           <h2>Start here: Placement Check</h2>
-          <p class="grow">${n} questions across every ${RW ? "question type" : "topic"}, about ${Math.round((n * Engine.PACE_SEC) / 60)} minutes at SAT pace. The questions adjust to your answers as you go, so this finds your level and the rest of the app starts at the right difficulty. Answers and explanations come at the end.</p>
+          <p class="grow">${n} questions across every ${RW ? "question type" : "topic"}, about ${Math.round((n * Engine.PACE_SEC) / 60)} minutes at ${TS()} pace. The questions adjust to your answers as you go, so this finds your level and the rest of the app starts at the right difficulty. Answers and explanations come at the end.</p>
           <div><button class="btn primary" id="placeBtn" ${dis}>Start placement check</button></div>
         </div>`;
   }
@@ -265,7 +272,7 @@
     const next = t && (t.stage === "rw" ? "Reading &amp; Writing" : "Math");
     return `<div class="card">
           <h2>Full-Length Practice Test</h2>
-          <p>The whole SAT in one sitting, like test day: Reading &amp; Writing (2 modules, 64 minutes), a 10-minute break, then Math (2 modules, 70 minutes). Every test draws questions you haven't seen yet, and ends with a total score.</p>
+          <p>The whole ${TN()} in one sitting, like test day: Reading &amp; Writing (2 modules, 64 minutes), a 10-minute break, then Math (2 modules, 70 minutes). Every test draws questions you haven't seen yet, and ends with a total score.</p>
           ${t ? `<p class="grow"><b>Test in progress</b> (started ${fmtDateTime(t.started)}${t.harder ? ", harder version" : ""}). Next: the ${next} section.</p>
             <div><button class="btn primary" id="ftBtn" ${dis}>Continue the test</button> <button class="linkbtn" id="ftQuit">Abandon this test</button></div>`
           : `<div class="form grow">${levelSelect("ftLevel")}</div>
@@ -275,7 +282,7 @@
   function startTest() {
     let t = activeTest();
     if (!t) {
-      t = { id: "t" + Date.now(), started: Date.now(), harder: $("#ftLevel") && $("#ftLevel").value === "hard", stage: "rw" };
+      t = { id: "t" + Date.now(), test: Engine.TEST, started: Date.now(), harder: $("#ftLevel") && $("#ftLevel").value === "hard", stage: "rw" };
       updateProfiles((ps) => { const pr = ps.list.find((x) => x.id === ps.current); (pr.tests = pr.tests || []).push(t); });
     }
     continueTest(t);
@@ -299,7 +306,10 @@
       if (!t) return;
       t[SUBJ] = { session: rec.id, date: rec.date, score: rec.score.score, low: rec.score.low, high: rec.score.high, route: rec.route };
       t.stage = SUBJ === "rw" ? "math" : "done";
-      if (t.rw && t.math) { t.stage = "done"; t.total = t.rw.score + t.math.score; t.low = t.rw.low + t.math.low; t.high = t.rw.high + t.math.high; }
+      if (t.rw && t.math) {
+        t.stage = "done"; t.total = t.rw.score + t.math.score; t.low = t.rw.low + t.math.low; t.high = t.rw.high + t.math.high;
+        if (t.test === "psat") t.si = Engine.selectionIndex(t.rw.score, t.math.score);
+      }
       out = t;
     });
     return out;
@@ -330,7 +340,7 @@
           <ul class="focuslist">${f.map((x) => `<li><b>${esc(x.skill)}</b> <span class="muted small">(${Math.round(100 * x.mastery)}% chance on a hard question)</span></li>`).join("")}</ul>
           <div class="form grow">
             <label for="fLen">Length</label><select id="fLen"><option value="11">11 questions</option><option value="${Engine.MODULE_LEN}">${Engine.MODULE_LEN} questions (one module)</option></select>
-            <label for="fPace">Pace</label><select id="fPace"><option value="sat">SAT pace (${pace} each)</option><option value="speed">Speed training</option></select>
+            <label for="fPace">Pace</label><select id="fPace"><option value="sat">${TS()} pace (${pace} each)</option><option value="speed">Speed training</option></select>
             ${RW ? "" : `<label for="fDes">Questions</label><select id="fDes"><option value="all">All questions</option><option value="desmos">Desmos questions only</option></select>`}
           </div>
           <div><button class="btn primary" id="focusBtn" ${dis}>Start focus set</button></div>
@@ -377,7 +387,7 @@
     <div class="page">
       ${subjectTabs()}
       <div class="hero">
-        <div><h1>SAT Math Practice</h1><p>Hard questions &middot; faster pacing &middot; Desmos first</p></div>
+        <div><h1>${TS()} Math Practice</h1><p>Hard questions &middot; faster pacing &middot; Desmos first</p></div>
         ${studentPicker()}
       </div>
       <div class="cards">
@@ -388,7 +398,7 @@
           <p>The everyday format: 11 questions in 17:25, half a module, with the real test's mix of topics. Difficulty follows your level in each area, set a little above it so you're always stretching. You can move freely between questions, and results come at the end.</p>
           <div class="form grow">
             <label for="sLen">Length</label><select id="sLen"><option value="11">11 questions (half module)</option><option value="22">22 questions (one module)</option></select>
-            <label for="sPace">Pace</label><select id="sPace"><option value="sat">SAT pace (1:35 each)</option><option value="speed">Speed training (1:20 each)</option></select>
+            <label for="sPace">Pace</label><select id="sPace"><option value="sat">${TS()} pace (1:35 each)</option><option value="speed">Speed training (1:20 each)</option></select>
             <label for="sDom">Focus</label><select id="sDom">${domOpts}<option value="DESMOS">Desmos questions only</option></select>
             <label for="sCoach">Coach</label><label class="check"><input type="checkbox" id="sCoach" checked> Show pacing coach</label>
           </div>
@@ -413,7 +423,7 @@
             <label for="pDom">Focus</label><select id="pDom">${domOpts}</select>
             <label for="pCalc">Style</label><select id="pCalc"><option value="mix">Mixed</option><option value="desmos">Desmos only</option><option value="hand">By hand only</option></select>
             <label for="pFb">Feedback</label><select id="pFb"><option value="1">After each question</option><option value="0">At the end (test-like)</option></select>
-            <label for="pTime">Timing</label><select id="pTime"><option value="sat">SAT pace (1:35 each)</option><option value="speed">Speed training (1:20 each)</option><option value="none">Untimed</option></select>
+            <label for="pTime">Timing</label><select id="pTime"><option value="sat">${TS()} pace (1:35 each)</option><option value="speed">Speed training (1:20 each)</option><option value="none">Untimed</option></select>
           </div>
           <div><button class="btn primary" id="practiceBtn" ${dis}>Start practice</button></div>
         </div>
@@ -421,7 +431,7 @@
         ${testCard(dis)}
         <div class="card">
           <h2>Desmos Playbook</h2>
-          <p class="grow">The Desmos moves that matter most on the SAT: sliders, regressions, counting solutions, lists for statistics, and when <em>not</em> to use Desmos.</p>
+          <p class="grow">The Desmos moves that matter most on the ${TS()}: sliders, regressions, counting solutions, lists for statistics, and when <em>not</em> to use Desmos.</p>
           <div><button class="btn" id="playbookBtn">Open playbook</button></div>
         </div>
         ${coachCard()}
@@ -475,7 +485,7 @@
     <div class="page">
       ${subjectTabs()}
       <div class="hero">
-        <div><h1>SAT Reading &amp; Writing</h1><p>The must-know rules that win the most points</p></div>
+        <div><h1>${TS()} Reading &amp; Writing</h1><p>The must-know rules that win the most points</p></div>
         ${studentPicker()}
       </div>
       <div class="cards">
@@ -498,7 +508,7 @@
           <p>The everyday format: 11 questions in about 13 minutes, in the real test's order and mix of question types. Difficulty follows your level in each area, set a little above it. Results show which rules cost you points and where your time went.</p>
           <div class="form grow">
             <label for="sLen">Length</label><select id="sLen"><option value="11" selected>11 questions</option><option value="13">13 questions (half module)</option><option value="27">27 questions (one module)</option></select>
-            <label for="sPace">Pace</label><select id="sPace"><option value="sat">SAT pace (1:11 each)</option><option value="speed">Speed training (1:00 each)</option></select>
+            <label for="sPace">Pace</label><select id="sPace"><option value="sat">${TS()} pace (1:11 each)</option><option value="speed">Speed training (1:00 each)</option></select>
             <label for="sDom">Focus</label><select id="sDom">${domOpts}</select>
             <label for="sCoach">Coach</label><label class="check"><input type="checkbox" id="sCoach" checked> Show pacing coach</label>
           </div>
@@ -517,7 +527,7 @@
             <label for="pLen">Questions</label><select id="pLen"><option>10</option><option selected>15</option><option>27</option></select>
             <label for="pDom">Focus</label><select id="pDom"><option value="ALL">All question types</option>${Object.entries(DOMAINS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("")}</select>
             <label for="pFb">Feedback</label><select id="pFb"><option value="1">After each question</option><option value="0">At the end (test-like)</option></select>
-            <label for="pTime">Timing</label><select id="pTime"><option value="sat">SAT pace (1:11 each)</option><option value="speed">Speed training (1:00 each)</option><option value="none">Untimed</option></select>
+            <label for="pTime">Timing</label><select id="pTime"><option value="sat">${TS()} pace (1:11 each)</option><option value="speed">Speed training (1:00 each)</option><option value="none">Untimed</option></select>
           </div>
           <div><button class="btn primary" id="practiceBtn" ${dis}>Start practice</button></div>
         </div>
@@ -646,7 +656,8 @@
     const used = new Set();
     const qs = Engine.buildModule(state, QUESTIONS, o.harder ? "m1hard" : "m1", used);
     const name = RW ? "Reading & Writing" : "Math";
-    const title = (o.testId ? `Full-Length Test: ${name} Section` : `Full ${name} Section`) + (o.harder ? " (harder)" : "");
+    const p = Engine.TEST === "psat" ? "PSAT " : "";
+    const title = (o.testId ? `Full-Length ${p ? "PSAT" : "Test"}: ${name} Section` : `Full ${p}${name} Section`) + (o.harder ? " (harder)" : "");
     S = newSession({ kind: "full", title, harder: !!o.harder, testId: o.testId || null, timed: true, timeLeft: Engine.MODULE_SEC, feedback: false, items: qs.map(makeItem), used: [...used] });
     save();
     renderTest();
@@ -1160,10 +1171,10 @@
   function betweenModules() {
     view(`<div class="between">
       <h1>Module 1 complete</h1>
-      <p>Nice work. Module 2 has ${Engine.MODULE_LEN} questions and ${Engine.MODULE_SEC / 60} minutes. On the real SAT, which version of Module 2 you get depends on how you did on Module 1. You'll find out which one you got on your score report.</p>
+      <p>Nice work. Module 2 has ${Engine.MODULE_LEN} questions and ${Engine.MODULE_SEC / 60} minutes. On the real ${TS()}, which version of Module 2 you get depends on how you did on Module 1. You'll find out which one you got on your score report.</p>
       <p class="muted">Short on time? Save and exit now and start Module 2 later. The timer starts when you click Begin.</p>
       <p><button class="btn primary" id="beginM2">Begin Module 2</button> <button class="btn" id="reviewM1">Review Module 1 answers first</button> <button class="btn" id="laterM2">Save and exit</button></p>
-      <p class="small muted">Reviewing Module 1 now doesn't use any Module 2 time. On the real SAT you can't see answers until your score report, so skip it for a test-day dress rehearsal.</p></div>`);
+      <p class="small muted">Reviewing Module 1 now doesn't use any Module 2 time. On the real ${TS()} you can't see answers until your score report, so skip it for a test-day dress rehearsal.</p></div>`);
     $("#beginM2").onclick = () => { S.phase = "q"; save(); renderTest(); };
     $("#reviewM1").onclick = reviewModule1;
     $("#laterM2").onclick = () => { save(); home(); };
@@ -1193,7 +1204,7 @@
       S.done.push({ label: "Practice", items: S.items.filter((i) => i.locked), allowed: S.timed ? S.target * S.pace : null });
     }
     const rec = {
-      id: S.id, kind: S.kind, title: S.title, date: Date.now(), route: S.route, pace: S.pace,
+      id: S.id, kind: S.kind, title: S.title, date: Date.now(), route: S.route, pace: S.pace, test: Engine.TEST,
       modules: S.done.map((m) => ({ label: m.label, route: m.route, allowed: m.allowed,
         items: m.items.map(slimItem) })),
     };
@@ -1226,9 +1237,9 @@
   function testBanner(rec) {
     const t = rec.testId && tests().find((x) => x.id === rec.testId);
     if (!t) return "";
-    if (t.stage === "done" && t.total) return `<div class="scorecard testtotal"><div><div class="muted small">Full-length test total</div><div class="bigscore">${t.total}</div>
+    if (t.stage === "done" && t.total) return `<div class="scorecard testtotal"><div><div class="muted small">Full-length ${t.test === "psat" ? "PSAT/NMSQT" : "SAT"} total</div><div class="bigscore">${t.total}</div>
         <div class="muted small">likely range ${t.low}&ndash;${t.high}</div></div>
-        <div style="line-height:1.7">Reading &amp; Writing: <b>${t.rw.score}</b><br>Math: <b>${t.math.score}</b><br><span class="small muted">${t.harder ? "Harder-than-real-test version. " : ""}Taken ${fmtDateTime(t.started)}.</span></div></div>`;
+        <div style="line-height:1.7">Reading &amp; Writing: <b>${t.rw.score}</b><br>Math: <b>${t.math.score}</b><br>${t.si != null ? `National Merit Selection Index: <b>${t.si}</b> <span class="small muted">(2 &times; R&amp;W + Math) &divide; 10</span><br>` : ""}<span class="small muted">${t.harder ? "Harder-than-real-test version. " : ""}Taken ${fmtDateTime(t.started)}.</span></div></div>`;
     if (t.stage === "math" && !t.quit) return `<div class="note testnext"><b>Section 1 of 2 done.</b> On test day you'd now get a 10-minute break: stand up, drink some water, and rest your eyes.
         <span class="breakclock" id="breakClock">10:00</span><br><button class="btn primary" id="toMath">Start the Math section</button></div>`;
     return "";
@@ -1275,7 +1286,7 @@
       const m1 = rec.modules[0], m2 = rec.modules[1];
       const c1 = m1.items.filter((i) => i.correct).length, c2 = m2 ? m2.items.filter((i) => i.correct).length : 0;
       header = `<div class="scorecard">
-        <div><div class="muted small">Estimated ${RW ? "Reading &amp; Writing" : "math"} score</div><div class="bigscore">${rec.score.score}</div><div class="muted small">likely range ${rec.score.low}&ndash;${rec.score.high}</div></div>
+        <div><div class="muted small">Estimated ${rec.test === "psat" ? "PSAT" : "SAT"} ${RW ? "Reading &amp; Writing" : "Math"} score</div><div class="bigscore">${rec.score.score}</div><div class="muted small">likely range ${rec.score.low}&ndash;${rec.score.high}</div></div>
         <div class="grow" style="flex:1;min-width:240px;line-height:1.7">
           Module 1: <b>${c1}/${m1.items.length}</b><br>
           Module 2 (<b>${routeName(rec.route)}</b> version): <b>${c2}/${m2 ? m2.items.length : Engine.MODULE_LEN}</b><br>
@@ -1295,7 +1306,7 @@
 
     const timingCard = `<div class="card"><h2>Timing</h2>
       <p>${allowed ? `Used <b>${fmtTime(time)}</b> of <b>${fmtTime(allowed)}</b>${time < allowed ? ` (${fmtTime(allowed - time)} to spare)` : ""}.<br>` : `Total time: <b>${fmtTime(time)}</b>.<br>`}
-        Average <b>${fmtTime(all.length ? time / all.length : 0)}</b> per question (SAT pace is ${fmtTime(Engine.PACE_SEC)}).<br>
+        Average <b>${fmtTime(all.length ? time / all.length : 0)}</b> per question (${TS()} pace is ${fmtTime(Engine.PACE_SEC)}).<br>
         Correct but slow: <b>${slowCorrect.length}</b>${slowCorrect.length ? " (these will come back in Trouble Spots)" : ""}.<br>
         Time spent on questions you missed: <b>${fmtTime(lostOnWrong)}</b>.</p>
       ${sinks.length ? `<p class="small"><b>Biggest time sinks:</b> ${sinks.map((i) => `#${numOf(i)} (${fmtTime(i.secs)}${i.correct ? "" : ", missed"})`).join(", ")}.</p>` : ""}
@@ -1443,7 +1454,7 @@
   const choiceOf = (q, letter) => (q.type === "mc" ? plain(q.choices[L.indexOf(letter)], 120) : letter);
   function levelLine(c) {
     const st = c.state, b = st.settings.baseline, pl = st.settings.placement;
-    return `Latest official SAT ${c.cfg.name} score: ${b == null ? "none yet" : b}.` +
+    return `Preparing for: ${TN()}. Latest official ${c.cfg.name} score (SAT or PSAT): ${b == null ? "none yet" : b}.` +
       (pl ? ` Placement Check estimate: ${rangeText(pl)}.` : "") + ` App's current estimate: ${level(st.theta)}.`;
   }
 
@@ -1457,7 +1468,7 @@
     out.push(`${label}: ${rec.title}, finished ${fmtDateTime(rec.date)}. Correct: ${correct}/${all.length}.` +
       (rec.score ? ` Estimated score ${rec.score.score} (range ${rec.score.low}-${rec.score.high}), Module 2 ${routeName(rec.route)} version${rec.harder ? ", harder-than-real-test section" : ""}.` : "") +
       (rec.placement ? ` Placement estimate ${rangeText(rec.placement)}.` : ""));
-    out.push(`Time: ${fmtTime(time)} used${allowed ? ` of ${fmtTime(allowed)} allowed` : ""}; average ${fmtTime(all.length ? time / all.length : 0)} per question (SAT pace ${fmtTime(c.cfg.pace)}).`);
+    out.push(`Time: ${fmtTime(time)} used${allowed ? ` of ${fmtTime(allowed)} allowed` : ""}; average ${fmtTime(all.length ? time / all.length : 0)} per question (${TS()} pace ${fmtTime(c.cfg.pace)}).`);
     const byDom = {};
     for (const i of all) { const d = (byDom[c.byId[i.id].domain] = byDom[c.byId[i.id].domain] || [0, 0]); d[1]++; if (i.correct) d[0]++; }
     out.push("By domain: " + Object.entries(byDom).map(([d, [k, n]]) => `${c.domains[d]} ${k}/${n}`).join("; ") + ".");
@@ -1494,7 +1505,7 @@
       if (q.desmos && it.lastSecs != null) { dN++; if (it.lastCalc) dUsed++; }
     }
     const out = [levelLine(c) + ` Questions answered: ${answered}.`];
-    out.push(`Average time on correct answers: ${correctN ? fmtTime(correctSecs / correctN) : "n/a"} (SAT pace ${fmtTime(c.cfg.pace)}). Correct-but-slow questions: ${slowN}.` +
+    out.push(`Average time on correct answers: ${correctN ? fmtTime(correctSecs / correctN) : "n/a"} (${TS()} pace ${fmtTime(c.cfg.pace)}). Correct-but-slow questions: ${slowN}.` +
       (!c.rw && dN ? ` Desmos opened on ${pct(dUsed, dN)}% of Desmos-route questions.` : ""));
     const skills = Object.entries(st.skills).filter(([, r]) => r.n).map(([sk, r]) => [sk, Engine.mastery(st, sk), r]).sort((a, b) => a[1] - b[1]);
     if (skills.length) {
@@ -1570,7 +1581,7 @@
   function testLines() {
     const done = tests().filter((t) => t.stage === "done" && t.total);
     return done.length ? ["Full-length practice tests (both sections, oldest first):", ...done.map((t) =>
-      `- ${fmtDateTime(t.started)}: total ${t.total} (range ${t.low}-${t.high}) = Reading & Writing ${t.rw.score} + Math ${t.math.score}${t.harder ? ", harder version" : ""}`)]
+      `- ${fmtDateTime(t.started)}: total ${t.total} (range ${t.low}-${t.high}) = Reading & Writing ${t.rw.score} + Math ${t.math.score}${t.si != null ? `, National Merit Selection Index ${t.si}` : ""}${t.test === "psat" ? " (PSAT/NMSQT)" : ""}${t.harder ? ", harder version" : ""}`)]
       : ["Full-length practice tests: none yet."];
   }
 
@@ -1585,7 +1596,8 @@
       both ? "A plan for my next few practice sessions in the app: which mode, length, and focus, and how to split time between Math and Reading & Writing."
         : "Exactly what to practice next in the app (which mode, length, and focus).",
     ].filter(Boolean);
-    return `Please act as my SAT ${both ? "Math and Reading & Writing" : SUBJECTS[subjs[0]].name} coach. ` +
+    return `Please act as my ${TN()} ${both ? "Math and Reading & Writing" : SUBJECTS[subjs[0]].name} coach. ` +
+      (Engine.TEST === "psat" ? "The PSAT/NMSQT has the SAT's format; each section is scored 160-760, and the National Merit Selection Index is (2 x Reading & Writing + Math) / 10. " : "") +
       `Focus first on my most recent sessions (listed newest first), but use my whole history (the weekly progress log, all full sections, and my overall skill levels) ` +
       `to judge which problems are current and which I've already fixed. Give me focused pointers:\n` +
       asks.map((a, k) => `${k + 1}. ${a}`).join("\n") + "\nKeep it short and specific.";
@@ -1602,7 +1614,7 @@
   /** Summary of one session (the button on a results page), with the history for context. */
   function sessionSummary(rec) {
     const c = subjectCtx(SUBJ);
-    const out = [`SAT ${c.cfg.name} practice results for ${profile().name} (from the SAT practice app), made ${fmtDateTime(Date.now())}.`, levelLine(c), ""];
+    const out = [`${TN()} ${c.cfg.name} practice results for ${profile().name} (from the SAT & PSAT practice app), made ${fmtDateTime(Date.now())}.`, levelLine(c), ""];
     out.push(...sessionLines(c, rec, "Most recent session"));
     out.push("", ...historyLines(c));
     out.push("", coachRequest([SUBJ], false));
@@ -1620,7 +1632,7 @@
     await Promise.all(subjs.map(loadBank));
     const now = Date.now();
     const since = (c) => range === "new" ? (c.state.coachMark || 0) : range === "all" ? 0 : now - (+range) * 86400000;
-    const out = [`SAT practice summary for ${profile().name} (from the SAT practice app), made ${fmtDateTime(now)}.`,
+    const out = [`${TN()} practice summary for ${profile().name} (from the SAT & PSAT practice app), made ${fmtDateTime(now)}.`,
       `Sessions in detail: ${RANGE_TEXT[range]}, newest first. History: everything, for ${subjs.map((x) => SUBJECTS[x].name).join(" and ")}.`];
     if (subjs.length > 1) out.push("", ...testLines());
     const used = [];
@@ -1675,7 +1687,7 @@
       catch (e) { ta.focus(); ta.select(); $("#copyMsg", ov).textContent = "Selected. Press Ctrl/Cmd+C (or tap Copy) to copy."; }
       taken();
     };
-    if (canShare) $("#shareCoach", ov).onclick = () => { navigator.share({ title: "SAT practice results", text }).catch(() => {}); taken(); };
+    if (canShare) $("#shareCoach", ov).onclick = () => { navigator.share({ title: `${TS()} practice results`, text }).catch(() => {}); taken(); };
     $("#dlCoach", ov).onclick = () => {
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
@@ -1785,9 +1797,10 @@
       <div class="cards">
         <div class="card"><h2>Settings</h2>
           <div class="form">
-            <label for="baseSet">${RW ? "Latest SAT R&amp;W" : "Latest SAT Math"}</label><input id="baseSet" type="number" min="200" max="800" step="10" placeholder="not taken yet" value="${state.settings.baseline ?? ""}">
+            <label for="testSet">Preparing for</label><select id="testSet"><option value="sat" ${Engine.TEST === "sat" ? "selected" : ""}>SAT</option><option value="psat" ${Engine.TEST === "psat" ? "selected" : ""}>PSAT/NMSQT</option></select>
+            <label for="baseSet">${RW ? "Latest R&amp;W score" : "Latest Math score"}</label><input id="baseSet" type="number" min="160" max="800" step="10" placeholder="not taken yet" value="${state.settings.baseline ?? ""}">
             <label for="calcSet" class="${RW ? "hidden" : ""}">Calculator</label><select id="calcSet" class="${RW ? "hidden" : ""}">
-              <option value="always" ${state.settings.calc === "always" ? "selected" : ""}>Available on every question (like the real SAT)</option>
+              <option value="always" ${state.settings.calc === "always" ? "selected" : ""}>Available on every question (like the real test)</option>
               <option value="desmos-only" ${state.settings.calc === "desmos-only" ? "selected" : ""}>Only on Desmos questions (builds by-hand skills)</option></select>
             <label for="chalSet">Challenge</label><select id="chalSet">
               <option value="level" ${state.settings.challenge === "level" ? "selected" : ""}>At her level</option>
@@ -1795,7 +1808,7 @@
               <option value="max" ${state.settings.challenge === "max" ? "selected" : ""}>Well above her level (maximum challenge)</option></select>
             <label for="pinSet">Parent PIN</label><input id="pinSet" placeholder="optional" value="${esc(state.settings.pin)}" maxlength="12">
           </div>
-          <p class="small">Challenge sets how far above her measured level timed sets and practice aim, in each skill area. The latest official score sets the starting difficulty; leave it blank if she hasn't taken the SAT yet, and the app offers a Placement Check instead. After about 20 answers, the app's own estimate takes over. The PIN keeps the answer key one click away from casual browsing; it is not real security.</p>
+          <p class="small">Challenge sets how far above her measured level timed sets and practice aim, in each skill area. The latest official score sets the starting difficulty; leave it blank if she hasn't taken the SAT or PSAT yet, and the app offers a Placement Check instead. After about 20 answers, the app's own estimate takes over. The PIN keeps the answer key one click away from casual browsing; it is not real security.</p>
           <div><button class="btn small" id="saveSet">Save settings</button></div></div>
         <div class="card"><h2>Scores</h2>
           <p>Latest official score: <b>${state.settings.baseline ?? "not taken yet"}</b><br>
@@ -1804,7 +1817,7 @@
           ${(() => { const full = state.sessions.filter((r) => r.score).slice(-5).reverse();
             return full.length ? `<p class="small"><b>Recent full-section estimates:</b><br>${full.map((r) => `${new Date(r.date).toLocaleDateString()}: ${r.score.score} (${r.score.low}&ndash;${r.score.high})${r.harder ? ", harder version" : ""}`).join("<br>")}</p>` : `<p class="small muted">No full sections yet.</p>`; })()}
           ${(() => { const done = tests().filter((t) => t.stage === "done" && t.total).slice(-5).reverse();
-            return done.length ? `<p class="small"><b>Full-length tests:</b><br>${done.map((t) => `${new Date(t.started).toLocaleDateString()}: <b>${t.total}</b> (R&amp;W ${t.rw.score} + Math ${t.math.score})${t.harder ? ", harder version" : ""}`).join("<br>")}</p>` : ""; })()}
+            return done.length ? `<p class="small"><b>Full-length tests:</b><br>${done.map((t) => `${new Date(t.started).toLocaleDateString()}: <b>${t.total}</b> (R&amp;W ${t.rw.score} + Math ${t.math.score})${t.si != null ? `, Selection Index ${t.si}` : ""}${t.test === "psat" ? " PSAT" : ""}${t.harder ? ", harder version" : ""}`).join("<br>")}</p>` : ""; })()}
           <p class="small muted">Scores are kept here, off the student's home screen, so practice stays focused on skills rather than the number. A score still appears on the results page right after a full section.</p></div>
         <div class="card"><h2>Students</h2>
           <p>This is <b>${esc(profile().name)}</b>'s progress. Each student has separate progress in Math and in Reading &amp; Writing; switch with the Student menu at the top of the home page.</p>
@@ -1829,9 +1842,11 @@
     $("#saveSet").onclick = () => {
       const raw = $("#baseSet").value.trim();
       const b = raw === "" ? null : Math.round(+raw / 10) * 10;
-      if (b != null && !(b >= 200 && b <= 800)) { alert("Enter a score between 200 and 800, or leave it blank."); return; }
+      if (b != null && !(b >= 160 && b <= 800)) { alert("Enter a score between 160 and 800, or leave it blank."); return; }
+      const test = $("#testSet").value;
+      if (test !== Engine.TEST) { updateProfiles((ps) => { ps.list.find((x) => x.id === ps.current).test = test; }); applyTest(); }
       if (b !== state.settings.baseline) Engine.setBaseline(state, b);
-      state.settings.calc = $("#calcSet").value; state.settings.pin = $("#pinSet").value.trim(); state.settings.challenge = $("#chalSet").value; save(); alert("Settings saved.");
+      state.settings.calc = $("#calcSet").value; state.settings.pin = $("#pinSet").value.trim(); state.settings.challenge = $("#chalSet").value; save(); alert("Settings saved."); parent();
     };
     $("#expBtn").onclick = () => {
       const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
@@ -1875,6 +1890,7 @@
       profiles = loadProfiles();
       if (profiles.list.some((x) => x.id === cur)) profiles.current = cur;
       else if (cur) return switchStudent(profiles.current);   // this tab's student was removed elsewhere
+      if (!S) applyTest();
       if (!S && $("#profSel")) home();
       return;
     }

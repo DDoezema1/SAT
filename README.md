@@ -1,14 +1,14 @@
-# SAT Practice: Math and Reading & Writing
+# SAT & PSAT Practice: Math and Reading & Writing
 
-A practice app for the digital SAT. The **Math** page (`app/index.html`) and the **Reading & Writing** page (`app/english.html`) share one interface and switch with the tabs at the top.
+A practice app for the digital SAT and PSAT/NMSQT. The **Math** page (`app/index.html`) and the **Reading & Writing** page (`app/english.html`) share one interface and switch with the tabs at the top.
 
-The math section is tuned for a student who already scores in the 700s, so the goal is the last 50–60 points. In practice that means three things: more accuracy on the hardest questions, faster pacing, and reaching for Desmos whenever it's the fastest route.
+The math section was first tuned for a student who already scores in the 700s, so the goal is the last 50–60 points. In practice that means three things: more accuracy on the hardest questions, faster pacing, and reaching for Desmos whenever it's the fastest route.
 
 ## Students and sharing
 
-The first time anyone opens the site on a device, it asks **who's practicing**: a name and their latest official SAT scores (or blank). Progress is saved only in that browser and is never uploaded. If you share the link, everyone who opens it starts fresh with their own progress, and no one sees anyone else's results.
+The first time anyone opens the site on a device, it asks **who's practicing**: a name, the test she's preparing for (SAT or PSAT/NMSQT), and her latest official SAT or PSAT scores (or blank). Progress is saved only in that browser and is never uploaded. If you share the link, everyone who opens it starts fresh with their own progress, and no one sees anyone else's results.
 
-The app keeps **separate progress for each student**, in each subject. Pick the student from the **Student** menu at the top of either home page, or choose **+ Add a student…** to add one. Enter her latest official SAT scores, or leave them blank if she hasn't taken the SAT yet.
+The app keeps **separate progress for each student**, in each subject. Pick the student from the **Student** menu at the top of either home page, or choose **+ Add a student…** to add one. Enter her latest official SAT or PSAT scores, or leave them blank if she hasn't taken either yet.
 
 **No score yet? Placement Check.** A student without a score starts with a **Placement Check** in each subject. Math has 12 questions (about 19 minutes) and Reading & Writing has 14 (about 17 minutes). The questions adjust as she answers: each one is the difficulty that tells the most about her level, and they cover every domain. Afterward:
 
@@ -17,6 +17,13 @@ The app keeps **separate progress for each student**, in each subject. Pick the 
 - explanations for every question are on the results page
 
 In simulation, the estimate usually lands within 70–90 points of a student's true level, and the app keeps refining it as she practices. For a real baseline, an official full-length practice test in College Board's Bluebook app is still the best measure.
+
+**SAT or PSAT/NMSQT.** Each student is set to one test (change it in the Parent area). The digital PSAT/NMSQT has the SAT's format: the same domains and question types, two adaptive modules per section, 54 Reading & Writing questions in 64 minutes and 44 Math questions in 70, with Desmos. For a PSAT student:
+
+- scores use the PSAT scale: 160–760 per section and 320–1520 total. The SAT and PSAT share one scale, so the same performance earns the same score; the PSAT just stops at 760.
+- full sections and full-length tests use a slightly easier mix of questions
+- full-length tests also show the **National Merit Selection Index**: (2 × Reading & Writing + Math) ÷ 10, from 48 to 228
+- labels, pacing, and the coaching summary say PSAT
 
 Rename or remove students in the Parent area. Progress that was in the browser before students were added belongs to the first student.
 
